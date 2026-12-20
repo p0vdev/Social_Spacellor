@@ -1,0 +1,895 @@
+{
+  "id": "vainola_mira_aalto",
+  "name": "Mira Aalto",
+  "planetId": "vainola",
+  "role": "family_counselling",
+  "species": "Sisuari",
+  "pronouns": "she/her",
+  "ageStage": "Parent of two, mid-life",
+  "tagline": "Holding the whole family together while quietly running on empty.",
+  "summary": "Mira is a warm, resourceful Sisuari parent of Sanni (14) and Onni (9) who works shifts at the harbour bakery while her partner Eero spends long rotations on an ice relay. She asks for help because Sanni has missed fifteen school mornings in five weeks and the house feels 'always on the edge of a storm'. Mira is deeply committed to her children but ashamed of needing support, and a memory-steam sauna echo of Sanni's fear has left her unsure what she is allowed to share.",
+  "portrait": {
+    "body": "pear",
+    "limbs": "stubby",
+    "eyes": "lantern",
+    "mouth": "soft",
+    "pattern": "stripes",
+    "primary": "#e8b98f",
+    "secondary": "#2f8f83",
+    "accent": "#f6b45c"
+  },
+  "situation": {
+    "developmentalStage": "Family with school-age children; eldest daughter in mid-adolescence",
+    "serviceNeeds": ["Family counselling", "School collaboration and attendance support", "Parental respite and network building"],
+    "preventionLevel": "selective",
+    "wishes": [
+      "For Sanni to feel safe going back to school",
+      "To stop snapping at the children and to feel like herself again",
+      "To accept help without feeling like a failure"
+    ],
+    "biological": "Sleeps in short broken stretches, often staying up until the house is quiet, and skips breakfast most mornings. Otherwise in good physical health; walks the children to the shore in the evenings when the weather allows.",
+    "psychological": "Carries a heavy sense of shame about needing help and worries constantly that she is failing as a parent. Tearful when she first speaks about it, yet quick to laugh and clear about what she wants to change, which shows both insight and hope.",
+    "social": "Works shifts at the harbour bakery; her partner Eero works long rotations on an ice relay and is home only between trips. Her 14-year-old daughter Sanni has missed fifteen mornings of school in five weeks. Her sister Helmi and her mother live nearby and would gladly help, but Mira has not wanted to worry them.",
+    "riskFactors": [
+      "Parental exhaustion with thin day-to-day support",
+      "Eldest daughter avoiding school",
+      "Shame that delays help-seeking",
+      "Shift work that complicates morning routines"
+    ],
+    "protectiveFactors": [
+      "Strong attachment between Mira and her children",
+      "Supportive extended family nearby",
+      "Stable housing and income",
+      "School staff already reaching out"
+    ],
+    "strengths": [
+      "Warmth and humour under pressure",
+      "Practical problem-solver",
+      "Advocates fiercely for her children",
+      "Willing to try new things"
+    ]
+  },
+  "hidden": { "trust": 32, "needs": 60, "risk": 52, "motivation": 55, "resources": 48 },
+  "methods": ["Family counselling", "Solution-focused questions", "Network meeting", "Psychoeducation", "Home–school collaboration"],
+  "political": {
+    "isLeader": false,
+    "stakes": "If early family support fails this ordinary household, the Wellbeing Guarantee's promise of preventive services will be tested where it matters most — in one tired parent's kitchen."
+  },
+  "sessions": [
+    {
+      "id": "s1",
+      "visit": 1,
+      "title": "First meeting: Nearly cancelled twice",
+      "kind": "initial",
+      "durationMin": 60,
+      "summary": "Mira comes alone: Sanni has missed fifteen school mornings in five weeks, and Mira is exhausted and ashamed of asking for help.",
+      "requestMessage": "Hello. My daughter's teacher gave me your number. I don't really know what to say — things at home are loud and quiet in the wrong places. Could I come and talk? I can do a morning while my youngest is at school. I almost didn't write this. — Mira Aalto",
+      "requires": { "session": null, "flagsAll": [], "flagsAny": [], "notFlags": [], "minTrust": null, "maxTrust": null },
+      "start": "n1",
+      "startVariants": [],
+      "nodes": {
+        "n1": {
+          "speaker": "client",
+          "text": "Thank you for seeing me. I almost cancelled twice — I got as far as the door. I don't know if our family even qualifies for this kind of help. Other people manage. I'm just… so tired, and I don't want to hear that I'm a bad mother.",
+          "options": [
+            {
+              "text": "You came in despite that shame, and that took courage. Wanting support for your family isn't failing them — it's one more way of caring for them. Let's start with what's already working.",
+              "quality": "best",
+              "score": 4,
+              "method": "Validating shame and reframing help-seeking",
+              "effects": { "trust": 8, "needs": 4, "risk": -3, "motivation": 4, "resources": 2 },
+              "setFlags": ["mira_validated"],
+              "feedback": "Naming the shame and reframing help-seeking as care directly addresses the barrier that almost kept Mira at home, and the invitation to start with strengths sets a collaborative tone.",
+              "next": "n2"
+            },
+            {
+              "text": "Let's set that worry aside for now. Tell me practically what's happening with the children — who does what, when?",
+              "quality": "good",
+              "score": 3,
+              "method": "Structured problem inventory",
+              "effects": { "trust": 3, "needs": 4, "motivation": 1 },
+              "feedback": "A practical inventory gives useful information and can feel safer than dwelling on feelings, though skipping her shame may leave Mira feeling assessed rather than heard.",
+              "next": "n2"
+            },
+            {
+              "text": "You're clearly doing your best. Children are resilient — most families go through bumps like this and come out fine.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Reassurance and normalising",
+              "effects": { "trust": 1, "needs": -2, "risk": 2 },
+              "feedback": "Well-meant reassurance minimises fifteen missed mornings and her exhaustion; 'most families' can leave her feeling that her worry is an overreaction.",
+              "next": "n2"
+            },
+            {
+              "text": "Asking for help is nothing to be ashamed of — honestly, from what the teacher says, you should have called us months ago.",
+              "quality": "harmful",
+              "score": -3,
+              "method": "Blame and premature confrontation",
+              "effects": { "trust": -8, "needs": -4, "risk": 4, "motivation": -4 },
+              "feedback": "Telling a shame-prone parent she should have come sooner confirms her fear of being judged a bad mother and makes it more likely she withdraws again.",
+              "next": "n2"
+            },
+            {
+              "text": "I'm glad you came. Before anything else — what do you most want to be different at home in a month's time?",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Goal-oriented opening question",
+              "effects": { "trust": 2, "needs": 1, "motivation": 1 },
+              "feedback": "Asking for her own goal respects self-determination, but jumping to the future before acknowledging her shame may feel brisk.",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "client",
+          "text": "It's Sanni, my fourteen-year-old. She's missed maybe fifteen mornings in five weeks. She says her stomach hurts, and some mornings she just… can't. I've tried rewards, I've tried taking her tablet, I've tried shouting. None of it works and then I hate myself by lunchtime.",
+          "textVariants": [
+            {
+              "when": { "flagsAll": ["mira_validated"] },
+              "text": "It's Sanni, my fourteen-year-old. [She breathes out.] You asked what's working — honestly, I don't know right now. She's missed maybe fifteen mornings in five weeks, says her stomach hurts, and some mornings she just can't get out of the door. Rewards, consequences, shouting — none of it works, and then I hate myself by lunchtime."
+            }
+          ],
+          "options": [
+            {
+              "text": "Fifteen mornings is a lot for her too. I'd like to understand what happens just before she can't go — and then ask Sanni what she'd want a school plan to look like. Could we plan a meeting with the school together, with her knowledge?",
+              "quality": "best",
+              "score": 4,
+              "method": "Curious exploration and consent-based home–school collaboration",
+              "effects": { "trust": 6, "needs": 7, "risk": -5, "motivation": 3, "resources": 4 },
+              "setFlags": ["mira_school_agreed"],
+              "feedback": "This names the effort behind the behaviour without blaming either of them, and makes Sanni a participant in any plan. Consent-based school collaboration is the core of family counselling in attendance difficulties.",
+              "next": "n3"
+            },
+            {
+              "text": "What have you noticed about the mornings she does manage? What's different on those days?",
+              "quality": "good",
+              "score": 3,
+              "method": "Solution-focused exception finding",
+              "effects": { "trust": 4, "needs": 4, "motivation": 3 },
+              "feedback": "Looking for exceptions turns a story of failure into clues about what already works, and gives Mira back a sense of agency.",
+              "next": "n3"
+            },
+            {
+              "text": "It sounds like Sanni needs firmer boundaries. Have you considered switching off the Wi-Fi at night and making mornings phone-free?",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Advice-giving",
+              "effects": { "needs": -2, "motivation": -1 },
+              "feedback": "The advice may be sensible in itself, but offering it before understanding the mornings implies Mira simply hasn't tried hard enough — the very fear she came in with.",
+              "next": "n3"
+            },
+            {
+              "text": "Before we decide anything, I'd like to hear how you've been holding all of this — shifts, the house, Sanni, Onni. It sounds like you've been carrying it alone.",
+              "quality": "good",
+              "score": 3,
+              "method": "Empathic exploration of the caregiving burden",
+              "effects": { "trust": 5, "needs": 3, "risk": -2, "motivation": 2 },
+              "feedback": "Acknowledging her load widens the focus from Sanni's behaviour to the whole family's wellbeing, which is the proper unit of family counselling.",
+              "next": "n3"
+            },
+            {
+              "text": "Let's leave Sanni's mornings aside for a moment. What does a typical day look like between your shifts?",
+              "quality": "mixed",
+              "score": 2,
+              "method": "Broadening focus to parental daily life",
+              "effects": { "trust": 2, "needs": 3, "risk": -1, "motivation": 1 },
+              "feedback": "Exploring her day builds trust and shows her exhaustion, but moving away from the school issue so early may leave the most urgent concern unaddressed for now.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "speaker": "client",
+          "text": "Can I ask you something odd? Sanni and I went to the memory-steam sauna on Sunday — just to relax, or so I thought. In the steam I suddenly felt this… dread, like a knot of school fear that wasn't mine. I think it was hers. Now I can't stop wondering: is it my job to tell her school how frightened she is? I feel like I've been handed a secret.",
+          "options": [
+            {
+              "text": "A memory-steam echo is not a report. It belongs to Sanni, and she should decide what is shared and with whom. At the meeting we can ask her what she wants us to know — and I'll make the limits of confidentiality clear to all of you.",
+              "quality": "best",
+              "score": 4,
+              "method": "Confidentiality and consent guidance for memory-steam echoes",
+              "effects": { "trust": 7, "needs": 6, "risk": -3, "motivation": 2, "resources": 2 },
+              "setFlags": ["mira_echo_boundaries"],
+              "feedback": "An echo is intimate information about Sanni, not a clinical finding about her. Returning the decision to Sanni protects her dignity and models the transparency that makes family meetings safe.",
+              "next": "n4"
+            },
+            {
+              "text": "Echoes can be strong, especially between a parent and a child. It makes sense that it shook you. What would it be like to tell Sanni what you felt — carefully, without asking her to explain it?",
+              "quality": "good",
+              "score": 3,
+              "method": "Emotion-focused reflection and modelling open dialogue",
+              "effects": { "trust": 5, "needs": 4, "motivation": 2 },
+              "feedback": "This normalises the intensity of the echo and supports direct, respectful communication between mother and daughter without turning the echo into evidence.",
+              "next": "n4"
+            },
+            {
+              "text": "If you've felt how frightened she is, then sharing that with the school is clearly in her best interest. You're her parent — you don't need her permission to protect her.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Paternalistic overreach",
+              "effects": { "trust": -4, "needs": -4, "risk": 3, "motivation": -2 },
+              "feedback": "Treating an echo as a mandate to disclose overrides Sanni's right to decide what is known about her feelings, and risks damaging the very trust the family needs.",
+              "next": "n4"
+            },
+            {
+              "text": "That's not odd at all — memory-steam does blur the lines between people. How do you usually decide what stays private for Sanni? What has she told you she wants about school?",
+              "quality": "good",
+              "score": 3,
+              "method": "Respectful curiosity about family boundaries",
+              "effects": { "trust": 3, "needs": 3, "motivation": 1 },
+              "feedback": "Inviting Mira to reflect on her own family rules for privacy builds on existing strengths and keeps the focus on what Sanni herself has said.",
+              "next": "n4"
+            },
+            {
+              "text": "I wouldn't read too much into it. Sauna echoes fade, and it's easy to mistake our own worry for someone else's feeling.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Dismissing the echo",
+              "effects": { "trust": -2, "needs": -2, "motivation": -1 },
+              "feedback": "Dismissing an experience that clearly moved her misses a chance to explore boundaries and may make Mira doubt what she felt — or her own judgment.",
+              "next": "n4"
+            }
+          ]
+        },
+        "n4": {
+          "speaker": "client",
+          "text": "So what happens next? I'm frightened of a big meeting — I don't want Sanni to feel ganged up on, and I don't want to be judged either. I want something that actually helps before she stops going altogether.",
+          "options": [
+            {
+              "text": "How about we start small: a short meeting with Sanni's form teacher and the school welfare team, arranged around Sanni's own goals, plus an invitation to your sister to join a wider network meeting next time if you'd like a second pair of hands. I'll draft a one-page plan with you today.",
+              "quality": "best",
+              "score": 4,
+              "method": "Network meeting and solution-focused planning",
+              "effects": { "trust": 6, "needs": 7, "risk": -5, "motivation": 4, "resources": 6, "reputation": 2, "ziki": 4 },
+              "setFlags": ["mira_network_plan"],
+              "feedback": "A small, consent-based school meeting plus an open invitation to her sister gives Mira support without overwhelming Sanni, while the one-page plan makes the next step concrete.",
+              "next": "end"
+            },
+            {
+              "text": "You and Sanni could try one gentle experiment before any meeting: Sanni goes in late-morning for two days this week, and you both note what helped. We'll check in by message on Friday.",
+              "quality": "good",
+              "score": 3,
+              "method": "Small-step behavioural experiment",
+              "effects": { "trust": 4, "needs": 4, "risk": -3, "motivation": 3, "resources": 1 },
+              "feedback": "A small trial respects the family's pace and produces useful information for a later school meeting, though it leaves the school system itself untouched for now.",
+              "next": "end"
+            },
+            {
+              "text": "I'd like to hear who has helped you before — your sister, your mother? What would it take to let one of them help a little more? Bringing someone to the next meeting would be your choice, not a duty.",
+              "quality": "good",
+              "score": 3,
+              "method": "Social network mapping",
+              "effects": { "trust": 4, "needs": 3, "risk": -2, "resources": 4 },
+              "setFlags": ["mira_network_plan"],
+              "feedback": "Mapping who already cares for the family turns private endurance into a shareable network and frames support as a choice rather than another obligation.",
+              "next": "end"
+            },
+            {
+              "text": "Let's book our next hour in ten days and you decide by then whether you'd like Sanni to come for part of it. No decisions about school until we've heard how this week has gone for both of you.",
+              "quality": "good",
+              "score": 3,
+              "method": "Pacing and client self-determination",
+              "effects": { "trust": 3, "needs": 2, "motivation": 1 },
+              "feedback": "Respecting her pace and offering Sanni the choice to join protects agency, though it delays a school plan that the absences make fairly urgent.",
+              "next": "end"
+            },
+            {
+              "text": "The school will need to be involved soon — absences add up formally. Would it help if we agreed together what you're comfortable sharing with them today, so you stay in charge of the message?",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Transparent coordination",
+              "effects": { "trust": 2, "needs": 2, "motivation": 1 },
+              "feedback": "Being honest about the school's duty to follow up is appropriate, but pressing for contact before Sanni's wishes are heard could feel like pressure.",
+              "next": "end"
+            }
+          ]
+        },
+        "end": {
+          "end": true,
+          "speaker": "client",
+          "text": "Thank you. I came in expecting to be told what I'm doing wrong. I don't feel lighter exactly — but I don't feel alone in it either. I'll talk to Sanni tonight about what she wants the school to know."
+        }
+      },
+      "outcomes": {
+        "strong": "Mira leaves steadier and a little lighter. She has named her exhaustion without being made to feel like a failure, Sanni's voice and consent are protected, and the memory-steam echo that frightened her has been placed back where it belongs — with Sanni. A small, consent-based school plan and an open door to her sister mean the week ahead looks less like a solo battle.",
+        "mixed": "Mira leaves with some relief, but parts of the hour stayed on the surface: her shame was touched rather than worked through, or plans moved ahead before Sanni's own wishes were fully brought in. The next meeting can repair this by slowing down and asking what Mira and Sanni each want to share.",
+        "poor": "The meeting leaves Mira more guarded than when she came. Something she offered — her shame, or the sauna echo — was met with blame, dismissal or a decision made over her head. Before any plan can work, the next meeting has to rebuild trust and hand the decisions back to Mira and Sanni."
+      },
+      "debrief": {
+        "method": "Validating shame and reframing help-seeking; solution-focused exception finding; consent-based home–school collaboration; confidentiality guidance for memory-steam echoes",
+        "whatWentWell": "You treated Mira as the expert on her family: you named the courage it took to come, explored the mornings without blame, and kept Sanni's echo and wishes at the centre of any sharing with the school.",
+        "alternatives": "Reassurance ('most families come through this') or quick advice about firmer boundaries skip both the shame and the function of the attendance difficulty. Declaring that the school must be told because of the echo repeats the pattern of decisions being made over Sanni's head.",
+        "theory": "Shame is one of the strongest barriers to seeking help and predicts early dropout from services, so validating the act of asking for help is a clinical intervention in itself: it separates 'needing support' from 'failing as a parent'. Solution-focused exception finding and consent-based home–school collaboration with the child's participation are core family counselling tools. In Väinölä, a memory-steam echo is an intimate perception of another's feeling; parents may hold it with care, but sharing it with institutions is an issue of the child's consent and need-to-know, not a diagnostic report."
+      },
+      "documentation": {
+        "bio": {
+          "observations": ["bio_obs_sleep_disturbance", "bio_obs_low_energy"],
+          "needs": ["bio_need_sleep_routine"],
+          "protective": [],
+          "risks": ["bio_risk_self_neglect"],
+          "planned": []
+        },
+        "psych": {
+          "observations": ["psy_obs_shame_self_blame", "psy_obs_anxiety_worry"],
+          "needs": ["psy_need_emotional_support"],
+          "protective": ["psy_pro_help_seeking", "psy_pro_insight"],
+          "risks": [],
+          "planned": []
+        },
+        "social": {
+          "observations": ["soc_obs_school_attendance", "soc_obs_family_conflict"],
+          "needs": ["soc_need_family_mediation", "soc_need_school_support"],
+          "protective": ["soc_pro_family_support"],
+          "risks": ["soc_risk_school_dropout", "soc_risk_caregiver_burnout"],
+          "planned": ["soc_plan_school_meeting", "soc_plan_followup"]
+        },
+        "feedback": "Mira's broken sleep, low energy and skipped meals are documented as observations and a sleep-routine need, not a diagnosis; her shame, worry and clear motivation are psychological observations, while her willingness to come in and her insight are protective factors. Socially, Sanni's attendance and the family strain are paired with the school-support and mediation needs, the nearby extended family as a protective factor, and a consent-based school meeting and follow-up as the plan."
+      }
+    },
+    {
+      "id": "s2",
+      "visit": 2,
+      "title": "Second meeting: The steam and the secret",
+      "kind": "return",
+      "durationMin": 60,
+      "summary": "Mira returns with Sanni for part of the hour. The sauna echo has left Sanni feeling exposed, and together they decide what is shared and how mornings can be made manageable.",
+      "requestMessage": "Hello, it's Mira. We'd like to come together this time — Sanni and me. She says she'll come for the first half hour, and she has something she wants to say about the sauna. Is that all right? — Mira",
+      "requires": { "session": "s1", "flagsAll": [], "flagsAny": [], "notFlags": [], "minTrust": null, "maxTrust": null },
+      "start": "n1",
+      "startVariants": [],
+      "nodes": {
+        "n1": {
+          "speaker": "client",
+          "text": "Sanni's here for the first part, then she'd like to sit outside. She's upset with me, and I think she has a right to say why in front of you.",
+          "textVariants": [
+            {
+              "when": { "flagsAll": ["mira_school_agreed", "mira_echo_boundaries"] },
+              "text": "Sanni's here for the first part, then she'd like to sit outside. The school meeting happened on Tuesday — her teacher listened, and Sanni spoke for herself. She's still embarrassed that I felt her fear in the sauna, but because we agreed that she decides what gets shared, she says it feels 'less like being spied on'."
+            },
+            {
+              "when": { "flagsAll": ["mira_school_agreed"], "notFlags": ["mira_echo_boundaries"] },
+              "text": "Sanni's here for the first part, then she'd like to sit outside. The school meeting happened on Tuesday — her teacher was kind and Sanni even said one sentence aloud. But she's heard that I 'felt her fear' in the sauna, and she's upset that I seem to know things she never told me."
+            },
+            {
+              "when": { "notFlags": ["mira_school_agreed"] },
+              "text": "Sanni's here for the first part, then she'd like to sit outside. It's been a hard week — the school called twice about the absences and I felt the old panic again. She also heard me tell my sister that I 'felt her fear' in the sauna, and she's hurt that I shared something that was hers."
+            }
+          ],
+          "options": [
+            {
+              "text": "Good to see you both. Sanni, you've come for the first part and you decide what you want to say — nothing about the sauna or school leaves this room without your say-so. Mira, could you two tell me how the week has been, each in your own words?",
+              "quality": "best",
+              "score": 4,
+              "method": "Inclusive contracting and naming confidentiality",
+              "effects": { "trust": 6, "needs": 6, "risk": -4, "motivation": 4, "resources": 2 },
+              "setFlags": ["sanni_own_voice"],
+              "feedback": "Contracting directly with Sanni and guaranteeing that nothing leaves the room without her say-so turns her from a topic into a participant — and gives Mira a safe structure for the hard conversation ahead.",
+              "next": "n2"
+            },
+            {
+              "text": "Welcome, both of you. Sanni, before your mum says anything, I'd like to hear from you: what has this week been like, and what would make today's meeting feel safe?",
+              "quality": "good",
+              "score": 3,
+              "method": "Giving the child the first word",
+              "effects": { "trust": 5, "needs": 4, "motivation": 3 },
+              "feedback": "Hearing Sanni first redresses the usual adult-first pattern and shows that her perspective is valued in its own right.",
+              "next": "n2"
+            },
+            {
+              "text": "Mira, you mentioned Sanni is upset. Could you tell me what happened with the sauna, so I understand the situation before we hear from Sanni?",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Adult-led information gathering",
+              "effects": { "trust": -1, "needs": -1, "motivation": 1 },
+              "feedback": "Getting background is understandable, but asking the mother to narrate the conflict in front of Sanni makes the child the object of the conversation at the very moment she needs a voice.",
+              "next": "n2"
+            },
+            {
+              "text": "Sanni, thank you for coming. I know it isn't easy to sit in a room like this at your age. Would you like to tell me what your mum did that upset you?",
+              "quality": "good",
+              "score": 3,
+              "method": "Empowering invitation to the adolescent",
+              "effects": { "trust": 4, "needs": 3, "motivation": 2 },
+              "feedback": "Inviting Sanni to name her own grievance respects her developing autonomy and gives the conversation a clear focus on her experience.",
+              "next": "n2"
+            },
+            {
+              "text": "Before we begin, I'd like to remind you of the confidentiality rules: what is said here stays here, unless someone's safety is at risk. That applies to everything, including sauna echoes.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Procedural confidentiality statement",
+              "effects": { "trust": 2, "needs": 1, "risk": 1 },
+              "feedback": "Stating the limits of confidentiality is good practice, but a generic reminder before anyone has spoken can feel like a warning rather than a welcome, and it doesn't give Sanni control over her own information.",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "family",
+          "text": "Mum told my aunt that she felt my fear in the sauna. I didn't give her that. It's like my feelings aren't mine any more. And school… everyone keeps asking if I'm 'okay' in that voice. I just want to be normal.",
+          "options": [
+            {
+              "text": "Sanni, you're right that your feelings are yours. Mira, what do you want to say to her about that? And Sanni — what would you like us to agree about what is shared from today?",
+              "quality": "best",
+              "score": 4,
+              "method": "Restorative acknowledgement and boundary setting",
+              "effects": { "trust": 7, "needs": 6, "risk": -4, "motivation": 3, "resources": 1 },
+              "setFlags": ["mira_echo_repaired"],
+              "feedback": "Naming the breach as legitimate, inviting Mira to respond without coaching her words, and handing Sanni the pen on future sharing repairs the rupture while restoring the child's agency.",
+              "next": "n3"
+            },
+            {
+              "text": "Sanni, it sounds exhausting to be watched with that 'are you okay' look. What would 'normal' look like for you at school — even a small piece of it?",
+              "quality": "good",
+              "score": 3,
+              "method": "Solution-focused question directed to the child",
+              "effects": { "trust": 5, "needs": 4, "motivation": 3 },
+              "feedback": "Moving from the grievance to Sanni's own picture of an ordinary school day shows respect for her goals and produces material for the plan, though the echo breach itself is left hanging for now.",
+              "next": "n3"
+            },
+            {
+              "text": "Sanni, your mum only shared it because she loves you and was worried. You shouldn't be angry at her for caring — let's not be too hard on her.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Premature reassurance and siding with the parent",
+              "effects": { "trust": -4, "needs": -4, "risk": 2, "motivation": -2 },
+              "feedback": "Explaining away the breach tells Sanni that her boundary doesn't count and sides with the parent in front of her. Repair starts with acknowledging the harm, not justifying it.",
+              "next": "n3"
+            },
+            {
+              "text": "It makes sense to want your feelings to be your own again. What would help you feel more in charge of what your mum, the school and I know about you? You can say it directly to both of us.",
+              "quality": "good",
+              "score": 3,
+              "method": "Empowerment and participation of the child",
+              "effects": { "trust": 4, "needs": 4, "motivation": 3, "resources": 1 },
+              "feedback": "Asking Sanni what would help her feel in charge of her own information turns the complaint into a workable agreement and honours her right to participation.",
+              "next": "n3"
+            },
+            {
+              "text": "This is exactly why memory-steam echoes need careful handling. Let's make a rule now: nothing from the sauna is shared outside this family without all of us discussing it first.",
+              "quality": "mixed",
+              "score": 2,
+              "method": "Rule-setting",
+              "effects": { "trust": 3, "needs": 2, "risk": -1 },
+              "feedback": "A clear rule is a useful start, but 'the family' deciding together still leaves Sanni outvoted; the person whose feelings are in question should hold the deciding voice.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "speaker": "client",
+          "text": "She's gone out to read her book. My sister Helmi has offered to take Onni on Wednesdays, and Eero says he could swap his days off — but asking them feels like admitting I can't cope.",
+          "textVariants": [
+            {
+              "when": { "flagsAll": ["mira_echo_repaired"] },
+              "text": "She's gone out to read her book — we got through that. [Her shoulders drop.] Now it's my turn. I've been doing the school run, the shifts, Onni… My sister Helmi has offered to take Onni on Wednesdays, and Eero says he could swap his days off, but asking feels like admitting I can't cope."
+            },
+            {
+              "when": { "flagsAll": ["mira_network_plan"] },
+              "text": "She's gone out to read her book. You mentioned last time that Helmi could join a wider meeting — I've been turning that over. She's offered to take Onni on Wednesdays, and Eero says he could swap his days off. Both offers are real, and asking them feels like admitting I can't cope."
+            }
+          ],
+          "options": [
+            {
+              "text": "Your sister and Eero are offering because they want to help, not to judge you. What if we made a small, specific plan — Helmi takes Onni on Wednesdays and Eero takes two mornings — and you decide what you'd say to each of them?",
+              "quality": "best",
+              "score": 4,
+              "method": "Network activation and concrete role negotiation",
+              "effects": { "trust": 6, "needs": 6, "risk": -5, "motivation": 4, "resources": 6 },
+              "setFlags": ["mira_load_shared"],
+              "feedback": "Turning vague offers into named, limited tasks makes help real without overwhelming her, and letting Mira choose how to ask keeps her in control of the change.",
+              "next": "n4"
+            },
+            {
+              "text": "Asking for help when you're exhausted isn't failing your children — it's showing them how a family shares the load. What would be the smallest thing you could hand over this week?",
+              "quality": "good",
+              "score": 3,
+              "method": "Reframing help-seeking and small-step planning",
+              "effects": { "trust": 5, "needs": 4, "motivation": 4, "resources": 2 },
+              "feedback": "Reframing help as modelling reciprocity for her children softens the shame, and a 'smallest thing' keeps the step achievable.",
+              "next": "n4"
+            },
+            {
+              "text": "If you're honest, is part of the problem that you find it hard to let go of control at home? Some partners feel pushed out when that happens.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Confrontational interpretation",
+              "effects": { "trust": -2, "needs": -1, "motivation": 1, "risk": 1 },
+              "feedback": "There may be a grain of truth about control, but delivering it as an interpretation while she is talking about exhaustion puts blame back on her and may harden her resistance.",
+              "next": "n4"
+            },
+            {
+              "text": "Let's slow down. Before asking anyone, I'd like to know what rest would actually look like for you — not 'a spa day', but an ordinary Tuesday with less on your shoulders.",
+              "quality": "good",
+              "score": 3,
+              "method": "Exploring the client's own definition of rest",
+              "effects": { "trust": 4, "needs": 3, "motivation": 2 },
+              "feedback": "Making rest concrete and ordinary helps Mira picture change on her own terms before she negotiates with family members.",
+              "next": "n4"
+            },
+            {
+              "text": "I hear a lot of 'shoulds'. What would you say to a friend in your position? Would you call her a failure for accepting her sister's offer?",
+              "quality": "good",
+              "score": 3,
+              "method": "Self-compassion perspective shift",
+              "effects": { "trust": 3, "needs": 3, "motivation": 3 },
+              "feedback": "Perspective-taking exposes the double standard she applies to herself and opens a kinder inner voice, preparing her to accept support.",
+              "next": "n4"
+            }
+          ]
+        },
+        "n4": {
+          "speaker": "family",
+          "text": "I'll come to school on the days we agreed if I can go to the art room at first instead of straight to class, and if nobody makes a speech about me being 'back'. And I want to know what you tell the teacher before you tell me.",
+          "options": [
+            {
+              "text": "That sounds workable. Sanni, you choose one adult at school you'd go to if a morning feels too big, and Mira and I will agree with the school how that's arranged. We'll write it down together and review it in a week — and you see every message before it goes to the teacher.",
+              "quality": "best",
+              "score": 4,
+              "method": "Collaborative attendance plan with the pupil as co-author",
+              "effects": { "trust": 7, "needs": 7, "risk": -6, "motivation": 4, "resources": 4, "reputation": 1, "ziki": 4 },
+              "setFlags": ["sanni_plan_agreed"],
+              "feedback": "A named safe adult, a staggered start, a review point and complete transparency give Sanni dignity and predictability, which is exactly what reduces school avoidance.",
+              "next": "end"
+            },
+            {
+              "text": "The staggered start and the art room sound sensible. Let's keep the plan short — one page, three steps — and let Mira send it to the school only when both of you have read it.",
+              "quality": "good",
+              "score": 3,
+              "method": "Solution-focused documentation with transparency",
+              "effects": { "trust": 5, "needs": 5, "risk": -4, "motivation": 3, "resources": 3 },
+              "setFlags": ["sanni_plan_agreed"],
+              "feedback": "Short, readable plans are more likely to be used and shared, and giving Sanni the right to read before sending protects her trust.",
+              "next": "end"
+            },
+            {
+              "text": "I want you both to be able to say 'no' to a plan we haven't heard from you. Let's start with just the art room for two mornings this week, and leave the rest until we see how it feels.",
+              "quality": "good",
+              "score": 3,
+              "method": "Pacing and trial steps",
+              "effects": { "trust": 4, "needs": 3, "risk": -3, "motivation": 2 },
+              "feedback": "A trial-sized step lowers the stakes and respects Sanni's pace, though the safe-adult and communication agreements are still worth pinning down soon.",
+              "next": "end"
+            },
+            {
+              "text": "That's a lot of conditions for someone who's missed fifteen mornings. The art room has to be earned — you go to class first, and then we can talk about special arrangements.",
+              "quality": "harmful",
+              "score": -3,
+              "method": "Conditional access and punitive contracting",
+              "effects": { "trust": -8, "needs": -5, "risk": 6, "motivation": -4 },
+              "feedback": "Making support conditional on the behaviour it is meant to enable punishes Sanni for the very difficulty she is describing and breaks the alliance the meeting has just built. Access to a calm start is an accommodation, not a reward.",
+              "next": "end"
+            },
+            {
+              "text": "Mira, you came in last time fearing you'd be judged a failure. Today you and Sanni have worked this out together. Before we finish — what would you want to remember from today on a hard morning?",
+              "quality": "good",
+              "score": 3,
+              "method": "Anchoring progress and self-efficacy",
+              "effects": { "trust": 4, "needs": 3, "motivation": 3 },
+              "when": { "flagsAll": ["mira_validated"] },
+              "feedback": "Linking back to the shame she named in the first meeting turns today's plan into evidence against the belief that she is failing, strengthening her motivation to keep going.",
+              "next": "end"
+            }
+          ]
+        },
+        "end": {
+          "end": true,
+          "speaker": "client",
+          "text": "Thank you. We'll talk tonight about how to ask Helmi and Eero — and Sanni, you'll see every message before it goes anywhere. That feels like a fair deal."
+        }
+      },
+      "outcomes": {
+        "strong": "The hour holds both people: Sanni's hurt about the echo is acknowledged and repaired, Mira gets permission to share the load, and the attendance plan is written with Sanni rather than about her. Mira leaves with Helmi and Eero named in the plan and a clear review date.",
+        "mixed": "Something important moved — the plan, the echo conversation or the offer of practical help — but not all three. Either Sanni's boundary was smoothed over too quickly, or the adults' plan for mornings is still a little vague. The next meeting can gather up what was missed.",
+        "poor": "The meeting went sideways: Sanni felt explained away or punished, or Mira heard again that needing help is a failure. The attendance plan is thinner than before, and trust in the process has taken a knock that the network meeting will need to repair."
+      },
+      "debrief": {
+        "method": "Inclusive contracting; restorative acknowledgement of a confidentiality breach; empowerment and boundary setting with the child; network activation; collaborative attendance planning",
+        "whatWentWell": "You gave Sanni the first word and real control over her own information, held Mira accountable without shaming her, and linked the repaired relationship to concrete help from Helmi and Eero and a written school plan.",
+        "alternatives": "Reassuring Sanni that her mother 'meant well' would have told her that her boundaries matter less than adults' good intentions. Offering Mira advice about control, or demanding that the art room be 'earned', would have pushed both back into defensiveness or shame.",
+        "theory": "When a parent has received an intimate memory-steam echo, the ethical task is to separate the parent's experience from the child's right to informational privacy: the child owns the feeling and decides who may act on it. Repair after a breach follows the same logic as restorative practice — acknowledge the harm, hear its impact, agree on concrete boundaries. Parental burnout research emphasises that reducing isolation and activating a wider caregiving network protects both the parent and the children, while gradual, pupil-led return-to-school plans with a named trusted adult are the recommended approach to school avoidance."
+      },
+      "documentation": {
+        "bio": {
+          "observations": ["bio_obs_sleep_disturbance", "bio_obs_low_energy"],
+          "needs": ["bio_need_sleep_routine"],
+          "protective": [],
+          "risks": ["bio_risk_self_neglect"],
+          "planned": []
+        },
+        "psych": {
+          "observations": ["psy_obs_shame_self_blame"],
+          "needs": ["psy_need_self_compassion"],
+          "protective": ["psy_pro_help_seeking"],
+          "risks": ["psy_risk_emotional_overwhelm"],
+          "planned": ["psy_plan_empowerment_plan"]
+        },
+        "social": {
+          "observations": ["soc_obs_school_attendance"],
+          "needs": ["soc_need_school_support", "soc_need_network_building"],
+          "protective": ["soc_pro_family_support"],
+          "risks": ["soc_risk_school_dropout", "soc_risk_caregiver_burnout"],
+          "planned": ["soc_plan_school_meeting", "soc_plan_followup"]
+        },
+        "feedback": "The biological picture is unchanged in essence — broken sleep, low energy and self-neglect remain concerns with a sleep-routine need. Psychologically, shame persists but help-seeking has strengthened, and an empowerment plan (concrete action steps with Helmi and Eero) fits the session. Socially, attendance remains the key observation and dropout and caregiver burnout the key risks, while family support, a school meeting and a review are the protective and planned elements."
+      }
+    },
+    {
+      "id": "s3",
+      "visit": 3,
+      "title": "Third meeting: A place at the table",
+      "kind": "return",
+      "durationMin": 75,
+      "summary": "A network meeting around Mira, Sanni, Eero (joining by voice link), Helmi and the school: turning small steps into a shared plan that does not rest on Mira alone.",
+      "requestMessage": "Hello — Mira again. Eero is due back from the relay on Thursday and Helmi has said yes to joining. Could we hold the network meeting next week? Sanni wants to speak for herself, and I'd like Eero to hear it from her, not from me. — Mira",
+      "requires": { "session": "s2", "flagsAll": [], "flagsAny": [], "notFlags": [], "minTrust": null, "maxTrust": null },
+      "start": "n1",
+      "startVariants": [],
+      "nodes": {
+        "n1": {
+          "speaker": "narrator",
+          "text": "The meeting room fills with cups and coats: Mira, Sanni, the form teacher, and Eero's voice arriving through the tablet on the table. Sanni sits close to her mother, unsure whether she really wants to speak first.",
+          "textVariants": [
+            {
+              "when": { "flagsAll": ["sanni_plan_agreed", "mira_load_shared"] },
+              "text": "The room is fuller than Mira expected: Helmi has brought cinnamon buns, Sanni's form teacher has come with the one-page plan Sanni helped write, and Eero's voice fills the tablet on the table. Sanni is ready to speak first, then step out while the adults talk."
+            },
+            {
+              "when": { "flagsAll": ["mira_load_shared"], "notFlags": ["sanni_plan_agreed"] },
+              "text": "The room is fuller than Mira expected: Helmi has come with cinnamon buns, and Eero's voice fills the tablet on the table. Sanni sits close to her mother, clutching a notebook — there is no shared written plan yet — and she has agreed to speak first, then step out."
+            },
+            {
+              "when": { "flagsAll": ["sanni_plan_agreed"], "notFlags": ["mira_load_shared"] },
+              "text": "The form teacher has brought the one-page plan Sanni helped write, and Sanni is ready to present it herself. Eero's voice fills the tablet on the table; Mira keeps glancing at the empty chair beside her where her sister would have sat."
+            }
+          ],
+          "options": [
+            {
+              "text": "Welcome, everyone. Sanni, you'll start and you'll decide when you step out. Each of us gets a turn, and nothing gets written down without the family seeing it first.",
+              "quality": "best",
+              "score": 4,
+              "method": "Structured network meeting with participation and transparency",
+              "effects": { "trust": 6, "needs": 6, "risk": -4, "motivation": 3, "resources": 5, "reputation": 2, "ziki": 4 },
+              "setFlags": ["meeting_child_led"],
+              "feedback": "A clear structure with Sanni leading and the family checking every record keeps the meeting safe for a teenager who has already felt over-exposed, and models transparent multi-agency practice.",
+              "next": "n2"
+            },
+            {
+              "text": "Sanni, last time you told us clearly what is yours to share and what isn't. Would you like to open today's meeting on the same terms — what would make this hour worthwhile for you?",
+              "quality": "good",
+              "score": 3,
+              "method": "Solution-focused contracting with the child first",
+              "effects": { "trust": 5, "needs": 4, "motivation": 3, "resources": 3 },
+              "when": { "flagsAny": ["sanni_own_voice", "mira_echo_repaired"] },
+              "feedback": "Returning the opening word to Sanni, on the terms she helped set last time, turns one good conversation into a reliable pattern of participation.",
+              "next": "n2"
+            },
+            {
+              "text": "Thank you all for coming. I suggest I begin by summarising my assessment, so that everyone starts from the same picture.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Worker-led case summary",
+              "effects": { "needs": 1, "risk": 1 },
+              "feedback": "A shared picture is useful, but opening with the professional's assessment centres the worker and risks making the family feel discussed rather than met — especially Sanni.",
+              "next": "n2"
+            },
+            {
+              "text": "Sanni, perhaps you'd rather wait outside while the adults talk first — these conversations can be heavy, and we can tell you what we decided.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Excluding the child from decisions",
+              "effects": { "trust": -5, "needs": -4, "risk": 3, "motivation": -3 },
+              "feedback": "Excluding the young person removes the best source of knowledge about her own life, denies her participation rights, and repeats the experience of being decided about that damaged trust in the first place.",
+              "next": "n2"
+            },
+            {
+              "text": "Eero, thank you for joining across the distance. Before we dive into logistics, could each of you say one thing you appreciate about this family? Mira, Sanni, would you start?",
+              "quality": "good",
+              "score": 3,
+              "method": "Strengths-based opening round",
+              "effects": { "trust": 4, "needs": 3, "motivation": 2, "resources": 1 },
+              "feedback": "An appreciation round lowers defensiveness and reminds everyone — including Mira — of the bonds that motivate the plan.",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "partner",
+          "text": "I've been away on the relay, and I know I've left too much to Mira. I can take the two school mornings when I'm home and call Sanni every morning at seven when I'm not. I'm not good at explaining myself on a screen… but I don't want to be a guest in my own family.",
+          "options": [
+            {
+              "text": "Eero, that's a real offer. Mira, what would you need from Eero to trust that it will happen — and Eero, what would you need from Mira when you're away? Let's turn it into a clear arrangement with the school mornings named.",
+              "quality": "best",
+              "score": 4,
+              "method": "Negotiation of care arrangements and emotional acknowledgement",
+              "effects": { "trust": 6, "needs": 6, "risk": -5, "motivation": 4, "resources": 6 },
+              "setFlags": ["eero_care_agreed"],
+              "feedback": "Naming mutual needs turns a vague promise into a two-way agreement that both partners can trust, and includes the parent who is physically absent in real care.",
+              "next": "n3"
+            },
+            {
+              "text": "I hear that you don't want to be a guest in your own family, Eero. What would being a full partner in the everyday look like, given your rotations?",
+              "quality": "good",
+              "score": 3,
+              "method": "Relational listening and concrete role mapping",
+              "effects": { "trust": 4, "needs": 4, "motivation": 3, "resources": 3 },
+              "feedback": "Taking Eero's longing seriously and asking for detail turns guilt into a workable role, though it leaves the specific mornings to be pinned down later.",
+              "next": "n3"
+            },
+            {
+              "text": "That's a generous offer, Eero, but we should be careful not to promise things your job can't guarantee. Sanni needs reliability above all.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Protective caution that undercuts the offer",
+              "effects": { "trust": -1, "needs": 1, "motivation": -1, "resources": -1 },
+              "feedback": "Reliability matters, but opening with doubt discourages the one parent who has just volunteered real involvement; better to build in a backup plan than to caution him into silence.",
+              "next": "n3"
+            },
+            {
+              "text": "Before we make any plan for mornings, Sanni should be asked what she wants from her dad's mornings — and what she doesn't. Sanni is still in the room.",
+              "quality": "good",
+              "score": 3,
+              "method": "Checking the child's participation",
+              "effects": { "trust": 4, "needs": 4, "motivation": 2 },
+              "feedback": "Keeping Sanni inside the conversation about her own mornings respects her participation and may reveal preferences the adults would have guessed wrongly.",
+              "next": "n3"
+            },
+            {
+              "text": "It sounds like both of you have been carrying this differently and blaming each other for not carrying it the same way. What would make the load visible and shared on paper?",
+              "quality": "good",
+              "score": 3,
+              "method": "Relational reframing",
+              "effects": { "trust": 3, "needs": 3, "motivation": 2, "resources": 2 },
+              "feedback": "Reframing the conflict as a shared problem 'outside' both partners softens blame and prepares the couple for a concrete division of tasks.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "speaker": "colleague",
+          "text": "On the school side: Sanni came four mornings last week — real progress. We can offer the art room from 8:15 for two more weeks and a named adult to meet her at the gate. But we also have to record attendance formally. What does the family think is fair?",
+          "options": [
+            {
+              "text": "Let's keep Sanni's part of the plan at the centre: art room from 8:15 for two weeks, a named adult at the gate, and a review with Sanni before any next step. Formal recording stays with the school and is shared with Sanni first. Sanni, is that your plan?",
+              "quality": "best",
+              "score": 4,
+              "method": "Home–school collaboration and pupil-led plan review",
+              "effects": { "trust": 6, "needs": 6, "risk": -5, "motivation": 4, "resources": 5, "reputation": 2, "ziki": 4 },
+              "setFlags": ["school_flex_agreed"],
+              "feedback": "This keeps the school's flexible accommodation in place, handles formal recording transparently, and asks Sanni to confirm the plan in her own voice.",
+              "next": "n4"
+            },
+            {
+              "text": "Sanni, the teacher is offering the art room and a named adult. Since you wrote part of this plan, would you like to tell us how you'd use those two mornings?",
+              "quality": "good",
+              "score": 3,
+              "method": "Elevating the pupil's voice in the network meeting",
+              "effects": { "trust": 5, "needs": 4, "motivation": 3, "resources": 2 },
+              "feedback": "Handing Sanni the floor at the decision point turns her experience into expertise and builds commitment to the plan.",
+              "next": "n4"
+            },
+            {
+              "text": "What would 'fair' look like from the school's side — can the record say more than 'present' or 'absent'? If recording must be formal, could Sanni see the wording before it is filed?",
+              "quality": "good",
+              "score": 3,
+              "method": "Transparency and advocacy about records",
+              "effects": { "trust": 4, "needs": 3, "risk": -2, "resources": 2 },
+              "feedback": "Clarifying what the school records and letting Sanni check the wording makes formal processes less frightening and is a legitimate advocacy role for the counsellor.",
+              "next": "n4"
+            },
+            {
+              "text": "The school has been patient, but fourteen is old enough to be held accountable. I think we should set a firm limit: no art room until Sanni has attended five full days without exception.",
+              "quality": "harmful",
+              "score": -3,
+              "method": "Punitive conditioning",
+              "effects": { "trust": -7, "needs": -5, "risk": 6, "motivation": -4, "reputation": -1 },
+              "feedback": "Turning a manageable accommodation into a test Sanni is likely to fail ignores the function of her avoidance, humiliates her in front of her family, and raises the risk of full dropout.",
+              "next": "n4"
+            },
+            {
+              "text": "Let's hear from Mira before we settle the school arrangement. What does she need so that the mornings don't fall back on her alone?",
+              "quality": "good",
+              "score": 3,
+              "method": "Linking the school plan to shared care",
+              "effects": { "trust": 4, "needs": 4, "motivation": 2, "resources": 3 },
+              "feedback": "Connecting the school's offer to the family's morning arrangements prevents the plan from lingering as Mira's private burden.",
+              "next": "n4"
+            }
+          ]
+        },
+        "n4": {
+          "speaker": "client",
+          "text": "It feels… strange to have a plan that isn't only mine. But I want to know what happens when the art room ends, or when Eero's back on the relay. I'm scared of being back at square one with nobody around. Sanni says she'd like Helmi to stay part of this — and I think I would too.",
+          "options": [
+            {
+              "text": "Let's build in a review in three weeks with you, Sanni and the school, and a monthly check-in with Helmi and Eero — not as a backup plan, but as your network. I'll write the one-page agreement and send everyone the same copy.",
+              "quality": "best",
+              "score": 4,
+              "method": "Network meeting follow-up and building sustainable support",
+              "effects": { "trust": 6, "needs": 6, "risk": -5, "motivation": 4, "resources": 6, "reputation": 2, "ziki": 4 },
+              "setFlags": ["mira_network_ongoing"],
+              "feedback": "Written agreements circulated to everyone and scheduled reviews with the network turn a good meeting into durable support that survives Eero's absences and the end of the art-room period.",
+              "next": "end"
+            },
+            {
+              "text": "Three weeks' review, and a signal Sanni can use if a morning feels too big: she messages the named adult and you, and nobody is blamed. Helmi, could you take Onni on Wednesdays from now on?",
+              "quality": "good",
+              "score": 3,
+              "method": "Clear review points and network roles",
+              "effects": { "trust": 5, "needs": 5, "risk": -4, "motivation": 3, "resources": 4 },
+              "setFlags": ["mira_network_ongoing"],
+              "feedback": "A simple signal and a named helper give the family a concrete way to ask for help early, and the review date keeps everyone accountable.",
+              "next": "end"
+            },
+            {
+              "text": "You've said it yourself: the plan belongs to all of you now. What would each of you like to own in the follow-up — Mira, Sanni, Eero, Helmi?",
+              "quality": "good",
+              "score": 3,
+              "method": "Solution-focused ownership mapping",
+              "effects": { "trust": 4, "needs": 4, "motivation": 3, "resources": 2 },
+              "feedback": "Letting each person choose a piece of the plan builds shared ownership and reduces the chance that everything drifts back to Mira.",
+              "next": "end"
+            },
+            {
+              "text": "Before we close, I'd like to hear one thing each of you will do to protect this plan in the next week — something small and honest.",
+              "quality": "good",
+              "score": 3,
+              "method": "Commitment round",
+              "effects": { "trust": 3, "needs": 3, "motivation": 2, "resources": 2 },
+              "feedback": "A closing commitment round makes the meeting's agreements personal and specific, though it works best alongside a written record and review date.",
+              "next": "end"
+            },
+            {
+              "text": "We're nearly out of time. Let's agree to meet again only if things get bad again — that way we won't be meeting for no reason.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Reactive rather than proactive review",
+              "effects": { "trust": -1, "needs": -1, "risk": 1 },
+              "feedback": "Waiting for a crisis wastes the momentum of a good network meeting; planned, low-threshold reviews are what prevent a return to square one.",
+              "next": "end"
+            }
+          ]
+        },
+        "end": {
+          "end": true,
+          "speaker": "client",
+          "text": "It feels strange to leave with a plan that doesn't rest only on me. Good strange. I think Sanni is proud of herself — and I'm proud of her too."
+        }
+      },
+      "outcomes": {
+        "strong": "The network meeting works: Sanni's voice leads the room, Eero's offer becomes a named, shared arrangement, the school's flexible start is agreed without shame, and a written plan with a three-week review means Mira no longer carries the family alone.",
+        "mixed": "The meeting produces goodwill and at least a partial plan, but something is left loose — an agreement without a review date, Sanni's voice not fully used, or Eero's role still vague. The network is warmer than before, yet the follow-up needs care.",
+        "poor": "The meeting drifts or hardens: Sanni is talked about rather than with, Eero's offer is undercut or ignored, the school falls back on control, and no reliable follow-up exists. Mira leaves with the same weight she brought, now with a formal plan that may not hold."
+      },
+      "debrief": {
+        "method": "Network meeting chairing; participation of the child; negotiation of care arrangements; home–school collaboration; written follow-up agreements",
+        "whatWentWell": "You chaired with a light hand: Sanni started and set the terms of her own participation, Eero's wish to be a full partner was turned into specific shared mornings, the school's flexible offer was kept intact without shaming Sanni, and the meeting ended with a written plan, named roles and a review date.",
+        "alternatives": "Opening with the professional's assessment or sending Sanni outside would have repeated the pattern of decisions made over her head. Cautioning Eero against promising anything, or demanding that the art room be 'earned', would have cut off the very resources the family came to mobilise. Ending with 'only if things get bad' leaves the plan reactive.",
+        "theory": "Network meetings are most effective when the family sets the agenda, the child's voice is resourced, roles are specific, and agreements are written and reviewed — they turn a private caregiving burden into a shared one. Home–school collaboration on school attendance should avoid punitive conditions and instead offer predictable, low-arousal re-entry with a named adult, because avoidance is maintained by anxiety and shame rather than defiance. From a prevention perspective, this family still sits at selective/early-indicated support: the network itself is the intervention, and planned reviews are the safety net."
+      },
+      "documentation": {
+        "bio": {
+          "observations": ["bio_obs_sleep_disturbance"],
+          "needs": ["bio_need_sleep_routine"],
+          "protective": [],
+          "risks": ["bio_risk_self_neglect"],
+          "planned": []
+        },
+        "psych": {
+          "observations": ["psy_obs_hope_insight"],
+          "needs": [],
+          "protective": ["psy_pro_hope", "psy_pro_help_seeking"],
+          "risks": [],
+          "planned": ["psy_plan_empowerment_plan"]
+        },
+        "social": {
+          "observations": ["soc_obs_support_network"],
+          "needs": ["soc_need_service_coordination", "soc_need_network_building"],
+          "protective": ["soc_pro_family_support", "soc_pro_school_engagement"],
+          "risks": ["soc_risk_school_dropout", "soc_risk_caregiver_burnout"],
+          "planned": ["soc_plan_network_meeting", "soc_plan_school_meeting", "soc_plan_followup"]
+        },
+        "feedback": "At the network meeting, hope and insight and a visible support network become the dominant observations, alongside help-seeking and family and school engagement as protective factors. Sleep disruption and exhaustion remain the biological concerns, while school dropout and caregiver burnout stay on the risk list until the review confirms progress. The plans recorded — network meeting, school meeting and follow-up — are exactly what was agreed in the room, and coordination captures the shared Eero–Helmi–school arrangement."
+      }
+    }
+  ]
+}

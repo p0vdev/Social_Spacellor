@@ -1,0 +1,368 @@
+{
+  "questions": [
+    {
+      "id": "vainola_q01",
+      "category": "Biopsychosocial model",
+      "difficulty": "core",
+      "question": "What is the core idea of the biopsychosocial model in social work assessment?",
+      "options": [
+        "It is a diagnostic classification system that assigns clients to disorder categories.",
+        "Biological, psychological and social factors are considered together, and their interaction shapes the person's situation and functioning.",
+        "It explains behaviour mainly through genetic and neurological causes.",
+        "It separates biological factors from social work and leaves them entirely to health professionals."
+      ],
+      "answer": 1,
+      "explanation": "The biopsychosocial model holds that health, functioning and wellbeing emerge from interacting biological, psychological and social factors, which social work assessment considers together. Option A confuses it with diagnostic classification, C reduces it to a biomedical view, and D contradicts its holistic premise."
+    },
+    {
+      "id": "vainola_q02",
+      "category": "Biopsychosocial model",
+      "difficulty": "core",
+      "question": "In a biopsychosocial assessment, which factor is best classified as psychological?",
+      "options": [
+        "Housing instability",
+        "A persistent back ache",
+        "Shame and self-blame about asking for help",
+        "A caring burden at home"
+      ],
+      "answer": 2,
+      "explanation": "Shame and self-blame are feelings and thoughts about oneself, so they belong to the psychological dimension. Housing instability and caring burden are social or environmental factors, while back ache is a biological observation."
+    },
+    {
+      "id": "vainola_q03",
+      "category": "Biopsychosocial model",
+      "difficulty": "applied",
+      "question": "A 15-year-old pupil has missed school mornings since moving to a new district. His sleep has flipped, he worries about being behind in maths, and he has lost daily contact with his old friends. Which formulation best shows non-diagnostic biopsychosocial thinking?",
+      "options": [
+        "His mornings are blocked by a mix of late, foggy sleep, fear of being exposed in maths and the loss of his peer group after moving; drawing is a strength that could reconnect him with school.",
+        "He has school phobia caused by overprotective parenting, so the family should be the focus of intervention.",
+        "He is unmotivated and needs firmer discipline to get him into class.",
+        "His sleep problem is the only real issue; social work should simply refer him to a physician."
+      ],
+      "answer": 0,
+      "explanation": "Option A links biological (sleep), psychological (fear of exposure) and social (lost peer network) factors with a strength, phrased as a shared, non-diagnostic explanation. B and C impose single-cause labels or blame, and D turns a multi-factor situation into a purely medical problem while ignoring the school and family context."
+    },
+    {
+      "id": "vainola_q04",
+      "category": "Biopsychosocial model",
+      "difficulty": "applied",
+      "question": "A parent describes broken sleep, skipping breakfast and feeling tired most mornings. In the documentation form, where does this belong?",
+      "options": [
+        "Psychological observations, because tiredness is a feeling.",
+        "Social risks, because shift work causes the tiredness.",
+        "Protective factors, because the parent is still managing.",
+        "Biological observations, with a possible need for sleep-routine support."
+      ],
+      "answer": 3,
+      "explanation": "Sleep, appetite and energy are bodily observations and therefore belong in the biological section, and persistent broken sleep justifies a sleep-routine need. Emotional, social or protective interpretations do not replace the primary observation, even though shift work may contribute to it."
+    },
+    {
+      "id": "vainola_q05",
+      "category": "Biopsychosocial model",
+      "difficulty": "applied",
+      "question": "Which documentation entry follows the principle of description without diagnosis?",
+      "options": [
+        "'Client shows signs of insomnia and probable depression; refer for medication.'",
+        "'Broken sleep and low energy observed; client wishes to rebuild an evening routine; sleep-routine support agreed.'",
+        "'Client is resistant and manipulative; prognosis poor.'",
+        "'Client has generalised anxiety disorder; cognitive-behavioural therapy planned.'"
+      ],
+      "answer": 1,
+      "explanation": "B records observable functioning, the client's own wish and an agreed support measure in everyday language, which is what non-diagnostic documentation requires. A, C and D either assign diagnoses or character judgements that stigmatise and lie outside the social work role."
+    },
+    {
+      "id": "vainola_q06",
+      "category": "Biopsychosocial model",
+      "difficulty": "core",
+      "question": "Which of the following is a social factor in a biopsychosocial assessment?",
+      "options": [
+        "Persistent headaches",
+        "A racing mind at night",
+        "Unemployment and social isolation",
+        "Low mood"
+      ],
+      "answer": 2,
+      "explanation": "Employment and social connection belong to the social dimension because they describe the person's environment and relationships. Headaches and a racing mind are biological or psychological observations, and low mood is psychological."
+    },
+    {
+      "id": "vainola_q07",
+      "category": "Biopsychosocial model",
+      "difficulty": "core",
+      "question": "Which of these is a psychological protective factor rather than a social one?",
+      "options": [
+        "A sense of humour and the ability to reflect on one's own situation",
+        "Stable housing and basic financial security",
+        "A supportive extended family nearby",
+        "Existing contact with a school welfare service"
+      ],
+      "answer": 0,
+      "explanation": "Sense of humour and insight are inner resources of the person, so they count as psychological protective factors. Stable housing, supportive family and service contacts are social or environmental protective factors."
+    },
+    {
+      "id": "vainola_q08",
+      "category": "Biopsychosocial model",
+      "difficulty": "applied",
+      "question": "Why do social work assessments in Finland favour formulation without diagnosis?",
+      "options": [
+        "Because social workers are legally forbidden to speak about health at all.",
+        "Because diagnoses have no value in any field and can always be ignored.",
+        "Because social workers are trained to make medical diagnoses when doctors are unavailable.",
+        "Because social work interventions target the person's situation, functioning, strengths and support needs, and diagnostic labels can stigmatise and obscure these."
+      ],
+      "answer": 3,
+      "explanation": "Formulation describes how biological, psychological and social factors interact and what support makes sense, which matches social work's own targets of intervention and the principle of not labelling people. Diagnosis is not forbidden as A suggests, and social workers do not replace medical assessment as C implies; B overstates the case."
+    },
+    {
+      "id": "vainola_q09",
+      "category": "Biopsychosocial model",
+      "difficulty": "challenge",
+      "question": "Which statement best captures the interaction principle of the biopsychosocial model?",
+      "options": [
+        "Biological, psychological and social factors are independent, so each can be assessed in isolation and simply summed up.",
+        "The dimensions influence one another over time: for example, poor sleep can worsen mood, which strains relationships, which increases stress and further disturbs sleep.",
+        "Social factors only become relevant after biological and psychological factors have been treated.",
+        "The model states that one dimension, usually the social one, is the true cause of all difficulties."
+      ],
+      "answer": 1,
+      "explanation": "The biopsychosocial model views the dimensions as reciprocally interacting over time, which is why assessment looks for loops and maintaining patterns rather than isolated causes. A treats factors as independent, B makes social factors secondary, and D reduces the model to single-cause thinking, which is exactly what it opposes."
+    },
+    {
+      "id": "vainola_q10",
+      "category": "Biopsychosocial model",
+      "difficulty": "challenge",
+      "question": "What is a fair criticism or limitation of the biopsychosocial model that a social worker should keep in mind?",
+      "options": [
+        "It only applies to mental health problems and not to everyday social difficulties.",
+        "It ignores the psychological dimension in favour of purely social explanations.",
+        "Because it includes almost everything, a formulation can become a vague list of factors; it must be focused, prioritised with the client and tied to concrete support.",
+        "It can only be used by psychologists, so social workers should not apply it."
+      ],
+      "answer": 2,
+      "explanation": "A common critique is that the model is broad and can slide into eclecticism or an unfocused 'everything matters' list, so skilled formulation weighs and prioritises factors with the client. A, B and D are false claims: the model is used across welfare professions and explicitly aims to integrate all three dimensions."
+    },
+    {
+      "id": "vainola_q11",
+      "category": "Biopsychosocial model",
+      "difficulty": "applied",
+      "question": "A client has a persistent back ache, sleeps badly, feels irritable, and works rotating shifts that leave little time for meals. Which support plan best reflects biopsychosocial thinking?",
+      "options": [
+        "Arrange a health check for the back pain, agree small sleep and meal-routine steps, and discuss with the client how shift arrangements could be negotiated at work.",
+        "Refer the client to a physiotherapist and close the case, since the problem is physical.",
+        "Teach relaxation exercises, because the symptoms are almost certainly psychological.",
+        "Tell the client that stress is the cause of the pain and that changing their attitude would solve it."
+      ],
+      "answer": 0,
+      "explanation": "Option A addresses biological (pain, sleep, nutrition), psychological (irritability, coping) and social (working conditions) factors in a coordinated, client-involving way. B, C and D each reduce the situation to a single dimension or imply that the symptoms are 'all in the mind'."
+    },
+    {
+      "id": "vainola_q12",
+      "category": "Biopsychosocial model",
+      "difficulty": "applied",
+      "question": "A colleague writes in a client record: '35-year-old with depression and social anxiety, likely personality disorder traits.' What is the main social-work concern with this entry?",
+      "options": [
+        "It is too short; a good record would list more diagnoses.",
+        "It contains no medical terms, so it is not useful for doctors.",
+        "It should include the worker's own diagnosis so that services can decide on treatment.",
+        "It assigns diagnostic and personality labels beyond the social worker's role, and these labels are stigmatising and not linked to observed functioning or support needs."
+      ],
+      "answer": 3,
+      "explanation": "Record entries should describe observed functioning, client wishes and agreed support, not assign psychiatric or personality labels, which social workers are not mandated to give and which can bias how others treat the client. More diagnoses (A, C) would make the problem worse, and B misreads the task of social work documentation."
+    },
+    {
+      "id": "vainola_q13",
+      "category": "Biopsychosocial model",
+      "difficulty": "challenge",
+      "question": "How should a client's own wishes and explanation be treated in a biopsychosocial formulation?",
+      "options": [
+        "They are a courtesy; the professional's formulation is objective and should not be altered by the client's view.",
+        "They are essential: the formulation is co-created and shared with the client, because participation, self-determination and the client's strengths must shape the assessment and goals.",
+        "They are needed only for informed consent and can be left out of the assessment itself.",
+        "They should be recorded only when they agree with the worker's assessment."
+      ],
+      "answer": 1,
+      "explanation": "Social work values make participation and self-determination central, so the client's own understanding, wishes and strengths belong inside a shared formulation that is negotiated, not handed down. Options A, C and D keep the client as a passive object of expert judgement, and D even suppresses disagreement."
+    },
+    {
+      "id": "vainola_q14",
+      "category": "Prevention levels",
+      "difficulty": "core",
+      "question": "Which statement best describes universal prevention?",
+      "options": [
+        "Support offered to a whole population or setting, such as all pupils in a school or all new parents, without identifying who is at risk, aiming to prevent problems before they arise.",
+        "Support offered only to individuals who already show clear signs of a problem.",
+        "Support offered to a subgroup known to be at higher risk, such as families who have recently separated.",
+        "Treatment and rehabilitation for people who already have a diagnosed condition."
+      ],
+      "answer": 0,
+      "explanation": "Universal prevention is delivered to everyone in a population or setting regardless of individual risk, which is why it avoids singling people out. B and D describe indicated prevention or treatment, and C describes selective prevention."
+    },
+    {
+      "id": "vainola_q15",
+      "category": "Prevention levels",
+      "difficulty": "core",
+      "question": "Selective prevention is best described as...",
+      "options": [
+        "Services for the whole community, such as open-access school welfare for every pupil.",
+        "Intensive treatment for people with established problems.",
+        "Early support for a subgroup at clearly elevated risk, for example carers or pupils who have just moved school, before a problem is identified.",
+        "Any activity that selects only the most severely affected individuals."
+      ],
+      "answer": 2,
+      "explanation": "Selective prevention targets groups whose circumstances raise the risk of problems, such as carers or pupils who changed school, and offers early support. Universal (A) addresses everyone, while treatment (B) or selecting only the most severely affected (D) goes beyond the preventive aim of selective work."
+    },
+    {
+      "id": "vainola_q16",
+      "category": "Prevention levels",
+      "difficulty": "core",
+      "question": "Which situation is the clearest example of indicated prevention?",
+      "options": [
+        "A class lesson on belonging and study skills delivered to all first-year pupils.",
+        "A parenting group open to every family in the district.",
+        "A peer-support network offered to all carers of ageing relatives.",
+        "Individual kuraattori support and a network meeting for a pupil who is already missing many school mornings."
+      ],
+      "answer": 3,
+      "explanation": "Indicated prevention addresses individuals who already show clear early signs or elevated risk, such as a pupil whose absences are already frequent, in order to prevent escalation. A and B are universal measures, and C is selective prevention aimed at carers as a group."
+    },
+    {
+      "id": "vainola_q17",
+      "category": "Prevention levels",
+      "difficulty": "applied",
+      "question": "What distinguishes indicated prevention from selective prevention?",
+      "options": [
+        "Indicated prevention is delivered to a whole population, while selective prevention is delivered to individuals.",
+        "Selective prevention targets a group at elevated risk who have not yet been identified with a problem, while indicated prevention targets individuals who already show clear signs or symptoms.",
+        "Selective prevention is always run by the state, while indicated prevention is always private.",
+        "There is no real difference; the terms are synonyms."
+      ],
+      "answer": 1,
+      "explanation": "The key distinction is the level of targeting and whether signs are already present: selective works with at-risk groups, whereas indicated works with individuals already showing significant early signs. A reverses the populations, C invents a funding distinction, and D wrongly equates the two terms."
+    },
+    {
+      "id": "vainola_q18",
+      "category": "Prevention levels",
+      "difficulty": "applied",
+      "question": "A school kuraattori runs a twelve-session programme on belonging, study skills and help-seeking for every first-year class. Which prevention level is this?",
+      "options": [
+        "Universal prevention",
+        "Selective prevention",
+        "Indicated prevention",
+        "Tertiary treatment"
+      ],
+      "answer": 0,
+      "explanation": "The programme is offered to all first-year pupils without identifying anyone as at risk, so it is universal prevention. Selective or indicated prevention would require targeting at-risk groups or individuals showing early signs, and this is not treatment for an established problem."
+    },
+    {
+      "id": "vainola_q19",
+      "category": "Prevention levels",
+      "difficulty": "applied",
+      "question": "A family centre offers a six-week group for parents who have separated during the past year, aiming to support cooperation before children's difficulties arise. This is an example of...",
+      "options": [
+        "Universal prevention, because the group is open to the public.",
+        "Indicated prevention, because the parents' separation is a symptom.",
+        "Selective prevention, because the group targets a subgroup at elevated risk without requiring existing problems.",
+        "Rehabilitation, because the parents need to recover from divorce."
+      ],
+      "answer": 2,
+      "explanation": "Recent separation is a known risk factor, so offering early support to all parents in that situation is selective prevention. It does not target the whole population (A), the parents do not need to already show signs (B), and the aim is prevention rather than rehabilitation (D)."
+    },
+    {
+      "id": "vainola_q20",
+      "category": "Prevention levels",
+      "difficulty": "applied",
+      "question": "An adult who left work after burnout now relies on energy drinks and sleep-aid drops to get through the day and asks for help rebuilding a daily routine. Which prevention level best describes the individual service they need?",
+      "options": [
+        "Universal prevention, because the service also runs a public sleep guide.",
+        "Selective prevention, because all young adults were invited to an open evening.",
+        "Structural prevention, because the cause is working life.",
+        "Indicated prevention, because the person is already showing clear signs and elevated reliance on stimulant and sleep-aid products."
+      ],
+      "answer": 3,
+      "explanation": "This client already has visible signs of exhaustion and increasing dependence on energy drinks and sleep drops, so individual support here is indicated prevention aimed at stopping escalation. The public sleep guide (A) or open evening (B) are universal elements, but they do not describe the individual service needed, and C is not a level of the universal–selective–indicated framework."
+    },
+    {
+      "id": "vainola_q21",
+      "category": "Prevention levels",
+      "difficulty": "applied",
+      "question": "The Wellbeing Coalition proposes open-access family counselling and a kuraattori in every school, funded for the whole population. Which prevention level does this policy represent, and why?",
+      "options": [
+        "Universal prevention, because the services are available to everyone without a risk test and aim to prevent difficulties before they become crises.",
+        "Selective prevention, because children and families are sometimes a high-risk group.",
+        "Indicated prevention, because kuraattori only see pupils with problems.",
+        "Neither, because prevention only means providing treatment after problems appear."
+      ],
+      "answer": 0,
+      "explanation": "Open-access services for every family and pupil are the essence of universal prevention: they remove thresholds and stigma and reach people early. B wrongly treats a whole-population service as targeted, C contradicts open access, and D confuses prevention with treatment."
+    },
+    {
+      "id": "vainola_q22",
+      "category": "Prevention levels",
+      "difficulty": "challenge",
+      "question": "The Efficiency League argues that public money should fund only 'highest-risk' cases. What is the strongest social-work critique of a targeted-only strategy?",
+      "options": [
+        "Targeted services are always worthless and should never be used.",
+        "Prevention should be universal only, since selective and indicated measures waste money.",
+        "Targeted-only provision arrives late, misses people who do not seek help or who feel stigmatised by being screened, and fails to reduce the overall level of need; it works best alongside universal services.",
+        "Highest-risk individuals do not need services, so the money should go to universal services instead."
+      ],
+      "answer": 2,
+      "explanation": "A targeted-only approach is associated with high thresholds, non-take-up and stigma, and it cannot prevent new problems from emerging in the population; effective systems combine universal, selective and indicated measures. A and B make absolutist claims that contradict the tiered evidence, and D misrepresents the critique, since the claim is not that high-risk people need no help."
+    },
+    {
+      "id": "vainola_q23",
+      "category": "Prevention levels",
+      "difficulty": "challenge",
+      "question": "In the Finnish welfare state, which of the following is the clearest example of universal prevention?",
+      "options": [
+        "A specialised clinic offering therapy to young people with diagnosed anxiety disorders.",
+        "A child protection investigation of a family following a report of concern.",
+        "A targeted family counselling service for parents referred after a child's school refuses attendance.",
+        "Maternity and child health clinics (neuvola) that offer check-ups, parenting guidance and support to every expectant and new family in the municipality."
+      ],
+      "answer": 3,
+      "explanation": "Neuvola reaches all expectant and new families without screening them as a risk group or requiring a diagnosis, which makes it a classic universal preventive service in the Finnish welfare state. A is treatment, B is statutory child protection, and C is targeted support for families already in difficulty."
+    },
+    {
+      "id": "vainola_q24",
+      "category": "Prevention levels",
+      "difficulty": "challenge",
+      "question": "Which statement best describes how universal, selective and indicated prevention relate to one another?",
+      "options": [
+        "They are complementary layers of a tiered system: universal measures lower overall risk and stigma, while selective and indicated measures provide additional support to those who need more, and referral moves people between them.",
+        "They are mutually exclusive alternatives, and a municipality should choose only one level to fund.",
+        "Indicated prevention should replace universal services once the budget is tight.",
+        "Universal prevention makes selective and indicated prevention unnecessary."
+      ],
+      "answer": 0,
+      "explanation": "Prevention levels form a tiered, complementary system in which universal provision supports everybody and targeted layers add intensity for at-risk groups and individuals showing signs. Options A, C and D treat the levels as competing or substitutable, whereas evidence and Finnish practice support combining them along a continuum of support."
+    },
+    {
+      "id": "vainola_q25",
+      "category": "Prevention levels",
+      "difficulty": "applied",
+      "question": "A municipality sends information about carer respite, peer support groups and the right to a carer's assessment to every household that receives a care allowance for looking after an older relative. No one is assessed for a specific problem. This is...",
+      "options": [
+        "Universal prevention, because the letter is sent by post to the public.",
+        "Indicated prevention, because every carer is already burnt out.",
+        "Selective prevention, because it targets a whole group that carries an elevated caregiving risk, without requiring individual signs or a diagnosis.",
+        "Treatment, because respite is a health intervention."
+      ],
+      "answer": 2,
+      "explanation": "Carers as a group face an elevated risk of exhaustion and isolation, so reaching all of them with information and support before problems develop is selective prevention. It is not universal (not the whole population, A), it does not require existing burnout in every carer (B), and it is support offered before problems rather than treatment (D)."
+    },
+    {
+      "id": "vainola_q26",
+      "category": "Prevention levels",
+      "difficulty": "challenge",
+      "question": "Which list correctly matches the three prevention levels?",
+      "options": [
+        "Universal: individual crisis plan for a pupil with severe absence; Selective: class lesson on wellbeing; Indicated: group for pupils who moved school.",
+        "Universal: wellbeing lessons for all pupils; Selective: support group for pupils who moved school this year; Indicated: individual kuraattori support and network plan for a pupil already missing many mornings.",
+        "Universal: support group for pupils who moved school this year; Selective: wellbeing lessons for all pupils; Indicated: individual kuraattori support for a pupil already missing many mornings.",
+        "Universal: individual kuraattori support for a pupil already missing many mornings; Selective: wellbeing lessons for all pupils; Indicated: support group for pupils who moved school this year."
+      ],
+      "answer": 1,
+      "explanation": "Option B correctly places a whole-school measure at universal level, a group defined by an elevated-risk circumstance (moving school) at selective level, and individual work with a pupil already showing significant absences at indicated level. A, C and D scramble or reverse these examples, so they do not match the levels."
+    }
+  ]
+}

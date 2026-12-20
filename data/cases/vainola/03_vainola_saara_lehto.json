@@ -1,0 +1,910 @@
+{
+  "id": "vainola_saara_lehto",
+  "name": "Saara Lehto",
+  "planetId": "vainola",
+  "role": "rehabilitation",
+  "species": "Sisuari",
+  "pronouns": "she/her",
+  "ageStage": "Young adult, late twenties",
+  "tagline": "Running on glow — and wondering what a real morning might feel like.",
+  "summary": "Saara is a handy, honest Sisuari in her late twenties who left shift work and paused her boat-electrician qualification after months of running on empty. Her days have lost their shape: she sleeps late, studies in anxious night-time bursts, gets going with valo-virike energy drinks and winds down with over-the-counter sleep-aid drops. She is ambivalent about change, allergic to being lectured, and quietly hopeful about finishing her studies and sleeping like a person again.",
+  "portrait": {
+    "body": "orb",
+    "limbs": "stubby",
+    "eyes": "button",
+    "mouth": "soft",
+    "pattern": "spots",
+    "primary": "#d9b48f",
+    "secondary": "#3a7d7c",
+    "accent": "#ffd27a"
+  },
+  "situation": {
+    "developmentalStage": "Young adulthood; rebuilding daily structure and returning to study after exhaustion",
+    "serviceNeeds": ["Rehabilitation and daily-routine support", "Motivational support for returning to study or work", "Harm-reduction guidance and peer support"],
+    "preventionLevel": "indicated",
+    "wishes": [
+      "To wake up without dreading the day",
+      "To finish the practical qualification she paused",
+      "To cut down the valo-virike and sleep drops without being told she is broken"
+    ],
+    "biological": "Sleep is irregular: late nights, late mornings, and a foggy 'wet coat' start she pushes through with valo-virike. Appetite is unpredictable and she often forgets proper meals. She has no diagnoses; her last health check was two years ago.",
+    "psychological": "Describes herself as 'running on empty' and feels ashamed of needing help, yet is proud of having got through the crash. She is ambivalent about change: she wants her energy back but fears that routine will take away the freedom she has only just regained. Self-aware, with a dry sense of humour.",
+    "social": "Left a shift job after months of exhaustion and paused her practical qualification with two units unfinished. Lives alone in a small rental; friends drifted when she stopped going out. Her sister Henni calls weekly, and a former classmate has invited her to a peer support group that meets on Tuesdays.",
+    "riskFactors": [
+      "Irregular sleep and missed meals",
+      "Increasing reliance on valo-virike and sleep-aid drops",
+      "Isolation and loss of daily structure",
+      "Paused studies and an unclear work path",
+      "Shame about needing help"
+    ],
+    "protectiveFactors": [
+      "Sister Henni who stays in touch",
+      "Former classmate's invitation to peer support",
+      "Previous work experience and study credits",
+      "Clear personal values, insight and humour"
+    ],
+    "strengths": [
+      "Determined and honest about her struggle",
+      "Creative and practical with her hands",
+      "Loyal friend",
+      "Sense of humour"
+    ]
+  },
+  "hidden": { "trust": 35, "needs": 50, "risk": 55, "motivation": 38, "resources": 45 },
+  "methods": ["Motivational interviewing", "Harm reduction", "Routine building", "Goal laddering", "Peer support"],
+  "political": {
+    "isLeader": false,
+    "stakes": "Saara is exactly the person the Wellbeing Guarantee says prevention should have reached earlier — before exhaustion became a daily habit built on energy drinks and sleep drops."
+  },
+  "sessions": [
+    {
+      "id": "s1",
+      "visit": 1,
+      "title": "First meeting: Running on glow",
+      "kind": "initial",
+      "durationMin": 60,
+      "summary": "Saara comes at her sister's urging: tired, wary of labels and lectures, and caught between wanting her energy back and fearing any routine at all.",
+      "requestMessage": "My sister says I should come. I'm not sure this is 'for me' — I'm just tired, and I've got a habit of getting through the day with a can in my hand. But I'd like to sleep like a person again. Could we talk? — Saara",
+      "requires": { "session": null, "flagsAll": [], "flagsAny": [], "notFlags": [], "minTrust": null, "maxTrust": null },
+      "start": "n1",
+      "startVariants": [],
+      "nodes": {
+        "n1": {
+          "speaker": "client",
+          "text": "I'm only here because my sister Henni keeps phoning. I'm not an 'addict' or whatever this is supposed to be. I'm just tired, and the valo-virike gets me going and the sleep drops knock me out. I don't need a lecture — I've given myself enough of those.",
+          "options": [
+            {
+              "text": "I'm not here to lecture you, and you don't have to accept any label to sit here. You've said it yourself: you're tired. What would make this hour useful for you — and what would make it a waste of your time?",
+              "quality": "best",
+              "score": 4,
+              "method": "Motivational interviewing: autonomy support and agenda setting",
+              "effects": { "trust": 8, "needs": 4, "risk": -3, "motivation": 4 },
+              "feedback": "Dropping the label and explicitly handing Saara the agenda respects her autonomy — the core condition of motivational interviewing — and makes it more likely she returns for a second hour.",
+              "next": "n2"
+            },
+            {
+              "text": "You've been hard on yourself already — that sounds exhausting in itself. I'd like to understand what a normal day looks like for you right now, without judging any of it.",
+              "quality": "good",
+              "score": 3,
+              "method": "Empathic reflection without judgement",
+              "effects": { "trust": 6, "needs": 3, "motivation": 2 },
+              "feedback": "Reflecting her self-criticism as exhausting rather than shameful lowers her guard and opens the door to describing her day honestly.",
+              "next": "n2"
+            },
+            {
+              "text": "Fair enough — no labels and no lectures. If Henni wasn't phoning, what would you want to be different in your life in six months?",
+              "quality": "good",
+              "score": 3,
+              "method": "Evoking the client's own goals",
+              "effects": { "trust": 4, "needs": 3, "motivation": 4 },
+              "feedback": "Moving straight to her own preferred future keeps the conversation hers and starts to surface change talk, though a little more acknowledgement of her wariness might help first.",
+              "next": "n2"
+            },
+            {
+              "text": "I hear you. But let's be honest: two cans before noon and sleep drops every night isn't 'just tired'. We should probably start by getting you off both.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Confrontation and premature abstinence goal",
+              "effects": { "trust": -4, "needs": -2, "risk": 2, "motivation": -3 },
+              "feedback": "Correcting her self-description and setting an abstinence goal in the first minutes triggers exactly the resistance she came in braced for; confrontation predicts dropout, not change.",
+              "next": "n2"
+            },
+            {
+              "text": "You've given yourself plenty of lectures; I won't add one. What's the version of the next month that would make you feel like yourself again?",
+              "quality": "good",
+              "score": 3,
+              "method": "Miracle question and preferred future",
+              "effects": { "trust": 4, "needs": 3, "motivation": 3 },
+              "feedback": "The image of feeling 'like herself again' connects change to her own identity rather than to other people's warnings, which is fertile ground for motivation.",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "client",
+          "text": "Okay. A day… I wake up around eleven, maybe noon. I feel like a wet coat. First valo-virike at the kitchen counter, then I can function for a couple of hours. I usually mean to cook, then it's nine at night, so it's toast. Then I study until three in the morning because the flat's quiet, then two sleep drops to switch off. And then it starts again.",
+          "options": [
+            {
+              "text": "So the valo-virike isn't just a habit — it's the thing that gets you going when nothing else will, and the drops are the only way you've found to switch off. If they stopped working, what would you miss most about them? What do they buy you?",
+              "quality": "best",
+              "score": 4,
+              "method": "Motivational interviewing: exploring the function of behaviour without judgement",
+              "effects": { "trust": 7, "needs": 5, "risk": -3, "motivation": 4 },
+              "setFlags": ["saara_function_seen"],
+              "feedback": "Naming what the drinks and drops actually do for her — energise, reward, switch off — replaces 'bad habit' with understanding. Change becomes possible when a behaviour is seen to serve a purpose that can be met another way.",
+              "next": "n3"
+            },
+            {
+              "text": "That sounds like a day built around getting through, not living. What time of day do you feel most like yourself — even if it's only for ten minutes?",
+              "quality": "good",
+              "score": 3,
+              "method": "Exception finding and strengths spotting",
+              "effects": { "trust": 4, "needs": 4, "motivation": 3 },
+              "feedback": "Looking for the moments when she feels more like herself provides hints of what a sustainable rhythm might contain.",
+              "next": "n3"
+            },
+            {
+              "text": "Wet coat — that's a good description. If you had a magic wand and woke up tomorrow with one thing different, what would the morning look like?",
+              "quality": "good",
+              "score": 3,
+              "method": "Miracle question",
+              "effects": { "trust": 4, "needs": 3, "motivation": 3 },
+              "feedback": "A miracle question lets her describe a concrete preferred morning without having to commit to anything yet — useful when ambivalence is high.",
+              "next": "n3"
+            },
+            {
+              "text": "Honestly, Saara, that routine is a fast track to burning out again. You already know the answer: you need to be in bed by eleven and off the cans. How can I help you do that?",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Expert advice and premature solution-finding",
+              "effects": { "trust": -3, "needs": -1, "motivation": -2 },
+              "feedback": "The advice is sensible in the abstract, but delivered before she has drawn any connection to her own goals it becomes the expert's plan — and the 'righting reflex' tends to provoke 'yes, but'.",
+              "next": "n3"
+            },
+            {
+              "text": "You study until three in the morning because the flat is quiet then. What would help you feel less 'wet coat' in the morning — what does your body actually need first thing?",
+              "quality": "good",
+              "score": 3,
+              "method": "Biological curiosity and self-care exploration",
+              "effects": { "trust": 5, "needs": 4, "motivation": 2 },
+              "feedback": "Asking what her body needs brings a gentle physical dimension into the conversation without turning it into a health lecture.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "speaker": "client",
+          "text": "The thing is, I was supposed to be a boat electrician. I fixed systems on the ferries. I'm good with my hands. The studies are two units short of a qualification. But if I start 'having a routine', it'll be like before — I'll push myself until I'm a shell again and then everyone can be disappointed in me all over again.",
+          "options": [
+            {
+              "text": "You're proud of being good with your hands, and you're scared that 'routine' means the same treadmill that emptied you. That makes sense. What kind of rhythm would let you study without turning into a shell — what would 'enough' look like, not 'perfect'?",
+              "quality": "best",
+              "score": 4,
+              "method": "MI: eliciting values and change talk, distinguishing structure from overdrive",
+              "effects": { "trust": 7, "needs": 6, "risk": -4, "motivation": 5, "resources": 2 },
+              "setFlags": ["saara_values_named"],
+              "feedback": "Reflecting both sides of her ambivalence — pride in her craft and fear of the treadmill — lets Saara define a rhythm she can own. This is the heart of evoking change talk: her reasons, her words, her pace.",
+              "next": "n4"
+            },
+            {
+              "text": "So finishing the qualification matters to you, and so does not losing yourself again. On a scale of one to ten, how important is finishing right now — and how confident are you that you could start without pushing yourself into the ground?",
+              "quality": "good",
+              "score": 3,
+              "method": "Importance and confidence rulers",
+              "effects": { "trust": 5, "needs": 4, "motivation": 4 },
+              "feedback": "Rulers make the ambivalence measurable and open conversation about why the numbers are not lower or higher, without any pressure to commit.",
+              "next": "n4"
+            },
+            {
+              "text": "You got through a crash and you're still proud of your hands. What else did you learn about yourself in that time that you don't want to lose?",
+              "quality": "good",
+              "score": 3,
+              "method": "Strengths and resilience exploration",
+              "effects": { "trust": 4, "needs": 3, "motivation": 3 },
+              "feedback": "Asking what she learned about herself builds on her resilience rather than treating the crash only as damage.",
+              "next": "n4"
+            },
+            {
+              "text": "That's the burnout talking, Saara. If you want the qualification, you just have to be disciplined: up at seven, no cans, two study blocks a day, and no excuses about the quiet flat. I've seen people do it.",
+              "quality": "harmful",
+              "score": -3,
+              "method": "Moralising and prescriptive 'discipline' advice",
+              "effects": { "trust": -8, "needs": -4, "risk": 4, "motivation": -5 },
+              "feedback": "Prescribing a strict regimen and calling her fear 'the burnout talking' dismisses the very pattern that led to her exhaustion. It also mirrors the overdrive that broke her, making failure and withdrawal more likely.",
+              "next": "n4"
+            },
+            {
+              "text": "You've just said something important: you want the qualification more than you want to stay stuck, but not at any price. What would tell you that you were moving at a pace you can actually keep?",
+              "quality": "good",
+              "score": 3,
+              "method": "MI: change talk and pacing criteria",
+              "effects": { "trust": 4, "needs": 3, "motivation": 3 },
+              "feedback": "Helping Saara name her own early-warning signs of overdrive turns a vague fear into a usable guardrail for the work ahead.",
+              "next": "n4"
+            }
+          ]
+        },
+        "n4": {
+          "speaker": "client",
+          "text": "So what now? I don't want some twelve-step schedule and I'm not throwing out the kiosk's whole shelf tonight. If I'm doing this, it has to be my way, and I need it to be small enough that I don't fail at it by Thursday.",
+          "options": [
+            {
+              "text": "Then let's make it yours. What's one experiment you'd be willing to try for a week — for example, moving the first valo-virike to after you've eaten something, or picking one evening to be asleep before midnight, or booking a health check at the occupational clinic? You pick it, and we look at how it goes, not whether you're 'good'.",
+              "quality": "best",
+              "score": 4,
+              "method": "MI: supporting autonomy and harm reduction with a self-chosen experiment",
+              "effects": { "trust": 7, "needs": 6, "risk": -4, "motivation": 5, "resources": 3, "ziki": 4 },
+              "setFlags": ["saara_first_step"],
+              "feedback": "A self-chosen, time-limited experiment respects her need for freedom, keeps the step genuinely small, and frames the result as information rather than a pass/fail verdict on her worth.",
+              "next": "end"
+            },
+            {
+              "text": "One thing that's already yours is your classmate's invitation to that peer group. What if you went once, with them, just to listen — no commitment, and you leave whenever you like?",
+              "quality": "good",
+              "score": 3,
+              "method": "Peer support as a low-threshold resource",
+              "effects": { "trust": 5, "needs": 4, "risk": -2, "motivation": 3, "resources": 5 },
+              "setFlags": ["saara_peer_invite"],
+              "feedback": "Peer support offers understanding from people who have been there without the label of 'patient', and going once with a friend keeps the threshold low.",
+              "next": "end"
+            },
+            {
+              "text": "What about your sister Henni? What could you tell her this week that's true, without promising more than you're ready for?",
+              "quality": "good",
+              "score": 3,
+              "method": "Strengthening natural supports honestly",
+              "effects": { "trust": 4, "needs": 3, "risk": -2, "motivation": 2, "resources": 3 },
+              "feedback": "An honest, bounded message to Henni can ease the shame of hiding and turn her weekly calls from a check on Saara into genuine support.",
+              "next": "end"
+            },
+            {
+              "text": "Would it help to book a health check with the occupational clinic? Not as a condition, just to see how your body is doing after all this — and to have someone keep an eye on the sleep drops.",
+              "quality": "good",
+              "score": 3,
+              "method": "Non-conditional health check offer",
+              "effects": { "trust": 4, "needs": 5, "risk": -3, "motivation": 2, "resources": 2 },
+              "feedback": "A routine health check is a sensible, non-stigmatising way to monitor how the sleep drops affect her and to strengthen her link with health services.",
+              "next": "end"
+            },
+            {
+              "text": "You don't have to decide anything today. Could you just notice and write down, without judging, how many valo-virikes and drops you have on Wednesday — a baseline, not a verdict?",
+              "quality": "good",
+              "score": 3,
+              "method": "Self-monitoring as a non-judgemental baseline",
+              "effects": { "trust": 4, "needs": 3, "motivation": 2, "resources": 1 },
+              "feedback": "Curious self-monitoring builds awareness without pressure and gives the next session real information to work from.",
+              "next": "end"
+            }
+          ]
+        },
+        "end": {
+          "end": true,
+          "speaker": "client",
+          "text": "Huh. That was… less like a lecture than I expected. Okay. I'll try your idea — my version of it, anyway — and see what happens by Thursday."
+        }
+      },
+      "outcomes": {
+        "strong": "Saara leaves with her dignity intact and a spark of curiosity about her own life. She has named what the valo-virike and drops actually do for her, linked change to her pride in her craft and her fear of the treadmill, and chosen one small experiment that is hers to run — not a rule imposed on her.",
+        "mixed": "Saara stayed in the room and talked honestly, but the session leaned toward advice or goal-setting from outside: she has a task, yet her ambivalence about routine was only partly heard. Whether she comes back may depend on whether the next hour feels more like her own.",
+        "poor": "Saara leaves feeling labelled, lectured or pushed — the exact experience she came in fearing. Resistance has hardened, and without a repair that hands the agenda back to her, the small step will likely be abandoned and the 'wet coat' mornings will carry on."
+      },
+      "debrief": {
+        "method": "Motivational interviewing (autonomy support, agenda setting, exploring the function of behaviour, evoking values and change talk, rulers); harm reduction; self-chosen small-step experiment",
+        "whatWentWell": "You sidestepped the lecture Saara expected. You acknowledged her exhaustion without forcing a label, explored what the valo-virike and sleep drops actually do for her, reflected both her pride and her fear of the treadmill, and let her design an experiment small enough to be safe and her own.",
+        "alternatives": "Confronting her ('that isn't just tired') or pre-empting her with a strict sleep-and-abstinence regimen would have triggered the resistance she is primed for and confirmed that services are yet another voice telling her what to do. The 'righting reflex' — the urge to fix — is the main trap in early motivational work.",
+        "theory": "Motivational interviewing works by strengthening the client's own motivation and commitment: autonomy, collaboration and evocation, with resistance treated as a signal to change course rather than a trait of the client. Exploring the function of a behaviour (energy, switching off, reward) moves the conversation from 'bad habit' to 'what need is this meeting?' and opens space for alternatives. Harm reduction accepts that people make gradual, self-directed changes and prioritises reducing harm and building the person's own routines over demanding abstinence. At this indicated level of prevention, keeping the door open matters as much as any single technique."
+      },
+      "documentation": {
+        "bio": {
+          "observations": ["bio_obs_sleep_disturbance", "bio_obs_substance_use"],
+          "needs": ["bio_need_sleep_routine", "bio_need_withdrawal_support"],
+          "protective": [],
+          "risks": ["bio_risk_substance_harm", "bio_risk_self_neglect"],
+          "planned": []
+        },
+        "psych": {
+          "observations": ["psy_obs_shame_self_blame"],
+          "needs": ["psy_need_motivation", "psy_need_self_compassion"],
+          "protective": ["psy_pro_insight", "psy_pro_humour"],
+          "risks": ["psy_risk_withdrawal_isolation"],
+          "planned": []
+        },
+        "social": {
+          "observations": ["soc_obs_social_isolation"],
+          "needs": ["soc_need_social_participation", "soc_need_school_support"],
+          "protective": ["soc_pro_family_support"],
+          "risks": ["soc_risk_loneliness"],
+          "planned": ["soc_plan_community_referral"]
+        },
+        "feedback": "The biological picture is documented as observations — sleep disturbance and substance use noticed — with sleep-routine and withdrawal/harm-reduction support as needs and harm and self-neglect as risks; nothing here is a diagnosis. Psychologically, shame and self-blame sit alongside motivation and self-compassion needs, with insight and humour as clear strengths and isolation as a concern. Socially, isolation and loneliness are balanced by her sister's support, study support needs and the peer-group referral discussed in the session."
+      }
+    },
+    {
+      "id": "s2",
+      "visit": 2,
+      "title": "Second meeting: Small experiments, honest numbers",
+      "kind": "return",
+      "durationMin": 60,
+      "summary": "Saara returns with a mixed week: one morning that went better, one night that went badly, and an email about re-enrolling she keeps opening and closing.",
+      "requestMessage": "Hi. So the week happened. Some of it worked, some of it definitely didn't — I'll bring the numbers. And I want to talk about the study thing before I talk myself out of it. — Saara",
+      "requires": { "session": "s1", "flagsAll": [], "flagsAny": [], "notFlags": [], "minTrust": null, "maxTrust": null },
+      "start": "n1",
+      "startVariants": [],
+      "nodes": {
+        "n1": {
+          "speaker": "client",
+          "text": "Okay, don't get too excited. I wrote things down, sort of. Most days started with a can, still. Thursday I was up until four and slept through Friday. So… the numbers are mixed.",
+          "textVariants": [
+            {
+              "when": { "flagsAll": ["saara_first_step", "saara_peer_invite"] },
+              "text": "Okay, don't get too excited. I did the experiment and I wrote things down — one day I ate before the first can, and I didn't hate the morning. And I went to the peer group with my classmate. I nearly left at the door. Then Thursday I was up until four and slept through Friday. So… mixed."
+            },
+            {
+              "when": { "flagsAll": ["saara_first_step"], "notFlags": ["saara_peer_invite"] },
+              "text": "Okay, don't get too excited. I did the experiment and wrote things down — one day I ate before the first can, and I didn't hate the morning. I still haven't been to that peer group, though. And Thursday I was up until four and slept through Friday."
+            },
+            {
+              "when": { "flagsAll": ["saara_peer_invite"], "notFlags": ["saara_first_step"] },
+              "text": "Okay, don't get too excited. I went to the peer group with my classmate — nearly left at the door, but I stayed. I didn't really do the experiment, though. And Thursday I was up until four and slept through Friday. So… mixed."
+            }
+          ],
+          "options": [
+            {
+              "text": "You came back with honest numbers, on a good week and a bad one. That's exactly what makes an experiment useful. Which part of the week felt most like the life you want — even for one morning?",
+              "quality": "best",
+              "score": 4,
+              "method": "MI: affirming effort and evoking what worked",
+              "effects": { "trust": 6, "needs": 5, "risk": -3, "motivation": 4 },
+              "feedback": "Affirming the honesty of her self-monitoring and asking which moment felt like the life she wants keeps the focus on her own experience and builds change talk from a real example.",
+              "next": "n2"
+            },
+            {
+              "text": "You're already seeing a pattern: not the 'good' days and 'bad' days, the pattern. What happened on the day with the eggs — what was different about the night before or the morning?",
+              "quality": "good",
+              "score": 3,
+              "method": "Exception finding and functional analysis",
+              "effects": { "trust": 5, "needs": 4, "motivation": 3 },
+              "feedback": "Tracing what preceded the better morning turns one success into a possible mechanism Saara can repeat deliberately.",
+              "next": "n2"
+            },
+            {
+              "text": "Mixed is honest. If you look at the week without grading it, what did the notes show that you didn't expect?",
+              "quality": "good",
+              "score": 3,
+              "method": "Non-judgemental self-monitoring review",
+              "effects": { "trust": 4, "needs": 3, "motivation": 2 },
+              "feedback": "Reading the notes as data rather than a report card builds the curious, non-judgemental stance that makes self-monitoring useful instead of shaming.",
+              "next": "n2"
+            },
+            {
+              "text": "Before we talk about what didn't go to plan: how did it feel to notice a morning you didn't hate? That's not a small thing.",
+              "quality": "good",
+              "score": 3,
+              "method": "Broadening positive affect and exception awareness",
+              "effects": { "trust": 4, "needs": 3, "motivation": 3 },
+              "feedback": "Slowing down on the good morning helps Saara register a positive experience she might otherwise dismiss, strengthening her sense that change is possible.",
+              "next": "n2"
+            },
+            {
+              "text": "I think we need to be realistic: if the plan only worked once, it's not much of a plan. Maybe a stricter schedule would hold you better.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Goal-focused pressure",
+              "effects": { "trust": -2, "needs": -1, "motivation": -2 },
+              "feedback": "Measuring a first experiment by how many times it 'worked' misses its purpose. Pressure for a stricter schedule nudges her back toward the all-or-nothing overdrive she fears.",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "client",
+          "text": "Thursday, though… I felt so ashamed. I told Henni I was 'fine, busy with studying', which was a lie, and then I lay in bed till two feeling like a failure. I thought, this is why I don't bother. One slip and I'm back to nothing.",
+          "textVariants": [
+            {
+              "when": { "flagsAll": ["saara_function_seen"] },
+              "text": "Thursday, though… remember you asked what the valo-virike actually does for me? On Thursday I needed the 'get going' one at nine at night just to feel less like a failure, and then the drops didn't work. I lied to Henni and said I was 'fine, busy with studying', and lay in bed till two. I thought: this is why I don't bother. One slip and I'm back to nothing."
+            }
+          ],
+          "options": [
+            {
+              "text": "One messy night doesn't erase the week — in fact, a slip is the most useful information you could bring. What did the slip teach you about what to change next, rather than about who you are?",
+              "quality": "best",
+              "score": 4,
+              "method": "Relapse as learning: decoupling behaviour from identity",
+              "effects": { "trust": 7, "needs": 6, "risk": -4, "motivation": 4 },
+              "setFlags": ["saara_slip_reframed"],
+              "feedback": "Framing the slip as data rather than a verdict on her character directly interrupts the shame–collapse cycle and turns it into relapse-prevention information.",
+              "next": "n3"
+            },
+            {
+              "text": "Feeling like a failure after one hard night is human. What would you say to someone in the peer group who told you the same story?",
+              "quality": "good",
+              "score": 3,
+              "method": "Perspective-taking and self-compassion",
+              "effects": { "trust": 5, "needs": 4, "motivation": 3 },
+              "feedback": "Using the peer-group perspective lets Saara extend to herself the matter-of-fact compassion she would offer another person, without feeling lectured.",
+              "next": "n3"
+            },
+            {
+              "text": "Lying to Henni weighed on you. What would you need to be able to tell her something true without promising more than you can do?",
+              "quality": "good",
+              "score": 3,
+              "method": "Exploration of honesty and support",
+              "effects": { "trust": 5, "needs": 3, "motivation": 3, "resources": 2 },
+              "feedback": "Exploring what an honest, bounded message to Henni could sound like tackles the secrecy that fuels shame and opens a natural support channel.",
+              "next": "n3"
+            },
+            {
+              "text": "Let's look at Thursday without the verdict. What was going on before the late night — too much screen time, too big a study goal, or something else?",
+              "quality": "good",
+              "score": 3,
+              "method": "Functional analysis of the setback",
+              "effects": { "trust": 4, "needs": 4, "motivation": 3 },
+              "feedback": "A calm look at the antecedents of the hard night produces concrete targets for the plan instead of a character judgement.",
+              "next": "n3"
+            },
+            {
+              "text": "To be blunt, Saara, this is exactly why 'small experiments' don't work for you. You have to decide today: strict routine from tomorrow, or you lose the study place altogether. Half-measures are just excuses.",
+              "quality": "harmful",
+              "score": -3,
+              "method": "All-or-nothing ultimatum and shaming",
+              "effects": { "trust": -8, "needs": -4, "risk": 4, "motivation": -5 },
+              "feedback": "Threatening her with losing the study place and calling her efforts excuses confirms the shame spiral and the belief that one slip means total failure. Ultimatums are associated with dropout, not with change.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "speaker": "client",
+          "text": "So what do I actually do about the cans and the drops? I don't want to white-knuckle it and then fall off a cliff. And I don't want to pretend I'm someone who's never going to touch a valo-virike again, because that's a lie.",
+          "options": [
+            {
+              "text": "Then let's not pretend. Harm reduction means deciding your own steps: maybe you keep the first can but move it later and have just one on weekdays, swap the last can for something that won't keep you up, and use the drops only on set nights with a wind-down instead of a screen. What combination feels realistic enough to actually hold?",
+              "quality": "best",
+              "score": 4,
+              "method": "Harm reduction with a client-designed taper and sleep wind-down",
+              "effects": { "trust": 7, "needs": 6, "risk": -5, "motivation": 5, "resources": 3, "ziki": 4 },
+              "setFlags": ["saara_taper_plan"],
+              "feedback": "Harm reduction starts where the person is: Saara sets her own limits, keeps the function (energy, switching off) partly intact, and adds small protective changes. A plan she designs is one she can actually keep.",
+              "next": "n4"
+            },
+            {
+              "text": "What if we didn't set a total ban but a clear line you choose — say, a fixed number of cans a day and a time after which the drops are off the menu? You decide the numbers, and we look at them together next time.",
+              "quality": "good",
+              "score": 3,
+              "method": "Negotiated limits and self-monitoring",
+              "effects": { "trust": 5, "needs": 4, "risk": -3, "motivation": 3 },
+              "setFlags": ["saara_taper_plan"],
+              "feedback": "Self-set limits give structure without triggering the rebellion a ban might provoke, and the agreed review keeps the numbers honest.",
+              "next": "n4"
+            },
+            {
+              "text": "Would you be open to a health check at the occupational clinic? Not to scare you — to get a blood pressure and sleep baseline, and someone to ask about the drops without any judgement.",
+              "quality": "good",
+              "score": 3,
+              "method": "Non-judgemental health check offer",
+              "effects": { "trust": 4, "needs": 5, "risk": -3, "motivation": 2, "resources": 3 },
+              "feedback": "A health check gives a baseline and a non-stigmatising route to clinical advice about sleep and stimulant use if Saara wants it.",
+              "next": "n4"
+            },
+            {
+              "text": "Think about tomorrow morning and tomorrow evening only. What's one change to the first hour and one to the last hour that would make the day less of a scramble?",
+              "quality": "good",
+              "score": 3,
+              "method": "Routine anchoring at the edges of the day",
+              "effects": { "trust": 5, "needs": 4, "risk": -2, "motivation": 3 },
+              "feedback": "Anchoring the beginning and end of the day builds the skeleton of a routine without demanding a whole new life overnight.",
+              "next": "n4"
+            },
+            {
+              "text": "If you're serious about your health, you should cut the drops out completely this week and halve the cans. Halfway measures usually just prolong the problem.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Abstinence-only advice",
+              "effects": { "trust": -3, "needs": -1, "risk": 1, "motivation": -3 },
+              "feedback": "An abstinence-only demand contradicts the pace Saara has explicitly said she can manage. When a single slip then happens, it is likely to confirm her belief that she cannot change, and she may drop out.",
+              "next": "n4"
+            }
+          ]
+        },
+        "n4": {
+          "speaker": "client",
+          "text": "There's one more thing. The study advisor emailed about re-enrolling. Two units and I'd have the qualification. Every time I open the email I close it again. Part of me wants to reply right now, and part of me wants to hide under the duvet until spring.",
+          "options": [
+            {
+              "text": "Both parts make sense: one remembers why you want the qualification, the other remembers what pushing too hard cost you. What's the smallest reply you could send this week — not a promise of five full days, just asking what a slow start could look like, maybe one day a week at the workshop?",
+              "quality": "best",
+              "score": 4,
+              "method": "MI: resolving ambivalence and supporting a small self-chosen study step",
+              "effects": { "trust": 7, "needs": 6, "risk": -4, "motivation": 5, "resources": 5, "reputation": 1, "ziki": 4 },
+              "setFlags": ["saara_study_step"],
+              "feedback": "Validating both sides of the ambivalence and shrinking the step to a single question preserves her autonomy and moves her toward the qualification without committing her to the old overdrive.",
+              "next": "end"
+            },
+            {
+              "text": "You could send one line: 'I'm interested, I want to do this at a pace that lasts, can we talk?' You don't have to decide anything more until you hear back. Would you like to draft it together now?",
+              "quality": "good",
+              "score": 3,
+              "method": "Low-threshold action and collaborative drafting",
+              "effects": { "trust": 5, "needs": 5, "risk": -3, "motivation": 4, "resources": 3 },
+              "setFlags": ["saara_study_step"],
+              "feedback": "Drafting the message together makes the next step concrete and low-risk, and puts her own pacing condition into her first contact with the advisor.",
+              "next": "end"
+            },
+            {
+              "text": "What would help you sit with the email until our next meeting without closing it forever — and what would make it easier to open it again?",
+              "quality": "good",
+              "score": 3,
+              "method": "Pacing and tolerating ambivalence",
+              "effects": { "trust": 4, "needs": 3, "motivation": 2 },
+              "feedback": "Not forcing a decision respects her pace, though it leaves the email unanswered for now and risks the momentum fading.",
+              "next": "end"
+            },
+            {
+              "text": "If you do go back, how would you want to do it differently from last time — what hours, what workload, what would tell you that you're heading for the wall again?",
+              "quality": "good",
+              "score": 3,
+              "method": "Relapse-prevention planning for study re-entry",
+              "effects": { "trust": 4, "needs": 4, "risk": -2, "motivation": 3 },
+              "feedback": "Thinking through what a sustainable return looks like prepares her to re-enrol without repeating the overdrive pattern, even if the actual reply comes later.",
+              "next": "end"
+            },
+            {
+              "text": "And the group you tried? Would you like to make it a standing Tuesday thing — with a plan for the days you don't feel like going, like going for half the session or asking your classmate to walk in with you?",
+              "quality": "good",
+              "score": 3,
+              "method": "Consolidating peer support with an if–then plan",
+              "effects": { "trust": 5, "needs": 4, "risk": -3, "motivation": 3, "resources": 4 },
+              "when": { "flagsAny": ["saara_peer_invite"] },
+              "setFlags": ["saara_peer_kept"],
+              "feedback": "Turning a one-off visit into a regular, low-threshold routine gives Saara a weekly place of belonging and a realistic plan for tired Tuesdays.",
+              "next": "end"
+            }
+          ]
+        },
+        "end": {
+          "end": true,
+          "speaker": "client",
+          "text": "Okay. No cliff, no white-knuckling. I'll open the email tomorrow — and I'll actually read the reply this time. And I'll tell Henni the truth: Thursday was rubbish."
+        }
+      },
+      "outcomes": {
+        "strong": "Saara leaves with her self-monitoring validated, the Thursday slip reframed as useful information rather than proof of failure, a client-designed taper she actually believes in, and a small, self-authored step toward the study advisor. The shame spiral that followed the bad night has been interrupted.",
+        "mixed": "Progress holds, but one thread is still loose: the taper may be vague, the study email may still be closed, or the slip was smoothed over too lightly. Saara has enough goodwill to return, yet the plan needs sharpening before a hard week tests it.",
+        "poor": "Saara leaves feeling judged or cornered: the slip was treated as proof she cannot manage, or an abstinence demand replaced the plan she could accept. Shame has tightened its grip, the duvet looks more attractive than the study advisor, and trust in the service has been dented."
+      },
+      "debrief": {
+        "method": "Motivational interviewing; relapse as learning (decoupling behaviour from identity); harm reduction with a client-designed taper and sleep wind-down; exception finding and functional analysis; low-threshold study re-entry",
+        "whatWentWell": "You treated the mixed week as valuable data, separated the Thursday slip from Saara's worth, let her define harm-reduction limits she could genuinely keep, and shrank the daunting study email to one low-risk reply or question.",
+        "alternatives": "Responding to one good morning with 'that's not much of a plan', or to the slip with an ultimatum, confirms the all-or-nothing thinking that keeps the shame cycle spinning. Demanding immediate abstinence from both the valo-virike and the drops ignores her stated limits and the function those products serve, which makes secret use and dropout more likely.",
+        "theory": "A lapse is not a relapse: relapse-prevention work distinguishes a single slip from a full return to the old pattern and helps the person extract 'what to change next' rather than 'who I am'. Harm reduction is a pragmatic, justice-oriented approach that meets people where they are and builds small, self-directed changes that lower risk without demanding abstinence. Ambivalence is normal in early change; reflecting both sides and shrinking the next step (a single email rather than re-enrolment) lowers the barrier to action."
+      },
+      "documentation": {
+        "bio": {
+          "observations": ["bio_obs_sleep_disturbance", "bio_obs_substance_use"],
+          "needs": ["bio_need_sleep_routine", "bio_need_withdrawal_support"],
+          "protective": [],
+          "risks": ["bio_risk_substance_harm"],
+          "planned": ["bio_plan_withdrawal_support"]
+        },
+        "psych": {
+          "observations": ["psy_obs_shame_self_blame"],
+          "needs": ["psy_need_self_compassion", "psy_need_motivation"],
+          "protective": ["psy_pro_hope"],
+          "risks": [],
+          "planned": ["psy_plan_motivational_work"]
+        },
+        "social": {
+          "observations": ["soc_obs_community_connection"],
+          "needs": ["soc_need_social_participation", "soc_need_school_support"],
+          "protective": ["soc_pro_friends", "soc_pro_family_support"],
+          "risks": ["soc_risk_loneliness"],
+          "planned": ["soc_plan_community_referral"]
+        },
+        "feedback": "The session maintains the biological observations of sleep disturbance and substance use, continues the sleep-routine and withdrawal/harm-reduction needs and the substance-harm risk, and now records the concrete harm-reduction plan agreed with Saara. Psychologically, shame after the slip and self-compassion and motivation needs sit alongside emerging hope and continued motivational work. Socially, the peer-group connection and the classmate and sister as friends and family supports are protective, with loneliness still a risk and the community referral continuing."
+      }
+    },
+    {
+      "id": "s3",
+      "visit": 3,
+      "title": "Third meeting: A rhythm of her own",
+      "kind": "return",
+      "durationMin": 60,
+      "summary": "A few weeks on, Saara reviews a taper that mostly holds, a study advisor meeting she went to, and how to carry her own rhythm through the dark weeks of June.",
+      "requestMessage": "Hey. Guess who replied to an email? Me. I've got a date to see the study advisor and I've been trying to get to the group. I want to make sure I don't blow it when the tired weeks come. — Saara",
+      "requires": { "session": "s2", "flagsAll": [], "flagsAny": [], "notFlags": [], "minTrust": null, "maxTrust": null },
+      "start": "n1",
+      "startVariants": [],
+      "nodes": {
+        "n1": {
+          "speaker": "client",
+          "text": "Three weeks. Some things moved and some didn't. I'm here, though, and I'm not pretending it's all sorted.",
+          "textVariants": [
+            {
+              "when": { "flagsAll": ["saara_slip_reframed", "saara_taper_plan", "saara_peer_kept"] },
+              "text": "Three weeks. I'm not going to pretend it's been easy. The taper is holding — one valo-virike most days, later in the morning, and the drops only twice a week. The peer group has become my Tuesday thing; I even spoke once. Last weekend I slipped — two cans and a horrible night — but I treated it as data, not proof I'm a failure. And I've slept before midnight maybe half the week."
+            },
+            {
+              "when": { "flagsAll": ["saara_taper_plan", "saara_peer_kept"] },
+              "text": "Three weeks. The taper is holding — one valo-virike most days, later in the morning, and the drops only twice a week. I've been to the peer group every Tuesday. Last weekend I slipped and beat myself up about it for a day, but I didn't hide it. Sleep is still up and down."
+            },
+            {
+              "when": { "flagsAll": ["saara_taper_plan"], "notFlags": ["saara_peer_kept"] },
+              "text": "Three weeks. The taper is holding — one valo-virike most days, later in the morning, and the drops down to twice a week. I still haven't gone back to the peer group, though. I've slept before midnight maybe half the week, and last weekend I slipped without turning it into a disaster."
+            },
+            {
+              "when": { "flagsAll": ["saara_peer_kept"], "notFlags": ["saara_taper_plan"] },
+              "text": "Three weeks. I've been to the peer group every Tuesday — I even spoke once. I haven't really changed the cans or the drops, though. Last weekend was rough, and I told Henni the truth instead of hiding. I slept before midnight maybe once."
+            },
+            {
+              "when": { "flagsAll": ["saara_study_step"], "notFlags": ["saara_taper_plan", "saara_peer_kept"] },
+              "text": "Three weeks. The big thing is I replied to the study advisor and went to see her — I didn't hide under the duvet. I still haven't been back to the group, and the cans are about the same. Sleep is still a bit of a mess."
+            },
+            {
+              "when": { "notFlags": ["saara_study_step", "saara_taper_plan", "saara_peer_kept"] },
+              "text": "Three weeks. I didn't reply to the study advisor — I kept closing the email. The cans and drops are about the same, honestly. I did tell Henni I wasn't fine, which is something. Sleep is still a mess."
+            }
+          ],
+          "options": [
+            {
+              "text": "You've built something real: not a perfect routine, a rhythm you can survive a bad weekend in. Which change has made the biggest difference — and which one are you most tempted to drop when you're tired?",
+              "quality": "best",
+              "score": 4,
+              "method": "MI: affirming agency and identifying keystone habits",
+              "effects": { "trust": 6, "needs": 5, "risk": -3, "motivation": 4 },
+              "feedback": "Naming the change as her own achievement — a rhythm that survives bad weekends — consolidates self-efficacy, and the second question prepares for realistic relapse prevention.",
+              "next": "n2"
+            },
+            {
+              "text": "Three weeks, and you're still here with honest numbers. What has been different this time from the last time you tried to 'sort yourself out'?",
+              "quality": "good",
+              "score": 3,
+              "method": "Exception finding and consolidating change",
+              "effects": { "trust": 5, "needs": 4, "motivation": 4 },
+              "feedback": "Comparing this attempt with previous ones helps Saara articulate what she is doing differently — small steps and self-chosen limits rather than overdrive — so she can keep doing it.",
+              "next": "n2"
+            },
+            {
+              "text": "Telling Henni the truth and coming back after a slip is the opposite of hiding under the duvet. What helped you do that?",
+              "quality": "good",
+              "score": 3,
+              "method": "Strengths-based affirmation",
+              "effects": { "trust": 5, "needs": 3, "motivation": 3 },
+              "feedback": "Highlighting honesty and return-after-slip as strengths reinforces the behaviours that protect her through difficult weeks.",
+              "next": "n2"
+            },
+            {
+              "text": "You've done well, but slipping is a warning sign. I'd feel happier if you dropped to zero cans completely now, before the pattern comes back.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Pushing too fast after progress",
+              "effects": { "trust": -2, "needs": -1, "motivation": -2 },
+              "feedback": "Wanting to protect her progress is understandable, but raising the target to zero immediately turns a hard-won rhythm into another test and risks triggering the rebellion or collapse of old.",
+              "next": "n2"
+            },
+            {
+              "text": "What still feels fragile? If I asked you to name the day of the week when the old pattern is most likely to win, which day would it be — and what could we build for that day?",
+              "quality": "good",
+              "score": 3,
+              "method": "Relapse prevention: identifying high-risk situations",
+              "effects": { "trust": 4, "needs": 4, "motivation": 3 },
+              "feedback": "Identifying high-risk days and designing a specific plan for them is core relapse-prevention work and builds on her own observations.",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "client",
+          "text": "So, the study advisor. She was actually nice. She's offering one workshop day a week to finish the two units, starting after the mid-season break. But it's eight o'clock in the morning, and that's exactly when the old me is still under the duvet. What if I say yes and then I'm the one who flakes?",
+          "textVariants": [
+            {
+              "when": { "flagsAll": ["saara_values_named"] },
+              "text": "So, the study advisor. She was actually nice. Remember what I said when you asked what I'd do if I weren't tired — boat electrician, good with my hands? She's offering one workshop day a week to finish the two units, starting after the mid-season break. But it's eight o'clock in the morning, and that's exactly when the old me is still under the duvet. What if I say yes and then I'm the one who flakes?"
+            }
+          ],
+          "options": [
+            {
+              "text": "Saying yes to one workshop day is not saying yes to the old treadmill. Let's plan how you'd actually get there: a set wake-up time on workshop days, the first valo-virike after breakfast instead of before, and a rule that you talk to the advisor as soon as a morning goes wrong instead of vanishing. What do you want your version of that plan to say?",
+              "quality": "best",
+              "score": 4,
+              "method": "Relapse-prevention planning: concrete routine anchors and an if–then plan",
+              "effects": { "trust": 7, "needs": 6, "risk": -4, "motivation": 5, "resources": 5, "reputation": 1, "ziki": 4 },
+              "setFlags": ["saara_study_plan"],
+              "feedback": "This distinguishes one day a week from the overdrive she fears, and builds concrete implementation intentions (wake time, can after breakfast, tell-don't-vanish rule) that make the morning manageable and setbacks repairable.",
+              "next": "n3"
+            },
+            {
+              "text": "What would 'saying yes sensibly' look like? You could tell her yes for one day a week, and say out loud that you'll need a slow start in the first month — and that you want to review after four weeks before adding anything.",
+              "quality": "good",
+              "score": 3,
+              "method": "Paced commitment and self-advocacy",
+              "effects": { "trust": 5, "needs": 5, "risk": -3, "motivation": 4, "resources": 3 },
+              "setFlags": ["saara_study_plan"],
+              "feedback": "Encouraging Saara to state her pacing needs directly to the advisor turns the return into a negotiated, self-advocated arrangement rather than an all-or-nothing leap.",
+              "next": "n3"
+            },
+            {
+              "text": "Before you answer her: what would you need to set up at home so the eight o'clock isn't a battle? We could walk through the night before — a wind-down time, the bag packed, breakfast ready, a plan for the first can.",
+              "quality": "good",
+              "score": 3,
+              "method": "Implementation-intention planning for the morning",
+              "effects": { "trust": 5, "needs": 4, "risk": -2, "motivation": 3, "resources": 2 },
+              "feedback": "Preparing the evening before reduces morning decision-making and makes the workshop day feel like a routine rather than an emergency.",
+              "next": "n3"
+            },
+            {
+              "text": "If you say yes and flake one morning, what would you want to do next — hide for a month, or tell the advisor and go again the following week?",
+              "quality": "good",
+              "score": 3,
+              "method": "Building a repair plan for setbacks",
+              "effects": { "trust": 4, "needs": 4, "risk": -3, "motivation": 3 },
+              "feedback": "Pre-deciding how to repair a missed morning makes a setback far less likely to become a dropout and challenges the all-or-nothing script.",
+              "next": "n3"
+            },
+            {
+              "text": "Honestly, if you already know you'll flake, maybe the workshop isn't right for you yet. Let's not set you up to fail — finish the sleep routine and the taper first, and look at study in the spring.",
+              "quality": "harmful",
+              "score": -3,
+              "method": "Protective gatekeeping that postpones her goal",
+              "effects": { "trust": -6, "needs": -4, "risk": 3, "motivation": -5 },
+              "feedback": "Well-meant caution here talks Saara out of the qualification she is ready to approach on her own terms. Treating her fear as a reason to wait confirms that she cannot cope and turns a manageable step into another lost spring.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "speaker": "client",
+          "text": "Henni called yesterday. She said she's proud of me, and then she went quiet and said, 'I just worry you only call when things are good.' That stung. She's the one person who never gave up on me, and I keep editing the bad parts out. And the group — when I'm tired, Tuesday feels like a lot.",
+          "textVariants": [
+            {
+              "when": { "flagsAll": ["saara_peer_kept"] },
+              "text": "Henni called yesterday. She said she's proud of me, then went quiet and said, 'I just worry you only call when things are good.' That stung. She's the one person who never gave up on me, and I keep editing the bad parts out. The group's been good — I even spoke once — but when I'm tired, Tuesday still feels like a lot."
+            }
+          ],
+          "options": [
+            {
+              "text": "You don't have to edit the bad parts out with Henni. What would it be like to tell her one true thing about a hard day — and to ask for one specific thing you actually need, like a cooking evening or a lift to the group on Tuesdays? Asking is not being a burden; it's how people stay close.",
+              "quality": "best",
+              "score": 4,
+              "method": "Strengthening natural supports through honest disclosure and specific requests",
+              "effects": { "trust": 6, "needs": 6, "risk": -4, "motivation": 4, "resources": 6 },
+              "setFlags": ["saara_sister_talk"],
+              "feedback": "Helping Saara be honest with Henni and ask for something concrete turns a relationship she has been protecting from the truth into an active source of support, and counters the belief that needing help is a burden.",
+              "next": "n4"
+            },
+            {
+              "text": "What would you want Henni to know about the tired weeks so she doesn't have to guess? You could even agree a signal: a short message that means 'today is an editing-out day'.",
+              "quality": "good",
+              "score": 3,
+              "method": "Communication agreement with a trusted person",
+              "effects": { "trust": 5, "needs": 4, "motivation": 3, "resources": 3 },
+              "feedback": "A simple agreed signal lowers the threshold for telling Henni about a bad day, so she can offer support instead of worrying from a distance.",
+              "next": "n4"
+            },
+            {
+              "text": "Wanting to protect Henni from the bad parts comes from love. But what does she actually get from being kept at arm's length — and what might she get from being let in?",
+              "quality": "good",
+              "score": 3,
+              "method": "Relational perspective-taking",
+              "effects": { "trust": 4, "needs": 4, "motivation": 3 },
+              "feedback": "Considering Henni's perspective shows that protective silence may cost her sister closeness, which Saara can weigh against her fear of burdening her.",
+              "next": "n4"
+            },
+            {
+              "text": "About Tuesday: 'a lot' is allowed. What would make the group easier on tired weeks — going for half the time, asking your classmate to walk in with you, or sitting at the back until you feel like speaking?",
+              "quality": "good",
+              "score": 3,
+              "method": "Reducing barriers to peer support",
+              "effects": { "trust": 4, "needs": 4, "risk": -2, "motivation": 3, "resources": 3 },
+              "feedback": "Negotiating a lower bar for the peer group keeps the connection alive on low-energy days instead of letting all-or-nothing thinking cancel it altogether.",
+              "next": "n4"
+            },
+            {
+              "text": "Henni is your sister, so she'll worry whatever you do. It's probably kinder to keep the hard days to yourself for now and just share the wins.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Endorsing concealment",
+              "effects": { "trust": -3, "needs": -3, "risk": 3, "motivation": -2 },
+              "feedback": "Advising Saara to keep hiding the hard days deepens the secrecy that feeds her shame and loneliness, and reinforces the belief that she must appear 'fine' to deserve her sister's care.",
+              "next": "n4"
+            }
+          ]
+        },
+        "n4": {
+          "speaker": "client",
+          "text": "Okay, so we've got the workshop, the taper, Henni, the group. What I'm scared of is June — when the novelty wears off and I'm tired and it's dark by four. How do I make this last without a worker checking on me forever?",
+          "options": [
+            {
+              "text": "That's the right question. Let's write a one-page maintenance plan together: your sleep anchors for workshop days, the taper you'll hold and a health-check date, Tuesday group as a standing thing, Henni as the honest-call person, and a check-in with me in six weeks — open to sooner if a week goes sideways.",
+              "quality": "best",
+              "score": 4,
+              "method": "Written maintenance and relapse-prevention plan with fading professional contact",
+              "effects": { "trust": 7, "needs": 6, "risk": -5, "motivation": 5, "resources": 6, "reputation": 1, "ziki": 4 },
+              "setFlags": ["saara_maintenance_plan"],
+              "feedback": "A written plan that blends her own anchors with natural supports and a planned review balances safety with independence — exactly what she asked for — and makes fading worker contact a design feature rather than a loss.",
+              "next": "end"
+            },
+            {
+              "text": "What would a 'dark-by-four' plan look like — the things you'd do in a week when the cans creep back and you miss the group once? Who would notice before you disappeared into the duvet?",
+              "quality": "good",
+              "score": 3,
+              "method": "Relapse prevention: early warning signs and support network",
+              "effects": { "trust": 5, "needs": 5, "risk": -4, "motivation": 4, "resources": 4 },
+              "setFlags": ["saara_maintenance_plan"],
+              "feedback": "Naming early warning signs and the people who would notice builds a practical safety net for the winter months and keeps her in the expert role.",
+              "next": "end"
+            },
+            {
+              "text": "The plan doesn't have to rely on me. What would make you feel like the expert on your own rhythm — the one who knows what to do when June comes?",
+              "quality": "good",
+              "score": 3,
+              "method": "Fostering self-efficacy and ownership",
+              "effects": { "trust": 5, "needs": 4, "motivation": 4 },
+              "feedback": "Framing Saara as the expert on her own rhythm hands her the confidence to maintain change after professional contact fades.",
+              "next": "end"
+            },
+            {
+              "text": "Would it help to book the health check and a follow-up after that? One appointment for your body, one for the plan — and you decide what both are for.",
+              "quality": "good",
+              "score": 3,
+              "method": "Concrete, time-bound review and health check",
+              "effects": { "trust": 4, "needs": 4, "risk": -3, "motivation": 3, "resources": 3 },
+              "setFlags": ["saara_maintenance_plan"],
+              "feedback": "Booking concrete dates turns intentions into commitments and gives Saara a legitimate reason to check in with herself and with services.",
+              "next": "end"
+            },
+            {
+              "text": "I'll keep seeing you every week for as long as it takes, so you don't have to worry about June. You can lean on me when the dark afternoons come.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Worker-dependent safety net",
+              "effects": { "trust": 3, "needs": 1, "risk": 1, "resources": -2 },
+              "feedback": "Warm and well-meant, but making herself the permanent safety net builds dependency instead of the natural supports and personal routines that can outlast the service.",
+              "next": "end"
+            }
+          ]
+        },
+        "end": {
+          "end": true,
+          "speaker": "client",
+          "text": "So the plan is mine, and you're not going to be hovering forever. Good. I'll tell Henni the truth on Sunday — and I'll bring my one-page plan to the workshop."
+        }
+      },
+      "outcomes": {
+        "strong": "Saara leaves as the author of her own rhythm. The taper and the Tuesday group have held well enough to build on, the workshop day has a concrete morning plan and a repair rule for setbacks, Henni is being let back in, and a one-page maintenance plan with a health check and a six-week review replaces the fear of June with something she can carry.",
+        "mixed": "The conversation moves things forward, but the long view is only half-built: the study plan may lack a morning routine, the maintenance plan may lean on you rather than on Henni and the peer group, or a cautious voice held her back from committing. The architecture is visible, yet some pillars still need fixing.",
+        "poor": "Saara leaves with her momentum checked: the study advisor was talked away, her honesty with Henni was discouraged, or the plan was replaced by the worker's permanent watch. Her hard-won rhythm now depends on the very service she must eventually leave, and June looks frightening again."
+      },
+      "debrief": {
+        "method": "Motivational interviewing; relapse prevention with concrete if–then and morning-anchor plans; peer-support consolidation; strengthening natural supports through honest disclosure and specific requests; written maintenance plan with fading contact",
+        "whatWentWell": "You named Saara's changes as her own achievement, kept one workshop day distinct from the old overdrive, planned for setbacks in advance, helped her let Henni in with a specific request, and designed a maintenance plan built on her own anchors and people rather than on the worker.",
+        "alternatives": "Raising the target to zero cans after progress, or advising her to postpone the workshop until she is 'more stable', would have confirmed the all-or-nothing pattern and pushed her goal out of reach. Promising weekly contact indefinitely feels supportive but keeps her dependent on the service instead of building the natural supports and routines that last.",
+        "theory": "Relapse prevention distinguishes lapses from relapse and plans for high-risk situations in advance, using implementation intentions ('if X happens, then I will do Y') and identifying early warning signs and the people who would notice them. Harm reduction remains the frame: goals are negotiated and can be stepped up or adjusted without the person losing their place. Brief motivational work is most effective when it supports autonomy and gradually fades professional support, because sustained change depends on the person's own routines, values and relationships — the 'ordinary,' non-clinical prevention that Väinölä's Wellbeing Guarantee is meant to protect."
+      },
+      "documentation": {
+        "bio": {
+          "observations": ["bio_obs_sleep_disturbance"],
+          "needs": ["bio_need_sleep_routine"],
+          "protective": ["bio_pro_reduced_substance_use", "bio_pro_sleep_routine"],
+          "risks": ["bio_risk_substance_harm"],
+          "planned": ["bio_plan_sleep_hygiene"]
+        },
+        "psych": {
+          "observations": ["psy_obs_hope_insight"],
+          "needs": ["psy_need_empowerment"],
+          "protective": ["psy_pro_resilience", "psy_pro_motivation"],
+          "risks": [],
+          "planned": ["psy_plan_empowerment_plan"]
+        },
+        "social": {
+          "observations": ["soc_obs_support_network"],
+          "needs": ["soc_need_school_support"],
+          "protective": ["soc_pro_family_support", "soc_pro_friends"],
+          "risks": [],
+          "planned": ["soc_plan_community_referral", "soc_plan_followup"]
+        },
+        "feedback": "By the third meeting Saara's reduced substance use and emerging sleep routine are recorded as protective factors, while sleep disturbance, the sleep-routine need and residual substance-harm risk keep the biological picture honest, with sleep-hygiene planning agreed for workshop mornings. Hope and insight, resilience and motivation now dominate the psychological picture, with empowerment as the key need and a strengths-based action plan. Socially, her support network — Henni and the peer group — and school/study support and the planned community referral and follow-up capture the return to study."
+      }
+    }
+  ]
+}
