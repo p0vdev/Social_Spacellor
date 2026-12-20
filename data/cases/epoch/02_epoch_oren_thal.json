@@ -1,0 +1,884 @@
+{
+  "id": "epoch_oren_thal",
+  "name": "Oren Thal",
+  "planetId": "epoch",
+  "role": "art_based",
+  "species": "Chronid",
+  "pronouns": "they/them",
+  "ageStage": "Adult, established mid-career muralist",
+  "tagline": "Every door in the mural is still open.",
+  "summary": "Oren is a Chronid muralist whose memory loops around an unfinished mural from a possible future that may never arrive. The loop leaves them exhausted and unable to paint anything new, so they come to art-based counselling to give it a shape, make meaning of it and find their way back to the present.",
+  "portrait": {
+    "body": "tall",
+    "limbs": "long",
+    "eyes": "cluster",
+    "mouth": "soft",
+    "pattern": "stars",
+    "primary": "#6e58c9",
+    "secondary": "#ffd97d",
+    "accent": "#f9e79f"
+  },
+  "situation": {
+    "developmentalStage": "Mid-adulthood: creative mastery, meaning-making and revising a life project",
+    "serviceNeeds": [
+      "art-based counselling",
+      "grief and loss support",
+      "grounding and present-moment skills",
+      "sleep routine support",
+      "meaning-making"
+    ],
+    "preventionLevel": "selective",
+    "wishes": [
+      "To sleep without walking the corridor",
+      "To paint something that belongs to now",
+      "To understand what the loop is trying to tell them",
+      "To decide for themselves whether to finish, revise or release the mural"
+    ],
+    "biological": "Sleep is broken by a recurring dawn loop: Oren wakes at the first bell having walked the Archive Gate corridor in their memory. Low energy by afternoon, skips meals when absorbed, physically healthy.",
+    "psychological": "A vivid memory loop of an unfinished mural from a future that may never arrive; caught between longing and dread. Sharp insight and dry humour, with shame about 'wasting years on a future that isn't coming'.",
+    "social": "Shares a studio with a fellow muralist; a supportive sibling worries about them. Steady commissions continue, but the Archive Gate renovation committee has not decided what to do with the old wall, so the future the remembered mural was painted for may never exist.",
+    "riskFactors": [
+      "Chronic sleep disruption from the dawn loop",
+      "Withdrawal from new work and from friends",
+      "Grief for a future that may not arrive",
+      "Grinding exhaustion and self-neglect when absorbed in the loop"
+    ],
+    "protectiveFactors": [
+      "Studio space and materials within reach",
+      "Humour and creative skill",
+      "A supportive sibling and studio-mate",
+      "Past experience of finishing difficult commissions",
+      "Willingness to seek help"
+    ],
+    "strengths": [
+      "Visual storyteller",
+      "Keen self-observation",
+      "Playful humour",
+      "Disciplined craft",
+      "Courage to look at painful material"
+    ]
+  },
+  "hidden": { "trust": 38, "needs": 30, "risk": 48, "motivation": 58, "resources": 60 },
+  "methods": ["art-based methods", "narrative externalisation", "metaphor and card work", "grief work", "grounding in the present", "creative goal-setting"],
+  "political": {
+    "isLeader": false,
+    "stakes": "Oren's livelihood and the fate of a public wall in a city whose future is contested by the Unraveling Accord debate."
+  },
+  "sessions": [
+    {
+      "id": "s1",
+      "visit": 1,
+      "title": "First meeting: The door that keeps opening",
+      "kind": "initial",
+      "durationMin": 60,
+      "summary": "Oren is caught in a dawn memory loop around an unfinished mural from a future that may never arrive; art-based work begins by giving the loop a shape and a name.",
+      "requestMessage": "I keep walking the same corridor in my sleep — the Archive Gate, a mural I painted in a future that hasn't happened, and a door that never closes. I haven't painted anything new in months. Someone at the Guild said the art-based counsellor might help me make sense of it. — Oren Thal",
+      "requires": { "session": null, "flagsAll": [], "flagsAny": [], "notFlags": [], "minTrust": null, "maxTrust": null },
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "client",
+          "text": "Oren turns a cork coaster over and over. 'Every dawn I am in the Archive Gate corridor, painting the last panel of a mural — a door opening onto a city that hasn't been built yet. Then a bell rings and I know the future has arrived. Then I wake up and the wall is bare. It has been like this for months. I am not ill. I am just stuck in a room that isn't here.'",
+          "options": [
+            {
+              "text": "You're not here to be diagnosed — you're here because something is stuck. If the loop were a room we could walk into, what would we see first? I brought paper and charcoal, if drawing feels easier than describing.",
+              "quality": "best",
+              "score": 4,
+              "method": "Art-based invitation and externalising metaphor",
+              "effects": { "trust": 8, "needs": 5, "motivation": 4, "risk": -2 },
+              "feedback": "Respects Oren's own framing, avoids labelling, and gently offers art as a way to give the stuck experience a shape without demanding a verbal explanation.",
+              "next": "n2"
+            },
+            {
+              "text": "That sounds exhausting: to arrive at a finished future every dawn and wake to a bare wall. What do you think the loop wants from you — or what do you want from it?",
+              "quality": "good",
+              "score": 3,
+              "method": "Reflecting feeling and open questioning",
+              "effects": { "trust": 6, "needs": 4, "motivation": 3 },
+              "feedback": "Reflects the emotional weight and opens a curious space rather than rushing to explain the loop.",
+              "next": "n2"
+            },
+            {
+              "text": "Before we start, let me explain how art-based counselling works: the making matters more than the product, and you decide what anything you make means. You don't have to be good at drawing here.",
+              "quality": "good",
+              "score": 2,
+              "method": "Psychoeducation about art-based methods",
+              "effects": { "trust": 4, "needs": 3, "motivation": 2 },
+              "feedback": "Sets a safe frame and removes performance pressure, which matters for a skilled visual artist entering a new kind of making.",
+              "next": "n2"
+            },
+            {
+              "text": "Have you tried not painting at all for a while? Sometimes stepping away from the wall is the best thing.",
+              "quality": "mixed",
+              "score": 0,
+              "method": "Avoidance advice",
+              "effects": { "trust": 0, "needs": -1, "motivation": -1 },
+              "feedback": "Well-meant, but advice to step away ignores that the loop happens to Oren rather than being chosen, and it closes off the material they came to explore.",
+              "next": "n2"
+            },
+            {
+              "text": "Honestly, it's just a recurring daydream from stress. Paint something cheerful, get some sleep, and it will pass.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Minimising and prescribing (non-recommended)",
+              "effects": { "trust": -6, "needs": -4, "motivation": -3, "risk": 2 },
+              "feedback": "Minimising the loop as 'just stress' and prescribing a mood misrecognises Oren's experience and silences the image they came to explore.",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "client",
+          "text": "Oren picks up the charcoal. 'If it were a room... it would be a long corridor of unfinished panels, and at the end, a door standing ajar with light behind it. I never get to walk through. I finish the painting and the bell rings.' They sketch fast: the door firm and dark, the corridor full of half-drawn frames.",
+          "options": [
+            {
+              "text": "It has a shape now. If this loop were a story or a character, what would you call it — and what does it seem to want?",
+              "quality": "best",
+              "score": 5,
+              "method": "Narrative externalisation and naming",
+              "effects": { "trust": 7, "needs": 6, "risk": -3, "motivation": 5, "resources": 3, "ziki": 3 },
+              "setFlags": ["oren_loop_named"],
+              "feedback": "Naming the loop separates Oren from it — it becomes something to have a relationship with rather than a flaw inside them — and the question about its intention keeps meaning-making in Oren's hands.",
+              "next": "n3"
+            },
+            {
+              "text": "Look at the door: firm, dark, finished, while everything else is half-drawn. What do you notice when you look at your own drawing?",
+              "quality": "good",
+              "score": 4,
+              "method": "Art-based observation and curious questioning",
+              "effects": { "trust": 5, "needs": 4, "motivation": 3 },
+              "feedback": "Invites Oren to be the author and interpreter of their own image instead of receiving a professional reading.",
+              "next": "n3"
+            },
+            {
+              "text": "Thank you for drawing it. Would it be all right if we kept this sketch somewhere safe between meetings — or would you rather take it home?",
+              "quality": "good",
+              "score": 3,
+              "method": "Containment and choice over artwork",
+              "effects": { "trust": 4, "needs": 3, "resources": 2 },
+              "feedback": "Offers containment and respects Oren's ownership of the image.",
+              "next": "n3"
+            },
+            {
+              "text": "The bell that rings before you can walk through — is that part of the loop too? What happens to the door after the bell?",
+              "quality": "good",
+              "score": 2,
+              "method": "Curious questioning about the story",
+              "effects": { "trust": 4, "needs": 3, "motivation": 2 },
+              "feedback": "Opens curiosity about a detail Oren has not yet drawn, keeping the exploration collaborative.",
+              "next": "n3"
+            },
+            {
+              "text": "It sounds like this mural is really your fear of being forgotten. The looming archive gate is your ego, and the door is your fear of death.",
+              "quality": "mixed",
+              "score": 0,
+              "method": "Symbolic interpretation imposed by worker",
+              "effects": { "trust": -2, "needs": -2, "motivation": -1 },
+              "setFlags": ["oren_interpreted"],
+              "feedback": "Confident symbolic interpretation steals the image from its maker. Art-based work treats the client as the expert on what their creation means; imposed meanings often feel exposing and wrong.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "speaker": "client",
+          "text": "Oren sets down the charcoal and looks at you. 'So... what do we do with this? I came here to get unstuck. Everyone keeps telling me to finish the mural in my head and move on, but the wall in my head doesn't exist yet.'",
+          "options": [
+            {
+              "text": "It's your time and your loop. What would you like to do with our meetings: finish the mural in the present, revise its ending, say goodbye to the future it belonged to, or simply understand it better? You can choose, and change your mind.",
+              "quality": "best",
+              "score": 5,
+              "method": "Collaborative goal-setting and self-determination",
+              "effects": { "trust": 7, "needs": 6, "motivation": 6, "resources": 4, "ziki": 3 },
+              "setFlags": ["oren_goal_own"],
+              "feedback": "Hands the goal back to Oren. Art-based work is client-led: the worker offers materials and company, not a verdict on what the loop must become.",
+              "next": "n4"
+            },
+            {
+              "text": "We could let the drawing tell us. What would a different next panel look like — not the one you remember, but one you would choose now?",
+              "quality": "good",
+              "score": 4,
+              "method": "Creative projection and next-panel question",
+              "effects": { "trust": 5, "needs": 4, "motivation": 4, "resources": 2 },
+              "feedback": "Uses the artwork to explore change without prescribing what it should be.",
+              "next": "n4"
+            },
+            {
+              "text": "What have you already tried, and what helped even a little — even something small like a change of light or a different time of day?",
+              "quality": "good",
+              "score": 3,
+              "method": "Solution-focused exploration of exceptions",
+              "effects": { "trust": 5, "needs": 4, "motivation": 3 },
+              "feedback": "Looks for existing exceptions and coping resources rather than assuming nothing works.",
+              "next": "n4"
+            },
+            {
+              "text": "Maybe the goal is simply to stop the loop. If we can get you sleeping through the night and back to painting, we'll have done our job.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Symptom-focused goal setting",
+              "effects": { "trust": 1, "needs": 0, "motivation": -1, "risk": 1 },
+              "feedback": "Reducing the loop to a symptom to eliminate narrows the work; the loop may also carry grief and meaning that need room.",
+              "next": "n4"
+            },
+            {
+              "text": "I'll set the goal for us: we finish the mural memory once and for all and close it before the month is out.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Goal imposed by worker (non-recommended)",
+              "effects": { "trust": -4, "needs": -3, "motivation": -2, "risk": 1 },
+              "feedback": "Deciding the goal and the deadline for Oren overrides self-determination and sets them up to feel like a failure if the loop does not obey.",
+              "next": "n4"
+            }
+          ]
+        },
+        "n4": {
+          "speaker": "client",
+          "text": "Oren glances at the studio clock. 'The loop usually comes at dawn. It's almost noon now, and I feel like I've been in that corridor all morning.'",
+          "options": [
+            {
+              "text": "Then let's spend five minutes in the here and now — with the charcoal, if you like. Draw the corner of this room exactly as it is: the chair, the cup, the light on the table. A small reminder that this room exists, and so do you in it.",
+              "quality": "best",
+              "score": 4,
+              "method": "Art-based grounding in the present",
+              "effects": { "trust": 6, "needs": 5, "risk": -3, "motivation": 4, "resources": 3, "ziki": 3 },
+              "setFlags": ["oren_present_anchor"],
+              "feedback": "Grounding through drawing sensory detail anchors Oren in the actual here-and-now and gives them a portable tool they made themselves.",
+              "next": "end"
+            },
+            {
+              "text": "Let's try a sensory anchor: feet flat on the floor, name three things you see, two you hear, one you feel. Would that be useful to practise together?",
+              "quality": "good",
+              "score": 3,
+              "method": "Sensory grounding (5-4-3-2-1)",
+              "effects": { "trust": 5, "needs": 4, "risk": -2, "motivation": 3 },
+              "feedback": "A brief grounding exercise offers a portable skill and is offered as a choice.",
+              "next": "end"
+            },
+            {
+              "text": "Before you go, what is one thing that belongs to today — not the future corridor, but today — that you want to take with you?",
+              "quality": "good",
+              "score": 3,
+              "method": "Present-focused question",
+              "effects": { "trust": 4, "needs": 4, "motivation": 3 },
+              "feedback": "Ends the session on a present-tense anchor chosen by Oren.",
+              "next": "end"
+            },
+            {
+              "text": "Would you like to take the sketch home, or leave it here in a folder? Either is fine — it stays yours.",
+              "quality": "good",
+              "score": 2,
+              "method": "Containment and ownership of artwork",
+              "effects": { "trust": 4, "needs": 3, "resources": 2 },
+              "feedback": "Respects Oren's ownership and gives a choice about how the image is kept between meetings.",
+              "next": "end"
+            },
+            {
+              "text": "Go home and don't think about the drawing until next week. Try to keep your mind on ordinary things.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Suppression advice",
+              "effects": { "trust": 1, "needs": -1, "motivation": -1 },
+              "feedback": "Trying not to think about the image tends to increase its pull; containing the artwork between sessions works better when agreed with the client.",
+              "next": "end"
+            }
+          ]
+        },
+        "end": { "end": true, "speaker": "narrator", "text": "Oren rolls the corridor sketch carefully and slides it into a folder. 'Same time next week. I want to see what the door does.'" }
+      },
+      "outcomes": {
+        "strong": "Oren leaves with a corridor sketch, a name for the loop taking shape in their mind, and a focus they chose themselves. The stuck feeling has not vanished, but it now has edges, a title and a place on paper — and Oren is curious about what happens next.",
+        "mixed": "Oren leaves with a drawing and a measure of relief, though the goal for the work remains fuzzy. They will probably return, but the loop still holds more authority than their own wishes do.",
+        "poor": "Oren rolls up the charcoal sketch before the session is over. They came with a vivid, painful image and leave feeling misread or managed. The loop is likely to keep them isolated from their studio and their sleep."
+      },
+      "debrief": {
+        "method": "Art-based invitation, narrative externalisation (naming the loop), collaborative goal-setting and art-based grounding in the present",
+        "whatWentWell": "Letting Oren show rather than explain the loop, keeping interpretation with the maker, and grounding the end of the session in the actual consulting room.",
+        "alternatives": "If Oren declines to draw, stay with verbal metaphor ('the corridor', 'the door') and offer materials again later. If the worker is tempted to interpret, turn the observation into a question for Oren instead.",
+        "theory": "Narrative externalisation (White and Epston) treats a problem as something separate from the person, opening space for a preferred relationship with it. Art-based practice adds non-verbal containment: the image holds the feeling so it can be looked at rather than lived in. Grounding techniques counter dissociative pull by reorienting attention to present sensory reality."
+      },
+      "documentation": {
+        "bio": {
+          "observations": ["bio_obs_sleep_disturbance", "bio_obs_low_energy"],
+          "needs": ["bio_need_sleep_routine"],
+          "protective": ["bio_pro_good_health"],
+          "risks": ["bio_risk_sleep_problems"],
+          "planned": []
+        },
+        "psych": {
+          "observations": ["psy_obs_intrusive_memories", "psy_obs_grief_loss"],
+          "needs": ["psy_need_coping_skills", "psy_need_identity_exploration"],
+          "protective": ["psy_pro_humour", "psy_pro_insight"],
+          "risks": [],
+          "planned": ["psy_plan_coping_strategies"]
+        },
+        "social": {
+          "observations": ["soc_obs_work_study_stress"],
+          "needs": [],
+          "protective": ["soc_pro_meaningful_activity", "soc_pro_family_support"],
+          "risks": [],
+          "planned": ["soc_plan_followup"]
+        },
+        "feedback": "The record documents the dawn memory loop, broken sleep and low energy as observations rather than symptoms of an illness, alongside grief, insight and humour. It names needs for sleep routine, coping skills and meaning-making, protective factors in Oren's craft and family, and the agreed art-based grounding and follow-up."
+      }
+    },
+    {
+      "id": "s2",
+      "visit": 2,
+      "title": "Second meeting: Two endings",
+      "kind": "return",
+      "durationMin": 60,
+      "summary": "The loop has changed: Oren's remembered mural now has two possible endings, and art-based work gives both a shape — the door that closes and the door that opens onto today.",
+      "requestMessage": "Something changed. The corridor in my sleep has two doors now, or one door with two endings, and I don't know which one I actually painted. My hands are itching to put it on paper. I'm coming in with my brushes. — Oren",
+      "requires": { "session": "s1", "flagsAll": [], "flagsAny": [], "notFlags": [], "minTrust": null, "maxTrust": null },
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "client",
+          "text": "Oren arrives with a roll of paper under one arm and charcoal dust on their cuff. 'The corridor has changed. Last night there were two last panels: in one, the door closes softly and the future stays shut. In the other, the door opens onto today — the actual Archive Gate, with its chipped blue tiles. I don't know which one I painted.'",
+          "textVariants": [
+            {
+              "when": { "flagsAll": ["oren_interpreted"] },
+              "text": "Oren is polite but a little distant. 'I don't know what it means — and I'd rather you didn't tell me this time. The corridor has changed. Two last panels now: the door closing softly on the future, and the door opening onto today, the real Gate with its chipped blue tiles.'"
+            },
+            {
+              "when": { "flagsAll": ["oren_loop_named"] },
+              "text": "'The Door That Waits has split,' Oren says, unrolling the paper. 'One panel has the door closing softly on the future. The other opens onto today — the actual Archive Gate with its chipped blue tiles. I don't know which one I painted.'"
+            }
+          ],
+          "options": [
+            {
+              "text": "The loop is no longer one fixed thing — that is a change worth noticing. You said your hands are itching to put it on paper. Let's get both panels down, side by side, in whatever way you like.",
+              "quality": "best",
+              "score": 4,
+              "method": "Curiosity and art-based structuring of change",
+              "effects": { "trust": 6, "needs": 5, "motivation": 4, "resources": 3 },
+              "feedback": "Notices change without rushing to declare a cure, and channels Oren's own impulse to make into two concrete images.",
+              "next": "n2"
+            },
+            {
+              "text": "Two endings after months of one. How did it feel to see the second door?",
+              "quality": "good",
+              "score": 3,
+              "method": "Reflecting feeling",
+              "effects": { "trust": 5, "needs": 4, "motivation": 3 },
+              "feedback": "Invites Oren to stay with the experience rather than solve it.",
+              "next": "n2"
+            },
+            {
+              "text": "Which ending feels truer to you right now — and which one do you wish were true?",
+              "quality": "good",
+              "score": 3,
+              "method": "Clarifying questions",
+              "effects": { "trust": 4, "needs": 4, "motivation": 3 },
+              "feedback": "Explores ambivalence and gives space to both longing and acceptance.",
+              "next": "n2"
+            },
+            {
+              "text": "Before we draw, tell me how you slept and when the images came. Tracking the pattern will help us understand what triggers the loop.",
+              "quality": "good",
+              "score": 2,
+              "method": "Tracking and pattern observation",
+              "effects": { "trust": 3, "needs": 3, "risk": -1, "resources": 2 },
+              "feedback": "Tracking gives a sense of pattern and baseline without reducing the images to symptoms.",
+              "next": "n2"
+            },
+            {
+              "text": "Two doors? So the loop is broken — that means you're cured! You don't need to come back after today.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Premature celebration (non-recommended)",
+              "effects": { "trust": -4, "needs": -3, "motivation": -2, "risk": 2 },
+              "feedback": "Declaring Oren cured while the loop is still unfolding dismisses the complexity of the change and can leave them unsupported as grief surfaces.",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "client",
+          "text": "Oren unstoppers a pot of ink. 'I want to paint both: the closed door and the open one. But I'm afraid that if I paint the open door, I'm betraying the future I was promised. And if I paint only the closed one, I'll be stuck in it forever.'",
+          "options": [
+            {
+              "text": "Then paint them as two panels of one story — not a betrayal and a loss, but a choice you are making visible. You choose which panel goes first and what colours belong to each.",
+              "quality": "best",
+              "score": 5,
+              "method": "Art-based storyboarding of two endings",
+              "effects": { "trust": 7, "needs": 6, "risk": -2, "motivation": 5, "resources": 4, "ziki": 4 },
+              "setFlags": ["oren_two_endings"],
+              "feedback": "Lets both possibilities exist in the same artwork, turning an either/or trap into a story where Oren is the author of the sequence.",
+              "next": "n3"
+            },
+            {
+              "text": "Last time you chose your own focus for our work. Does painting both panels fit what you wanted — or has the goal shifted now that the loop has changed?",
+              "quality": "best",
+              "score": 4,
+              "method": "Goal review and self-determination check",
+              "effects": { "trust": 5, "needs": 4, "motivation": 4 },
+              "when": { "flagsAll": ["oren_goal_own"] },
+              "feedback": "Returns to the goal Oren set previously and invites revision, reinforcing that the work belongs to them.",
+              "next": "n3"
+            },
+            {
+              "text": "What if we give each panel a title first, before any paint? The Closed Door, the Open Door. Then you tell me which one your brush wants to start with.",
+              "quality": "good",
+              "score": 4,
+              "method": "Naming and client-led choice",
+              "effects": { "trust": 5, "needs": 4, "motivation": 4, "resources": 2 },
+              "feedback": "Titles create safe distance and keep the choice of where to begin with Oren.",
+              "next": "n3"
+            },
+            {
+              "text": "You could also make a small third thing: a colour swatch for the future that will not come. Something to honour it without having to live inside it.",
+              "quality": "good",
+              "score": 3,
+              "method": "Art-based ritual of acknowledgement",
+              "effects": { "trust": 5, "needs": 4, "motivation": 3 },
+              "feedback": "Offers a contained way to honour loss without prescribing that Oren must let go.",
+              "next": "n3"
+            },
+            {
+              "text": "Paint the open door first. It's the healthier image — then, if there's time, the closed one.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Directive choice of 'positive' image",
+              "effects": { "trust": 1, "needs": 1, "motivation": 2, "risk": 0 },
+              "feedback": "Directing the 'healthy' image speeds things up but risks bypassing the grief attached to the closed door.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "speaker": "client",
+          "text": "Oren paints in silence for a while. The closed door comes out in deep violet, the open one in cream and the blue of the Gate tiles. 'Nobody told me I would have to mourn a future. I thought grief was for things that happened.'",
+          "options": [
+            {
+              "text": "Grief can be for something that never arrived, too — a future you loved and prepared for. Painting its door is a way of honouring that love, not a weakness.",
+              "quality": "best",
+              "score": 5,
+              "method": "Psychoeducation and validation of grief for unrealised futures",
+              "effects": { "trust": 7, "needs": 6, "risk": -3, "motivation": 4, "resources": 2, "ziki": 3 },
+              "setFlags": ["oren_honoured_grief"],
+              "feedback": "Names grief for unrealised futures as real and links it to the painting without pathologising; validation helps Oren stop fighting the feeling.",
+              "next": "n4"
+            },
+            {
+              "text": "That sounds like grief for a future you were promised. Where do you feel it in your body when you say it?",
+              "quality": "good",
+              "score": 4,
+              "method": "Somatic awareness and validation",
+              "effects": { "trust": 5, "needs": 4, "motivation": 3 },
+              "feedback": "Grounds the insight in the body and keeps Oren connected to present experience.",
+              "next": "n4"
+            },
+            {
+              "text": "What would you want to say to that future, if the violet panel could hear you?",
+              "quality": "good",
+              "score": 3,
+              "method": "Externalising dialogue with the artwork",
+              "effects": { "trust": 4, "needs": 4, "motivation": 3 },
+              "feedback": "Uses the painting to give unspoken words a safe place.",
+              "next": "n4"
+            },
+            {
+              "text": "You don't have to decide today whether to let anything go. We can keep both panels open for as long as they need.",
+              "quality": "good",
+              "score": 2,
+              "method": "Permission-giving",
+              "effects": { "trust": 5, "needs": 3, "risk": -1, "motivation": 2 },
+              "feedback": "Relieves pressure and keeps the pace with Oren.",
+              "next": "n4"
+            },
+            {
+              "text": "At some point you have to let it go. The future isn't coming — the sooner you accept that and stop painting it, the sooner you'll be well.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Premature 'letting go' directive (non-recommended)",
+              "effects": { "trust": -5, "needs": -4, "motivation": -2, "risk": 2 },
+              "setFlags": ["oren_pushed_closure"],
+              "feedback": "Forcing closure on the worker's timetable treats grief as an obstacle and can make the loop rebound; Oren needs to decide when and how to revise or release the image.",
+              "next": "n4"
+            }
+          ]
+        },
+        "n4": {
+          "speaker": "client",
+          "text": "Oren wipes their hands. 'I want to take something from this room back into my week — something for when the loop starts at dawn.'",
+          "textVariants": [
+            {
+              "when": { "flagsAll": ["oren_present_anchor"] },
+              "text": "Oren wipes their hands and glances at the small charcoal sketch of the studio corner from last time, pinned to the wall. 'The five minutes of now helped, actually. I want something that works at dawn, when the loop pulls hardest.'"
+            }
+          ],
+          "options": [
+            {
+              "text": "Then let's design a small morning practice together: before you enter the studio, five minutes drawing one true thing about the morning that is actually here — the frost, the kettle, the light on the wall. You pick the time and the materials.",
+              "quality": "best",
+              "score": 4,
+              "method": "Co-designed grounding practice (art-based behavioural anchor)",
+              "effects": { "trust": 6, "needs": 5, "risk": -3, "motivation": 4, "resources": 3, "ziki": 3 },
+              "setFlags": ["oren_present_practice"],
+              "feedback": "Builds a concrete, Oren-owned bridge from the dream loop to present reality; the client's choice of time and materials protects motivation.",
+              "next": "end"
+            },
+            {
+              "text": "What if we open each session with a two-minute sketch of something in this room? A way of arriving here before we go anywhere near the corridor.",
+              "quality": "good",
+              "score": 4,
+              "method": "Session-opening grounding ritual",
+              "effects": { "trust": 5, "needs": 4, "risk": -2, "motivation": 3 },
+              "feedback": "A reliable, simple ritual builds a boundary between the past-future loop and the consulting room.",
+              "next": "end"
+            },
+            {
+              "text": "You could leave the violet panel here, in a folder we keep for your work, so the closed door has a place to wait between meetings.",
+              "quality": "good",
+              "score": 3,
+              "method": "Containment of the artwork",
+              "effects": { "trust": 4, "needs": 4, "risk": -2, "resources": 2 },
+              "feedback": "Offers containment so the image does not have to follow Oren everywhere.",
+              "next": "end"
+            },
+            {
+              "text": "What would help you recognise that you're in the present when you wake? Something that belongs to morning, not to the corridor?",
+              "quality": "good",
+              "score": 3,
+              "method": "Anchoring question",
+              "effects": { "trust": 4, "needs": 3, "motivation": 3 },
+              "feedback": "Helps Oren identify personal present-tense cues rather than imposing a technique.",
+              "next": "end"
+            },
+            {
+              "text": "Here's a plan: paint every single morning for an hour before breakfast, and write down every time you think about the door. No exceptions.",
+              "quality": "mixed",
+              "score": 0,
+              "method": "Prescribed homework without negotiation",
+              "effects": { "trust": 0, "needs": -1, "motivation": -2, "risk": 1 },
+              "feedback": "A rigid task handed down rather than negotiated tends to become another stick to fail against; a small chosen practice works better.",
+              "next": "end"
+            }
+          ]
+        },
+        "end": { "end": true, "speaker": "client", "text": "Oren holds up the two panels, still wet at the edges. 'Both doors. I painted them both. I'll see you next week.'" }
+      },
+      "outcomes": {
+        "strong": "Oren leaves with two painted panels, a violet swatch for the future that will not come, and a morning practice they shaped themselves. The loop has become a story with two endings rather than a trap with one — and Oren is the one holding the brush.",
+        "mixed": "The two panels are painted and Oren feels some relief, though the grief work is only half-spoken and the plan for dawn is more yours than theirs. The loop may still catch them out on hard mornings.",
+        "poor": "Oren leaves with a half-finished open door and a closed one they would rather not look at. Being told to let go, or having the change celebrated too soon, leaves the grief unspoken and the loop likely to return louder."
+      },
+      "debrief": {
+        "method": "Art-based storyboarding of two endings, validation of grief for unrealised futures, and a co-designed art-based grounding practice",
+        "whatWentWell": "Letting both endings exist on the same paper, naming grief for a future that never arrived without pathologising it, and building a small morning anchor with Oren rather than for them.",
+        "alternatives": "If Oren cannot paint the closed door yet, work with the open door first and keep the swatch ritual as a contained way to acknowledge loss. Avoid any 'you're cured' narrative: change in a memory loop needs consolidation.",
+        "theory": "Grief work recognises that loss includes imagined and anticipated futures; naming 'what might have been' allows mourning to proceed. Art-based externalisation gives contradictory feelings a shared surface, and behavioural grounding practices work best when co-designed, because self-chosen actions support autonomous motivation."
+      },
+      "documentation": {
+        "bio": {
+          "observations": ["bio_obs_sleep_disturbance"],
+          "needs": ["bio_need_sleep_routine"],
+          "protective": [],
+          "risks": ["bio_risk_sleep_problems"],
+          "planned": ["bio_plan_sleep_hygiene"]
+        },
+        "psych": {
+          "observations": ["psy_obs_grief_loss", "psy_obs_hope_insight"],
+          "needs": ["psy_need_grief_support", "psy_need_coping_skills"],
+          "protective": ["psy_pro_insight"],
+          "risks": ["psy_risk_emotional_overwhelm"],
+          "planned": ["psy_plan_grief_work", "psy_plan_coping_strategies"]
+        },
+        "social": {
+          "observations": ["soc_obs_work_study_stress"],
+          "needs": [],
+          "protective": ["soc_pro_meaningful_activity", "soc_pro_family_support"],
+          "risks": [],
+          "planned": ["soc_plan_followup"]
+        },
+        "feedback": "This session records the shift in the memory loop and the grief that surfaces when Oren paints the closed door. It names needs for grief support and coping skills, the risk of emotional overwhelm, protective insight, and planned grief work, grounding/coping strategies and sleep-routine support."
+      }
+    },
+    {
+      "id": "s3",
+      "visit": 3,
+      "title": "Third meeting: The wall as it is today",
+      "kind": "return",
+      "durationMin": 65,
+      "summary": "The loop has loosened; Oren faces a real choice between the remembered mural and a present-day community mural at the Archive Gate — and decides what the loop means.",
+      "requestMessage": "The Archive Gate renovation committee wants a painter for the new wall. A real wall, with real tiles, in this year. I have one week to answer. Can we meet? — Oren",
+      "requires": { "session": "s2", "flagsAll": [], "flagsAny": [], "notFlags": [], "minTrust": null, "maxTrust": null },
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "client",
+          "text": "Oren spreads three photographs on the table: the Archive Gate wall as it is today — bare, weathered, beautiful — the corridor of the remembered mural, and a small notice asking for a painter for the renovated gate. 'They want a mural for the wall that's actually there. I keep thinking: I already painted this wall in a future that might never happen. Why would I paint it again?'",
+          "textVariants": [
+            {
+              "when": { "flagsAll": ["oren_pushed_closure"] },
+              "text": "Oren lays out the photographs. 'You told me to let it go. I tried. It came back at three in the morning, louder than before. Now the Archive Gate committee wants a painter for the wall that is actually there, and I don't know if I'm allowed to want it.'"
+            },
+            {
+              "when": { "flagsAll": ["oren_honoured_grief"] },
+              "text": "Oren lays three photographs on the table beside the small violet swatch they painted for the future that never came. 'I keep looking at the real wall. The Gate committee wants a painter for it. Maybe the swatch can come with me.'"
+            }
+          ],
+          "options": [
+            {
+              "text": "You painted a future for that gate because you cared what it would become. The wall that is actually there might deserve that care too — and you get to decide whether you want to answer the committee at all.",
+              "quality": "best",
+              "score": 4,
+              "method": "Reflecting meaning and supporting agency",
+              "effects": { "trust": 6, "needs": 5, "motivation": 4, "risk": -2 },
+              "feedback": "Connects the remembered mural to Oren's enduring values without pushing them toward the commission; the decision stays theirs.",
+              "next": "n2"
+            },
+            {
+              "text": "Why would you paint it again? Maybe because the present wall is real, and the people who walk past it are real too. But what do you think?",
+              "quality": "good",
+              "score": 3,
+              "method": "Reflective exploration of meaning",
+              "effects": { "trust": 5, "needs": 4, "motivation": 3 },
+              "feedback": "Offers a thought and hands the question straight back to Oren.",
+              "next": "n2"
+            },
+            {
+              "text": "Before answering anything: how is the loop now? You said it comes differently — what has changed since the two panels?",
+              "quality": "good",
+              "score": 3,
+              "method": "Reviewing change and tracking the loop",
+              "effects": { "trust": 5, "needs": 4, "motivation": 2 },
+              "feedback": "Reviews the shift without assuming the loop is gone, keeping the conversation grounded in Oren's current experience.",
+              "next": "n2"
+            },
+            {
+              "text": "The coincidence is striking: you painted this wall before you ever saw it. What does it mean to you that the real gate is asking now?",
+              "quality": "good",
+              "score": 3,
+              "method": "Curious meaning-making",
+              "effects": { "trust": 4, "needs": 4, "motivation": 3 },
+              "feedback": "Invites Oren's own meaning-making about the coincidence instead of supplying one for them.",
+              "next": "n2"
+            },
+            {
+              "text": "You don't have to decide today. What would you need to know about the committee's plan before you could say yes or no?",
+              "quality": "good",
+              "score": 2,
+              "method": "Information needs and decision support",
+              "effects": { "trust": 4, "needs": 4, "resources": 3 },
+              "feedback": "Slows the decision down and names the practical information Oren needs.",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "client",
+          "text": "Oren opens the folder of two panels. 'I thought I was done with the corridor after this. But the future wall in my head is huge — and perfect, because it never had to survive weather or committees. A mural for today's gate would be smaller. Shared. It might get painted over in ten years.'",
+          "textVariants": [
+            {
+              "when": { "flagsAll": ["oren_two_endings"] },
+              "text": "Oren lays the two endings side by side. 'The Door That Waits, both endings. I thought the open door meant I was done with the corridor. But the future wall in my head is huge and perfect, because it never had to survive weather or committees. A real mural would be smaller. Shared. It might get painted over.'"
+            }
+          ],
+          "options": [
+            {
+              "text": "Maybe the loop doesn't need to be solved — maybe it needs to be given its place. What if the story of the corridor went somewhere small and permanent, like a panel inside the Gate, and the real wall got something new and unfinished?",
+              "quality": "best",
+              "score": 5,
+              "method": "Meaning-making through art-based narrative",
+              "effects": { "trust": 7, "needs": 6, "risk": -2, "motivation": 5, "resources": 4, "ziki": 4 },
+              "setFlags": ["oren_meaning_own"],
+              "feedback": "Honours the memory image without making it a blueprint for the present, letting Oren find a place for both rather than choosing against either.",
+              "next": "n3"
+            },
+            {
+              "text": "What if the mural you remember was a rehearsal, not a prophecy — the way you learned how to see this wall before you were asked to paint it?",
+              "quality": "best",
+              "score": 4,
+              "method": "Reframing as rehearsal rather than prophecy",
+              "effects": { "trust": 6, "needs": 5, "motivation": 4 },
+              "setFlags": ["oren_meaning_own"],
+              "feedback": "Offers a generative reframe that honours the loop's value without dictating what it 'really' means; Oren can accept or decline it.",
+              "next": "n3"
+            },
+            {
+              "text": "How has the morning practice been, with the real wall in the frame? Does it change what you want to do with the corridor now?",
+              "quality": "best",
+              "score": 4,
+              "method": "Review of grounding practice and meaning-making",
+              "effects": { "trust": 5, "needs": 4, "motivation": 4 },
+              "when": { "flagsAll": ["oren_present_practice"] },
+              "feedback": "Links the grounding practice agreed last time to the new decision and lets Oren draw their own conclusion.",
+              "next": "n3"
+            },
+            {
+              "text": "You can also say no to the committee. Protecting the remembered future by not touching the wall is a legitimate choice.",
+              "quality": "good",
+              "score": 3,
+              "method": "Validating the right to decline",
+              "effects": { "trust": 5, "needs": 4, "motivation": 2 },
+              "feedback": "Ensures Oren knows refusal is allowed, guarding against pressure to accept a meaningful opportunity.",
+              "next": "n3"
+            },
+            {
+              "text": "Honestly, the real mural sounds like a step backwards. Why not exhibit the corridor panels instead and leave the gate alone?",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Worker's preference presented as advice",
+              "effects": { "trust": 0, "needs": 1, "motivation": -1, "resources": 1 },
+              "feedback": "Offers one route as superior without exploring Oren's own leanings; the worker's aesthetic preference is not the client's decision.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "speaker": "client",
+          "text": "Oren turns to the photographs again. 'If I take the gate wall, how do I paint it without pretending the corridor never happened? I don't want to paint the future I saw. I want to paint what I see now.'",
+          "textVariants": [
+            {
+              "when": { "flagsAll": ["oren_honoured_grief"] },
+              "text": "Oren's hand rests on the violet swatch. 'If I take the gate wall, I want to paint what I see now — the weathered brick, the people who walk past with their Tuesday twice — and maybe keep a small violet door in one corner for the future that didn't come.'"
+            }
+          ],
+          "options": [
+            {
+              "text": "Then that is what the wall can hold: what you see now, and a place for what you remember. Paint a small violet door in a corner — a signature, not a blueprint — and let the rest be the real gate, shaped with the people who pass it every day.",
+              "quality": "best",
+              "score": 5,
+              "method": "Integration of memory and present through co-designed artwork",
+              "effects": { "trust": 7, "needs": 6, "risk": -2, "motivation": 5, "resources": 5, "ziki": 4 },
+              "setFlags": ["oren_community_mural", "oren_meaning_own"],
+              "feedback": "Integrates rather than splits: memory is honoured as a small signature while the mural is devoted to the actual community, and the solution is Oren's own.",
+              "next": "n4"
+            },
+            {
+              "text": "Before you decide about the wall, who could you paint it with? A studio-mate, some children from the lower gate, the gatekeeper who remembers the blue tiles. A present wall could be shared from the first day.",
+              "quality": "best",
+              "score": 4,
+              "method": "Participatory art planning",
+              "effects": { "trust": 6, "needs": 5, "motivation": 4, "resources": 4 },
+              "setFlags": ["oren_community_mural"],
+              "feedback": "Turns the mural from a solitary monument into a communal, present-tense relationship, which fits the community commission and counters isolation.",
+              "next": "n4"
+            },
+            {
+              "text": "It is also completely fine to paint the violet door large, as big as you saw it. Only you can say how much of the old future the wall needs.",
+              "quality": "good",
+              "score": 3,
+              "method": "Self-determination support",
+              "effects": { "trust": 4, "needs": 3, "motivation": 2 },
+              "feedback": "Defends Oren's authorship even when their choice differs from the 'integrated' path.",
+              "next": "n4"
+            },
+            {
+              "text": "What would you want a passer-by to feel in ten years, when the paint has weathered? Design from that question.",
+              "quality": "good",
+              "score": 3,
+              "method": "Legacy and audience perspective question",
+              "effects": { "trust": 5, "needs": 4, "motivation": 3 },
+              "feedback": "Broadens the frame from the unattainable perfect future to the real, enduring audience.",
+              "next": "n4"
+            },
+            {
+              "text": "You could try a scale drawing first: the real wall, with its chips and drainpipe, and your composition on it. Let the wall answer.",
+              "quality": "good",
+              "score": 2,
+              "method": "Art-based reality testing and scale drawing",
+              "effects": { "trust": 4, "needs": 4, "resources": 2, "motivation": 3 },
+              "feedback": "Tests the ideal against the actual wall in the medium Oren knows best.",
+              "next": "n4"
+            }
+          ]
+        },
+        "n4": {
+          "speaker": "client",
+          "text": "Oren looks at the clock and then at the three photographs. 'I want a plan for when the loop comes back. Because it will come back, won't it? And I want to know what to tell the committee.'",
+          "options": [
+            {
+              "text": "Let's plan both, in your words. For the loop: what you'll do when it starts — the morning sketch, a walk, who you call, and the reminder that a loop can be visited without living in it. For the committee: your own answer, in your own time.",
+              "quality": "best",
+              "score": 4,
+              "method": "Loop/relapse plan and self-authored decision",
+              "effects": { "trust": 6, "needs": 6, "risk": -3, "motivation": 5, "resources": 4, "ziki": 4 },
+              "setFlags": ["oren_loop_plan"],
+              "feedback": "Normalises that the loop may return, co-creates a coping plan, and keeps the committee answer firmly in Oren's voice.",
+              "next": "end"
+            },
+            {
+              "text": "For the dawn plan: sketch one true thing, hold the violet swatch, and remember you have come through every dawn so far. For the committee: ask for a week's extension to decide. Would that be enough?",
+              "quality": "good",
+              "score": 4,
+              "method": "Practical coping and decision pacing",
+              "effects": { "trust": 5, "needs": 5, "risk": -2, "motivation": 4, "resources": 3 },
+              "setFlags": ["oren_loop_plan"],
+              "feedback": "Concrete, kind and paced, with a cushion against pressure.",
+              "next": "end"
+            },
+            {
+              "text": "You have already said what the loop is for you — something to give a place, not a curse to remove. How would you write that into a plan for the hard dawns?",
+              "quality": "best",
+              "score": 5,
+              "method": "Meaning-based coping plan",
+              "effects": { "trust": 5, "needs": 5, "risk": -3, "motivation": 5, "resources": 3 },
+              "setFlags": ["oren_loop_plan"],
+              "when": { "flagsAll": ["oren_meaning_own"] },
+              "feedback": "Anchors the plan in the meaning Oren made earlier, which makes it far more likely to be used when the loop returns.",
+              "next": "end"
+            },
+            {
+              "text": "Could we leave the door open to come back? One follow-up meeting after you've given the committee your answer, to see how the wall and the loop are sitting.",
+              "quality": "good",
+              "score": 3,
+              "method": "Follow-up and continuity planning",
+              "effects": { "trust": 4, "needs": 4, "resources": 2 },
+              "feedback": "Builds in continuity for the next phase without implying crisis.",
+              "next": "end"
+            },
+            {
+              "text": "You're cured — the loop is gone for good. Tell the committee yes today, and don't bother with a plan; you won't need one.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Overclaiming recovery and rushing decision (non-recommended)",
+              "effects": { "trust": -4, "needs": -3, "risk": 2, "motivation": -1 },
+              "feedback": "Promising the loop is gone for good overclaims recovery, pushes a rushed commitment and leaves Oren without a plan for a very likely hard dawn.",
+              "next": "end"
+            }
+          ]
+        },
+        "end": { "end": true, "speaker": "narrator", "text": "Oren gathers the photographs and the violet swatch, and looks at the bare wall in the picture as if it were already holding colour." }
+      },
+      "outcomes": {
+        "strong": "Oren answers the committee with a proposal: a mural of the Gate as it is now, painted with people from the lower gate, with a small violet door in one corner for the future that never came. The loop still visits on some dawns, but it has a place to stand, and Oren has a wall that exists.",
+        "mixed": "Oren asks for more time, or agrees to the commission with half a plan. The memory loop is quieter but still capable of surprising them, and the morning practice comes and goes. The path back to present work is open, though not yet certain.",
+        "poor": "Oren declines the wall in haste or says yes without any plan for the dawns. The perfect future mural keeps its grip, and the real Gate — with its chipped blue tiles and its patient committee — is left waiting for a painter who could not risk the present."
+      },
+      "debrief": {
+        "method": "Meaning-making through art-based narrative, integration of memory and present, participatory art planning, and a co-created loop plan",
+        "whatWentWell": "Treating the loop as something to give a place rather than erase, supporting Oren to choose what the real wall would hold, and planning for the loop's return without dramatising it.",
+        "alternatives": "If Oren chooses not to take the commission, affirm that choice and explore where the corridor panels could be shown. If the loop returns intensely after the decision, return to the two-panel artwork and the grounding practice rather than pressing for closure.",
+        "theory": "This ending phase illustrates meaning-making in art-based and narrative work: the client re-authors their relationship to the image instead of eliminating it. Integration — holding past-future memory and present reality in one frame — supports adaptation, while a written coping plan functions as a relapse-prevention and grounding tool."
+      },
+      "documentation": {
+        "bio": {
+          "observations": ["bio_obs_sleep_disturbance"],
+          "needs": ["bio_need_sleep_routine"],
+          "protective": [],
+          "risks": ["bio_risk_sleep_problems"],
+          "planned": ["bio_plan_sleep_hygiene"]
+        },
+        "psych": {
+          "observations": ["psy_obs_hope_insight", "psy_obs_grief_loss"],
+          "needs": ["psy_need_identity_exploration", "psy_need_empowerment"],
+          "protective": ["psy_pro_hope", "psy_pro_insight"],
+          "risks": [],
+          "planned": ["psy_plan_coping_strategies", "psy_plan_empowerment_plan"]
+        },
+        "social": {
+          "observations": ["soc_obs_community_connection"],
+          "needs": ["soc_need_social_participation"],
+          "protective": ["soc_pro_meaningful_activity", "soc_pro_community"],
+          "risks": [],
+          "planned": ["soc_plan_followup"]
+        },
+        "feedback": "The final session records hope, insight and continuing grief for the unrealised future, with needs for meaning and empowerment. It notes growing community connection and participation through the proposed present-day gate mural, protective factors in meaningful activity and community, and the planned loop-coping plan and follow-up."
+      }
+    }
+  ]
+}

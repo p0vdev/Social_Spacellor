@@ -1,0 +1,1123 @@
+{
+  "id": "prismara_selene_doran",
+  "name": "Selene Navori and Doran Vey",
+  "planetId": "prismara",
+  "role": "couples_counselling",
+  "species": "Prismari",
+  "pronouns": "she/her and he/him",
+  "ageStage": "Partners in their early thirties",
+  "tagline": "Two shapeshifters who keep borrowing each other's colours and losing their own.",
+  "summary": "Selene and Doran are a Prismari couple who host popular colour-duet streams. Empathic shapeshifting that once felt like play has turned into people-pleasing: Selene fades to grey when the audience pulls, Doran turns gold to be seen, and both feel unseen by the other. They are motivated, articulate and fond of each other, and want rituals and boundaries that let them be plain together.",
+  "portrait": {
+    "body": "bean",
+    "limbs": "long",
+    "eyes": "lantern",
+    "mouth": "soft",
+    "pattern": "waves",
+    "primary": "#ff6fb5",
+    "secondary": "#3fd0e8",
+    "accent": "#ffe066"
+  },
+  "situation": {
+    "developmentalStage": "Partnered adults building a shared household and public creative brand",
+    "serviceNeeds": [
+      "Couples counselling",
+      "Negotiation of needs and boundaries",
+      "Relational psychoeducation on empathic shapeshifting"
+    ],
+    "preventionLevel": "selective",
+    "wishes": [
+      "To stop losing our own hues when we are together",
+      "To decide what we owe our audience and what we owe each other",
+      "To find a way to be plain and still be loved"
+    ],
+    "biological": "Both are healthy Prismari; Selene carries shades of grey for hours after a stream and sleeps poorly on the nights they perform, while Doran feels a physical hunger to be seen that eases only with recognition.",
+    "psychological": "Selene reads her own fading as a personal failure and carries self-blame; Doran fears that if he dims his light he will disappear. Both show insight, humour and real care for each other beneath the bickering.",
+    "social": "They share a small mirror-canal apartment and run a colour-duet channel together, where audience feedback is constant and intimate. Their families are supportive but live on other planets, so the couple relies mostly on each other and on online followers.",
+    "riskFactors": [
+      "Audience-driven identity loss",
+      "Sleep loss around streaming nights",
+      "Jealousy and blame cycles",
+      "Isolation from offline friends"
+    ],
+    "protectiveFactors": [
+      "Strong mutual commitment",
+      "Insight and willingness to seek help",
+      "Existing anchor-colour idea",
+      "Supportive families abroad"
+    ],
+    "strengths": [
+      "Empathic attunement",
+      "Playfulness and humour",
+      "Capacity to negotiate",
+      "Clear love for each other"
+    ]
+  },
+  "hidden": {
+    "trust": 42,
+    "needs": 45,
+    "risk": 48,
+    "motivation": 58,
+    "resources": 55
+  },
+  "methods": [
+    "emotion-focused listening",
+    "Imago dialogue",
+    "needs negotiation",
+    "relational reframing",
+    "anchor-colour rituals",
+    "solution-focused exception questioning"
+  ],
+  "political": {
+    "isLeader": false,
+    "stakes": "None directly; the couple's public channel makes them a small mirror of Prismara's image culture."
+  },
+  "sessions": [
+    {
+      "id": "s1",
+      "visit": 1,
+      "title": "First meeting: The colours we borrow",
+      "kind": "initial",
+      "durationMin": 60,
+      "summary": "Selene and Doran arrive after a painful livecast at the Lantern Festival. We name the mirroring pattern and test an anchor-colour idea.",
+      "requestMessage": "Hello, spacellor. Our friends say we are the couple who talk in colour, but lately we fight in it too. At the festival stream I went grey and Doran went gold, and somehow neither of us was there. Can we come and talk before we cancel the whole channel - and us? - Selene and Doran",
+      "requires": {
+        "session": null,
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
+      "start": "n1",
+      "startVariants": [],
+      "nodes": {
+        "n1": {
+          "speaker": "client",
+          "text": "We almost cancelled tonight. At the Lantern Festival livecast I looked over mid-duet and Doran had gone all gold, matching the host, not me. For a second I could not remember what colour I was supposed to be. I felt like a copy of a copy.",
+          "textVariants": [],
+          "options": [
+            {
+              "text": "That sounds lonely - losing sight of your own colour in the middle of a crowd, right next to the person you were singing with.",
+              "quality": "best",
+              "score": 4,
+              "method": "Empathic reflection",
+              "effects": {
+                "trust": 8,
+                "needs": 5,
+                "motivation": 3
+              },
+              "setFlags": [
+                "named_own_hue"
+              ],
+              "feedback": "Reflecting Selene's feeling before solving anything helps her feel seen and makes room for the others later. Naming the loss of her own colour frames the work around selfhood, not blame.",
+              "next": "n2"
+            },
+            {
+              "text": "Crowds pull on Prismari strongly. What did each of you notice in your hues and your bodies at that moment?",
+              "quality": "good",
+              "score": 3,
+              "method": "Circular questioning",
+              "effects": {
+                "trust": 5,
+                "needs": 3,
+                "motivation": 2
+              },
+              "setFlags": [
+                "noticed_shift"
+              ],
+              "feedback": "A good systemic opening: it invites both partners to observe the shift without assigning fault, though it moves to curiosity a little before Selene's hurt is held.",
+              "next": "n2"
+            },
+            {
+              "text": "So who was actually at fault at the festival - who shifted first?",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Blame inquiry",
+              "effects": {
+                "trust": -3,
+                "risk": 3,
+                "needs": -2
+              },
+              "feedback": "Looking for a culprit feeds the blame cycle the couple came to escape. The question may produce information, but it turns the counsellor into a judge.",
+              "next": "n2"
+            },
+            {
+              "text": "Shapeshifting is just a party trick - you can choose your colour. Pick magenta and let it go.",
+              "quality": "poor",
+              "score": -3,
+              "method": "Minimising",
+              "effects": {
+                "trust": -8,
+                "needs": -4,
+                "risk": 4,
+                "motivation": -2
+              },
+              "setFlags": [
+                "felt_dismissed"
+              ],
+              "feedback": "Dismissing empathic shapeshifting as a party trick denies a real part of Prismari experience and implies the problem is a simple choice of willpower. Selene and Doran are likely to close down.",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "partner",
+          "text": "I didn't choose gold. The host's excitement came off the stage like a gust and my skin just matched it. And then Selene went grey, and I could feel her looking at me like I had done it on purpose. I was blamed for something my own skin did.",
+          "textVariants": [],
+          "options": [
+            {
+              "text": "You were swept along, and then blamed for a reflex. Selene, you were hurt by what you saw. Both of you ended up unseen at the same moment.",
+              "quality": "best",
+              "score": 4,
+              "method": "Relational reframing",
+              "effects": {
+                "trust": 7,
+                "needs": 5,
+                "motivation": 3
+              },
+              "setFlags": [
+                "reframed_as_pattern"
+              ],
+              "feedback": "Holding both experiences without choosing a side reframes the incident as a shared pattern. That lowers blame and gives the couple a language they can use at home.",
+              "next": "n3"
+            },
+            {
+              "text": "Empathic mirroring happens below intention - it is closer to flinching than to cheating. Could we treat it as information about the room rather than a betrayal?",
+              "quality": "good",
+              "score": 3,
+              "method": "Psychoeducation",
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "motivation": 2
+              },
+              "setFlags": [
+                "noticed_shift"
+              ],
+              "feedback": "Normalising the involuntary side of colour-matching reduces shame and helps Doran feel understood, though it needs to be paired with care for Selene's hurt.",
+              "next": "n3"
+            },
+            {
+              "text": "Selene, when Doran went gold, what happened in your body just before the grey came?",
+              "quality": "good",
+              "score": 3,
+              "method": "Emotion-focused questioning",
+              "effects": {
+                "trust": 5,
+                "needs": 3,
+                "motivation": 2
+              },
+              "feedback": "Turning gently to Selene's bodily experience deepens the emotional focus, but it skips Doran's sense of being blamed just as he risked speaking up.",
+              "next": "n3"
+            },
+            {
+              "text": "It is just a mismatch of needs - nothing serious. Lots of couples would laugh about this.",
+              "quality": "mixed",
+              "score": 0,
+              "method": "Premature reassurance",
+              "effects": {
+                "trust": -2,
+                "needs": -3,
+                "risk": 2
+              },
+              "feedback": "Reassuring them that it is nothing serious keeps the mood light but minimises the hurt on both sides. They came because it is beginning to feel serious.",
+              "next": "n3"
+            },
+            {
+              "text": "Before we go further - since nobody has felt heard yet, could each of you name one colour you miss wearing?",
+              "quality": "best",
+              "score": 4,
+              "method": "Anchor-colour exploration",
+              "effects": {
+                "trust": 6,
+                "needs": 6,
+                "motivation": 4
+              },
+              "setFlags": [
+                "named_own_hue"
+              ],
+              "when": {
+                "notFlags": [
+                  "named_own_hue"
+                ]
+              },
+              "feedback": "If no colour has been named yet, asking what each misses gently restores a sense of self to each partner and plants the seed of the anchor-colour work.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "speaker": "client",
+          "text": "So what do we actually do when one of us shifts away? I don't want us to police each other's colours - that sounds suffocating.",
+          "textVariants": [],
+          "options": [
+            {
+              "text": "What if each of you chooses an anchor colour that is yours, and you build a short weekly check-in where you each return to it - no audience, no fixing, just noticing?",
+              "quality": "best",
+              "score": 5,
+              "method": "Anchor-colour ritual / behavioural experiment",
+              "effects": {
+                "trust": 6,
+                "needs": 6,
+                "motivation": 5,
+                "resources": 3
+              },
+              "setFlags": [
+                "anchor_ritual_agreed"
+              ],
+              "feedback": "An anchor-colour ritual gives the couple a concrete, self-chosen practice that builds differentiation without policing. Framing it as an experiment keeps their self-determination intact.",
+              "next": "end"
+            },
+            {
+              "text": "Let's start smaller: each of you names one anchor hue and what it means to you, and the other simply listens without answering.",
+              "quality": "good",
+              "score": 4,
+              "method": "Anchor-colour exploration",
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 3
+              },
+              "setFlags": [
+                "named_anchors"
+              ],
+              "feedback": "A good first step that slows the conversation down and lets each partner hear what the other's colour means. It stops short of a shared practice for the week.",
+              "next": "end"
+            },
+            {
+              "text": "Maybe agree here and now not to shift at all around each other. Simply try not to.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Rule-setting",
+              "effects": {
+                "trust": 1,
+                "needs": -2,
+                "risk": 3
+              },
+              "feedback": "Trying not to shift treats an empathic reflex as misbehaviour and can push the couple to suppress and then resent. Without a ritual it gives them nothing to do when the shift happens anyway.",
+              "next": "end"
+            },
+            {
+              "text": "I'll write a colour contract for the two of you to sign before you leave tonight.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Worker-imposed contract",
+              "effects": {
+                "trust": -5,
+                "needs": -3,
+                "risk": 2,
+                "motivation": -2
+              },
+              "setFlags": [
+                "overdirected"
+              ],
+              "feedback": "A contract written by the counsellor takes the agreement out of the couple's hands. It may look tidy, but it undermines self-determination and is unlikely to survive a livecast.",
+              "next": "end"
+            },
+            {
+              "text": "You have both started to see the mirroring as a shared pattern rather than a crime - so let's give the pattern a name you can call out together in the moment, like 'mirror alert'.",
+              "quality": "best",
+              "score": 4,
+              "method": "Externalising the pattern",
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "motivation": 4
+              },
+              "setFlags": [
+                "anchor_ritual_agreed"
+              ],
+              "when": {
+                "flagsAll": [
+                  "reframed_as_pattern"
+                ]
+              },
+              "feedback": "Building on the shared reframing, an agreed signal lets them name the pattern mid-stream with humour instead of blame, and it can sit inside the anchor ritual.",
+              "next": "end"
+            }
+          ]
+        },
+        "end": {
+          "end": true,
+          "speaker": "narrator",
+          "text": "Selene and Doran leave with a small experiment to try: anchor colours, a weekly check-in, and permission to notice their own hues again."
+        }
+      },
+      "outcomes": {
+        "strong": "The couple leaves feeling that the festival incident has been understood from both sides. They have named how easily each loses their own colour, seen the mirroring as a shared pattern rather than a betrayal, and chosen an anchor-colour ritual to try before the next session. They book a return appointment with a sense of curiosity.",
+        "mixed": "Selene and Doran are heard in parts, and a few judgements still sit in the room from the festival night. They agree to meet again, and the idea of anchor colours is on the table, but neither is sure the other truly understands their side yet.",
+        "poor": "The session leaves the couple more discouraged than they arrived. One partner felt minimised or judged, and the counsellor's suggestions landed as instructions rather than agreements. They leave uncertain whether counselling can help, and the mirroring pattern remains unnamed."
+      },
+      "debrief": {
+        "method": "Empathic reflection, relational reframing and an anchor-colour behavioural experiment",
+        "whatWentWell": "Reflecting Selene's loss of her own hue and holding both partners' perspectives lowered blame and opened space for a shared experiment. The anchor-colour ritual was offered as a choice, not a prescription.",
+        "alternatives": "If blame escalates, a structured speaker-listener turn-taking exercise (Imago dialogue) can slow the exchange. If either partner is reluctant to discuss emotions, start with a colour diary of when their hue changes.",
+        "theory": "This work draws on emotionally focused couple therapy (naming attachment emotions beneath conflict), differentiation of self (staying connected without merging), and systemic reframing. For Prismari couples, involuntary empathic mirroring is normalised as information while boundaries and rituals are co-created."
+      },
+      "documentation": {
+        "bio": {
+          "observations": [
+            "bio_obs_hyperarousal",
+            "bio_obs_low_energy"
+          ],
+          "needs": [
+            "bio_need_sensory_regulation"
+          ],
+          "protective": [],
+          "risks": [
+            "bio_risk_sensory_overload"
+          ],
+          "planned": [
+            "bio_plan_sensory_plan"
+          ]
+        },
+        "psych": {
+          "observations": [
+            "psy_obs_shame_self_blame",
+            "psy_obs_anxiety_worry"
+          ],
+          "needs": [
+            "psy_need_emotional_support",
+            "psy_need_identity_exploration"
+          ],
+          "protective": [
+            "psy_pro_insight",
+            "psy_pro_help_seeking"
+          ],
+          "risks": [
+            "psy_risk_emotional_overwhelm"
+          ],
+          "planned": [
+            "psy_plan_psychoeducation"
+          ]
+        },
+        "social": {
+          "observations": [
+            "soc_obs_family_conflict"
+          ],
+          "needs": [
+            "soc_need_family_mediation"
+          ],
+          "protective": [
+            "soc_pro_family_support"
+          ],
+          "risks": [
+            "soc_risk_family_breakdown"
+          ],
+          "planned": [
+            "soc_plan_followup"
+          ]
+        },
+        "feedback": "This first session documents sensory overload from crowd mirroring, low energy and self-blame, conflict in the couple relationship with fear of breakdown, and the protective insight and help-seeking that support an agreed anchor-colour experiment."
+      }
+    },
+    {
+      "id": "s2",
+      "visit": 2,
+      "title": "Second meeting: The mirror and the mask",
+      "kind": "return",
+      "durationMin": 60,
+      "summary": "The camera light comes on and Selene matches the chat instead of Doran. We explore the pull of the audience, Doran's fear of disappearing, and negotiate a plain evening.",
+      "requestMessage": "We did the check-in like you suggested - and then we went live again, and it all fell apart in a new way. Doran says I am jealous; I say he is married to the lanterns. Please book us back in. - Selene",
+      "requires": {
+        "session": "s1",
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
+      "start": "n1",
+      "startVariants": [],
+      "nodes": {
+        "n1": {
+          "speaker": "client",
+          "text": "The camera light goes on for our colour-duet stream and I'm matching the chat instead of Doran. Last night I stayed gold for an hour after we logged off - I couldn't find my way back to my own magenta. I'm scared my skin now listens to the audience first.",
+          "textVariants": [
+            {
+              "when": {
+                "flagsAll": [
+                  "anchor_ritual_agreed"
+                ]
+              },
+              "text": "The anchor check-ins help at home - but the moment the camera light blinks on, I'm matching the chat instead of Doran. I stayed gold for an hour after we logged off and couldn't find my way back to my own magenta. The ritual works until the audience arrives."
+            }
+          ],
+          "options": [
+            {
+              "text": "Let's slow down at the moment the light comes on. What does the audience give you that is so hard to leave, even though it costs you your magenta?",
+              "quality": "best",
+              "score": 4,
+              "method": "Curious circular questioning",
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "motivation": 3
+              },
+              "setFlags": [
+                "named_audience_need"
+              ],
+              "feedback": "Asking what the audience provides moves past self-blame and surfaces the function the performance serves. That is information the couple can use to negotiate what they actually need from each other.",
+              "next": "n2"
+            },
+            {
+              "text": "Your ritual already works off-camera. What would it look like to keep one corner of the studio - one lamp, one wall - anchor-coloured when you go live?",
+              "quality": "best",
+              "score": 4,
+              "method": "Solution-focused exception building",
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "motivation": 4,
+                "resources": 2
+              },
+              "setFlags": [
+                "anchor_safe_place",
+                "named_audience_need"
+              ],
+              "when": {
+                "flagsAll": [
+                  "anchor_ritual_agreed"
+                ]
+              },
+              "feedback": "Since the couple already built an anchor ritual, extending a working exception into the studio turns a good idea into a practical bridge. It respects their own success.",
+              "next": "n2"
+            },
+            {
+              "text": "More and more people get lost in their channels. It makes sense that it is hard to switch off the audience.",
+              "quality": "good",
+              "score": 3,
+              "method": "Normalising",
+              "effects": {
+                "trust": 4,
+                "needs": 3,
+                "motivation": 1
+              },
+              "feedback": "Normalising the pull of an audience lowers shame and keeps Selene talking, though on its own it does not yet clarify what the audience is doing for her.",
+              "next": "n2"
+            },
+            {
+              "text": "Social media is the villain here. Delete the channel this week and your colours will come back.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Directive advice",
+              "effects": {
+                "trust": -6,
+                "needs": -4,
+                "risk": 2,
+                "motivation": -3
+              },
+              "setFlags": [
+                "overdirected"
+              ],
+              "feedback": "The channel is also their livelihood and shared joy, and the decision is theirs. A sweeping directive bypasses self-determination and is likely to be resisted or followed with resentment.",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "partner",
+          "text": "Honestly? I like being seen. When we drop gold, lanterns pour in and it feels like being held by a thousand hands. Selene wants quiet nights and all I hear is 'don't shine'. If I dim, I'm afraid I'll just disappear.",
+          "textVariants": [],
+          "options": [
+            {
+              "text": "Doran, you are afraid that dimming means disappearing. Selene, before you answer - can you reflect back what you heard him say, without adding your own view yet?",
+              "quality": "best",
+              "score": 5,
+              "method": "Imago dialogue / emotion-focused listening",
+              "effects": {
+                "trust": 8,
+                "needs": 7,
+                "motivation": 4
+              },
+              "setFlags": [
+                "held_dialogue"
+              ],
+              "feedback": "A structured speaker-listener turn lets Selene hear the fear beneath Doran's shining and gives Doran a real experience of being received. It slows the escalation and builds safety.",
+              "next": "n3"
+            },
+            {
+              "text": "Wanting to be seen and wanting quiet evenings are both legitimate needs. The trouble is that each of you has been hearing the other's need as a rejection.",
+              "quality": "good",
+              "score": 4,
+              "method": "Needs clarification",
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "motivation": 2
+              },
+              "setFlags": [
+                "named_need_mismatch"
+              ],
+              "feedback": "Separating needs from the way they are expressed helps the couple see a mismatch to negotiate rather than a fight to win. It names the pattern clearly.",
+              "next": "n3"
+            },
+            {
+              "text": "Doran, what does being seen give you that you don't trust Selene to give you too?",
+              "quality": "good",
+              "score": 3,
+              "method": "Systemic circular questioning",
+              "effects": {
+                "trust": 3,
+                "needs": 4,
+                "motivation": 2
+              },
+              "feedback": "This question links the audience to the relationship and can open important material, but it can also be heard as an accusation if posed too early.",
+              "next": "n3"
+            },
+            {
+              "text": "Selene, you need to support Doran's channel more. His work is part of who he is, and you knew that when you married him.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Taking sides",
+              "effects": {
+                "trust": -6,
+                "needs": -4,
+                "risk": 2,
+                "motivation": -2
+              },
+              "setFlags": [
+                "overdirected"
+              ],
+              "feedback": "Taking Doran's side and lecturing Selene hardens the very pattern the couple is trying to change. A couples counsellor must stay multipartial and keep both needs in view.",
+              "next": "n3"
+            },
+            {
+              "text": "Selene has just told us how the audience pulls her away from herself. Doran, can you tell her what you heard before you answer?",
+              "quality": "best",
+              "score": 4,
+              "method": "Imago dialogue / turn-taking",
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "motivation": 3
+              },
+              "setFlags": [
+                "held_dialogue"
+              ],
+              "when": {
+                "flagsAll": [
+                  "named_audience_need"
+                ]
+              },
+              "feedback": "Continuing the reflective turn-taking once Selene's experience has been named builds a fair exchange, so both partners get to feel heard before solutions are discussed.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "speaker": "client",
+          "text": "So maybe the stream isn't the enemy - but the deal between us is off. I want one evening a week where nobody is performing. And I want to know Doran chooses me even when the camera is off.",
+          "textVariants": [],
+          "options": [
+            {
+              "text": "What would one plain evening a week look like, and what would a fair on-camera boundary be? Let's put a concrete two-sided agreement together, in your words.",
+              "quality": "best",
+              "score": 5,
+              "method": "Negotiation of needs and boundaries",
+              "effects": {
+                "trust": 6,
+                "needs": 7,
+                "motivation": 5,
+                "resources": 3
+              },
+              "setFlags": [
+                "plain_night_pact"
+              ],
+              "feedback": "Inviting the couple to design a specific, two-sided agreement turns insight into a shared behavioural pact that honours both needs and stays in their hands.",
+              "next": "end"
+            },
+            {
+              "text": "Before the agreement, let's look at the jealousy itself. When you fear Doran does not choose you, what is that feeling telling you about what you need?",
+              "quality": "good",
+              "score": 4,
+              "method": "Relational reframing of jealousy",
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 3
+              },
+              "setFlags": [
+                "reframed_jealousy"
+              ],
+              "feedback": "Reframing jealousy as an attachment signal rather than a character flaw softens blame and gives Selene a way to ask for reassurance directly. The concrete pact is left for later.",
+              "next": "end"
+            },
+            {
+              "text": "If the streams are hurting you, just pause the channel for a month. I'll check in with you both to make sure you have.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Coercive directive",
+              "effects": {
+                "trust": -5,
+                "needs": -3,
+                "risk": 2,
+                "motivation": -3
+              },
+              "setFlags": [
+                "overdirected"
+              ],
+              "feedback": "A counsellor-imposed pause with monitoring is controlling and ignores Doran's needs and their shared livelihood. Even if they complied, the underlying negotiation would remain undone.",
+              "next": "end"
+            },
+            {
+              "text": "Let's take the first step here: each of you writes a list of needs for the week and we compare them next time.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Homework assignment",
+              "effects": {
+                "trust": 1,
+                "needs": -1,
+                "motivation": 1
+              },
+              "feedback": "Written needs lists can help quieter partners, but sending the couple home without negotiating the evening and the camera boundary leaves the live conflict unaddressed.",
+              "next": "end"
+            },
+            {
+              "text": "You have just practised hearing each other. Use that same talking-and-reflecting format to put the plain evening and the camera boundary into each other's words.",
+              "quality": "best",
+              "score": 4,
+              "method": "Imago dialogue applied to negotiation",
+              "effects": {
+                "trust": 5,
+                "needs": 6,
+                "motivation": 4
+              },
+              "setFlags": [
+                "plain_night_pact"
+              ],
+              "when": {
+                "flagsAny": [
+                  "held_dialogue",
+                  "named_need_mismatch"
+                ]
+              },
+              "feedback": "When the couple already has a working dialogue format or a clear language for their needs mismatch, using it to negotiate the pact turns a technique into a lasting relationship skill.",
+              "next": "end"
+            }
+          ]
+        },
+        "end": {
+          "end": true,
+          "speaker": "client",
+          "text": "Okay. One plain evening, and we talk before we go live. It feels strange to be nervous about a quiet night - and also like a relief."
+        }
+      },
+      "outcomes": {
+        "strong": "The couple explores what the audience gives each of them without shame, and Doran's fear of disappearing is heard aloud for the first time. They negotiate in their own words a plain evening and an on-camera boundary, and leave with a more balanced picture of what each partner needs.",
+        "mixed": "Some of the conversation lands and some slides back into accusation. The couple understands the needs mismatch better than before, but the specific agreement about the plain evening and the camera is left half-made, and they will need to pick it up again.",
+        "poor": "The session leaves one partner feeling blamed or lectured. Doran's fear of disappearing and Selene's need for a non-performing evening are both still unheard, and no workable agreement is reached. The couple leaves with the conflict as raw as when they came in."
+      },
+      "debrief": {
+        "method": "Imago dialogue (speaker-listener turn-taking), needs clarification and negotiation of boundaries",
+        "whatWentWell": "Slowing the moment down and asking what the audience provides replaced self-blame with understanding. A structured reflecting turn let Doran's fear be heard without Selene having to defend herself.",
+        "alternatives": "If emotions run too high for dialogue, externalise the pattern ('the spotlight') and map how each partner feeds it. If Doran resists examining his need for recognition, motivational interviewing can explore the cost of performing.",
+        "theory": "Imago dialogue separates listening from responding so each partner can feel received. Systemic thinking treats the audience as a third party in a triangle and reframes jealousy as an attachment signal, while negotiation makes boundaries explicit and two-sided."
+      },
+      "documentation": {
+        "bio": {
+          "observations": [
+            "bio_obs_sleep_disturbance",
+            "bio_obs_hyperarousal"
+          ],
+          "needs": [
+            "bio_need_sleep_routine"
+          ],
+          "protective": [],
+          "risks": [
+            "bio_risk_sleep_problems"
+          ],
+          "planned": []
+        },
+        "psych": {
+          "observations": [
+            "psy_obs_anxiety_worry",
+            "psy_obs_shame_self_blame",
+            "psy_obs_hope_insight"
+          ],
+          "needs": [
+            "psy_need_emotional_support",
+            "psy_need_self_compassion"
+          ],
+          "protective": [
+            "psy_pro_insight"
+          ],
+          "risks": [
+            "psy_risk_withdrawal_isolation"
+          ],
+          "planned": [
+            "psy_plan_self_compassion"
+          ]
+        },
+        "social": {
+          "observations": [
+            "soc_obs_work_study_stress",
+            "soc_obs_family_conflict"
+          ],
+          "needs": [
+            "soc_need_family_mediation"
+          ],
+          "protective": [
+            "soc_pro_family_support"
+          ],
+          "risks": [
+            "soc_risk_family_breakdown"
+          ],
+          "planned": [
+            "soc_plan_followup"
+          ]
+        },
+        "feedback": "This return session documents broken sleep and sensory strain around streaming, anxiety, self-blame and Doran's fear of invisibility, the work pressure and conflict they carry, and the first steps of a plain evening negotiated in the room."
+      }
+    },
+    {
+      "id": "s3",
+      "visit": 3,
+      "title": "Third meeting: Colours of our own",
+      "kind": "return",
+      "durationMin": 60,
+      "summary": "A first plain evening reveals an unfamiliar, self-owned colour. The couple looks at what made it possible and builds a plan that can survive the algorithm.",
+      "requestMessage": "We actually did it - one plain evening, no camera, phones in a drawer. I turned a colour I haven't seen in years and Doran cried a little. Now we are scared it will slip. Can we come back and make it last? - Doran",
+      "requires": {
+        "session": "s2",
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
+      "start": "n1",
+      "startVariants": [],
+      "nodes": {
+        "n1": {
+          "speaker": "client",
+          "text": "We keep circling the same argument: one of us shines too bright, the other fades. Can you just tell us who is right so we can stop?",
+          "textVariants": [
+            {
+              "when": {
+                "flagsAll": [
+                  "plain_night_pact"
+                ]
+              },
+              "text": "We tried our plain evening. The first hour was awkward - we kept reaching for our phones like a reflex. Then we sat on the balcony and I turned a colour I haven't seen in years. I think it was my own. We have even been going to bed before midnight all week. Doran cried a little, and then we both got scared it will slip away."
+            }
+          ],
+          "options": [
+            {
+              "text": "That balcony colour sounds important. What was different about that evening - what did the two of you do that let it appear?",
+              "quality": "best",
+              "score": 4,
+              "method": "Solution-focused exception questioning",
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "motivation": 4
+              },
+              "setFlags": [
+                "own_hue_recognised"
+              ],
+              "feedback": "Exploring the exception builds on what is already working instead of rehashing the problem. It helps the couple recognise the conditions under which Selene's own colour can return.",
+              "next": "n2"
+            },
+            {
+              "text": "I hear how tiring the circling is. Both of you want to matter to the other - and neither of you is 'the one who is right' here.",
+              "quality": "good",
+              "score": 3,
+              "method": "Multipartial reframing",
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "motivation": 2
+              },
+              "feedback": "Refusing to pick a winner and validating both longings keeps the counselling multipartial and lowers the heat. It stays general, though, without naming the balcony colour.",
+              "next": "n2"
+            },
+            {
+              "text": "If I had to name one, Doran's streaming is the root of it. Selene, you have been very patient.",
+              "quality": "poor",
+              "score": -3,
+              "method": "Triangulating / taking sides",
+              "effects": {
+                "trust": -7,
+                "needs": -3,
+                "risk": 3,
+                "motivation": -3
+              },
+              "setFlags": [
+                "overdirected"
+              ],
+              "feedback": "Deciding who is right turns the counsellor into an ally of one partner against the other. It deepens the triangle and damages trust with Doran, making joint work much harder.",
+              "next": "n2"
+            },
+            {
+              "text": "Let me ask something different: if this relationship were where you wanted it in a year, what colour would it be, and what would a day in it look like?",
+              "quality": "good",
+              "score": 4,
+              "method": "Future-oriented change question",
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "motivation": 3
+              },
+              "feedback": "A future-oriented question lifts the couple out of the blame loop and clarifies shared hopes. It is a useful alternative when the balcony evening is not mentioned.",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "partner",
+          "text": "Plain night scared me at first. Without the lanterns from viewers I felt invisible - like a lamp nobody had lit. But then Selene asked about my day, really asked, and the room seemed to warm up. Maybe I have been asking the wrong crowd to see me.",
+          "textVariants": [],
+          "options": [
+            {
+              "text": "Doran, what was it like to be seen by Selene without a camera pointing at either of you?",
+              "quality": "best",
+              "score": 5,
+              "method": "Emotion-focused questioning",
+              "effects": {
+                "trust": 6,
+                "needs": 6,
+                "motivation": 5
+              },
+              "setFlags": [
+                "private_recognition"
+              ],
+              "feedback": "Staying with the felt experience of being seen privately helps Doran consolidate a new source of recognition. The insight becomes emotional memory rather than a slogan.",
+              "next": "n3"
+            },
+            {
+              "text": "That sounds like a real turn - that you can be seen at home, not only by an audience. What would help you remember that next time you feel like going live to feel held?",
+              "quality": "good",
+              "score": 4,
+              "method": "Affirmation and generalisation",
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 4
+              },
+              "setFlags": [
+                "private_recognition"
+              ],
+              "feedback": "Affirming the shift and asking how to carry it forward strengthens the change, though the question moves to planning slightly before the feeling is fully savoured.",
+              "next": "n3"
+            },
+            {
+              "text": "Jealousy is still part of this, too. When you were on that balcony, did either of you feel a pull towards what the audience would have said?",
+              "quality": "good",
+              "score": 3,
+              "method": "Systemic inquiry",
+              "effects": {
+                "trust": 3,
+                "needs": 3,
+                "motivation": 2
+              },
+              "setFlags": [
+                "reframed_jealousy"
+              ],
+              "feedback": "Linking the balcony experience back to the jealousy pattern can deepen the work, but it risks pulling the couple away from their fresh success before it has settled.",
+              "next": "n3"
+            },
+            {
+              "text": "Be realistic - influencers rarely change. You should probably prepare for life without the channel.",
+              "quality": "poor",
+              "score": -3,
+              "method": "Discouraging prediction",
+              "effects": {
+                "trust": -8,
+                "needs": -3,
+                "risk": 3,
+                "motivation": -5
+              },
+              "setFlags": [
+                "overdirected"
+              ],
+              "feedback": "A gloomy prediction replaces the couple's hope with the counsellor's certainty and offers no path forward. It is demoralising and particularly harmful at a moment of real progress.",
+              "next": "n3"
+            },
+            {
+              "text": "You have called jealousy a signal before. On the balcony, if any of it came up, what was it signalling this time?",
+              "quality": "good",
+              "score": 4,
+              "method": "Reframing jealousy as information",
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "motivation": 3
+              },
+              "setFlags": [
+                "reframed_jealousy"
+              ],
+              "when": {
+                "flagsAny": [
+                  "reframed_jealousy"
+                ]
+              },
+              "feedback": "Continuing the earlier reframing helps the couple treat jealousy as a prompt to ask for connection, and it lets them notice how different the balcony felt.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "speaker": "client",
+          "text": "I want to keep one evening for us and keep creating too - maybe even make something that is not for the feed. But I am afraid that once we leave this room, the algorithm wins again. What if we slip?",
+          "textVariants": [],
+          "options": [
+            {
+              "text": "Let's co-design the plan from what already worked: your plain evening, a weekly anchor check-in, a shared rule about what you post about each other, and a ritual before and after going live.",
+              "quality": "best",
+              "score": 5,
+              "method": "Boundary planning and anchor rituals",
+              "effects": {
+                "trust": 6,
+                "needs": 6,
+                "motivation": 5,
+                "resources": 4
+              },
+              "setFlags": [
+                "boundaries_written"
+              ],
+              "feedback": "Turning the couple's own successes into a concrete, written plan they co-author builds durable boundaries and reduces the chance of sliding back into audience-pleasing.",
+              "next": "end"
+            },
+            {
+              "text": "Doran has named what private recognition gives him. What if the plan is built around one daily ritual that feeds that - a real conversation before you ever reach for the stream?",
+              "quality": "best",
+              "score": 4,
+              "method": "Ritual design around a named need",
+              "effects": {
+                "trust": 5,
+                "needs": 6,
+                "motivation": 4,
+                "resources": 2
+              },
+              "setFlags": [
+                "boundaries_written",
+                "private_recognition"
+              ],
+              "when": {
+                "flagsAll": [
+                  "private_recognition"
+                ]
+              },
+              "feedback": "Designing the plan around Doran's newly named need for private recognition makes the boundary feel like a gain rather than a loss, which strengthens commitment.",
+              "next": "end"
+            },
+            {
+              "text": "Slipping is normal. What are your early warning signs - the hues you turn when one of you is performing again? Let's list them together.",
+              "quality": "good",
+              "score": 4,
+              "method": "Psychoeducation and relapse awareness",
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "motivation": 3
+              },
+              "setFlags": [
+                "hue_warning_signs"
+              ],
+              "feedback": "Naming early warning signs gives the couple shared language for catching the pattern early. It works best when it sits alongside a concrete plan of what to do when the signs appear.",
+              "next": "end"
+            },
+            {
+              "text": "Don't worry - you have fixed it. You know what to do now.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Premature reassurance",
+              "effects": {
+                "trust": -1,
+                "needs": -2,
+                "motivation": 1
+              },
+              "feedback": "A cheerful 'you've fixed it' reassures for a moment, but it skips the relapse plan the couple explicitly asked for and implies the work is over.",
+              "next": "end"
+            },
+            {
+              "text": "I'll draft the rules for your channel and send them over to you to follow.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Worker takes over",
+              "effects": {
+                "trust": -5,
+                "needs": -3,
+                "risk": 1,
+                "motivation": -3
+              },
+              "setFlags": [
+                "overdirected"
+              ],
+              "feedback": "Writing the rules for the couple and telling them to follow them strips the plan of their ownership. Self-designed agreements are far more likely to hold under pressure.",
+              "next": "end"
+            }
+          ]
+        },
+        "end": {
+          "end": true,
+          "speaker": "narrator",
+          "text": "Selene and Doran leave with a plan they wrote themselves: one plain evening a week, a short check-in, and a shared rule about what belongs to them and what belongs to the audience."
+        }
+      },
+      "outcomes": {
+        "strong": "The couple builds on the balcony evening with genuine warmth. Doran names how it felt to be seen by Selene without an audience, Selene reconnects with her own hue, and together they write a realistic plan with rituals, an evening that is theirs, and awareness of early warning signs.",
+        "mixed": "There is real progress in the room and hope that the change can last, but the plan stays partly in the counsellor's head. The couple leaves with some useful ideas and the wish for more time to make them their own.",
+        "poor": "The couple leaves discouraged or instructed rather than equipped. Their balcony evening is overshadowed by the counsellor's judgements, and no plan they own is in place. The pattern of performing for approval is still waiting for them at home."
+      },
+      "debrief": {
+        "method": "Solution-focused exception questioning, emotion-focused consolidation and co-designed boundary planning",
+        "whatWentWell": "Starting from the balcony evening, an exception that already worked, kept the couple in touch with their own agency. Naming Doran's private recognition and writing the plan together turned insight into a realistic boundary agreement.",
+        "alternatives": "If the couple had not tried a plain evening, a behavioural experiment negotiated in session would be the first step. If fear of relapse dominates, normalise lapses and rehearse a recovery conversation in advance.",
+        "theory": "Solution-focused work builds change from exceptions rather than problems. Relapse-prevention planning anticipates high-risk situations (here, going live), and self-determination theory reminds us that durable boundaries are co-authored by the couple, not imposed by the worker."
+      },
+      "documentation": {
+        "bio": {
+          "observations": [],
+          "needs": [],
+          "protective": [
+            "bio_pro_sleep_routine",
+            "bio_pro_physical_activity"
+          ],
+          "risks": [],
+          "planned": []
+        },
+        "psych": {
+          "observations": [
+            "psy_obs_hope_insight"
+          ],
+          "needs": [
+            "psy_need_empowerment",
+            "psy_need_self_compassion"
+          ],
+          "protective": [
+            "psy_pro_hope",
+            "psy_pro_motivation",
+            "psy_pro_values"
+          ],
+          "risks": [],
+          "planned": [
+            "psy_plan_empowerment_plan",
+            "psy_plan_coping_strategies"
+          ]
+        },
+        "social": {
+          "observations": [
+            "soc_obs_community_connection"
+          ],
+          "needs": [
+            "soc_need_network_building"
+          ],
+          "protective": [
+            "soc_pro_family_support",
+            "soc_pro_meaningful_activity"
+          ],
+          "risks": [],
+          "planned": [
+            "soc_plan_safety_network",
+            "soc_plan_community_referral",
+            "soc_plan_followup"
+          ]
+        },
+        "feedback": "This closing session documents the couple's restored sleep and shared balcony time, returning hope, motivation and values, and their own boundary plan, with a wider support network and follow-up noted so their support reaches beyond the audience."
+      }
+    }
+  ]
+}

@@ -1,0 +1,2201 @@
+{
+  "version": 1,
+  "categories": [
+    "Biopsychosocial model",
+    "Prevention levels",
+    "Client-centred work",
+    "Empowerment",
+    "Ethics and values",
+    "Crisis work",
+    "Intervention methods",
+    "Service systems",
+    "Recording & documentation",
+    "Key terms"
+  ],
+  "questions": [
+    {
+      "id": "vainola_q01",
+      "category": "Biopsychosocial model",
+      "difficulty": "core",
+      "question": "What is the core idea of the biopsychosocial model in social work assessment?",
+      "options": [
+        "It is a diagnostic classification system that assigns clients to disorder categories.",
+        "Biological, psychological and social factors are considered together, and their interaction shapes the person's situation and functioning.",
+        "It explains behaviour mainly through genetic and neurological causes.",
+        "It separates biological factors from social work and leaves them entirely to health professionals."
+      ],
+      "answer": 1,
+      "explanation": "The biopsychosocial model holds that health, functioning and wellbeing emerge from interacting biological, psychological and social factors, which social work assessment considers together. Option A confuses it with diagnostic classification, C reduces it to a biomedical view, and D contradicts its holistic premise."
+    },
+    {
+      "id": "vainola_q02",
+      "category": "Biopsychosocial model",
+      "difficulty": "core",
+      "question": "In a biopsychosocial assessment, which factor is best classified as psychological?",
+      "options": [
+        "Housing instability",
+        "A persistent back ache",
+        "Shame and self-blame about asking for help",
+        "A caring burden at home"
+      ],
+      "answer": 2,
+      "explanation": "Shame and self-blame are feelings and thoughts about oneself, so they belong to the psychological dimension. Housing instability and caring burden are social or environmental factors, while back ache is a biological observation."
+    },
+    {
+      "id": "vainola_q03",
+      "category": "Biopsychosocial model",
+      "difficulty": "applied",
+      "question": "A 15-year-old pupil has missed school mornings since moving to a new district. His sleep has flipped, he worries about being behind in maths, and he has lost daily contact with his old friends. Which formulation best shows non-diagnostic biopsychosocial thinking?",
+      "options": [
+        "His mornings are blocked by a mix of late, foggy sleep, fear of being exposed in maths and the loss of his peer group after moving; drawing is a strength that could reconnect him with school.",
+        "He has school phobia caused by overprotective parenting, so the family should be the focus of intervention.",
+        "He is unmotivated and needs firmer discipline to get him into class.",
+        "His sleep problem is the only real issue; social work should simply refer him to a physician."
+      ],
+      "answer": 0,
+      "explanation": "Option A links biological (sleep), psychological (fear of exposure) and social (lost peer network) factors with a strength, phrased as a shared, non-diagnostic explanation. B and C impose single-cause labels or blame, and D turns a multi-factor situation into a purely medical problem while ignoring the school and family context."
+    },
+    {
+      "id": "vainola_q04",
+      "category": "Biopsychosocial model",
+      "difficulty": "applied",
+      "question": "A parent describes broken sleep, skipping breakfast and feeling tired most mornings. In the documentation form, where does this belong?",
+      "options": [
+        "Psychological observations, because tiredness is a feeling.",
+        "Social risks, because shift work causes the tiredness.",
+        "Protective factors, because the parent is still managing.",
+        "Biological observations, with a possible need for sleep-routine support."
+      ],
+      "answer": 3,
+      "explanation": "Sleep, appetite and energy are bodily observations and therefore belong in the biological section, and persistent broken sleep justifies a sleep-routine need. Emotional, social or protective interpretations do not replace the primary observation, even though shift work may contribute to it."
+    },
+    {
+      "id": "vainola_q05",
+      "category": "Biopsychosocial model",
+      "difficulty": "applied",
+      "question": "Which documentation entry follows the principle of description without diagnosis?",
+      "options": [
+        "'Client shows signs of insomnia and probable depression; refer for medication.'",
+        "'Broken sleep and low energy observed; client wishes to rebuild an evening routine; sleep-routine support agreed.'",
+        "'Client is resistant and manipulative; prognosis poor.'",
+        "'Client has generalised anxiety disorder; cognitive-behavioural therapy planned.'"
+      ],
+      "answer": 1,
+      "explanation": "B records observable functioning, the client's own wish and an agreed support measure in everyday language, which is what non-diagnostic documentation requires. A, C and D either assign diagnoses or character judgements that stigmatise and lie outside the social work role."
+    },
+    {
+      "id": "vainola_q06",
+      "category": "Biopsychosocial model",
+      "difficulty": "core",
+      "question": "Which of the following is a social factor in a biopsychosocial assessment?",
+      "options": [
+        "Persistent headaches",
+        "A racing mind at night",
+        "Unemployment and social isolation",
+        "Low mood"
+      ],
+      "answer": 2,
+      "explanation": "Employment and social connection belong to the social dimension because they describe the person's environment and relationships. Headaches and a racing mind are biological or psychological observations, and low mood is psychological."
+    },
+    {
+      "id": "vainola_q07",
+      "category": "Biopsychosocial model",
+      "difficulty": "core",
+      "question": "Which of these is a psychological protective factor rather than a social one?",
+      "options": [
+        "A sense of humour and the ability to reflect on one's own situation",
+        "Stable housing and basic financial security",
+        "A supportive extended family nearby",
+        "Existing contact with a school welfare service"
+      ],
+      "answer": 0,
+      "explanation": "Sense of humour and insight are inner resources of the person, so they count as psychological protective factors. Stable housing, supportive family and service contacts are social or environmental protective factors."
+    },
+    {
+      "id": "vainola_q08",
+      "category": "Biopsychosocial model",
+      "difficulty": "applied",
+      "question": "Why do social work assessments in Finland favour formulation without diagnosis?",
+      "options": [
+        "Because social workers are legally forbidden to speak about health at all.",
+        "Because diagnoses have no value in any field and can always be ignored.",
+        "Because social workers are trained to make medical diagnoses when doctors are unavailable.",
+        "Because social work interventions target the person's situation, functioning, strengths and support needs, and diagnostic labels can stigmatise and obscure these."
+      ],
+      "answer": 3,
+      "explanation": "Formulation describes how biological, psychological and social factors interact and what support makes sense, which matches social work's own targets of intervention and the principle of not labelling people. Diagnosis is not forbidden as A suggests, and social workers do not replace medical assessment as C implies; B overstates the case."
+    },
+    {
+      "id": "vainola_q09",
+      "category": "Biopsychosocial model",
+      "difficulty": "challenge",
+      "question": "Which statement best captures the interaction principle of the biopsychosocial model?",
+      "options": [
+        "Biological, psychological and social factors are independent, so each can be assessed in isolation and simply summed up.",
+        "The dimensions influence one another over time: for example, poor sleep can worsen mood, which strains relationships, which increases stress and further disturbs sleep.",
+        "Social factors only become relevant after biological and psychological factors have been treated.",
+        "The model states that one dimension, usually the social one, is the true cause of all difficulties."
+      ],
+      "answer": 1,
+      "explanation": "The biopsychosocial model views the dimensions as reciprocally interacting over time, which is why assessment looks for loops and maintaining patterns rather than isolated causes. A treats factors as independent, B makes social factors secondary, and D reduces the model to single-cause thinking, which is exactly what it opposes."
+    },
+    {
+      "id": "vainola_q10",
+      "category": "Biopsychosocial model",
+      "difficulty": "challenge",
+      "question": "What is a fair criticism or limitation of the biopsychosocial model that a social worker should keep in mind?",
+      "options": [
+        "It only applies to mental health problems and not to everyday social difficulties.",
+        "It ignores the psychological dimension in favour of purely social explanations.",
+        "Because it includes almost everything, a formulation can become a vague list of factors; it must be focused, prioritised with the client and tied to concrete support.",
+        "It can only be used by psychologists, so social workers should not apply it."
+      ],
+      "answer": 2,
+      "explanation": "A common critique is that the model is broad and can slide into eclecticism or an unfocused 'everything matters' list, so skilled formulation weighs and prioritises factors with the client. A, B and D are false claims: the model is used across welfare professions and explicitly aims to integrate all three dimensions."
+    },
+    {
+      "id": "vainola_q11",
+      "category": "Biopsychosocial model",
+      "difficulty": "applied",
+      "question": "A client has a persistent back ache, sleeps badly, feels irritable, and works rotating shifts that leave little time for meals. Which support plan best reflects biopsychosocial thinking?",
+      "options": [
+        "Arrange a health check for the back pain, agree small sleep and meal-routine steps, and discuss with the client how shift arrangements could be negotiated at work.",
+        "Refer the client to a physiotherapist and close the case, since the problem is physical.",
+        "Teach relaxation exercises, because the symptoms are almost certainly psychological.",
+        "Tell the client that stress is the cause of the pain and that changing their attitude would solve it."
+      ],
+      "answer": 0,
+      "explanation": "Option A addresses biological (pain, sleep, nutrition), psychological (irritability, coping) and social (working conditions) factors in a coordinated, client-involving way. B, C and D each reduce the situation to a single dimension or imply that the symptoms are 'all in the mind'."
+    },
+    {
+      "id": "vainola_q12",
+      "category": "Biopsychosocial model",
+      "difficulty": "applied",
+      "question": "A colleague writes in a client record: '35-year-old with depression and social anxiety, likely personality disorder traits.' What is the main social-work concern with this entry?",
+      "options": [
+        "It is too short; a good record would list more diagnoses.",
+        "It contains no medical terms, so it is not useful for doctors.",
+        "It should include the worker's own diagnosis so that services can decide on treatment.",
+        "It assigns diagnostic and personality labels beyond the social worker's role, and these labels are stigmatising and not linked to observed functioning or support needs."
+      ],
+      "answer": 3,
+      "explanation": "Record entries should describe observed functioning, client wishes and agreed support, not assign psychiatric or personality labels, which social workers are not mandated to give and which can bias how others treat the client. More diagnoses (A, C) would make the problem worse, and B misreads the task of social work documentation."
+    },
+    {
+      "id": "vainola_q13",
+      "category": "Biopsychosocial model",
+      "difficulty": "challenge",
+      "question": "How should a client's own wishes and explanation be treated in a biopsychosocial formulation?",
+      "options": [
+        "They are a courtesy; the professional's formulation is objective and should not be altered by the client's view.",
+        "They are essential: the formulation is co-created and shared with the client, because participation, self-determination and the client's strengths must shape the assessment and goals.",
+        "They are needed only for informed consent and can be left out of the assessment itself.",
+        "They should be recorded only when they agree with the worker's assessment."
+      ],
+      "answer": 1,
+      "explanation": "Social work values make participation and self-determination central, so the client's own understanding, wishes and strengths belong inside a shared formulation that is negotiated, not handed down. Options A, C and D keep the client as a passive object of expert judgement, and D even suppresses disagreement."
+    },
+    {
+      "id": "vainola_q14",
+      "category": "Prevention levels",
+      "difficulty": "core",
+      "question": "Which statement best describes universal prevention?",
+      "options": [
+        "Support offered to a whole population or setting, such as all pupils in a school or all new parents, without identifying who is at risk, aiming to prevent problems before they arise.",
+        "Support offered only to individuals who already show clear signs of a problem.",
+        "Support offered to a subgroup known to be at higher risk, such as families who have recently separated.",
+        "Treatment and rehabilitation for people who already have a diagnosed condition."
+      ],
+      "answer": 0,
+      "explanation": "Universal prevention is delivered to everyone in a population or setting regardless of individual risk, which is why it avoids singling people out. B and D describe indicated prevention or treatment, and C describes selective prevention."
+    },
+    {
+      "id": "vainola_q15",
+      "category": "Prevention levels",
+      "difficulty": "core",
+      "question": "Selective prevention is best described as...",
+      "options": [
+        "Services for the whole community, such as open-access school welfare for every pupil.",
+        "Intensive treatment for people with established problems.",
+        "Early support for a subgroup at clearly elevated risk, for example carers or pupils who have just moved school, before a problem is identified.",
+        "Any activity that selects only the most severely affected individuals."
+      ],
+      "answer": 2,
+      "explanation": "Selective prevention targets groups whose circumstances raise the risk of problems, such as carers or pupils who changed school, and offers early support. Universal (A) addresses everyone, while treatment (B) or selecting only the most severely affected (D) goes beyond the preventive aim of selective work."
+    },
+    {
+      "id": "vainola_q16",
+      "category": "Prevention levels",
+      "difficulty": "core",
+      "question": "Which situation is the clearest example of indicated prevention?",
+      "options": [
+        "A class lesson on belonging and study skills delivered to all first-year pupils.",
+        "A parenting group open to every family in the district.",
+        "A peer-support network offered to all carers of ageing relatives.",
+        "Individual kuraattori support and a network meeting for a pupil who is already missing many school mornings."
+      ],
+      "answer": 3,
+      "explanation": "Indicated prevention addresses individuals who already show clear early signs or elevated risk, such as a pupil whose absences are already frequent, in order to prevent escalation. A and B are universal measures, and C is selective prevention aimed at carers as a group."
+    },
+    {
+      "id": "vainola_q17",
+      "category": "Prevention levels",
+      "difficulty": "applied",
+      "question": "What distinguishes indicated prevention from selective prevention?",
+      "options": [
+        "Indicated prevention is delivered to a whole population, while selective prevention is delivered to individuals.",
+        "Selective prevention targets a group at elevated risk who have not yet been identified with a problem, while indicated prevention targets individuals who already show clear signs or symptoms.",
+        "Selective prevention is always run by the state, while indicated prevention is always private.",
+        "There is no real difference; the terms are synonyms."
+      ],
+      "answer": 1,
+      "explanation": "The key distinction is the level of targeting and whether signs are already present: selective works with at-risk groups, whereas indicated works with individuals already showing significant early signs. A reverses the populations, C invents a funding distinction, and D wrongly equates the two terms."
+    },
+    {
+      "id": "vainola_q18",
+      "category": "Prevention levels",
+      "difficulty": "applied",
+      "question": "A school kuraattori runs a twelve-session programme on belonging, study skills and help-seeking for every first-year class. Which prevention level is this?",
+      "options": [
+        "Universal prevention",
+        "Selective prevention",
+        "Indicated prevention",
+        "Tertiary treatment"
+      ],
+      "answer": 0,
+      "explanation": "The programme is offered to all first-year pupils without identifying anyone as at risk, so it is universal prevention. Selective or indicated prevention would require targeting at-risk groups or individuals showing early signs, and this is not treatment for an established problem."
+    },
+    {
+      "id": "vainola_q19",
+      "category": "Prevention levels",
+      "difficulty": "applied",
+      "question": "A family centre offers a six-week group for parents who have separated during the past year, aiming to support cooperation before children's difficulties arise. This is an example of...",
+      "options": [
+        "Universal prevention, because the group is open to the public.",
+        "Indicated prevention, because the parents' separation is a symptom.",
+        "Selective prevention, because the group targets a subgroup at elevated risk without requiring existing problems.",
+        "Rehabilitation, because the parents need to recover from divorce."
+      ],
+      "answer": 2,
+      "explanation": "Recent separation is a known risk factor, so offering early support to all parents in that situation is selective prevention. It does not target the whole population (A), the parents do not need to already show signs (B), and the aim is prevention rather than rehabilitation (D)."
+    },
+    {
+      "id": "vainola_q20",
+      "category": "Prevention levels",
+      "difficulty": "applied",
+      "question": "An adult who left work after burnout now relies on energy drinks and sleep-aid drops to get through the day and asks for help rebuilding a daily routine. Which prevention level best describes the individual service they need?",
+      "options": [
+        "Universal prevention, because the service also runs a public sleep guide.",
+        "Selective prevention, because all young adults were invited to an open evening.",
+        "Structural prevention, because the cause is working life.",
+        "Indicated prevention, because the person is already showing clear signs and elevated reliance on stimulant and sleep-aid products."
+      ],
+      "answer": 3,
+      "explanation": "This client already has visible signs of exhaustion and increasing dependence on energy drinks and sleep drops, so individual support here is indicated prevention aimed at stopping escalation. The public sleep guide (A) or open evening (B) are universal elements, but they do not describe the individual service needed, and C is not a level of the universal–selective–indicated framework."
+    },
+    {
+      "id": "vainola_q21",
+      "category": "Prevention levels",
+      "difficulty": "applied",
+      "question": "The Wellbeing Coalition proposes open-access family counselling and a kuraattori in every school, funded for the whole population. Which prevention level does this policy represent, and why?",
+      "options": [
+        "Universal prevention, because the services are available to everyone without a risk test and aim to prevent difficulties before they become crises.",
+        "Selective prevention, because children and families are sometimes a high-risk group.",
+        "Indicated prevention, because kuraattori only see pupils with problems.",
+        "Neither, because prevention only means providing treatment after problems appear."
+      ],
+      "answer": 0,
+      "explanation": "Open-access services for every family and pupil are the essence of universal prevention: they remove thresholds and stigma and reach people early. B wrongly treats a whole-population service as targeted, C contradicts open access, and D confuses prevention with treatment."
+    },
+    {
+      "id": "vainola_q22",
+      "category": "Prevention levels",
+      "difficulty": "challenge",
+      "question": "The Efficiency League argues that public money should fund only 'highest-risk' cases. What is the strongest social-work critique of a targeted-only strategy?",
+      "options": [
+        "Targeted services are always worthless and should never be used.",
+        "Prevention should be universal only, since selective and indicated measures waste money.",
+        "Targeted-only provision arrives late, misses people who do not seek help or who feel stigmatised by being screened, and fails to reduce the overall level of need; it works best alongside universal services.",
+        "Highest-risk individuals do not need services, so the money should go to universal services instead."
+      ],
+      "answer": 2,
+      "explanation": "A targeted-only approach is associated with high thresholds, non-take-up and stigma, and it cannot prevent new problems from emerging in the population; effective systems combine universal, selective and indicated measures. A and B make absolutist claims that contradict the tiered evidence, and D misrepresents the critique, since the claim is not that high-risk people need no help."
+    },
+    {
+      "id": "vainola_q23",
+      "category": "Prevention levels",
+      "difficulty": "challenge",
+      "question": "In the Finnish welfare state, which of the following is the clearest example of universal prevention?",
+      "options": [
+        "A specialised clinic offering therapy to young people with diagnosed anxiety disorders.",
+        "A child protection investigation of a family following a report of concern.",
+        "A targeted family counselling service for parents referred after a child's school refuses attendance.",
+        "Maternity and child health clinics (neuvola) that offer check-ups, parenting guidance and support to every expectant and new family in the municipality."
+      ],
+      "answer": 3,
+      "explanation": "Neuvola reaches all expectant and new families without screening them as a risk group or requiring a diagnosis, which makes it a classic universal preventive service in the Finnish welfare state. A is treatment, B is statutory child protection, and C is targeted support for families already in difficulty."
+    },
+    {
+      "id": "vainola_q24",
+      "category": "Prevention levels",
+      "difficulty": "challenge",
+      "question": "Which statement best describes how universal, selective and indicated prevention relate to one another?",
+      "options": [
+        "They are complementary layers of a tiered system: universal measures lower overall risk and stigma, while selective and indicated measures provide additional support to those who need more, and referral moves people between them.",
+        "They are mutually exclusive alternatives, and a municipality should choose only one level to fund.",
+        "Indicated prevention should replace universal services once the budget is tight.",
+        "Universal prevention makes selective and indicated prevention unnecessary."
+      ],
+      "answer": 0,
+      "explanation": "Prevention levels form a tiered, complementary system in which universal provision supports everybody and targeted layers add intensity for at-risk groups and individuals showing signs. Options A, C and D treat the levels as competing or substitutable, whereas evidence and Finnish practice support combining them along a continuum of support."
+    },
+    {
+      "id": "vainola_q25",
+      "category": "Prevention levels",
+      "difficulty": "applied",
+      "question": "A municipality sends information about carer respite, peer support groups and the right to a carer's assessment to every household that receives a care allowance for looking after an older relative. No one is assessed for a specific problem. This is...",
+      "options": [
+        "Universal prevention, because the letter is sent by post to the public.",
+        "Indicated prevention, because every carer is already burnt out.",
+        "Selective prevention, because it targets a whole group that carries an elevated caregiving risk, without requiring individual signs or a diagnosis.",
+        "Treatment, because respite is a health intervention."
+      ],
+      "answer": 2,
+      "explanation": "Carers as a group face an elevated risk of exhaustion and isolation, so reaching all of them with information and support before problems develop is selective prevention. It is not universal (not the whole population, A), it does not require existing burnout in every carer (B), and it is support offered before problems rather than treatment (D)."
+    },
+    {
+      "id": "vainola_q26",
+      "category": "Prevention levels",
+      "difficulty": "challenge",
+      "question": "Which list correctly matches the three prevention levels?",
+      "options": [
+        "Universal: individual crisis plan for a pupil with severe absence; Selective: class lesson on wellbeing; Indicated: group for pupils who moved school.",
+        "Universal: wellbeing lessons for all pupils; Selective: support group for pupils who moved school this year; Indicated: individual kuraattori support and network plan for a pupil already missing many mornings.",
+        "Universal: support group for pupils who moved school this year; Selective: wellbeing lessons for all pupils; Indicated: individual kuraattori support for a pupil already missing many mornings.",
+        "Universal: individual kuraattori support for a pupil already missing many mornings; Selective: wellbeing lessons for all pupils; Indicated: support group for pupils who moved school this year."
+      ],
+      "answer": 1,
+      "explanation": "Option B correctly places a whole-school measure at universal level, a group defined by an elevated-risk circumstance (moving school) at selective level, and individual work with a pupil already showing significant absences at indicated level. A, C and D scramble or reverse these examples, so they do not match the levels."
+    },
+    {
+      "id": "kryllos_q01",
+      "category": "Client-centred work",
+      "difficulty": "core",
+      "question": "Which trio best captures Carl Rogers's core conditions for a helping relationship?",
+      "options": [
+        "Unconditional positive regard, accurate empathic understanding and congruence",
+        "Advice-giving, diagnosis and a treatment plan",
+        "Goal-setting, homework tasks and psychoeducation",
+        "Confrontation, interpretation and challenge"
+      ],
+      "answer": 0,
+      "explanation": "Rogers identified unconditional positive regard (warm acceptance), accurate empathic understanding and congruence (genuineness) as the relational conditions that foster growth. The other options describe more directive, expert-driven or confrontational methods, which are not the core conditions in Rogers's person-centred approach."
+    },
+    {
+      "id": "kryllos_q02",
+      "category": "Client-centred work",
+      "difficulty": "core",
+      "question": "According to Bordin's pantheoretical model, which three elements make up the working alliance?",
+      "options": [
+        "Empathy, interpretation and advice",
+        "An emotional bond, agreement on goals and agreement on tasks",
+        "Diagnosis, referral and follow-up",
+        "Trust, authority and obedience"
+      ],
+      "answer": 1,
+      "explanation": "Bordin described the working alliance as the emotional bond between client and worker combined with agreement on the goals of the work and on the tasks each will undertake. The other options either list specific techniques such as empathy and advice or describe hierarchical compliance rather than a collaborative alliance."
+    },
+    {
+      "id": "kryllos_q03",
+      "category": "Client-centred work",
+      "difficulty": "core",
+      "question": "In client-centred practice, what does the idea that 'the client is the expert' mean?",
+      "options": [
+        "The worker should not offer any professional knowledge",
+        "The client must know the best intervention methods",
+        "The client is the expert on their own life, values and experience, while the worker contributes professional knowledge and skills",
+        "The client is expected to follow the worker's plan without question"
+      ],
+      "answer": 2,
+      "explanation": "Client expertise means the client holds unique knowledge of their own life and what matters to them, while the worker brings professional knowledge to be shared rather than imposed. The first two options go too far by either silencing the worker or making the client the technical expert, and the last option is paternalistic rather than client-centred."
+    },
+    {
+      "id": "kryllos_q04",
+      "category": "Client-centred work",
+      "difficulty": "applied",
+      "question": "Which of the following best describes collaborative agenda setting in a first session?",
+      "options": [
+        "The worker sets the agenda beforehand and informs the client of it",
+        "The client lists every problem while the worker selects the one to work on",
+        "The institutional care plan dictates the agenda and the client signs it",
+        "The worker and client negotiate together what to focus on today, and the client can influence or change it"
+      ],
+      "answer": 3,
+      "explanation": "Collaborative agenda setting means deciding together what to focus on, with the client holding real influence over the content and direction of the session. The other options place the agenda with the worker, the institution or a one-sided selection process, none of which reflects shared ownership."
+    },
+    {
+      "id": "kryllos_q05",
+      "category": "Client-centred work",
+      "difficulty": "applied",
+      "question": "Which statement best captures congruence, or genuineness, in a helping relationship?",
+      "options": [
+        "The worker shares every personal feeling and problem with the client",
+        "The worker's inner experience and outward communication are consistent, and the worker communicates honestly while keeping the focus on the client's benefit",
+        "The worker always agrees with the client so that the client feels accepted",
+        "The worker hides uncertainty and mistakes behind professional expertise"
+      ],
+      "answer": 1,
+      "explanation": "Congruence means the worker is genuine rather than hiding behind a professional facade, so what they communicate matches what they experience, without turning the session into the worker's own therapy. Sharing everything indiscriminately, automatic agreement or hiding uncertainty are not congruence; they serve the worker's needs or avoid honesty."
+    },
+    {
+      "id": "kryllos_q06",
+      "category": "Client-centred work",
+      "difficulty": "core",
+      "question": "Which description of unconditional positive regard is most accurate?",
+      "options": [
+        "Warm acceptance of the client's worth and experience without conditions, even when the worker does not approve of every behaviour",
+        "Approving of everything the client does and never expressing concern",
+        "Remaining emotionally neutral and detached so that the client can decide alone",
+        "Avoiding difficult topics so that the client always feels comfortable"
+      ],
+      "answer": 0,
+      "explanation": "Unconditional positive regard is non-possessive warmth and acceptance of the client's experience and intrinsic worth, not conditional approval of specific behaviours. It differs from blanket endorsement, cold neutrality or avoidance, and a congruent worker can still be honest about concerns."
+    },
+    {
+      "id": "kryllos_q07",
+      "category": "Client-centred work",
+      "difficulty": "applied",
+      "question": "A client sits down and says, 'I don't know what to talk about today.' What is the most client-centred response?",
+      "options": [
+        "Let's fill in this checklist so I can decide what your problem is",
+        "That's fine, I'll decide what we work on today",
+        "Take your time—what has been on your mind lately, and what would be most useful to focus on today?",
+        "You should talk about your childhood; that is always a good place to start"
+      ],
+      "answer": 2,
+      "explanation": "A client-centred worker treats the uncertainty as useful material and offers a gentle invitation to explore, while keeping the choice of focus shared. The other responses take over the agenda, impose a standardised problem list or steer the client toward the worker's preferred topic."
+    },
+    {
+      "id": "kryllos_q08",
+      "category": "Client-centred work",
+      "difficulty": "applied",
+      "question": "Which statement best reflects the principle of self-determination in social work?",
+      "options": [
+        "The worker sets the goals to prevent the client from making mistakes",
+        "The client chooses from options that the worker has already decided are acceptable",
+        "The worker takes over decisions when the client hesitates or seems unsure",
+        "The worker supports the client's right to make their own choices, while helping them understand consequences and available support"
+      ],
+      "answer": 3,
+      "explanation": "Self-determination means respecting the client's right to decide how to live their life, with the worker offering information, support and a clear discussion of consequences rather than controlling the outcome. The first three options describe subtle or overt paternalism, in which the worker's judgement replaces the client's authority."
+    },
+    {
+      "id": "kryllos_q09",
+      "category": "Client-centred work",
+      "difficulty": "challenge",
+      "question": "What distinguishes cultural humility from a checklist approach to cultural competence?",
+      "options": [
+        "Cultural humility is a lifelong process of self-reflection, openness to the client's cultural meaning and attention to power imbalances, rather than a mastered body of facts about groups",
+        "Cultural humility means memorising the customs of every cultural group before meeting clients",
+        "Cultural humility requires workers to avoid discussing culture or identity altogether",
+        "Cultural humility is only relevant when working with clients who have migrated"
+      ],
+      "answer": 0,
+      "explanation": "Cultural humility frames the worker as a learner who examines their own assumptions and the power dynamics in the relationship, not as an expert who has completed a cultural checklist. Memorising group facts, avoiding culture entirely or limiting the idea to migrants all misrepresent it."
+    },
+    {
+      "id": "kryllos_q10",
+      "category": "Client-centred work",
+      "difficulty": "applied",
+      "question": "A client says, 'You're the expert—just tell me what to do.' What is the best client-centred response?",
+      "options": [
+        "All right, I'll tell you exactly what to do and you can follow my instructions",
+        "I'll make the decision for you this once, since you asked",
+        "I have knowledge I can share, but you're the expert on your own life—let's sort through the options and what matters to you",
+        "I can't help you if you refuse to think for yourself"
+      ],
+      "answer": 2,
+      "explanation": "A client-centred worker shares professional knowledge without taking over the decision, and treats the request for direction as something to explore rather than a reason to become directive. Simply obeying the request, deciding for the client or withdrawing help all undermine the client's agency."
+    },
+    {
+      "id": "kryllos_q11",
+      "category": "Client-centred work",
+      "difficulty": "applied",
+      "question": "Which of the following is the clearest example of a barrier to participation in a service meeting?",
+      "options": [
+        "The meeting is held in an accessible place with a plain-language agenda sent in advance",
+        "The client is invited to co-chair the meeting and set the agenda",
+        "Options are explained in advance and the client is given time to consider them",
+        "The meeting is held at a time that suits staff, uses professional jargon, and the decision is made before the client arrives"
+      ],
+      "answer": 3,
+      "explanation": "Participation is limited by practical, linguistic and power barriers such as inconvenient times, jargon and pre-made decisions that leave the client with nothing real to influence. The other options describe conditions that actively support participation through access, plain language, time and shared control."
+    },
+    {
+      "id": "kryllos_q12",
+      "category": "Client-centred work",
+      "difficulty": "challenge",
+      "question": "A client says their goal is to drop out of school, which the worker thinks is a bad idea. What is the best client-centred starting point?",
+      "options": [
+        "Tell the client firmly that dropping out is wrong and explain why",
+        "Explore the meaning, hopes and worries behind the goal, share relevant information and consider alternatives together without taking over the decision",
+        "Refuse to discuss the goal until the client chooses something more realistic",
+        "Immediately write the goal into the plan without discussion"
+      ],
+      "answer": 1,
+      "explanation": "Client-centred practice neither overrides the client's goal nor abandons professional responsibility: the worker seeks to understand what the goal means and shares relevant knowledge so the client can decide with open eyes. Lecturing, refusing to discuss or adopting the goal uncritically all skip the collaborative exploration that the situation requires."
+    },
+    {
+      "id": "kryllos_q13",
+      "category": "Client-centred work",
+      "difficulty": "challenge",
+      "question": "Which situation best illustrates a hidden institutional agenda interfering with client-centred work?",
+      "options": [
+        "The worker and client negotiate the agenda at the start of each session and review it together",
+        "The worker must complete a risk form, so every conversation is steered toward 'risk behaviours' the client does not see as relevant",
+        "The worker gives the client a copy of the notes and explains what will be recorded",
+        "The worker asks the client what they hope to achieve by the end of the session"
+      ],
+      "answer": 1,
+      "explanation": "A hidden agenda occurs when the organisation's or worker's unspoken priorities quietly dictate the content of the work, crowding out the client's own concerns. Negotiating the agenda transparently, sharing records openly and asking about the client's hopes are practices that counter hidden agendas rather than examples of them."
+    },
+    {
+      "id": "kryllos_q14",
+      "category": "Empowerment",
+      "difficulty": "core",
+      "question": "In empowerment-oriented social work, how did Barbara Solomon describe empowerment?",
+      "options": [
+        "A process of helping people who experience powerlessness to develop skills in exercising interpersonal influence and performing valued social roles",
+        "Teaching clients to adapt to existing conditions without challenging them",
+        "Providing expert advice so that clients can follow the right plan",
+        "A single intervention that gives clients resources and then ends"
+      ],
+      "answer": 0,
+      "explanation": "Solomon's classic definition focuses on people who have experienced powerlessness and on helping them build the skills and influence to act in valued social roles. Adaptation without challenge, expert advice and one-off resource provision keep power where it was rather than transferring or developing it."
+    },
+    {
+      "id": "kryllos_q15",
+      "category": "Empowerment",
+      "difficulty": "core",
+      "question": "What is the core claim of the strengths perspective?",
+      "options": [
+        "Workers should ignore problems and focus only on positives",
+        "Every person, family and community has strengths, resources and capacities that can be identified and mobilised for change",
+        "Strengths-based work is suitable only for clients who are already motivated",
+        "The strengths perspective focuses on fixed personality traits that cannot be changed"
+      ],
+      "answer": 1,
+      "explanation": "The strengths perspective does not deny difficulties, but it insists that every person, family and community also holds resources and capacities that can be identified and used for change. Ignoring problems, restricting the approach to motivated clients or treating strengths as fixed traits all misstate it."
+    },
+    {
+      "id": "kryllos_q16",
+      "category": "Empowerment",
+      "difficulty": "core",
+      "question": "Which statement best describes 'power' in empowerment-oriented practice?",
+      "options": [
+        "Power is only the formal authority held by officials and managers",
+        "Power is a fixed quantity, so if a client gains some, the worker must lose some",
+        "Power is the capacity to act and influence decisions, and it can be built and shared through power within, power to and power with",
+        "Power is the worker's ability to decide what is best for the client"
+      ],
+      "answer": 2,
+      "explanation": "Empowerment theory treats power as multidimensional and generative: power within (self-worth and confidence), power to (capacity to act) and power with (collective action) can all grow together. Treating power as only official authority, as a zero-sum quantity or as the worker's prerogative over the client misses the point of empowerment."
+    },
+    {
+      "id": "kryllos_q17",
+      "category": "Empowerment",
+      "difficulty": "applied",
+      "question": "Which is the best example of genuine user involvement in service development?",
+      "options": [
+        "Service users are asked to approve a plan that staff have already finalised",
+        "One service user is invited to a launch event for a photograph",
+        "Service users are consulted only after the budget has been spent and the plan is fixed",
+        "Service users participate in planning, prioritising and evaluating services, and their input feeds into real decisions and resources"
+      ],
+      "answer": 3,
+      "explanation": "Genuine user involvement gives service users influence over planning, priorities and evaluation, and it is connected to real decisions and resources. Approval of a finished plan, a photo opportunity or late consultation after budgets are fixed are forms of tokenism rather than shared power."
+    },
+    {
+      "id": "kryllos_q18",
+      "category": "Empowerment",
+      "difficulty": "core",
+      "question": "What does self-efficacy mean in Bandura's social cognitive theory?",
+      "options": [
+        "A person's belief in their capacity to organise and carry out the actions needed to reach a goal",
+        "A person's general intelligence and academic ability",
+        "The amount of social support a person happens to have",
+        "The worker's confidence in the client's ability to change"
+      ],
+      "answer": 0,
+      "explanation": "Self-efficacy is a person's own belief in their capability to organise and execute the actions required to reach a goal, and it shapes effort, persistence and resilience. Intelligence, available support and the worker's confidence in the client may influence a situation, but they are not what Bandura meant by self-efficacy."
+    },
+    {
+      "id": "kryllos_q19",
+      "category": "Empowerment",
+      "difficulty": "applied",
+      "question": "A client says, 'I can never do anything right.' Which response best supports the client's self-efficacy?",
+      "options": [
+        "Don't be so negative—you'll feel better if you stop thinking like that",
+        "You're great at everything, honestly",
+        "Let's look at a time you handled something difficult—what did you actually do, and how could that help with the step you're considering now?",
+        "You should let me handle things for you until you feel more confident"
+      ],
+      "answer": 2,
+      "explanation": "Bandura identified mastery experiences as a powerful source of self-efficacy, so helping the client recall and analyse a real success builds a believable sense of capability. Blank reassurance, empty praise or taking over the task either dismiss the feeling or remove the very experience that would strengthen confidence."
+    },
+    {
+      "id": "kryllos_q20",
+      "category": "Empowerment",
+      "difficulty": "applied",
+      "question": "A client is weighing a risky decision about changing work. How can the worker best support the client's sense of choice?",
+      "options": [
+        "Make the decision for the client so that it is safer",
+        "Explore the client's reasons, share accurate information about risks and supports, and respect their right to decide",
+        "Refuse to discuss the option until the client chooses something less risky",
+        "Tell the client what the worker would do and expect them to agree"
+      ],
+      "answer": 1,
+      "explanation": "Empowerment means widening the client's real options and supporting their authority to choose, while ensuring they have accurate information and know what support is available. Deciding for the client, refusing to discuss the option or expecting compliance all remove choice rather than strengthen it."
+    },
+    {
+      "id": "kryllos_q21",
+      "category": "Empowerment",
+      "difficulty": "core",
+      "question": "What does capacity building mean in empowerment-oriented practice?",
+      "options": [
+        "Doing things for clients so that they do not have to learn difficult tasks",
+        "Focusing only on individual counselling and avoiding group or community work",
+        "Giving clients information without any chance to practise or apply it",
+        "Developing clients' knowledge, skills, confidence and collective resources over time so that they can act more effectively and independently"
+      ],
+      "answer": 3,
+      "explanation": "Capacity building is about strengthening what people and communities can do for themselves over the long term, through skills, confidence, relationships and resources. Doing tasks for clients, limiting practice to individuals or offering information without practice builds dependency or knowledge only, not capacity."
+    },
+    {
+      "id": "kryllos_q22",
+      "category": "Empowerment",
+      "difficulty": "applied",
+      "question": "Which statement best describes community empowerment?",
+      "options": [
+        "A worker solves community problems on the residents' behalf",
+        "Community members take collective action to influence decisions and structures affecting their lives, with workers acting as facilitators or allies",
+        "Only elected local politicians make decisions, and residents watch",
+        "A campaign uses residents' personal stories widely without asking for consent"
+      ],
+      "answer": 1,
+      "explanation": "Community empowerment involves people acting together to gain influence over the conditions and decisions that shape their lives, with workers supporting rather than replacing their leadership. Solving problems for residents, leaving decisions to politicians alone or using stories without consent are not examples of shared community power."
+    },
+    {
+      "id": "kryllos_q23",
+      "category": "Empowerment",
+      "difficulty": "applied",
+      "question": "Which of the following is least consistent with empowerment-oriented practice?",
+      "options": [
+        "Advocacy and linking clients with rights information",
+        "User involvement in shaping services",
+        "Strengths-based work that identifies clients' resources",
+        "Making decisions on the client's behalf to make sure they succeed"
+      ],
+      "answer": 3,
+      "explanation": "Empowerment practice works with and for clients to increase their power, voice and capacity, so taking over decisions usually contradicts its core values even when the intention is protective. Advocacy, user involvement and strengths-based work all aim to shift power toward service users."
+    },
+    {
+      "id": "kryllos_q24",
+      "category": "Empowerment",
+      "difficulty": "applied",
+      "question": "A client identifies a problem with a benefits decision and asks a worker to help them appeal. With the client's consent, the worker helps prepare the appeal and writes a supporting letter. What is this best described as?",
+      "options": [
+        "Tokenism, because the worker is involved",
+        "Therapy rather than social work",
+        "Advocacy that supports the client's self-determination",
+        "Case management that removes the need for the client to participate"
+      ],
+      "answer": 2,
+      "explanation": "Advocacy in empowerment practice means acting with and for the client to uphold their rights, while keeping the client's goals, consent and participation central. The worker here follows the client's lead and supports the client's own appeal, so it is neither tokenism nor a takeover."
+    },
+    {
+      "id": "kryllos_q25",
+      "category": "Empowerment",
+      "difficulty": "challenge",
+      "question": "Which statement best distinguishes 'power over' from 'power with'?",
+      "options": [
+        "Power over is domination over others, while power with is collaborative influence built through alliances, participation and shared action",
+        "Power over is acceptable as long as the professional is kind and means well",
+        "Power with means professionals make decisions for communities because they know what is best",
+        "Power over and power with describe the same thing in different words"
+      ],
+      "answer": 0,
+      "explanation": "In empowerment theory, power over is hierarchical domination that limits others' choices, whereas power with grows through collaboration, alliances and shared action. Kindness does not change the structure of power over, professional decision-making for communities is not power with, and the two concepts are not synonyms."
+    },
+    {
+      "id": "kryllos_q26",
+      "category": "Empowerment",
+      "difficulty": "challenge",
+      "question": "A service user is invited to join a panel because they have used a service. They receive no information, preparation, payment or support, and are asked to share an 'inspiring story'. Which concept best names the problem?",
+      "options": [
+        "Tokenism, because the person's presence and story are used without real power, support or conditions for meaningful participation",
+        "Empowerment, because the person is visible to decision-makers",
+        "Strengths perspective, because the person's story counts as a strength",
+        "Cultural humility, because the panel is listening to lived experience"
+      ],
+      "answer": 0,
+      "explanation": "When service users are displayed without preparation, support, payment or any share in decisions, their involvement serves the institution's image rather than their power, which is tokenism. Visibility alone is not empowerment, and neither the strengths perspective nor cultural humility is demonstrated by unsupported and unpaid storytelling."
+    },
+    {
+      "id": "thalassar_q01",
+      "category": "Ethics and values",
+      "difficulty": "core",
+      "question": "In Finnish social work, the principle of itsemääräämisoikeus (self-determination) means that the client…",
+      "options": [
+        "must always follow the worker's professional recommendation once it has been explained.",
+        "has the right to make their own choices and to receive support in understanding the options and consequences, provided the safety of others is not endangered.",
+        "may demand any service they want regardless of resources, law or safety.",
+        "should not be given information about risks, so that their independence is preserved."
+      ],
+      "answer": 1,
+      "explanation": "Self-determination means respecting the client's own will and supporting informed choice, not abandoning them or deciding for them. The first option is paternalistic, the third ignores legal and resource limits and the rights of others, and the fourth withholds exactly the information needed for genuine autonomy."
+    },
+    {
+      "id": "thalassar_q02",
+      "category": "Ethics and values",
+      "difficulty": "applied",
+      "question": "A client tells you they intend to seriously harm a named person. Which response is most ethically defensible?",
+      "options": [
+        "Keep the disclosure strictly confidential, because trust is the highest value.",
+        "Tell all of the client's neighbours so that everyone can protect themselves.",
+        "Take the threat seriously, explain honestly that confidentiality has limits when life or safety is at risk, and share only the information necessary with those who need it to protect the threatened person, following the law and agency guidance.",
+        "Promise the client you will never tell anyone, and then quietly warn the other person yourself."
+      ],
+      "answer": 2,
+      "explanation": "Salassapito (confidentiality) protects trust, but it has legal and ethical limits when there is a serious threat to life or safety. The third option is transparent with the client and proportionate; the first and fourth ignore the danger, and the second breaches confidentiality far more widely than necessary."
+    },
+    {
+      "id": "thalassar_q03",
+      "category": "Ethics and values",
+      "difficulty": "applied",
+      "question": "Which of the following best reflects valid informed consent for a social work intervention?",
+      "options": [
+        "Explaining the purpose, methods, risks and benefits of the work, its voluntary nature and the right to withdraw, checking that the client understands, and recording consent in an accessible way.",
+        "Asking the client to sign a consent form at the first meeting without discussion, because the signature is the legal proof.",
+        "Accepting that consent given once can never be withdrawn, as this would undermine the intervention.",
+        "Assuming consent because another professional referred the client to your service."
+      ],
+      "answer": 0,
+      "explanation": "Informed consent is an ongoing process rather than a signature: it requires information, understanding, voluntariness and the right to withdraw at any time. The second option reduces consent to paperwork, the third denies the right to withdraw, and the fourth treats a referral as if it were the client's own agreement."
+    },
+    {
+      "id": "thalassar_q04",
+      "category": "Ethics and values",
+      "difficulty": "applied",
+      "question": "At the end of a successful period of work, a client gives you a small handmade ornament as thanks. What is the most ethically sound approach?",
+      "options": [
+        "Always refuse any gift, because accepting anything automatically creates a dual relationship.",
+        "Accept it quietly and do not tell your supervisor or colleagues, so nobody can question your motives.",
+        "Accept it only if the client is wealthy enough to afford something much bigger.",
+        "Consider the gift's meaning, value and cultural significance, check agency policy, reflect on any risk of obligation or favouritism, discuss it in supervision if needed, and decide openly and transparently."
+      ],
+      "answer": 3,
+      "explanation": "Small gifts often carry cultural meaning and gratitude, and an absolute ban can wound a client; the key is proportionate, policy-compliant reflection in the open. The first option is rigid and ignores the meaning of the gesture, the second hides a boundary issue, and the third applies an irrelevant and discriminatory criterion."
+    },
+    {
+      "id": "thalassar_q05",
+      "category": "Ethics and values",
+      "difficulty": "applied",
+      "question": "A social worker is asked to start counselling the family of a close personal friend, at the friend's request. What is the best response?",
+      "options": [
+        "Accept, because knowing the family gives the worker useful information and saves time.",
+        "Decline the counselling role, explore the request with the friend, and refer to another professional or service where possible, while acknowledging that boundaries can change over time.",
+        "Accept the role, but ask the friend not to tell the rest of the family about the personal relationship.",
+        "Accept the request but charge a lower fee to balance the conflict of interest."
+      ],
+      "answer": 1,
+      "explanation": "Counselling a close friend's family creates a dual relationship that can compromise objectivity, confidentiality and the family's freedom to disagree. Referring on avoids harm; accepting for convenience, hiding the relationship or cutting the fee would only disguise an unresolved conflict of interest."
+    },
+    {
+      "id": "thalassar_q06",
+      "category": "Ethics and values",
+      "difficulty": "core",
+      "question": "Which statement best reflects the ethical principle of social justice in social work?",
+      "options": [
+        "Treat every client exactly the same way, without looking at their circumstances or needs.",
+        "Keep the focus on individual feelings and avoid commenting on laws, policies or institutions.",
+        "Challenge unjust laws, policies and practices, promote fair access to resources, and work with people who are disadvantaged to claim their rights.",
+        "Let clients carry responsibility for navigating structural barriers without the worker getting involved."
+      ],
+      "answer": 2,
+      "explanation": "Social justice commits social workers to equity, rights and structural change, not only to helping individuals adjust. Treating everyone identically ignores unequal starting points, staying neutral about unjust structures leaves oppression untouched, and leaving clients alone with barriers abandons them."
+    },
+    {
+      "id": "thalassar_q07",
+      "category": "Ethics and values",
+      "difficulty": "applied",
+      "question": "In a network meeting, a client from a minority group is repeatedly talked over and the professionals make decisions without asking them. What would an anti-oppressive response do first?",
+      "options": [
+        "Name the power imbalance in the room, advocate for the client's voice, and adapt the process so the client can participate on their own terms.",
+        "Advise the client to speak more assertively next time.",
+        "Ignore the group dynamics so the meeting stays calm and professional.",
+        "Explain to the client that hierarchical cultures are not the worker's concern."
+      ],
+      "answer": 0,
+      "explanation": "Anti-oppressive practice attends to how power operates in the room and takes action to centre the person using the service. Placing the responsibility on the client, ignoring the dynamics or dismissing hierarchy all reproduce the very exclusion that is harming them."
+    },
+    {
+      "id": "thalassar_q08",
+      "category": "Ethics and values",
+      "difficulty": "applied",
+      "question": "Which documentation entry is most consistent with ethical recording in social work?",
+      "options": [
+        "A note describing the client as 'manipulative' and recording only the problems they caused.",
+        "A note completed three weeks later and backdated to the session date.",
+        "A note containing the worker's personal guesses about the client's childhood.",
+        "A concise, timely note that separates observable facts and client statements from professional assessment, includes relevant strengths and records agreed next steps."
+      ],
+      "answer": 3,
+      "explanation": "Ethical records are timely, accurate, relevant and respectful, distinguish fact from interpretation, and are shared with the client where law allows. Labels and one-sided problem lists, backdating and unfounded speculation are inaccurate and can harm clients when others read the file."
+    },
+    {
+      "id": "thalassar_q09",
+      "category": "Ethics and values",
+      "difficulty": "applied",
+      "question": "During a session, a client discloses that a child in their household is being seriously harmed. The worker is bound by mandatory reporting duties. What should they do?",
+      "options": [
+        "Promise not to tell anyone, because the helping relationship comes first.",
+        "Follow the mandatory reporting law and agency procedure, tell the client honestly what the duty requires and what will happen next, and share only the information necessary to protect the child.",
+        "Wait until there is clear proof before filing a report, because a report would be destructive to the family.",
+        "Investigate the family personally before deciding whether the matter is serious enough."
+      ],
+      "answer": 1,
+      "explanation": "Mandatory reporting is a legal duty, and good practice is to act within it transparently so the client knows what is happening and why. Promising silence is impossible to keep and endangers the child, while waiting for certainty or investigating personally can delay protection and exceeds the worker's role."
+    },
+    {
+      "id": "thalassar_q10",
+      "category": "Ethics and values",
+      "difficulty": "challenge",
+      "question": "A competent adult client with stable housing decides to spend their savings on a long-desired trip instead of saving for a new home. The worker thinks this is unwise. What is the most ethically sound response?",
+      "options": [
+        "Tell the client that the service will not help them if they spend the money unwisely.",
+        "Contact the client's family to stop the decision, without the client's consent.",
+        "Respect the client's right to decide, explore the risks and alternatives openly and without pressure, and document the conversation.",
+        "Quietly delay the paperwork so the client has time to reconsider."
+      ],
+      "answer": 2,
+      "explanation": "Competent adults may make decisions the worker considers unwise; self-determination requires exploring risks non-coercively, not controlling the outcome. Conditioning help, secretly involving family or stalling the paperwork are paternalistic forms of interference that damage trust and the client's rights."
+    },
+    {
+      "id": "thalassar_q11",
+      "category": "Ethics and values",
+      "difficulty": "challenge",
+      "question": "A social worker faces an ethical dilemma in which a client's wish for confidentiality conflicts with a duty to protect someone's safety. What does eettinen harkinta (ethical deliberation) require?",
+      "options": [
+        "Following the supervisor's instruction without questioning it, because the supervisor carries the responsibility.",
+        "Choosing the quickest option so that the client is not kept waiting.",
+        "Relying only on personal intuition and past habit.",
+        "Weighing the relevant principles, facts, laws, stakeholders and likely consequences, consulting colleagues or a supervisory or ethics body, choosing the least harmful justified option and documenting the reasoning."
+      ],
+      "answer": 3,
+      "explanation": "Ethical deliberation is a structured, reflective process that combines principles, facts, law and consequences with consultation and documentation. Obedience, speed and intuition alone are not sufficient when fundamental rights and duties clash."
+    },
+    {
+      "id": "thalassar_q12",
+      "category": "Ethics and values",
+      "difficulty": "applied",
+      "question": "A social worker is allocated a client who needs support in a specialist area outside the worker's competence. What is the best response?",
+      "options": [
+        "Acknowledge the limits of one's competence, seek consultation or training, use an interpreter or specialist as needed, and arrange a warm referral where appropriate without abandoning the client.",
+        "Proceed as if competent, because clients rarely notice the difference.",
+        "Refuse any contact with the client and ask for the case to be closed immediately.",
+        "Learn on the client by practising new techniques on them, while avoiding supervision so it is not recorded."
+      ],
+      "answer": 0,
+      "explanation": "Competence is bounded, and the ethical response is to be honest about limits while connecting the client to suitable help. Pretending to be competent and practising unsupervised on the client risk harm, while abruptly refusing contact abandons the client without a handover."
+    },
+    {
+      "id": "thalassar_q13",
+      "category": "Ethics and values",
+      "difficulty": "challenge",
+      "question": "At a multi-agency meeting, a colleague from another service asks you to share full session details about a shared client 'because we are all professionals'. What do salassapito (confidentiality) and osallisuus (participation) require?",
+      "options": [
+        "Share everything, because all the professionals in the meeting are bound by confidentiality.",
+        "Ensure the client knows about the meeting and its purpose, obtain their informed consent where required, bring forward the client's own view and goals, and share only the information necessary for the agreed purpose.",
+        "Share nothing at all and refuse to co-operate across services, to be on the safe side.",
+        "Share only with the agencies the worker thinks are most important and leave the client out of the decision."
+      ],
+      "answer": 1,
+      "explanation": "Confidentiality does not end at the door of a multi-agency meeting: information is shared on a need-to-know basis with a lawful basis or consent, and the client's participation should be safeguarded. Sharing everything breaches data minimisation, refusing all co-operation can harm co-ordination, and deciding without the client excludes them."
+    },
+    {
+      "id": "thalassar_q14",
+      "category": "Crisis work",
+      "difficulty": "core",
+      "question": "Which description best captures psychological first aid (PFA)?",
+      "options": [
+        "A single session in which people are required to recount the traumatic event in detail so they can 'process' it immediately.",
+        "A diagnostic interview used to identify who will develop a psychiatric disorder.",
+        "An evidence-informed, empathic and practical approach that reduces distress and supports safety, calm, connectedness, coping and hope during the hours and days after a crisis.",
+        "A form of therapy that should only be delivered after trauma symptoms have persisted for at least six months."
+      ],
+      "answer": 2,
+      "explanation": "PFA is immediate, practical and non-intrusive support that connects people to what they need and strengthens their own coping. Forced detailed recounting and immediate diagnostic labelling are not PFA, and delaying support by months misunderstands its purpose."
+    },
+    {
+      "id": "thalassar_q15",
+      "category": "Crisis work",
+      "difficulty": "core",
+      "question": "Which sequence best describes the typical phases of a psychological crisis (as described, for example, by Johan Cullberg)?",
+      "options": [
+        "Resolution, reaction, shock, working-through.",
+        "Working-through, shock, reorientation, reaction.",
+        "Reaction, reorientation, shock, working-through.",
+        "Shock, reaction, working-through, reorientation."
+      ],
+      "answer": 3,
+      "explanation": "Crisis reactions typically move from shock and disbelief, through a reaction phase of strong emotion and possible disorganisation, into working-through and reorientation. The other sequences reverse or scramble these phases and do not match the typical progression."
+    },
+    {
+      "id": "thalassar_q16",
+      "category": "Crisis work",
+      "difficulty": "core",
+      "question": "A client says life feels pointless and hints that they 'won't be around much longer'. What is the best next step?",
+      "options": [
+        "Ask directly, calmly and plainly whether they are having thoughts of suicide, using clear words such as 'Are you having thoughts of ending your life?'",
+        "Avoid the word suicide so that you do not plant the idea in the client's mind.",
+        "Wait several months to build stronger rapport before asking about suicide.",
+        "Ask only whether someone else in their family has felt this way."
+      ],
+      "answer": 0,
+      "explanation": "Asking directly does not increase suicidal thoughts; it gives permission to talk and provides information needed to keep the person safe. Avoiding the word leaves dangerous ambiguity, waiting delays help, and asking about someone else misses the actual risk."
+    },
+    {
+      "id": "thalassar_q17",
+      "category": "Crisis work",
+      "difficulty": "applied",
+      "question": "Which approach is most consistent with safe suicide risk assessment?",
+      "options": [
+        "Rely on one indirect question such as 'You're not thinking of doing anything silly, are you?'",
+        "Ask directly and plainly about thoughts of suicide, their frequency, plans, intent and timeframe, and also ask about protective factors and supports, without describing or detailing methods.",
+        "Assess risk once at the first meeting and do not repeat the questions, to avoid distressing the client.",
+        "Ask for detailed information about any methods the client has considered."
+      ],
+      "answer": 1,
+      "explanation": "Safe assessment is direct, structured and repeated over time as risk fluctuates, balancing risk factors with protective factors. Indirect questions invite denial, assessing only once misses change, and asking for details of methods is unnecessary and unsafe."
+    },
+    {
+      "id": "thalassar_q18",
+      "category": "Crisis work",
+      "difficulty": "applied",
+      "question": "Which set of elements belongs in a collaborative safety plan?",
+      "options": [
+        "Warning signs, things the person can do themselves to cope, people and places that help them feel safe or distracted, support people to contact, crisis line and emergency numbers, and steps to make the environment safer.",
+        "A written promise signed by the client that they will not harm themselves, with no further plan.",
+        "A list of the worker's own solutions, kept by the worker and not shared with the client.",
+        "A diagnosis, a risk score and a date for discharge."
+      ],
+      "answer": 0,
+      "explanation": "A safety plan is a practical, written, client-owned list of warning signs, coping strategies, supports, crisis contacts and means-safety steps. No-suicide contracts have no evidence of effectiveness, a hidden professional plan is not collaborative, and diagnosis or scores are not safety plans."
+    },
+    {
+      "id": "thalassar_q19",
+      "category": "Crisis work",
+      "difficulty": "applied",
+      "question": "What does 'means safety' mean in suicide prevention?",
+      "options": [
+        "Hiding all information about support from the client so that they cannot be harmed by it.",
+        "Telling the client to rely on willpower instead of changing anything in their environment.",
+        "A legal restriction that only courts can impose, with no role for the worker.",
+        "Working collaboratively with the person, and with a trusted helper if the person consents, to put time and distance between them and items or situations that could be used to self-harm, while respecting their dignity."
+      ],
+      "answer": 3,
+      "explanation": "Means safety is a concrete, collaborative measure — such as having a trusted person help lock away or temporarily remove means — and is one of the strongest evidence-based suicide-prevention practices. Withholding support and relying on willpower are not means safety, and courts are not required for it."
+    },
+    {
+      "id": "thalassar_q20",
+      "category": "Crisis work",
+      "difficulty": "applied",
+      "question": "A client in crisis is shouting, pacing and refusing to sit down. Which approach best reflects de-escalation?",
+      "options": [
+        "Match their volume to show you are in charge and order them to sit down immediately.",
+        "Approach quickly and take hold of their arm so that they cannot hurt themselves or others.",
+        "Reduce stimulation, keep a calm and respectful tone and safe physical distance, acknowledge their feelings in short clear sentences, offer simple choices, and make sure help is nearby.",
+        "Threaten them with consequences first so that they know who is in control."
+      ],
+      "answer": 2,
+      "explanation": "De-escalation works by lowering stimulation and threat, validating feelings and restoring a sense of control through clear choices and calm presence. Matching volume or issuing orders, early physical contact and threats tend to escalate rather than calm."
+    },
+    {
+      "id": "thalassar_q21",
+      "category": "Crisis work",
+      "difficulty": "core",
+      "question": "A client is panicking and starting to dissociate, saying they feel far away from the room. What is the most helpful immediate response?",
+      "options": [
+        "Ask them to describe the worst part of a traumatic memory in detail right now.",
+        "Speak calmly, orient them to the present and guide them to use their senses — for example naming things they can see, feeling their feet on the floor or holding something cool — to help them return to the here and now.",
+        "Leave them alone for a while so that they can pull themselves together.",
+        "Tell them to snap out of it and stop being dramatic."
+      ],
+      "answer": 1,
+      "explanation": "Grounding techniques use the senses and the present environment to help a person who is dissociating or panicking reconnect to here and now. Detailed trauma narrative work is not appropriate during acute dissociation, leaving them alone is unsafe, and shaming escalates distress."
+    },
+    {
+      "id": "thalassar_q22",
+      "category": "Crisis work",
+      "difficulty": "applied",
+      "question": "In the first days after a distressing event, which response is most consistent with good crisis work?",
+      "options": [
+        "Provide practical, calm support: help people feel safe, connected and able to cope, normalise common acute stress reactions, offer information and arrange follow-up, without forcing everyone to talk through the event in detail.",
+        "Require every survivor to attend a single-session psychological debriefing in which they describe the event in detail.",
+        "Encourage people to use alcohol to sleep and to avoid mentioning the event to anyone.",
+        "Tell everyone that they will certainly develop a serious disorder so that they are prepared."
+      ],
+      "answer": 0,
+      "explanation": "In the immediate aftermath, practical support, safety, connection and normalising acute stress are helpful, with follow-up and no pressure to recount details. Mandatory single-session debriefing is not recommended, alcohol is harmful, and predicting a disorder for everyone is inaccurate and frightening."
+    },
+    {
+      "id": "thalassar_q23",
+      "category": "Crisis work",
+      "difficulty": "challenge",
+      "question": "Which feature most clearly distinguishes an acute crisis reaction from ordinary grief after a loss?",
+      "options": [
+        "Tearfulness and sadness when reminded of the person who died.",
+        "Missing the person and wanting to hear their voice.",
+        "Taking part in remembrance rituals and finding them painful.",
+        "A collapse of usual coping, persistent disorganisation and helplessness, or serious risk to safety or functioning — for example suicidal thoughts or an inability to meet basic needs — that requires crisis support."
+      ],
+      "answer": 3,
+      "explanation": "Grief can be intense and painful, and sadness, longing and difficulty with rituals are common and not automatically a crisis. A crisis is distinguished by the breakdown of coping, disorganisation and threat to safety or basic functioning, which calls for crisis support alongside grief-sensitive care."
+    },
+    {
+      "id": "thalassar_q24",
+      "category": "Crisis work",
+      "difficulty": "core",
+      "question": "In Finland, which option correctly pairs generic sources of urgent crisis help?",
+      "options": [
+        "The emergency number 112 for immediate danger to life or safety, and a national crisis chat or crisis helpline for urgent emotional support and talk.",
+        "112 for emotional support, and social media comments for immediate danger.",
+        "A dental helpline for emergencies, with no chat or crisis line available.",
+        "Calling the client's employer first in every situation."
+      ],
+      "answer": 0,
+      "explanation": "In Finland, 112 is the general emergency number for immediate danger, while crisis chats and helplines offer urgent emotional support and can be used alongside it. The second option reverses the roles and relies on social media, the third names an irrelevant service, and the fourth is neither urgent nor appropriate."
+    },
+    {
+      "id": "thalassar_q25",
+      "category": "Crisis work",
+      "difficulty": "challenge",
+      "question": "A school social worker notices signs of acute suicide risk in a pupil during a conversation. What does 'duty to act within one's role' mean?",
+      "options": [
+        "Ignore the signs because the worker is not a therapist and only therapy can address risk.",
+        "Wait until the next scheduled pupil welfare meeting to decide what to do.",
+        "Stay calm and ensure the pupil is not left alone if risk is immediate, ask directly about risk, and escalate without delay to the appropriate safeguarding route — guardians and emergency health or crisis services as needed — transparently, documenting and following up.",
+        "Promise the pupil absolute secrecy and take over long-term therapy outside the worker's role."
+      ],
+      "answer": 2,
+      "explanation": "Duty to act within one's role means responding safely and promptly within one's competence: direct inquiry, supervision and escalation to guardians, health or emergency services when needed, and follow-up. Passivity abandons the pupil, while secrecy and practising beyond one's role are unsafe and unethical."
+    },
+    {
+      "id": "thalassar_q26",
+      "category": "Crisis work",
+      "difficulty": "applied",
+      "question": "After several months of crisis sessions, a social worker notices intrusive thoughts, broken sleep and dread before work. What is the most professional response?",
+      "options": [
+        "Keep it hidden, because experiencing stress is a sign of personal weakness.",
+        "Recognise these as possible signs of vicarious trauma or secondary traumatic stress, seek supervision or debriefing, use self-care and workload adjustments, and maintain healthy boundaries — discussing client details only in appropriate confidential settings.",
+        "Post detailed client stories on social media to release the tension.",
+        "Cancel all self-care and take on more crisis cases to become hardened to it."
+      ],
+      "answer": 1,
+      "explanation": "Vicarious trauma and secondary traumatic stress are recognised occupational hazards of crisis work, and the professional response is supervision, support, boundaries and workload care. Hiding distress leads to burnout and poorer care, posting client stories breaches confidentiality, and increasing exposure without support is harmful."
+    },
+    {
+      "id": "ferrosol_q01",
+      "category": "Intervention methods",
+      "difficulty": "core",
+      "question": "In motivational interviewing, the core counselling skills summarised by the acronym OARS are:",
+      "options": [
+        "Open questions, Affirmations, Reflections and Summaries",
+        "Ordering, Advising, Reassuring and Solving",
+        "Observation, Assessment, Referral and Signposting",
+        "Openness, Acceptance, Respect and Support"
+      ],
+      "answer": 0,
+      "explanation": "OARS stands for open questions, affirmations, reflections and summaries, the relational and technical skills used to guide conversation and evoke change talk. The other lists either describe expert-driven or directive responses (ordering, advising, solving) or general professional attitudes that are not the MI acronym."
+    },
+    {
+      "id": "ferrosol_q02",
+      "category": "Intervention methods",
+      "difficulty": "applied",
+      "question": "A client says: 'I know the emberbrew is causing problems at home, but I'm not ready to change anything yet.' Using the stages-of-change model, which stage best describes this person?",
+      "options": [
+        "Action",
+        "Contemplation",
+        "Preparation",
+        "Maintenance"
+      ],
+      "answer": 1,
+      "explanation": "In the contemplation stage a person is aware of a problem and weighing reasons for and against change but is not yet committed to acting. Action and maintenance describe people already making or sustaining change, and preparation involves intending and planning concrete steps in the near future."
+    },
+    {
+      "id": "ferrosol_q03",
+      "category": "Intervention methods",
+      "difficulty": "applied",
+      "question": "Which of these client statements is an example of change talk in motivational interviewing?",
+      "options": [
+        "I can't sleep without emberbrew — it's the only thing that works.",
+        "My partner is the one who worries; I'm fine.",
+        "I've noticed I get my evenings back with my son on the nights I don't drink.",
+        "Everyone at the foundry has a cup after shift, so what's the problem?"
+      ],
+      "answer": 2,
+      "explanation": "Change talk expresses the client's own desire, ability, reasons or need for change, as in noticing a real benefit of not drinking. The other statements are sustain talk or minimisation: they defend the status quo, redirect concern to someone else, or normalise the behaviour."
+    },
+    {
+      "id": "ferrosol_q04",
+      "category": "Intervention methods",
+      "difficulty": "challenge",
+      "question": "A client says sharply: 'You're just another official who is going to tell me what to do.' Which response is most consistent with 'rolling with resistance' in motivational interviewing?",
+      "options": [
+        "I'm not telling you what to do, so there's no need to be defensive.",
+        "If you don't follow the plan, you'll end up like the others.",
+        "Maybe you should come back when you're serious about changing.",
+        "It sounds as if people have decided things for you before. What would be different if you were the one deciding here?"
+      ],
+      "answer": 3,
+      "explanation": "Rolling with resistance means reflecting the client's concern without arguing, judging or meeting force with force, and returning the choice to the client. The first option is defensive, the second threatens, and the third withdraws support, each of which fuels discord."
+    },
+    {
+      "id": "ferrosol_q05",
+      "category": "Intervention methods",
+      "difficulty": "core",
+      "question": "What is the main purpose of the 'miracle question' in solution-focused brief therapy?",
+      "options": [
+        "To test whether the client's hopes are realistic",
+        "To help the client describe a detailed preferred future so that workable goals and next steps can be built from it",
+        "To uncover the unconscious cause of the problem",
+        "To persuade the client to accept the worker's plan"
+      ],
+      "answer": 1,
+      "explanation": "The miracle question invites the client to picture how life would be different once the problem were solved, generating a rich, concrete description of preferred outcomes. It is not a test of realism, an interpretive technique for unconscious causes, or a persuasive device; the client's own description guides goal setting."
+    },
+    {
+      "id": "ferrosol_q06",
+      "category": "Intervention methods",
+      "difficulty": "applied",
+      "question": "A worker asks: 'On a scale of 0 to 10, where would you put things today? ... You said 4. What is keeping you at 4 rather than 0, and what would 5 look like?' Which solution-focused technique is being used?",
+      "options": [
+        "Scaling questions that identify existing resources and small next steps",
+        "A confrontational challenge to the client's excuses",
+        "A diagnostic assessment of symptom severity",
+        "The miracle question"
+      ],
+      "answer": 0,
+      "explanation": "Scaling questions help clients rate where they are, notice what is already working, and identify a small, achievable next step. They are not a challenge, a diagnostic instrument, or the miracle question, which asks the client to picture life after the problem is gone."
+    },
+    {
+      "id": "ferrosol_q07",
+      "category": "Intervention methods",
+      "difficulty": "applied",
+      "question": "A teenager says: 'Mum and I didn't argue at supper on Tuesday.' Which response best uses the solution-focused idea of exceptions?",
+      "options": [
+        "Let's come back to the arguments — that's the real problem.",
+        "That was probably just luck; it won't last.",
+        "You should have supper together every evening from now on.",
+        "What was different about Tuesday, and how did each of you make that happen?"
+      ],
+      "answer": 3,
+      "explanation": "Exceptions are times when the problem could have occurred but did not. Exploring what was different and how the client contributed widens the exception into a usable strategy. Focusing on the problem, calling it luck, or prescribing a rule misses the client's own agency."
+    },
+    {
+      "id": "ferrosol_q08",
+      "category": "Intervention methods",
+      "difficulty": "core",
+      "question": "A client feels overwhelmed and says nothing has improved. Which question is the best example of a solution-focused coping question?",
+      "options": [
+        "Why haven't you managed to solve this yet?",
+        "What would your miracle look like?",
+        "How have you managed to keep things from getting worse during this difficult time?",
+        "Whose fault do you think this is?"
+      ],
+      "answer": 2,
+      "explanation": "Coping questions presume that the client is already doing something useful just to keep going, and they surface those hidden resources and efforts. Asking why they have not solved it or whose fault it is is blaming, and the miracle question aims at a preferred future rather than present coping."
+    },
+    {
+      "id": "ferrosol_q09",
+      "category": "Intervention methods",
+      "difficulty": "core",
+      "question": "Which statement best captures the cognitive-behavioural premise used in social-work interventions?",
+      "options": [
+        "Behaviour is fixed by early childhood experiences and cannot be changed.",
+        "Changing thoughts is unnecessary; only practical benefits matter.",
+        "People need to be told by an expert what to think.",
+        "Thoughts, feelings, behaviour and bodily reactions influence one another, so identifying and testing unhelpful thoughts and trying new behaviours can reduce distress."
+      ],
+      "answer": 3,
+      "explanation": "Cognitive-behavioural approaches see thoughts, emotions, behaviour and physical reactions as interacting, and use collaborative identification and testing of unhelpful thoughts plus behavioural experiments. They are not deterministic about childhood, do not dismiss thinking, and are collaborative rather than expert-prescriptive."
+    },
+    {
+      "id": "ferrosol_q10",
+      "category": "Intervention methods",
+      "difficulty": "applied",
+      "question": "A man with ongoing pain has withdrawn from his friends and spends most days at home. What does behavioural activation emphasise?",
+      "options": [
+        "Waiting until motivation returns before resuming activities",
+        "Avoiding all activity until the distress has fully passed",
+        "Scheduling small, meaningful and valued activities and monitoring mood and achievement to rebuild rewarding contact with life",
+        "Analysing his relationship with his mother before doing anything else"
+      ],
+      "answer": 2,
+      "explanation": "Behavioural activation breaks the withdrawal–low mood cycle by planning achievable, valued activities and reviewing their effect on mood and sense of achievement, rather than waiting for motivation. It does not require complete symptom relief first, and it is present-focused rather than an open-ended exploration of childhood."
+    },
+    {
+      "id": "ferrosol_q11",
+      "category": "Intervention methods",
+      "difficulty": "applied",
+      "question": "Which question is the best example of externalising in narrative therapy?",
+      "options": [
+        "Why do you always ruin things for yourself?",
+        "When 'the wall of silence' takes hold at work, what does it talk you into doing?",
+        "You are a stubborn and defensive person.",
+        "What diagnosis do you think fits you best?"
+      ],
+      "answer": 1,
+      "explanation": "Externalising language treats the problem as separate from the person's identity, so the client can examine how it operates and what it persuades them to do. Blaming 'why' questions, identity labels such as 'stubborn' and diagnostic questions all locate the problem inside the person."
+    },
+    {
+      "id": "ferrosol_q12",
+      "category": "Intervention methods",
+      "difficulty": "core",
+      "question": "What is the primary purpose of a network meeting in social work?",
+      "options": [
+        "To bring the client and relevant members of their formal and informal network together, with clear goals and ground rules, to share information, coordinate support and agree tasks with the client at the centre",
+        "To allow professionals to make decisions about the client without involving them",
+        "To settle legal disputes between family members",
+        "To confront the client about their behaviour"
+      ],
+      "answer": 0,
+      "explanation": "A network meeting gathers the people around the client for a structured, goal-directed conversation that improves coordination and support while safeguarding the client's participation and voice. It is not a decision-making body behind the client's back, a court, or a confrontation."
+    },
+    {
+      "id": "ferrosol_q13",
+      "category": "Intervention methods",
+      "difficulty": "challenge",
+      "question": "Which principle most clearly distinguishes family mediation from adjudication or individual therapy?",
+      "options": [
+        "The mediator decides what outcome is fair and instructs the family accordingly.",
+        "The work focuses only on individual feelings and never on practical agreements.",
+        "The family must forgive each other before any practical discussion may begin.",
+        "The mediator is neutral and multipartial, and helps the parties negotiate their own voluntary agreement within clear ground rules and confidentiality limits."
+      ],
+      "answer": 3,
+      "explanation": "Mediation is a structured, voluntary negotiation process in which a neutral practitioner helps the parties hear each other's interests and craft their own agreement; it is not the mediator's job to impose a verdict. It attends to feelings and interests but aims at practical agreements, and it does not make forgiveness a precondition."
+    },
+    {
+      "id": "ferrosol_q14",
+      "category": "Intervention methods",
+      "difficulty": "core",
+      "question": "What is psychoeducation in social work practice?",
+      "options": [
+        "Long-term psychoanalytic exploration of early life",
+        "Giving clients a reading list of classic texts",
+        "Providing structured, understandable information about a situation, its effects and available options to strengthen understanding, coping and informed choice, usually within a supportive relationship",
+        "Assigning a diagnostic label so services will accept a referral"
+      ],
+      "answer": 2,
+      "explanation": "Psychoeducation conveys relevant, accessible knowledge — for example about pain, sleep, stress responses or recovery options — in a way that supports the client's understanding, coping and choices. It is not psychoanalysis, a bibliography, or diagnostic labelling, and it works best as a dialogue rather than a lecture."
+    },
+    {
+      "id": "ferrosol_q15",
+      "category": "Intervention methods",
+      "difficulty": "applied",
+      "question": "Which activity best illustrates strengths-based case management?",
+      "options": [
+        "The case manager defines the goals and directs the client to follow them.",
+        "The worker maps the client's own goals, strengths and resources, agrees roles and tasks together, coordinates services and reviews progress regularly.",
+        "The case manager records mainly deficits so that eligibility is easier to prove.",
+        "The case is closed as soon as the first referral has been sent."
+      ],
+      "answer": 1,
+      "explanation": "Strengths-based case management is a collaborative, goal-oriented process: the client's goals and resources guide planning, tasks are agreed together, and coordination and review continue over time. It is not expert-directed, deficit-focused, or finished at the point of referral."
+    },
+    {
+      "id": "ferrosol_q16",
+      "category": "Intervention methods",
+      "difficulty": "challenge",
+      "question": "Which situation is the best example of advocacy in social work?",
+      "options": [
+        "With the client's explicit consent and instruction, the worker represents the client's views to an institution and challenges a rule or practice that is being applied unfairly.",
+        "The worker tells the institution what the client needs without consulting the client.",
+        "The worker advises the client to accept whatever the institution offers to avoid trouble.",
+        "The worker campaigns on a policy issue for personal publicity, without telling the client whose case is involved."
+      ],
+      "answer": 0,
+      "explanation": "Advocacy means acting with and for the client, on their instruction and with consent, to uphold rights and challenge unjust treatment. Acting without consultation, pressuring the client to accept, or using a case without consent are examples of paternalism, collusion or exploitation rather than advocacy."
+    },
+    {
+      "id": "ferrosol_q17",
+      "category": "Intervention methods",
+      "difficulty": "applied",
+      "question": "Which feature is most characteristic of task-centred social work?",
+      "options": [
+        "Explicit, limited and mutually agreed tasks, negotiated with the client within a time-limited frame and reviewed together",
+        "Open-ended exploration of childhood experiences with no agenda",
+        "The worker chooses the tasks and keeps them secret from the client",
+        "No review is needed once tasks are agreed"
+      ],
+      "answer": 0,
+      "explanation": "Task-centred practice is brief and structured: worker and client agree on specific, manageable tasks linked to the client's goals, set a review date and assess progress together. It is not open-ended, secretive or unreviewed, since the client's participation and review are central."
+    },
+    {
+      "id": "ferrosol_q18",
+      "category": "Intervention methods",
+      "difficulty": "core",
+      "question": "Which statement best reflects an ethical, client-centred use of art or music-based methods?",
+      "options": [
+        "The worker interprets the artwork and tells the client what it really means.",
+        "The process matters more than the product, participation is voluntary, and the client is the expert on what their creation means.",
+        "Only clients with artistic talent can benefit from these methods.",
+        "The artwork is used mainly as a diagnostic test."
+      ],
+      "answer": 1,
+      "explanation": "In expressive and arts-based social work, the making matters more than a polished output, and meaning belongs to the client rather than to the worker's interpretation. Talent is not required, and using creative work as a covert diagnostic tool would violate the voluntary, empowering ethos of the method."
+    },
+    {
+      "id": "ferrosol_q19",
+      "category": "Intervention methods",
+      "difficulty": "applied",
+      "question": "Which set of principles best describes trauma-informed practice?",
+      "options": [
+        "Toughness, compliance, efficiency and emotional distance",
+        "Confidentiality, professional distance, diagnosis and worker control",
+        "Safety, trustworthiness and transparency, peer support, collaboration and mutuality, empowerment, voice and choice, and attention to cultural, historical and gender issues",
+        "Immediate detailed retelling of the trauma before any other work"
+      ],
+      "answer": 2,
+      "explanation": "Trauma-informed practice is organised around safety, trustworthiness, peer support, collaboration, empowerment and choice, with cultural and historical responsiveness, and it aims to avoid re-traumatisation. Compliance-based or distant approaches, narrow diagnostic framings and forced disclosure contradict these principles."
+    },
+    {
+      "id": "ferrosol_q20",
+      "category": "Intervention methods",
+      "difficulty": "applied",
+      "question": "A client becomes tearful, disoriented and 'far away' during a session. What is the most appropriate first response?",
+      "options": [
+        "Ask them to describe the traumatic event in full detail while it is fresh.",
+        "Leave the room so they can compose themselves alone.",
+        "Tell them firmly to snap out of it.",
+        "Stay calm and present, orient them to the here and now, offer sensory grounding such as noticing things they can see, hear and feel, give choices, and check safety before moving on."
+      ],
+      "answer": 3,
+      "explanation": "When a client is dissociating or overwhelmed, the priority is stabilisation: calm presence, orientation to the present, grounding through the senses and restoration of choice and safety. Pressing for trauma detail can re-traumatise, leaving them alone removes support, and scolding them adds shame."
+    },
+    {
+      "id": "ferrosol_q21",
+      "category": "Intervention methods",
+      "difficulty": "challenge",
+      "question": "Which statement best describes harm reduction as an approach in social work with substance use?",
+      "options": [
+        "Clients must commit to complete abstinence before any practical help is offered.",
+        "It accepts that people use substances and take risks, and works collaboratively to reduce harm and improve quality of life without making abstinence a precondition.",
+        "It means ignoring all risks because people have the right to choose.",
+        "It is mainly about warning clients that they are morally failing."
+      ],
+      "answer": 1,
+      "explanation": "Harm reduction meets people where they are and focuses on reducing concrete harms — such as withdrawal risk, blood-borne infection or overdose — while respecting autonomy and not requiring abstinence as a gateway to help. It neither ignores risks nor moralises; it also links people to health services when withdrawal or medical risk is involved."
+    },
+    {
+      "id": "ferrosol_q22",
+      "category": "Intervention methods",
+      "difficulty": "applied",
+      "question": "In relapse prevention, why does a worker help a client identify high-risk situations and develop an 'if–then' plan?",
+      "options": [
+        "To anticipate triggers and rehearse coping responses, so a lapse is less likely and is less likely to develop into a full relapse",
+        "To prove to the client that they will eventually fail",
+        "To avoid discussing difficult situations altogether",
+        "To have grounds for punishing the client if they slip"
+      ],
+      "answer": 0,
+      "explanation": "Relapse prevention treats high-risk situations as predictable challenges, so the client can prepare specific coping responses in advance and treat a lapse as a learning opportunity rather than a failure. It is not a test of failure, an avoidance strategy or a disciplinary tool."
+    },
+    {
+      "id": "ferrosol_q23",
+      "category": "Intervention methods",
+      "difficulty": "applied",
+      "question": "Which factor most contributes to an effective group led by a social worker?",
+      "options": [
+        "A dominant leader who does most of the talking",
+        "An absence of ground rules so that members can speak freely",
+        "An open group with no stated purpose so that anyone can drop in",
+        "A clear purpose and ground rules, a safe environment, facilitation of mutual aid between members, and attention to the group's stage of development"
+      ],
+      "answer": 3,
+      "explanation": "Effective groups have a clear purpose, agreed ground rules and safety, and the worker facilitates mutual aid among members rather than dominating or leaving the group unstructured. Attention to stages such as forming, storming, norming and performing helps the worker match interventions to what the group needs."
+    },
+    {
+      "id": "ferrosol_q24",
+      "category": "Intervention methods",
+      "difficulty": "core",
+      "question": "What is the main focus of community social work?",
+      "options": [
+        "Only individual casework with residents",
+        "Only academic policy analysis",
+        "Working with communities to identify shared concerns, strengthen local networks and participation, and advocate for structural change",
+        "Enforcing institutional rules on local residents"
+      ],
+      "answer": 2,
+      "explanation": "Community work shifts the unit of attention from the individual case to the community, mobilising residents and local networks to act on shared issues and advocate for structural change. It can include casework and policy, but it is not reduced to either, nor to enforcing rules."
+    },
+    {
+      "id": "ferrosol_q25",
+      "category": "Intervention methods",
+      "difficulty": "challenge",
+      "question": "In crisis intervention, what is the most appropriate early focus?",
+      "options": [
+        "Establish safety and rapport, reduce acute distress, help the client mobilise practical supports and coping, and agree concrete next steps",
+        "Take a full childhood history before addressing the immediate situation",
+        "Present a complete long-term treatment plan within the first ten minutes",
+        "Avoid contact until the client contacts the service again"
+      ],
+      "answer": 0,
+      "explanation": "Crisis intervention is present-focused and time-limited: safety, connection, emotional first aid, practical coping and a clear plan for the next hours or days come first. Longer-term exploration and treatment planning belong after the acute crisis has been stabilised, and withdrawal of contact would abandon the person."
+    },
+    {
+      "id": "ferrosol_q26",
+      "category": "Intervention methods",
+      "difficulty": "challenge",
+      "question": "What does reflective practice mean for a social worker?",
+      "options": [
+        "Memorising theory and applying it the same way in every situation",
+        "Critically examining one's own assumptions, emotions, power and cultural context during and after practice, using supervision and feedback to improve and avoid imposing personal values",
+        "Trusting intuition completely and never questioning one's own reactions",
+        "Writing only technical case notes and leaving feelings out of professional development"
+      ],
+      "answer": 1,
+      "explanation": "Reflectivity means noticing and questioning how one's own history, values, power and emotional reactions shape professional judgements, and using supervision, feedback and theory to act more justly. It is not mechanical rule-following, unfiltered intuition or purely technical record-keeping."
+    },
+    {
+      "id": "epoch_q01",
+      "category": "Service systems",
+      "difficulty": "core",
+      "question": "Which of the following best describes the task of a hyvinvointialue (wellbeing services county) in Finland?",
+      "options": [
+        "It is responsible for organising public social and health services and rescue services.",
+        "It grants the national benefits paid by Kela, such as general housing allowance and child benefit.",
+        "It decides on residence permits and citizenship applications.",
+        "It organises only early childhood education and basic schooling."
+      ],
+      "answer": 0,
+      "explanation": "Wellbeing services counties organise public social welfare and health care as well as rescue services. Kela handles national social security benefits, the Finnish Immigration Service decides on residence permits, and municipalities remain responsible for early childhood education and schools."
+    },
+    {
+      "id": "epoch_q02",
+      "category": "Service systems",
+      "difficulty": "core",
+      "question": "A client wants advice on the general housing allowance (yleinen asumistuki) and sickness allowance (sairauspäiväraha). Where are these benefits handled?",
+      "options": [
+        "At the wellbeing services county's social services office",
+        "At Kela",
+        "At the Finnish Immigration Service (Maahanmuuttovirasto)",
+        "At the municipality's education department"
+      ],
+      "answer": 1,
+      "explanation": "General housing allowance, sickness allowance and child benefit are national social security benefits administered by Kela, and applications are submitted to Kela. Wellbeing services counties organise social and health services, while the Immigration Service handles residence permits."
+    },
+    {
+      "id": "epoch_q03",
+      "category": "Service systems",
+      "difficulty": "applied",
+      "question": "Under the Social Welfare Act (sosiaalihuoltolaki), a concerned person can submit a notification about someone's need for support. What happens next?",
+      "options": [
+        "The notification always leads immediately to taking the person into care.",
+        "The notification is processed only if the person making it is a relative.",
+        "The notifier always receives a copy of all the client's records.",
+        "The competent authority assesses whether the person needs social welfare services and, if necessary, carries out a service needs assessment."
+      ],
+      "answer": 3,
+      "explanation": "A notification under the Social Welfare Act triggers an assessment by the authority of whether social welfare services are needed and, where necessary, a service needs assessment. It does not automatically lead to care orders, nor does it give the notifier a right to the client's records."
+    },
+    {
+      "id": "epoch_q04",
+      "category": "Service systems",
+      "difficulty": "core",
+      "question": "In their work, a professional has reason to suspect that a child needs child protection. How should they proceed under the Child Welfare Act?",
+      "options": [
+        "Discuss the matter first with other clients.",
+        "Wait until the suspicion is completely confirmed.",
+        "Make the notification only with the parents' consent.",
+        "Submit a child protection notification without delay to the child protection authority, notwithstanding confidentiality rules."
+      ],
+      "answer": 3,
+      "explanation": "The Child Welfare Act obliges professionals to notify child protection without delay when there is reason to suspect a child needs protection, and the notification does not require the parents' consent. The duty applies notwithstanding confidentiality: information may be disclosed in order to make the notification."
+    },
+    {
+      "id": "epoch_q05",
+      "category": "Service systems",
+      "difficulty": "applied",
+      "question": "Which description of school and student welfare services (opiskeluhuolto) and the work of the kuraattori is correct?",
+      "options": [
+        "The kuraattori is a social welfare expert in student welfare who supports the pupil's wellbeing, schooling and relationships through conversations and multi-professional cooperation.",
+        "The kuraattori makes psychiatric diagnoses and prescribes medication when needed.",
+        "The kuraattori's main task is to organise school surveillance and punishments for breaking school rules.",
+        "Student welfare is a service provided only by Kela."
+      ],
+      "answer": 0,
+      "explanation": "The kuraattori is the social welfare professional in student welfare, offering discussion support and working with teachers, health staff and families to support the pupil's wellbeing and schooling. Diagnoses and medication belong to health-care professionals, and student welfare is organised by education providers together with wellbeing services counties, not by Kela."
+    },
+    {
+      "id": "epoch_q06",
+      "category": "Service systems",
+      "difficulty": "core",
+      "question": "A pupil wants to talk about sleeping difficulties and physical health at school. Whom should they primarily be guided to within student welfare?",
+      "options": [
+        "The kuraattori, because health care is not part of student welfare.",
+        "The school health nurse (kouluterveydenhoitaja); student welfare health care is part of primary health care.",
+        "Always the child protection emergency service.",
+        "Kela's customer service."
+      ],
+      "answer": 1,
+      "explanation": "Student welfare health care, including school and student health care, is part of primary health care and is delivered by public health nurses and doctors. The kuraattori is a social welfare expert and does not assess physical health."
+    },
+    {
+      "id": "epoch_q07",
+      "category": "Service systems",
+      "difficulty": "applied",
+      "question": "A client has prolonged low mood and increased substance use. Where do mental health and substance use services mainly belong in the Finnish service system, and what should the social worker do?",
+      "options": [
+        "They belong solely to NGOs, so public referral is unnecessary.",
+        "They are available only from private health care at full price.",
+        "The wellbeing services county's social and health care organises them; the social worker maps the situation and guides the client to an assessment of treatment needs and, if needed, specialised care.",
+        "They are handled by Kela, which also writes referrals to specialised care."
+      ],
+      "answer": 2,
+      "explanation": "Mental health and substance use services are organised within the wellbeing services county's social and health care, from primary-level assessment and care to specialised care when needed. Kela does not write referrals or provide treatment, and NGOs complement rather than replace public services."
+    },
+    {
+      "id": "epoch_q08",
+      "category": "Service systems",
+      "difficulty": "applied",
+      "question": "A long-term unemployed client receives labour market subsidy (työmarkkinatuki) and wants to find work. Which description is correct?",
+      "options": [
+        "The employer pays the labour market subsidy, and Kela always draws up the employment plan.",
+        "The labour market subsidy cannot be paid if the client is a social welfare client of the wellbeing services county.",
+        "Kela pays the labour market subsidy, while employment services and the employment plan are organised by employment authorities together with other actors.",
+        "Employment services belong to the Finnish Immigration Service."
+      ],
+      "answer": 2,
+      "explanation": "The labour market subsidy is a social security benefit paid by Kela, while employment services support job-seeking and the preparation of an employment plan. An employer does not pay the subsidy, and being a social welfare client does not prevent receiving it."
+    },
+    {
+      "id": "epoch_q09",
+      "category": "Service systems",
+      "difficulty": "applied",
+      "question": "The aim is to support a person with a long-term disability to live independently and participate in society. Which description of disability services (vammaispalvelut) is correct?",
+      "options": [
+        "Disability services are granted only by Kela and are not part of wellbeing services counties.",
+        "Disability services mean only institutional care.",
+        "Wellbeing services counties organise disability services, and their aim is to promote the person's independent coping, participation and equality.",
+        "Disability services are available only to clients of child protection."
+      ],
+      "answer": 2,
+      "explanation": "Disability services are organised by wellbeing services counties to promote independent coping, participation and equality for people with disabilities. They are not limited to institutional care or child protection clients, and Kela does not organise them."
+    },
+    {
+      "id": "epoch_q10",
+      "category": "Service systems",
+      "difficulty": "applied",
+      "question": "An older person's ability to cope at home is weakening, and a concern arises. Which description of services for older people is correct?",
+      "options": [
+        "Home care can be arranged only if the older person moves into assisted living.",
+        "Services for older people are always free for everyone over 65.",
+        "The wellbeing services county organises services for older people, and a service needs assessment can lead to home care and other support for living at home.",
+        "Services for older people belong solely to NGOs, because municipalities have no duty to arrange them."
+      ],
+      "answer": 2,
+      "explanation": "Wellbeing services counties are responsible for social and health services for older people, and a service needs assessment guides decisions on home care and other support. The services do not require moving into assisted living and are not automatically free for everyone, although NGOs may complement them."
+    },
+    {
+      "id": "epoch_q11",
+      "category": "Service systems",
+      "difficulty": "challenge",
+      "question": "Which of the following statements about immigration and integration actors in Finland is correct?",
+      "options": [
+        "The Finnish Immigration Service (Maahanmuuttovirasto) is responsible for organising integration training in every municipality.",
+        "The Finnish Immigration Service decides on residence permits and citizenship matters, while integration is promoted by municipalities, wellbeing services counties, employment services, Kela, educational institutions and NGOs.",
+        "Promoting integration belongs solely to the Finnish Immigration Service.",
+        "Kela decides on residence permits, while integration services are the responsibility of wellbeing services counties."
+      ],
+      "answer": 1,
+      "explanation": "The Finnish Immigration Service is the authority that decides, among other things, on residence permits and citizenship. Integration is a multi-actor field involving municipalities, wellbeing services counties, employment services, Kela, educational institutions and NGOs."
+    },
+    {
+      "id": "epoch_q12",
+      "category": "Service systems",
+      "difficulty": "core",
+      "question": "What is the role of NGOs and the third sector in social and health care in Finland?",
+      "options": [
+        "NGOs entirely replace the public sector's statutory services.",
+        "NGOs have hardly any role in social and health care.",
+        "NGOs provide only fee-charging specialised medical care.",
+        "NGOs complement public services by offering, for example, low-threshold support, peer support and advocacy, but they do not remove the public sector's responsibility."
+      ],
+      "answer": 3,
+      "explanation": "The third sector offers peer support, low-threshold meeting places and advocacy alongside public services. However, NGOs do not replace the public sector's statutory duty to organise services."
+    },
+    {
+      "id": "epoch_q13",
+      "category": "Service systems",
+      "difficulty": "challenge",
+      "question": "A client simultaneously receives child protection open-care support, student welfare support and mental health services. What is good practice in service coordination (palveluohjaus)?",
+      "options": [
+        "Goals are agreed together with the client and those close to them, a responsible worker is named, and information exchange is agreed based on the client's consent and necessity.",
+        "Each actor works separately and avoids all contact so the client's situation does not become complicated.",
+        "All information about the client is shared with all actors just in case, without separate consideration.",
+        "The worker decides on the client's behalf which services the client must commit to."
+      ],
+      "answer": 0,
+      "explanation": "In service coordination, client-centred goal agreement, naming a responsible worker and multi-professional cooperation are central. Information is shared only as necessary and mainly with the client's consent, and the worker does not decide on the client's behalf."
+    },
+    {
+      "id": "epoch_q14",
+      "category": "Recording & documentation",
+      "difficulty": "core",
+      "question": "What is a central purpose of social welfare client records (asiakasasiakirjat)?",
+      "options": [
+        "They allow the worker to monitor the client's private life also during leisure time.",
+        "They safeguard continuity of services and the client's legal protection, enable multi-professional cooperation and can be reviewed by the client.",
+        "They are made mainly for administrative statistics and have little significance for the client.",
+        "Their confidentiality exists only for the worker's sake, and the client has no right to them."
+      ],
+      "answer": 1,
+      "explanation": "Client records exist to safeguard continuity of care and services, the client's legal protection and multi-professional cooperation. They are not surveillance or mere statistics, and the client generally has the right to inspect records concerning themselves."
+    },
+    {
+      "id": "epoch_q15",
+      "category": "Recording & documentation",
+      "difficulty": "core",
+      "question": "What does the biopsychosocial framework mean when documenting a client's situation?",
+      "options": [
+        "The client's situation is examined through biological, psychological and social dimensions and their interaction.",
+        "Only medical diagnoses and medication are recorded.",
+        "The focus is solely on the client's financial situation.",
+        "The client's information is merged into one free-form narrative without any structure."
+      ],
+      "answer": 0,
+      "explanation": "The biopsychosocial model considers the connections between body, mind, social relationships and environment in the client's situation. It is not limited to diagnoses or finances, but helps structure the situation holistically."
+    },
+    {
+      "id": "epoch_q16",
+      "category": "Recording & documentation",
+      "difficulty": "applied",
+      "question": "Which of the following record entries is an observation rather than an interpretation?",
+      "options": [
+        "The client is difficult and manipulative.",
+        "The client is clearly depressed and anxious.",
+        "The client said they slept two hours last night, yawned several times and asked for the questions to be repeated.",
+        "The client hates social services and is trying to evade responsibility."
+      ],
+      "answer": 2,
+      "explanation": "An observation describes what was seen and heard: what the client reported and how they acted in the situation. Interpretations and characterisations such as 'difficult', 'depressed' or 'hates' go beyond observation and do not accurately describe the client's actions."
+    },
+    {
+      "id": "epoch_q17",
+      "category": "Recording & documentation",
+      "difficulty": "applied",
+      "question": "A client describes their situation in their own words. How should the worker record this?",
+      "options": [
+        "Translate the client's expression into professional jargon so the text looks expert.",
+        "Record the client's account in their own words and separate quotations or the client's view from the worker's own interpretations and observations.",
+        "Record only the worker's conclusions, because the client's words do not matter in documentation.",
+        "Record the client's words as such without showing who said them and when."
+      ],
+      "answer": 1,
+      "explanation": "The client's own language preserves their experience and makes the record understandable also to them. The worker's interpretations and observations should be separated from the client's expression so the record remains truthful."
+    },
+    {
+      "id": "epoch_q18",
+      "category": "Recording & documentation",
+      "difficulty": "applied",
+      "question": "A client says their information must not be disclosed to anyone. When can information be disclosed without their consent?",
+      "options": [
+        "Always, if another authority asks for it.",
+        "When the worker judges that sharing would make cooperation easier.",
+        "Never in any situation.",
+        "Mainly in situations prescribed by law, such as an immediate danger or the duty to submit a child protection notification, and the client is informed of the disclosure appropriately."
+      ],
+      "answer": 3,
+      "explanation": "In a social welfare client relationship, information is confidential and disclosure generally requires the client's consent or a statutory ground. Such exceptions include a child protection notification or immediate danger, and the worker cannot disclose information merely for their own convenience."
+    },
+    {
+      "id": "epoch_q19",
+      "category": "Recording & documentation",
+      "difficulty": "core",
+      "question": "A client asks to see the client records made about them and notices incorrect information. What can they do?",
+      "options": [
+        "The client generally has the right to inspect records concerning themselves and, for incorrect information, can request rectification.",
+        "The client has no right to see records, because they are the worker's tool.",
+        "The client can only change worker, but cannot address the entries.",
+        "Incorrect information is always deleted without trace, and the client's view is not recorded."
+      ],
+      "answer": 0,
+      "explanation": "Under the Act on the Status and Rights of Clients in Social Welfare, a client generally has the right to inspect records concerning themselves. Rectification of incorrect information is regulated separately, and a correction is made without erasing the original entry without trace."
+    },
+    {
+      "id": "epoch_q20",
+      "category": "Recording & documentation",
+      "difficulty": "applied",
+      "question": "There is an error in a record: according to the client, they did not say what the text claims. How is a correction made appropriately?",
+      "options": [
+        "The old incorrect text is deleted and replaced with new text so that the change cannot be noticed.",
+        "Nothing is done, because records must never be changed.",
+        "The record is rectified or supplemented so that it shows who made the correction, when and what was changed; the client's view may also be attached.",
+        "The client's comment is written on a separate sheet that is not attached to the document."
+      ],
+      "answer": 2,
+      "explanation": "Corrections and supplements to client records must be made so that the person who made the change, the time and the content remain visible afterwards. An incorrect entry is not erased; it is rectified, and the client's own view can be recorded alongside it."
+    },
+    {
+      "id": "epoch_q21",
+      "category": "Recording & documentation",
+      "difficulty": "core",
+      "question": "Why should social welfare records be made without delay after a client encounter?",
+      "options": [
+        "Because recording works best only a month later, when memories have settled.",
+        "So that the information is up to date for other workers, continuity of services is safeguarded and the client's legal protection is secured.",
+        "Because recording can always be outsourced to another worker afterwards.",
+        "Because recording has no effect on the service, as long as the information is eventually stored."
+      ],
+      "answer": 1,
+      "explanation": "Up-to-date recording ensures that information is available when it is needed and supports continuity of services and the client's legal protection. Recording later weakens accuracy and can jeopardise smooth care or service."
+    },
+    {
+      "id": "epoch_q22",
+      "category": "Recording & documentation",
+      "difficulty": "applied",
+      "question": "Which of the following entries follows appropriate, respectful and non-stigmatising language?",
+      "options": [
+        "The client is a difficult case who cannot behave.",
+        "The client is a junkie who lies to get money.",
+        "The client is hysterical and an unstable personality.",
+        "The client's speech became more difficult when they spoke about their financial situation; they calmed down when the matter was discussed privately."
+      ],
+      "answer": 3,
+      "explanation": "Good documentation describes concrete situations and behaviour without labels or diagnoses attached to the person. The first alternatives contain value-laden, stigmatising expressions that say more about the writer's attitudes than about the client's situation."
+    },
+    {
+      "id": "epoch_q23",
+      "category": "Recording & documentation",
+      "difficulty": "applied",
+      "question": "A client is to be given an understandable summary and goals in a participatory way. Which description is good?",
+      "options": [
+        "The summary is written in plain language without abbreviations or jargon, and goals are formulated together with the client in a concrete, measurable and time-bound way.",
+        "The summary is full of professional abbreviations so it appears competent.",
+        "Goals are set on the client's behalf without discussion and recorded vaguely.",
+        "The summary cannot be shown to the client until a manager has approved it in secret."
+      ],
+      "answer": 0,
+      "explanation": "A client-centred summary uses understandable language, and goals are set together with the client, for example following the SMART principle. Jargon, vague goals set over the client's head or secrecy weaken participation and legal protection."
+    },
+    {
+      "id": "epoch_q24",
+      "category": "Recording & documentation",
+      "difficulty": "challenge",
+      "question": "A child protection document is being prepared. Which of the following belongs in proper child protection documentation?",
+      "options": [
+        "Only the worker's personal opinion about the child's and family's situation.",
+        "The essential content of the notification and contact, the assessment of the need for child protection, the views of the different parties, and the decisions made with their grounds.",
+        "Only the parents' version of events, to avoid conflicts.",
+        "The child's own wishes are always left unrecorded, because adults make the decisions."
+      ],
+      "answer": 1,
+      "explanation": "Child protection documentation should describe, among other things, the content of the notification, the assessment carried out, the views of the parties and the decisions with their grounds. The views of the child and guardians belong in the document, and it cannot be reduced to one party's version."
+    },
+    {
+      "id": "epoch_q25",
+      "category": "Recording & documentation",
+      "difficulty": "applied",
+      "question": "A safety risk has been identified in a client's situation. Besides the safety plan, what should the record show?",
+      "options": [
+        "Only a mention that 'the matter is under control', without further details.",
+        "The risk described as dramatically as possible so the entry attracts attention.",
+        "Concrete observations, risk and protective factors, agreed safety measures, responsibilities and contact details, and how the client took part in making the plan.",
+        "Only the worker's fear of what might happen, without agreed measures."
+      ],
+      "answer": 2,
+      "explanation": "Documenting safety requires concrete observations and a clear separation of risks and protective factors. Agreed measures, responsibilities, contacts and the client's participation are also recorded so the plan can be carried out in practice."
+    },
+    {
+      "id": "epoch_q26",
+      "category": "Recording & documentation",
+      "difficulty": "challenge",
+      "question": "A social welfare worker documents information about a client. What does the principle of data minimisation mean?",
+      "options": [
+        "All possible information that might be useful someday is recorded, including matters about the client's family and neighbours.",
+        "Sensitive information is written only in the worker's own notebook, which is not returned.",
+        "Information is stored forever just to be safe.",
+        "Only necessary and appropriate information needed to handle the client's situation is recorded, and unnecessary or irrelevant personal data is not recorded."
+      ],
+      "answer": 3,
+      "explanation": "Data minimisation means recording only the information necessary for the purpose of processing. Recording unnecessary sensitive data or information about bystanders is not permitted, and processing personal data is also bounded by purpose and storage limits."
+    },
+    {
+      "id": "prismara_q01",
+      "category": "Key terms",
+      "difficulty": "core",
+      "question": "Which term describes an assessment framework that considers biological, psychological and social factors together, and how they interact?",
+      "options": [
+        "The biopsychosocial model",
+        "The biomedical model",
+        "The diagnostic model",
+        "The deficit model"
+      ],
+      "answer": 0,
+      "explanation": "The biopsychosocial model sees physical, psychological and social dimensions as intertwined and assesses them together. The biomedical model looks mainly at physical causes, the deficit model focuses on problems and shortcomings, and there is no assessment framework called the diagnostic model in social work."
+    },
+    {
+      "id": "prismara_q02",
+      "category": "Key terms",
+      "difficulty": "core",
+      "question": "Which concept describes the process of helping people gain the confidence, skills and power to influence the decisions and conditions that affect their lives?",
+      "options": [
+        "Paternalism",
+        "Empowerment",
+        "Brokerage",
+        "Fundraising"
+      ],
+      "answer": 1,
+      "explanation": "Empowerment means strengthening a person's own capacity and influence over their life. Paternalism is the opposite, deciding for someone what is good for them; brokerage means linking clients to services; fundraising has nothing to do with the concept."
+    },
+    {
+      "id": "prismara_q03",
+      "category": "Key terms",
+      "difficulty": "core",
+      "question": "What is the 'working alliance' in social work and counselling?",
+      "options": [
+        "A legal contract that obliges a client to attend every session",
+        "The collaborative bond between worker and client, together with their agreement on goals and tasks",
+        "A coalition of agencies that share responsibility for one case",
+        "The client's promise to follow the worker's advice"
+      ],
+      "answer": 1,
+      "explanation": "The working alliance combines an emotional bond of trust with agreement on the goals and tasks of the work. It is not a legal contract or a promise of obedience, and an inter-agency coalition is a network, not an alliance."
+    },
+    {
+      "id": "prismara_q04",
+      "category": "Key terms",
+      "difficulty": "core",
+      "question": "In a helping relationship, what does empathy mean?",
+      "options": [
+        "Feeling pity for a client's situation",
+        "Agreeing with everything the client says",
+        "Taking on the client's problems as one's own",
+        "Understanding the client's feelings and perspective, and communicating that understanding"
+      ],
+      "answer": 3,
+      "explanation": "Empathy is the ability to understand another person's feelings and perspective and to convey that understanding so the person feels seen. Pity keeps distance, agreeing with everything avoids honest work, and taking on the client's problems as your own blurs boundaries."
+    },
+    {
+      "id": "prismara_q05",
+      "category": "Key terms",
+      "difficulty": "core",
+      "question": "Which perspective starts from clients' abilities, resources and hopes rather than from their deficits and problems?",
+      "options": [
+        "The strengths perspective",
+        "The medical model",
+        "The deficit perspective",
+        "The paternalistic perspective"
+      ],
+      "answer": 0,
+      "explanation": "The strengths perspective explores what a person can do, knows, values and hopes for, and builds support on those resources. The deficit perspective and the medical model focus on what is missing or wrong, while paternalism decides for the person instead of working with their capacities."
+    },
+    {
+      "id": "prismara_q06",
+      "category": "Key terms",
+      "difficulty": "core",
+      "question": "What does resilience mean?",
+      "options": [
+        "Avoiding every stressful situation",
+        "A fixed trait that only some people are born with",
+        "The capacity to adapt, cope and recover in the face of adversity",
+        "Refusing help in order to stay independent"
+      ],
+      "answer": 2,
+      "explanation": "Resilience is the capacity to adapt and recover when facing difficulty, and it can be strengthened through relationships and resources. It is not about avoiding all stress, it is not a fixed trait, and refusing help is not a sign of resilience."
+    },
+    {
+      "id": "prismara_q07",
+      "category": "Key terms",
+      "difficulty": "core",
+      "question": "What are protective factors?",
+      "options": [
+        "Circumstances that guarantee a person will never face difficulties",
+        "Resources or conditions that reduce the impact of risk and support wellbeing",
+        "Signs that a problem has already become severe",
+        "Sanctions meant to deter risky behaviour"
+      ],
+      "answer": 1,
+      "explanation": "Protective factors are resources such as supportive relationships, stable housing or coping skills that buffer risk and strengthen wellbeing. They do not guarantee a trouble-free life, and they are different from warning signs or punishments."
+    },
+    {
+      "id": "prismara_q08",
+      "category": "Key terms",
+      "difficulty": "core",
+      "question": "What is a risk factor?",
+      "options": [
+        "Any difference from the majority culture",
+        "Proof that a negative outcome will happen",
+        "Only a genetic or biological feature",
+        "A characteristic, event or condition that increases the likelihood of a negative outcome"
+      ],
+      "answer": 3,
+      "explanation": "A risk factor is something that statistically raises the chance of a harmful outcome, such as school absence or isolation. It is not proof that harm will occur, it can be social or psychological as well as biological, and difference from the majority is not in itself a risk."
+    },
+    {
+      "id": "prismara_q09",
+      "category": "Key terms",
+      "difficulty": "applied",
+      "question": "Which term - ennaltaehkäisy in Finnish - describes prevention aimed at an entire population, such as a media-literacy lesson given to every pupil in a school?",
+      "options": [
+        "Universal prevention",
+        "Selective prevention",
+        "Indicated prevention",
+        "Tertiary prevention"
+      ],
+      "answer": 0,
+      "explanation": "Universal prevention is offered to everyone in a population regardless of individual risk. Selective prevention targets groups with elevated risk, indicated prevention targets individuals already showing early signs, and tertiary prevention refers to treatment or rehabilitation after a problem has developed."
+    },
+    {
+      "id": "prismara_q10",
+      "category": "Key terms",
+      "difficulty": "applied",
+      "question": "A peer-support group is offered to young people who are caring for an ill parent - not to every pupil, and not only to those already in crisis. Which level of prevention is this?",
+      "options": [
+        "Universal prevention",
+        "Indicated prevention",
+        "Selective prevention",
+        "Tertiary prevention"
+      ],
+      "answer": 2,
+      "explanation": "Selective prevention is aimed at a subgroup whose circumstances put them at higher risk than the general population. Universal prevention would address all pupils, indicated prevention would target those already showing clear difficulties, and tertiary prevention comes after a condition has developed."
+    },
+    {
+      "id": "prismara_q11",
+      "category": "Key terms",
+      "difficulty": "applied",
+      "question": "Which term describes prevention targeted at individuals who already show clear early signs of a problem, such as a pupil whose school attendance is collapsing?",
+      "options": [
+        "Universal prevention",
+        "Indicated prevention",
+        "Selective prevention",
+        "Structural prevention"
+      ],
+      "answer": 1,
+      "explanation": "Indicated prevention responds to identifiable early signs in a specific person before the problem becomes entrenched. Selective prevention targets at-risk groups rather than individuals showing signs, universal prevention addresses everyone, and 'structural prevention' is not one of the three standard levels."
+    },
+    {
+      "id": "prismara_q12",
+      "category": "Key terms",
+      "difficulty": "core",
+      "question": "What is psychoeducation?",
+      "options": [
+        "Interpreting clients' unconscious conflicts",
+        "Training clients to diagnose their friends and family",
+        "A written examination on psychological theories",
+        "Giving people understandable information about feelings, conditions and coping so they can understand and manage their situation"
+      ],
+      "answer": 3,
+      "explanation": "Psychoeducation provides accessible knowledge - for example about how stress or empathic mirroring works - so people can make sense of their experience and cope better. It is not interpretation of the unconscious, not a diagnostic training, and not an exam."
+    },
+    {
+      "id": "prismara_q13",
+      "category": "Key terms",
+      "difficulty": "applied",
+      "question": "A worker asks a client: 'On a scale from 0 to 10, how important is this change to you - and what would move it one step higher?' Which method does this question illustrate?",
+      "options": [
+        "Motivational interviewing",
+        "Psychoanalysis",
+        "Behavioural exposure",
+        "Cognitive restructuring"
+      ],
+      "answer": 0,
+      "explanation": "Motivational interviewing is a collaborative, goal-oriented style that evokes and strengthens the person's own reasons for change; importance and confidence rulers are typical tools. Psychoanalysis interprets the unconscious, exposure deliberately confronts feared situations, and cognitive restructuring targets unhelpful thoughts directly."
+    },
+    {
+      "id": "prismara_q14",
+      "category": "Key terms",
+      "difficulty": "applied",
+      "question": "A worker asks: 'Tell me about a time when this problem did not happen - what were you doing differently then?' Which approach does this question come from?",
+      "options": [
+        "Psychodynamic therapy",
+        "Behavioural exposure",
+        "Solution-focused brief therapy",
+        "Medical treatment"
+      ],
+      "answer": 2,
+      "explanation": "Solution-focused brief therapy looks for exceptions to the problem and builds on what already works. A psychodynamic approach would explore earlier experiences, exposure would deliberately confront a feared situation, and medical treatment is not a conversational method."
+    },
+    {
+      "id": "prismara_q15",
+      "category": "Key terms",
+      "difficulty": "core",
+      "question": "Which approach treats problems as separate from the person and uses externalising conversations so that people can rewrite their preferred stories?",
+      "options": [
+        "Behaviour modification",
+        "Narrative therapy",
+        "Psychoanalysis",
+        "The biomedical model"
+      ],
+      "answer": 1,
+      "explanation": "Narrative therapy externalises the problem - for example naming an inner critic or a 'mirror reflex' - so the person is not defined by it and can author a preferred story. Behaviour modification changes consequences, psychoanalysis seeks insight into unconscious conflict, and the biomedical model locates problems in the body."
+    },
+    {
+      "id": "prismara_q16",
+      "category": "Key terms",
+      "difficulty": "core",
+      "question": "Which term describes understanding a person's difficulties within their relationships, family, school or workplace and wider network, rather than as something located only inside the individual?",
+      "options": [
+        "Individual deficit approach",
+        "Trait approach",
+        "Symptom-focused approach",
+        "Systemic approach"
+      ],
+      "answer": 3,
+      "explanation": "The systemic approach sees people as part of interacting systems, so a child's behaviour is understood in the context of family, school and community. The individual deficit and trait approaches locate the problem inside the person, and a symptom-focused approach concentrates on the complaint without its relational context."
+    },
+    {
+      "id": "prismara_q17",
+      "category": "Key terms",
+      "difficulty": "core",
+      "question": "What does multi-professional collaboration mean?",
+      "options": [
+        "Professionals from different fields working together, sharing expertise and planning support jointly with the client",
+        "Several professionals competing to take the same client",
+        "A single professional working alone to avoid conflict",
+        "Only doctors and nurses cooperating in a hospital"
+      ],
+      "answer": 0,
+      "explanation": "Multi-professional collaboration means different professionals - such as a social worker, teacher and health professional - plan and work together with the client's participation. It is not competition or solo work, and it is not limited to medical settings."
+    },
+    {
+      "id": "prismara_q18",
+      "category": "Key terms",
+      "difficulty": "core",
+      "question": "What is a network meeting?",
+      "options": [
+        "A computer networking course for social workers",
+        "A meeting where only the client and the worker speak",
+        "A coordinated meeting of the people involved with a client - family, professionals and others - to share views and plan support together",
+        "A meeting to decide whether to close a case"
+      ],
+      "answer": 2,
+      "explanation": "A network meeting brings together the client's family, chosen family, professionals and other important people to share perspectives and agree on support together. It is wider than a one-to-one session and is not simply a case-closing decision, and it has nothing to do with computer networks."
+    },
+    {
+      "id": "prismara_q19",
+      "category": "Key terms",
+      "difficulty": "applied",
+      "question": "In Finnish social and health services, what does palveluohjaus (service guidance) mean?",
+      "options": [
+        "Selling private services to clients",
+        "Helping clients navigate and coordinate services so they receive the support they need, without taking over their decisions",
+        "Deciding for the client which service is best",
+        "Acting as a lawyer in court for a client"
+      ],
+      "answer": 1,
+      "explanation": "Palveluohjaus (service guidance or case management) helps people find, access and coordinate the services they need while keeping their right to decide. It is not selling services, not deciding on the client's behalf, and not legal representation."
+    },
+    {
+      "id": "prismara_q20",
+      "category": "Key terms",
+      "difficulty": "applied",
+      "question": "A worker supports a client in challenging a decision they believe is unfair and helps them make their case to the relevant body, speaking on their behalf only with their consent. Which method is this?",
+      "options": [
+        "Brokerage",
+        "Supervision",
+        "Mediation",
+        "Advocacy"
+      ],
+      "answer": 3,
+      "explanation": "Advocacy stands with or for a client to uphold their rights and make their voice heard. Brokerage links a client to services, supervision is professional support for the worker, and mediation aims to resolve conflict between parties."
+    },
+    {
+      "id": "prismara_q21",
+      "category": "Key terms",
+      "difficulty": "core",
+      "question": "What is a referral?",
+      "options": [
+        "Directing or connecting a client to another service or professional for assessment or support, with their consent",
+        "A formal diagnosis made by a social worker",
+        "A penalty for missing an appointment",
+        "A type of counselling contract"
+      ],
+      "answer": 0,
+      "explanation": "A referral passes a client's need to another appropriate service or professional, ideally with the client's consent and involvement. Social workers do not make medical diagnoses, and a referral is not a sanction or a contract."
+    },
+    {
+      "id": "prismara_q22",
+      "category": "Key terms",
+      "difficulty": "core",
+      "question": "What is informed consent?",
+      "options": [
+        "A form the worker signs to confirm a client attended",
+        "An agreement given by a client's relatives on the client's behalf",
+        "A client's voluntary agreement to a service or intervention after receiving clear information about it, including risks, alternatives and the right to refuse",
+        "A court order requiring a person to accept treatment"
+      ],
+      "answer": 2,
+      "explanation": "Informed consent means the client agrees voluntarily after understanding what is proposed, why, what the alternatives are and that they may say no. It cannot be given on an adult client's behalf by relatives, it is not attendance verification, and a court order is not consent."
+    },
+    {
+      "id": "prismara_q23",
+      "category": "Key terms",
+      "difficulty": "applied",
+      "question": "Which statement best describes the duty of confidentiality in social work?",
+      "options": [
+        "A worker must never share information with anyone under any circumstances",
+        "Confidentiality applies only to written records, not to conversations",
+        "Information is shared only with the client's consent or when the law, safety or serious risk requires it, and clients are told about these limits",
+        "A client decides whether the worker may keep their information private"
+      ],
+      "answer": 2,
+      "explanation": "Confidentiality protects client information, but it is not absolute: consent, legal duties or serious safety concerns can require sharing, and clients should be told this from the start. It covers conversations as well as records, and the duty belongs to the worker rather than being optional for the client."
+    },
+    {
+      "id": "prismara_q24",
+      "category": "Key terms",
+      "difficulty": "applied",
+      "question": "A worker begins a friendship with a client and accepts expensive gifts from them. Which professional issue does this raise?",
+      "options": [
+        "Networking",
+        "Advocacy",
+        "Brokerage",
+        "A dual relationship that blurs professional boundaries"
+      ],
+      "answer": 3,
+      "explanation": "When a professional relationship is combined with another role such as friendship, or with gifts that create obligation, it becomes a dual relationship that can harm trust and the client's interests. Networking, advocacy and brokerage are legitimate professional activities that do not involve personal entanglement or gifts."
+    },
+    {
+      "id": "prismara_q25",
+      "category": "Key terms",
+      "difficulty": "core",
+      "question": "What is a kuraattori?",
+      "options": [
+        "A school social worker who supports pupils' wellbeing, attendance, friendships and cooperation with families and teachers",
+        "A school subject teacher of ethics",
+        "A private tutor paid by parents",
+        "A medical doctor who treats only teachers"
+      ],
+      "answer": 0,
+      "explanation": "The kuraattori is the school's social worker, providing pupil welfare support and working with pupils, families, teachers and other professionals. The term does not refer to a teacher, a private tutor or a doctor."
+    },
+    {
+      "id": "prismara_q26",
+      "category": "Key terms",
+      "difficulty": "core",
+      "question": "What does the Finnish term itsemääräämisoikeus mean?",
+      "options": [
+        "The duty to obey a social worker's plan",
+        "The right of the state to decide for a person",
+        "A person's right to self-determination - to make their own decisions about their own life and care",
+        "The obligation to keep a client's secrets forever"
+      ],
+      "answer": 2,
+      "explanation": "Itsemääräämisoikeus is the right to self-determination: people have the right to decide about their own life, care and services, and workers must respect that right. It is the opposite of obeying orders or state control, and it is not the same as the duty of confidentiality."
+    }
+  ]
+}

@@ -1,0 +1,368 @@
+{
+  "questions": [
+    {
+      "id": "epoch_q01",
+      "category": "Service systems",
+      "difficulty": "core",
+      "question": "Which of the following best describes the task of a hyvinvointialue (wellbeing services county) in Finland?",
+      "options": [
+        "It is responsible for organising public social and health services and rescue services.",
+        "It grants the national benefits paid by Kela, such as general housing allowance and child benefit.",
+        "It decides on residence permits and citizenship applications.",
+        "It organises only early childhood education and basic schooling."
+      ],
+      "answer": 0,
+      "explanation": "Wellbeing services counties organise public social welfare and health care as well as rescue services. Kela handles national social security benefits, the Finnish Immigration Service decides on residence permits, and municipalities remain responsible for early childhood education and schools."
+    },
+    {
+      "id": "epoch_q02",
+      "category": "Service systems",
+      "difficulty": "core",
+      "question": "A client wants advice on the general housing allowance (yleinen asumistuki) and sickness allowance (sairauspäiväraha). Where are these benefits handled?",
+      "options": [
+        "At the wellbeing services county's social services office",
+        "At Kela",
+        "At the Finnish Immigration Service (Maahanmuuttovirasto)",
+        "At the municipality's education department"
+      ],
+      "answer": 1,
+      "explanation": "General housing allowance, sickness allowance and child benefit are national social security benefits administered by Kela, and applications are submitted to Kela. Wellbeing services counties organise social and health services, while the Immigration Service handles residence permits."
+    },
+    {
+      "id": "epoch_q03",
+      "category": "Service systems",
+      "difficulty": "applied",
+      "question": "Under the Social Welfare Act (sosiaalihuoltolaki), a concerned person can submit a notification about someone's need for support. What happens next?",
+      "options": [
+        "The notification always leads immediately to taking the person into care.",
+        "The notification is processed only if the person making it is a relative.",
+        "The notifier always receives a copy of all the client's records.",
+        "The competent authority assesses whether the person needs social welfare services and, if necessary, carries out a service needs assessment."
+      ],
+      "answer": 3,
+      "explanation": "A notification under the Social Welfare Act triggers an assessment by the authority of whether social welfare services are needed and, where necessary, a service needs assessment. It does not automatically lead to care orders, nor does it give the notifier a right to the client's records."
+    },
+    {
+      "id": "epoch_q04",
+      "category": "Service systems",
+      "difficulty": "core",
+      "question": "In their work, a professional has reason to suspect that a child needs child protection. How should they proceed under the Child Welfare Act?",
+      "options": [
+        "Discuss the matter first with other clients.",
+        "Wait until the suspicion is completely confirmed.",
+        "Make the notification only with the parents' consent.",
+        "Submit a child protection notification without delay to the child protection authority, notwithstanding confidentiality rules."
+      ],
+      "answer": 3,
+      "explanation": "The Child Welfare Act obliges professionals to notify child protection without delay when there is reason to suspect a child needs protection, and the notification does not require the parents' consent. The duty applies notwithstanding confidentiality: information may be disclosed in order to make the notification."
+    },
+    {
+      "id": "epoch_q05",
+      "category": "Service systems",
+      "difficulty": "applied",
+      "question": "Which description of school and student welfare services (opiskeluhuolto) and the work of the kuraattori is correct?",
+      "options": [
+        "The kuraattori is a social welfare expert in student welfare who supports the pupil's wellbeing, schooling and relationships through conversations and multi-professional cooperation.",
+        "The kuraattori makes psychiatric diagnoses and prescribes medication when needed.",
+        "The kuraattori's main task is to organise school surveillance and punishments for breaking school rules.",
+        "Student welfare is a service provided only by Kela."
+      ],
+      "answer": 0,
+      "explanation": "The kuraattori is the social welfare professional in student welfare, offering discussion support and working with teachers, health staff and families to support the pupil's wellbeing and schooling. Diagnoses and medication belong to health-care professionals, and student welfare is organised by education providers together with wellbeing services counties, not by Kela."
+    },
+    {
+      "id": "epoch_q06",
+      "category": "Service systems",
+      "difficulty": "core",
+      "question": "A pupil wants to talk about sleeping difficulties and physical health at school. Whom should they primarily be guided to within student welfare?",
+      "options": [
+        "The kuraattori, because health care is not part of student welfare.",
+        "The school health nurse (kouluterveydenhoitaja); student welfare health care is part of primary health care.",
+        "Always the child protection emergency service.",
+        "Kela's customer service."
+      ],
+      "answer": 1,
+      "explanation": "Student welfare health care, including school and student health care, is part of primary health care and is delivered by public health nurses and doctors. The kuraattori is a social welfare expert and does not assess physical health."
+    },
+    {
+      "id": "epoch_q07",
+      "category": "Service systems",
+      "difficulty": "applied",
+      "question": "A client has prolonged low mood and increased substance use. Where do mental health and substance use services mainly belong in the Finnish service system, and what should the social worker do?",
+      "options": [
+        "They belong solely to NGOs, so public referral is unnecessary.",
+        "They are available only from private health care at full price.",
+        "The wellbeing services county's social and health care organises them; the social worker maps the situation and guides the client to an assessment of treatment needs and, if needed, specialised care.",
+        "They are handled by Kela, which also writes referrals to specialised care."
+      ],
+      "answer": 2,
+      "explanation": "Mental health and substance use services are organised within the wellbeing services county's social and health care, from primary-level assessment and care to specialised care when needed. Kela does not write referrals or provide treatment, and NGOs complement rather than replace public services."
+    },
+    {
+      "id": "epoch_q08",
+      "category": "Service systems",
+      "difficulty": "applied",
+      "question": "A long-term unemployed client receives labour market subsidy (työmarkkinatuki) and wants to find work. Which description is correct?",
+      "options": [
+        "The employer pays the labour market subsidy, and Kela always draws up the employment plan.",
+        "The labour market subsidy cannot be paid if the client is a social welfare client of the wellbeing services county.",
+        "Kela pays the labour market subsidy, while employment services and the employment plan are organised by employment authorities together with other actors.",
+        "Employment services belong to the Finnish Immigration Service."
+      ],
+      "answer": 2,
+      "explanation": "The labour market subsidy is a social security benefit paid by Kela, while employment services support job-seeking and the preparation of an employment plan. An employer does not pay the subsidy, and being a social welfare client does not prevent receiving it."
+    },
+    {
+      "id": "epoch_q09",
+      "category": "Service systems",
+      "difficulty": "applied",
+      "question": "The aim is to support a person with a long-term disability to live independently and participate in society. Which description of disability services (vammaispalvelut) is correct?",
+      "options": [
+        "Disability services are granted only by Kela and are not part of wellbeing services counties.",
+        "Disability services mean only institutional care.",
+        "Wellbeing services counties organise disability services, and their aim is to promote the person's independent coping, participation and equality.",
+        "Disability services are available only to clients of child protection."
+      ],
+      "answer": 2,
+      "explanation": "Disability services are organised by wellbeing services counties to promote independent coping, participation and equality for people with disabilities. They are not limited to institutional care or child protection clients, and Kela does not organise them."
+    },
+    {
+      "id": "epoch_q10",
+      "category": "Service systems",
+      "difficulty": "applied",
+      "question": "An older person's ability to cope at home is weakening, and a concern arises. Which description of services for older people is correct?",
+      "options": [
+        "Home care can be arranged only if the older person moves into assisted living.",
+        "Services for older people are always free for everyone over 65.",
+        "The wellbeing services county organises services for older people, and a service needs assessment can lead to home care and other support for living at home.",
+        "Services for older people belong solely to NGOs, because municipalities have no duty to arrange them."
+      ],
+      "answer": 2,
+      "explanation": "Wellbeing services counties are responsible for social and health services for older people, and a service needs assessment guides decisions on home care and other support. The services do not require moving into assisted living and are not automatically free for everyone, although NGOs may complement them."
+    },
+    {
+      "id": "epoch_q11",
+      "category": "Service systems",
+      "difficulty": "challenge",
+      "question": "Which of the following statements about immigration and integration actors in Finland is correct?",
+      "options": [
+        "The Finnish Immigration Service (Maahanmuuttovirasto) is responsible for organising integration training in every municipality.",
+        "The Finnish Immigration Service decides on residence permits and citizenship matters, while integration is promoted by municipalities, wellbeing services counties, employment services, Kela, educational institutions and NGOs.",
+        "Promoting integration belongs solely to the Finnish Immigration Service.",
+        "Kela decides on residence permits, while integration services are the responsibility of wellbeing services counties."
+      ],
+      "answer": 1,
+      "explanation": "The Finnish Immigration Service is the authority that decides, among other things, on residence permits and citizenship. Integration is a multi-actor field involving municipalities, wellbeing services counties, employment services, Kela, educational institutions and NGOs."
+    },
+    {
+      "id": "epoch_q12",
+      "category": "Service systems",
+      "difficulty": "core",
+      "question": "What is the role of NGOs and the third sector in social and health care in Finland?",
+      "options": [
+        "NGOs entirely replace the public sector's statutory services.",
+        "NGOs have hardly any role in social and health care.",
+        "NGOs provide only fee-charging specialised medical care.",
+        "NGOs complement public services by offering, for example, low-threshold support, peer support and advocacy, but they do not remove the public sector's responsibility."
+      ],
+      "answer": 3,
+      "explanation": "The third sector offers peer support, low-threshold meeting places and advocacy alongside public services. However, NGOs do not replace the public sector's statutory duty to organise services."
+    },
+    {
+      "id": "epoch_q13",
+      "category": "Service systems",
+      "difficulty": "challenge",
+      "question": "A client simultaneously receives child protection open-care support, student welfare support and mental health services. What is good practice in service coordination (palveluohjaus)?",
+      "options": [
+        "Goals are agreed together with the client and those close to them, a responsible worker is named, and information exchange is agreed based on the client's consent and necessity.",
+        "Each actor works separately and avoids all contact so the client's situation does not become complicated.",
+        "All information about the client is shared with all actors just in case, without separate consideration.",
+        "The worker decides on the client's behalf which services the client must commit to."
+      ],
+      "answer": 0,
+      "explanation": "In service coordination, client-centred goal agreement, naming a responsible worker and multi-professional cooperation are central. Information is shared only as necessary and mainly with the client's consent, and the worker does not decide on the client's behalf."
+    },
+    {
+      "id": "epoch_q14",
+      "category": "Recording & documentation",
+      "difficulty": "core",
+      "question": "What is a central purpose of social welfare client records (asiakasasiakirjat)?",
+      "options": [
+        "They allow the worker to monitor the client's private life also during leisure time.",
+        "They safeguard continuity of services and the client's legal protection, enable multi-professional cooperation and can be reviewed by the client.",
+        "They are made mainly for administrative statistics and have little significance for the client.",
+        "Their confidentiality exists only for the worker's sake, and the client has no right to them."
+      ],
+      "answer": 1,
+      "explanation": "Client records exist to safeguard continuity of care and services, the client's legal protection and multi-professional cooperation. They are not surveillance or mere statistics, and the client generally has the right to inspect records concerning themselves."
+    },
+    {
+      "id": "epoch_q15",
+      "category": "Recording & documentation",
+      "difficulty": "core",
+      "question": "What does the biopsychosocial framework mean when documenting a client's situation?",
+      "options": [
+        "The client's situation is examined through biological, psychological and social dimensions and their interaction.",
+        "Only medical diagnoses and medication are recorded.",
+        "The focus is solely on the client's financial situation.",
+        "The client's information is merged into one free-form narrative without any structure."
+      ],
+      "answer": 0,
+      "explanation": "The biopsychosocial model considers the connections between body, mind, social relationships and environment in the client's situation. It is not limited to diagnoses or finances, but helps structure the situation holistically."
+    },
+    {
+      "id": "epoch_q16",
+      "category": "Recording & documentation",
+      "difficulty": "applied",
+      "question": "Which of the following record entries is an observation rather than an interpretation?",
+      "options": [
+        "The client is difficult and manipulative.",
+        "The client is clearly depressed and anxious.",
+        "The client said they slept two hours last night, yawned several times and asked for the questions to be repeated.",
+        "The client hates social services and is trying to evade responsibility."
+      ],
+      "answer": 2,
+      "explanation": "An observation describes what was seen and heard: what the client reported and how they acted in the situation. Interpretations and characterisations such as 'difficult', 'depressed' or 'hates' go beyond observation and do not accurately describe the client's actions."
+    },
+    {
+      "id": "epoch_q17",
+      "category": "Recording & documentation",
+      "difficulty": "applied",
+      "question": "A client describes their situation in their own words. How should the worker record this?",
+      "options": [
+        "Translate the client's expression into professional jargon so the text looks expert.",
+        "Record the client's account in their own words and separate quotations or the client's view from the worker's own interpretations and observations.",
+        "Record only the worker's conclusions, because the client's words do not matter in documentation.",
+        "Record the client's words as such without showing who said them and when."
+      ],
+      "answer": 1,
+      "explanation": "The client's own language preserves their experience and makes the record understandable also to them. The worker's interpretations and observations should be separated from the client's expression so the record remains truthful."
+    },
+    {
+      "id": "epoch_q18",
+      "category": "Recording & documentation",
+      "difficulty": "applied",
+      "question": "A client says their information must not be disclosed to anyone. When can information be disclosed without their consent?",
+      "options": [
+        "Always, if another authority asks for it.",
+        "When the worker judges that sharing would make cooperation easier.",
+        "Never in any situation.",
+        "Mainly in situations prescribed by law, such as an immediate danger or the duty to submit a child protection notification, and the client is informed of the disclosure appropriately."
+      ],
+      "answer": 3,
+      "explanation": "In a social welfare client relationship, information is confidential and disclosure generally requires the client's consent or a statutory ground. Such exceptions include a child protection notification or immediate danger, and the worker cannot disclose information merely for their own convenience."
+    },
+    {
+      "id": "epoch_q19",
+      "category": "Recording & documentation",
+      "difficulty": "core",
+      "question": "A client asks to see the client records made about them and notices incorrect information. What can they do?",
+      "options": [
+        "The client generally has the right to inspect records concerning themselves and, for incorrect information, can request rectification.",
+        "The client has no right to see records, because they are the worker's tool.",
+        "The client can only change worker, but cannot address the entries.",
+        "Incorrect information is always deleted without trace, and the client's view is not recorded."
+      ],
+      "answer": 0,
+      "explanation": "Under the Act on the Status and Rights of Clients in Social Welfare, a client generally has the right to inspect records concerning themselves. Rectification of incorrect information is regulated separately, and a correction is made without erasing the original entry without trace."
+    },
+    {
+      "id": "epoch_q20",
+      "category": "Recording & documentation",
+      "difficulty": "applied",
+      "question": "There is an error in a record: according to the client, they did not say what the text claims. How is a correction made appropriately?",
+      "options": [
+        "The old incorrect text is deleted and replaced with new text so that the change cannot be noticed.",
+        "Nothing is done, because records must never be changed.",
+        "The record is rectified or supplemented so that it shows who made the correction, when and what was changed; the client's view may also be attached.",
+        "The client's comment is written on a separate sheet that is not attached to the document."
+      ],
+      "answer": 2,
+      "explanation": "Corrections and supplements to client records must be made so that the person who made the change, the time and the content remain visible afterwards. An incorrect entry is not erased; it is rectified, and the client's own view can be recorded alongside it."
+    },
+    {
+      "id": "epoch_q21",
+      "category": "Recording & documentation",
+      "difficulty": "core",
+      "question": "Why should social welfare records be made without delay after a client encounter?",
+      "options": [
+        "Because recording works best only a month later, when memories have settled.",
+        "So that the information is up to date for other workers, continuity of services is safeguarded and the client's legal protection is secured.",
+        "Because recording can always be outsourced to another worker afterwards.",
+        "Because recording has no effect on the service, as long as the information is eventually stored."
+      ],
+      "answer": 1,
+      "explanation": "Up-to-date recording ensures that information is available when it is needed and supports continuity of services and the client's legal protection. Recording later weakens accuracy and can jeopardise smooth care or service."
+    },
+    {
+      "id": "epoch_q22",
+      "category": "Recording & documentation",
+      "difficulty": "applied",
+      "question": "Which of the following entries follows appropriate, respectful and non-stigmatising language?",
+      "options": [
+        "The client is a difficult case who cannot behave.",
+        "The client is a junkie who lies to get money.",
+        "The client is hysterical and an unstable personality.",
+        "The client's speech became more difficult when they spoke about their financial situation; they calmed down when the matter was discussed privately."
+      ],
+      "answer": 3,
+      "explanation": "Good documentation describes concrete situations and behaviour without labels or diagnoses attached to the person. The first alternatives contain value-laden, stigmatising expressions that say more about the writer's attitudes than about the client's situation."
+    },
+    {
+      "id": "epoch_q23",
+      "category": "Recording & documentation",
+      "difficulty": "applied",
+      "question": "A client is to be given an understandable summary and goals in a participatory way. Which description is good?",
+      "options": [
+        "The summary is written in plain language without abbreviations or jargon, and goals are formulated together with the client in a concrete, measurable and time-bound way.",
+        "The summary is full of professional abbreviations so it appears competent.",
+        "Goals are set on the client's behalf without discussion and recorded vaguely.",
+        "The summary cannot be shown to the client until a manager has approved it in secret."
+      ],
+      "answer": 0,
+      "explanation": "A client-centred summary uses understandable language, and goals are set together with the client, for example following the SMART principle. Jargon, vague goals set over the client's head or secrecy weaken participation and legal protection."
+    },
+    {
+      "id": "epoch_q24",
+      "category": "Recording & documentation",
+      "difficulty": "challenge",
+      "question": "A child protection document is being prepared. Which of the following belongs in proper child protection documentation?",
+      "options": [
+        "Only the worker's personal opinion about the child's and family's situation.",
+        "The essential content of the notification and contact, the assessment of the need for child protection, the views of the different parties, and the decisions made with their grounds.",
+        "Only the parents' version of events, to avoid conflicts.",
+        "The child's own wishes are always left unrecorded, because adults make the decisions."
+      ],
+      "answer": 1,
+      "explanation": "Child protection documentation should describe, among other things, the content of the notification, the assessment carried out, the views of the parties and the decisions with their grounds. The views of the child and guardians belong in the document, and it cannot be reduced to one party's version."
+    },
+    {
+      "id": "epoch_q25",
+      "category": "Recording & documentation",
+      "difficulty": "applied",
+      "question": "A safety risk has been identified in a client's situation. Besides the safety plan, what should the record show?",
+      "options": [
+        "Only a mention that 'the matter is under control', without further details.",
+        "The risk described as dramatically as possible so the entry attracts attention.",
+        "Concrete observations, risk and protective factors, agreed safety measures, responsibilities and contact details, and how the client took part in making the plan.",
+        "Only the worker's fear of what might happen, without agreed measures."
+      ],
+      "answer": 2,
+      "explanation": "Documenting safety requires concrete observations and a clear separation of risks and protective factors. Agreed measures, responsibilities, contacts and the client's participation are also recorded so the plan can be carried out in practice."
+    },
+    {
+      "id": "epoch_q26",
+      "category": "Recording & documentation",
+      "difficulty": "challenge",
+      "question": "A social welfare worker documents information about a client. What does the principle of data minimisation mean?",
+      "options": [
+        "All possible information that might be useful someday is recorded, including matters about the client's family and neighbours.",
+        "Sensitive information is written only in the worker's own notebook, which is not returned.",
+        "Information is stored forever just to be safe.",
+        "Only necessary and appropriate information needed to handle the client's situation is recorded, and unnecessary or irrelevant personal data is not recorded."
+      ],
+      "answer": 3,
+      "explanation": "Data minimisation means recording only the information necessary for the purpose of processing. Recording unnecessary sensitive data or information about bystanders is not permitted, and processing personal data is also bounded by purpose and storage limits."
+    }
+  ]
+}

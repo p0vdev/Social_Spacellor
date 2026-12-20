@@ -1,0 +1,909 @@
+{
+  "id": "epoch_mirel_vere",
+  "name": "Mirel Vere",
+  "planetId": "epoch",
+  "role": "family_counselling",
+  "species": "Chronid",
+  "pronouns": "she/her",
+  "ageStage": "Mid-life, caring for her grandmother and mothering a teenager",
+  "tagline": "How many ages am I to you today, love?",
+  "summary": "Mirel holds the household together while caring for Grandmother Ossa, who remembers Mirel as a child, a young bride and a stranger all at once. Working at the archive bindery and parenting Tilo, Mirel is running on empty; she loves her grandmother fiercely and wants care shared without losing Ossa's dignity.",
+  "portrait": {
+    "body": "pear",
+    "limbs": "stubby",
+    "eyes": "lantern",
+    "mouth": "soft",
+    "pattern": "stripes",
+    "primary": "#8f7bd8",
+    "secondary": "#2e2055",
+    "accent": "#f9e79f"
+  },
+  "situation": {
+    "developmentalStage": "Mid-adulthood: caring across generations and renegotiating family roles",
+    "serviceNeeds": [
+      "family counselling",
+      "carer support and respite",
+      "home-care coordination",
+      "shared reality anchors and routines",
+      "network meeting",
+      "sleep and rest support"
+    ],
+    "preventionLevel": "indicated",
+    "wishes": [
+      "To keep Ossa at home safely, if that is still possible",
+      "To be recognised as her granddaughter, not only her carer",
+      "For the family to share the load without a fight",
+      "To sleep through one night without listening for the door"
+    ],
+    "biological": "Exhausted, sleeping in fragments and listening for the door; headaches and skipped meals; generally healthy but running on adrenaline.",
+    "psychological": "Loves Ossa deeply and carries guilt and grief: she is sometimes a child, sometimes a bride, sometimes a stranger to the woman who raised her. She snaps with frustration and then blames herself, wishing she could just be the granddaughter again.",
+    "social": "Lives with grandmother Ossa, partner Bran and son Tilo; brother Dain helps at weekends but disagrees about care; home-care visits are minimal. Mornings swirl around Ossa's overlapping ages, and Mirel's employer at the bindery has been flexible so far.",
+    "riskFactors": [
+      "Night-time walking and household safety",
+      "Carer exhaustion and burnout",
+      "Role strain and family conflict over care",
+      "Tilo unsettled when Ossa does not recognise him",
+      "Risk of restrictive or unsafe 'solutions' if support is not found"
+    ],
+    "protectiveFactors": [
+      "Strong family love and loyalty",
+      "Partner Bran and son Tilo at home",
+      "Brother Dain willing to help on weekends",
+      "Stable housing and employment",
+      "Ossa's own routines and preferences (blue cup, west window, folding cloth)",
+      "Existing contact with home care"
+    ],
+    "strengths": [
+      "Deep compassion",
+      "Organised household anchor",
+      "Honest about her limits",
+      "Loyalty to Ossa's wishes",
+      "Practical problem-solver"
+    ]
+  },
+  "hidden": { "trust": 35, "needs": 28, "risk": 60, "motivation": 56, "resources": 42 },
+  "methods": ["family counselling", "network meeting", "solution-focused questions", "carer support and psychoeducation", "shared reality anchors", "family mediation"],
+  "political": {
+    "isLeader": false,
+    "stakes": "Whether families caring across overlapping ages get respite and home care on Epoch depends on the care budget and time-anomaly policy now being debated."
+  },
+  "sessions": [
+    {
+      "id": "s1",
+      "visit": 1,
+      "title": "First meeting: How many ages am I?",
+      "kind": "initial",
+      "durationMin": 75,
+      "summary": "The family gathers around Grandmother Ossa, who remembers Mirel as a child, a bride and a stranger all at once; everyone's voice needs a place at the table.",
+      "requestMessage": "Our home-care visitor said family counselling might help. My grandmother Ossa lives with us, and she remembers me at different ages — sometimes I'm eight, sometimes a bride, sometimes nobody she knows. My son and partner are worn thin too. I don't want to fight about care. I want us to find a way. — Mirel Vere",
+      "requires": { "session": null, "flagsAll": [], "flagsAny": [], "notFlags": [], "minTrust": null, "maxTrust": null },
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "client",
+          "text": "Mirel sits on the edge of the chair, hands wrapped around a mug. 'This morning Grandmother Ossa asked me where little Mirel was, and offered me breakfast as if I were eight. Then she looked straight at Bran and asked who I was. She remembers me as a child, as a young bride, as a stranger — all in one morning. I don't know how to answer her. I don't know how to get through a day.'",
+          "options": [
+            {
+              "text": "You are carrying a lot of mornings like that one. Before we look for solutions, I'd like to hear how each of you experiences life with Ossa — Mirel, Bran, Tilo — and what matters most to you.",
+              "quality": "best",
+              "score": 4,
+              "method": "Family systems joining and agenda exploration",
+              "effects": { "trust": 8, "needs": 5, "risk": -2, "motivation": 4 },
+              "feedback": "Acknowledges the weight Mirel carries and opens the meeting to the whole family, respecting that everyone's perspective matters.",
+              "next": "n2"
+            },
+            {
+              "text": "That sounds utterly tiring — to be three different people to her before lunchtime. What happens in you when she doesn't recognise you?",
+              "quality": "good",
+              "score": 3,
+              "method": "Empathic reflection and exploring emotion",
+              "effects": { "trust": 6, "needs": 4, "motivation": 3 },
+              "feedback": "Names the emotional strain of role reversal and invites Mirel to put her experience into words.",
+              "next": "n2"
+            },
+            {
+              "text": "Thank you for coming, all of you. I'd like everyone in the family to feel safe here, so I'll explain how I work and what we agree to keep private.",
+              "quality": "good",
+              "score": 2,
+              "method": "Setting a family-level contract and confidentiality frame",
+              "effects": { "trust": 4, "needs": 3, "resources": 2 },
+              "feedback": "A clear frame makes the meeting safe for family members and prepares for consent-based work.",
+              "next": "n2"
+            },
+            {
+              "text": "It sounds like the mornings are the problem. Let's start with a schedule for Bran and Tilo so Mirel gets some rest.",
+              "quality": "mixed",
+              "score": 0,
+              "method": "Premature task allocation",
+              "effects": { "trust": 0, "needs": 0, "motivation": -1, "risk": 1 },
+              "feedback": "Practical scheduling may help later, but assigning tasks before hearing everyone skips Tilo's and Ossa's perspectives and turns a family matter into an admin task.",
+              "next": "n2"
+            },
+            {
+              "text": "Maybe it is time to think about a care home for Ossa. That would solve the mornings.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Premature placement suggestion (non-recommended)",
+              "effects": { "trust": -6, "needs": -4, "risk": 2, "motivation": -3 },
+              "setFlags": ["vere_rushed_carehome"],
+              "feedback": "Jumping to placement in the first meeting arrives before the family's wishes or Ossa's voice have been heard, and can feel like betrayal to a family who want to care at home if it is safely possible.",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "family",
+          "text": "Tilo, fourteen, fiddles with the sleeve of his jumper. 'Sometimes she calls me by my dad's name, or by the name of an uncle who died before I was born. I hate visiting her now, and then I hate myself for hating it. Dad just goes quiet and fixes things in the kitchen.' Bran sighs. 'I feel useless. Ossa doesn't know who I am half the time.'",
+          "options": [
+            {
+              "text": "Thank you, Tilo — that is an honest and important thing to say, and it does not make you a bad grandson. And Bran, feeling useless is its own kind of strain. Let's give each of you a turn: what is it like for you, and what do you wish the others understood?",
+              "quality": "best",
+              "score": 5,
+              "method": "Multipartial family listening and normalising conflicting feelings",
+              "effects": { "trust": 7, "needs": 6, "risk": -2, "motivation": 4, "resources": 3, "ziki": 3 },
+              "setFlags": ["vere_all_voices"],
+              "feedback": "Hears every family member, normalises Tilo's guilt and Bran's helplessness, and frames the whole family — not Mirel alone — as the unit of care.",
+              "next": "n3"
+            },
+            {
+              "text": "Tilo, it is okay to have complicated feelings about your grandmother. What would make visits, or even just being in the house, feel a bit easier for you?",
+              "quality": "good",
+              "score": 4,
+              "method": "Validating the young person's experience",
+              "effects": { "trust": 5, "needs": 4, "motivation": 3 },
+              "feedback": "Takes Tilo's feeling seriously and explores his own wishes, preventing him from becoming the invisible bystander in a care family.",
+              "next": "n3"
+            },
+            {
+              "text": "Bran, you are not useless — you are co-caring, and your role matters. What would help you feel more useful?",
+              "quality": "good",
+              "score": 3,
+              "method": "Strengths reframing with the partner",
+              "effects": { "trust": 5, "needs": 4, "motivation": 3 },
+              "feedback": "Reframes Bran's sense of uselessness and invites his own goals.",
+              "next": "n3"
+            },
+            {
+              "text": "Mirel, you have had to bear the worst of it, haven't you? You have been her mother, her child and her carer all at once.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Empathising with one member",
+              "effects": { "trust": 3, "needs": 2, "motivation": 1 },
+              "feedback": "Validating Mirel is important, but focusing only on her can leave Bran and Tilo as audience; sharing their experience makes them allies rather than competitors for understanding.",
+              "next": "n3"
+            },
+            {
+              "text": "Tilo, you are young and you should be more patient with your grandmother. She doesn't do it on purpose.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Moralising and taking sides (non-recommended)",
+              "effects": { "trust": -4, "needs": -2, "risk": 1, "motivation": -1 },
+              "feedback": "Correcting a fourteen-year-old's honest discomfort shuts him down and teaches him that his experience has no place in the family's care plan.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "speaker": "family",
+          "text": "Mirel nods slowly. 'What helps is when we stop correcting every word. She likes her morning bell, she likes her blue cup, folding the cloth. She remembers things best when we do them with her.' Bran looks up. 'She sang the old archive lullaby to Tilo last week. He was better at talking to her than to us.' Tilo half smiles. 'She knew the song.'",
+          "options": [
+            {
+              "text": "Look at what you three have just named: the morning bell, the blue cup, folding cloth, the lullaby. These are anchors — small, repeated things that help Ossa feel held in the present, without anybody arguing with her memories. What else works, and what would you like to add?",
+              "quality": "best",
+              "score": 5,
+              "method": "Solution-focused exploration of shared reality anchors",
+              "effects": { "trust": 7, "needs": 6, "risk": -2, "motivation": 5, "resources": 5, "ziki": 4 },
+              "setFlags": ["vere_anchors_named"],
+              "feedback": "Builds on the family's own discoveries — objects, routines and music that Ossa responds to — and frames them as anchors supporting orientation without denying her overlapping experience of time.",
+              "next": "n4"
+            },
+            {
+              "text": "It sounds like the warm routines already work better than corrections. Could each of you choose one anchor to keep — the lullaby for Tilo, the blue cup for Bran, the cloth and the bell for Mirel?",
+              "quality": "good",
+              "score": 4,
+              "method": "Strengths-based routine building with family choice",
+              "effects": { "trust": 6, "needs": 5, "motivation": 4, "resources": 3 },
+              "setFlags": ["vere_anchors_named"],
+              "feedback": "Turns discovered strengths into a shared, chosen routine across the generations.",
+              "next": "n4"
+            },
+            {
+              "text": "When Ossa is a child again, what does she need from you? And when she is an elder? Maybe the answer is different for each.",
+              "quality": "good",
+              "score": 3,
+              "method": "Curious questions about relational needs",
+              "effects": { "trust": 5, "needs": 4, "motivation": 3 },
+              "feedback": "Helps the family move from correcting to responding to what each moment asks of them.",
+              "next": "n4"
+            },
+            {
+              "text": "What would Ossa herself say if she could tell us what feels safe and pleasant in her day?",
+              "quality": "good",
+              "score": 2,
+              "method": "Perspective-taking about the cared-for person's wishes",
+              "effects": { "trust": 4, "needs": 3, "motivation": 2 },
+              "feedback": "Brings Ossa's own preferences into the centre of the plan.",
+              "next": "n4"
+            },
+            {
+              "text": "You need to set firm boundaries: when she calls Tilo by the wrong name, remind her clearly that this is Tilo. Consistency will help her.",
+              "quality": "mixed",
+              "score": 0,
+              "method": "Correction and boundary advice",
+              "effects": { "trust": 0, "needs": 0, "risk": 1, "motivation": -1 },
+              "feedback": "Well-meant consistency becomes constant correction, which can distress Ossa and overlooks the anchors the family has just found.",
+              "next": "n4"
+            }
+          ]
+        },
+        "n4": {
+          "speaker": "client",
+          "text": "Mirel sets down her mug. 'There is a home-care coordinator, Sarn, who visits every two weeks. And a carers' circle at the community hall — the Long-Table Circle. I have never contacted them. I don't want strangers deciding our life, and I don't want Ossa to think we are giving up on her.'",
+          "options": [
+            {
+              "text": "Then nothing gets contacted without your say-so and your agenda. Would you allow me, with your consent, to invite Coordinator Sarn to talk with us, and to put your family in touch with the Long-Table Circle? You choose what is shared and what stays yours.",
+              "quality": "best",
+              "score": 5,
+              "method": "Consent-based coordination with home care and peer support",
+              "effects": { "trust": 7, "needs": 6, "risk": -3, "motivation": 4, "resources": 5, "ziki": 4 },
+              "setFlags": ["vere_consent_network"],
+              "feedback": "Offers concrete support while making consent and Mirel's authorship non-negotiable: doors are opened with the family, not pushed in.",
+              "next": "end"
+            },
+            {
+              "text": "Before deciding about Sarn or the circle, what would you want each of them to know — and not know? We can write it down in your words first.",
+              "quality": "good",
+              "score": 4,
+              "method": "Preparing a family-authored summary and privacy plan",
+              "effects": { "trust": 6, "needs": 5, "motivation": 3, "resources": 3 },
+              "feedback": "Prepares the family to use support on their own terms and makes privacy boundaries explicit.",
+              "next": "end"
+            },
+            {
+              "text": "You don't have to join anything yet. Would it help just to have the Circle's contact card, and to know the coordinator's next visit is a chance for all of you to be there?",
+              "quality": "good",
+              "score": 3,
+              "method": "Low-threshold information giving",
+              "effects": { "trust": 4, "needs": 4, "resources": 2 },
+              "feedback": "Respects readiness and leaves doors open.",
+              "next": "end"
+            },
+            {
+              "text": "It sounds like you carry the coordination alone, Mirel. What would it mean to let Bran or a home-care visitor take one piece of it — the parts you choose?",
+              "quality": "good",
+              "score": 3,
+              "method": "Reframing care coordination and exploring role sharing",
+              "effects": { "trust": 5, "needs": 4, "motivation": 3 },
+              "feedback": "Gently opens the question of role strain without dictating what should be handed over.",
+              "next": "end"
+            },
+            {
+              "text": "Let me handle Sarn and the Circle for you — I will call them this week and explain everything. You have enough to do.",
+              "quality": "mixed",
+              "score": 0,
+              "method": "Taking over the coordination",
+              "effects": { "trust": 0, "needs": -1, "motivation": -2, "resources": 1 },
+              "feedback": "Efficient but deciding for the family; contact with services should be agreed and framed with them.",
+              "next": "end"
+            }
+          ]
+        },
+        "end": { "end": true, "speaker": "narrator", "text": "The family leaves with a list in Mirel's handwriting: the blue cup, the bell, the cloth, the lullaby — and, at the bottom, the name of a coordinator whose next visit they might all attend." }
+      },
+      "outcomes": {
+        "strong": "Every voice in the family has been heard, including Tilo's guilt and Bran's helplessness, and Ossa's preferences have come to the centre: the blue cup, the morning bell, the cloth, the lullaby. The family leaves with shared anchors, a consented plan to involve home care and the peer circle, and Mirel no longer carrying the whole morning alone.",
+        "mixed": "The first meeting brings relief and some practical ideas, but not everyone has been equally heard and the plan for outside support remains tentative. The family is willing to return, though Mirel still holds most of the responsibility.",
+        "poor": "The family leaves uneasy: either placement has been raised too soon, or Tilo's discomfort has been brushed aside. Mirel feels judged rather than supported, and the family is more likely to close ranks against help than to accept it."
+      },
+      "debrief": {
+        "method": "Family systems joining, multipartial listening, solution-focused exploration of shared reality anchors and consent-based coordination with home care and peer support",
+        "whatWentWell": "Giving each family member — including Tilo and Bran — a turn, naming the family's existing anchors (bell, blue cup, cloth, lullaby) instead of correcting Ossa's memories, and offering outside support only on the family's terms.",
+        "alternatives": "If Mirel dominates the conversation, invite Bran and Tilo gently by name. If the family fears placement, reassure them that home-based support is explored first. Avoid suggesting a care home before the family's wishes and Ossa's own voice have been heard.",
+        "theory": "Family counselling treats the whole family as the client: caregiving strain is relational, not only individual. Shared reality anchors are familiar, repeated sensory and relational routines that support orientation and connection without arguing about the content of a person's memories. Multipartiality means every voice is heard without the worker taking sides."
+      },
+      "documentation": {
+        "bio": {
+          "observations": ["bio_obs_sleep_disturbance", "bio_obs_low_energy"],
+          "needs": ["bio_need_sleep_routine"],
+          "protective": [],
+          "risks": ["bio_risk_self_neglect"],
+          "planned": []
+        },
+        "psych": {
+          "observations": ["psy_obs_grief_loss", "psy_obs_shame_self_blame"],
+          "needs": ["psy_need_emotional_support", "psy_need_psychoeducation"],
+          "protective": ["psy_pro_help_seeking"],
+          "risks": [],
+          "planned": ["psy_plan_psychoeducation"]
+        },
+        "social": {
+          "observations": ["soc_obs_caring_burden", "soc_obs_family_conflict"],
+          "needs": ["soc_need_carer_support"],
+          "protective": ["soc_pro_family_support"],
+          "risks": ["soc_risk_caregiver_burnout"],
+          "planned": ["soc_plan_service_coordination", "soc_plan_community_referral"]
+        },
+        "feedback": "The record captures the carer's broken sleep and exhaustion and the emotional load of grief and self-blame across the family, alongside their help-seeking. It documents caring burden and family strain, protective family bonds, burnout risk, and the agreed plans for home-care coordination, peer-carer referral, sleep support and psychoeducation."
+      }
+    },
+    {
+      "id": "s2",
+      "visit": 2,
+      "title": "Second meeting: Who carries the mornings?",
+      "kind": "return",
+      "durationMin": 75,
+      "summary": "Ossa walked out at night to 'take little Mirel to school'; the family is shaken, Mirel blames herself, and the session turns to safety, role strain and real respite.",
+      "requestMessage": "Something happened last night. Ossa got out before dawn with her coat over her nightdress to walk me to school — me, eight years old. A neighbour brought her back. Bran wants to talk about what to do. I just feel sick. Can we come in today? — Mirel",
+      "requires": { "session": "s1", "flagsAll": [], "flagsAny": [], "notFlags": [], "minTrust": null, "maxTrust": null },
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "client",
+          "text": "Mirel's hands shake slightly around a cold cup. 'Ossa got out of the house before dawn. She had her coat over her nightdress and she was going to walk little Mirel to school. A neighbour found her at the corner and brought her back. I didn't hear the door. I was asleep for the first time in a week.' Bran puts a hand on her arm. 'She is safe. But we can't just hope it doesn't happen again.'",
+          "textVariants": [
+            {
+              "when": { "flagsAll": ["vere_anchors_named"] },
+              "text": "Mirel's hands shake around a cold cup. 'We have been doing the morning bell and the blue cup, and she has been calmer. But last night she got out before dawn with her coat over her nightdress to walk little Mirel to school. A neighbour brought her back. I didn't hear the door.' Bran puts a hand on her arm. 'She is safe. But we can't just hope it doesn't happen again.'"
+            },
+            {
+              "when": { "flagsAll": ["vere_rushed_carehome"] },
+              "text": "Mirel will not meet your eyes. 'Last night Ossa got out before dawn to walk little Mirel to school. A neighbour brought her back. I didn't hear the door. And I keep remembering what you said about a care home. Maybe I am not managing. Maybe I should think about it.'"
+            }
+          ],
+          "options": [
+            {
+              "text": "Thank goodness she is safe. Mirel, let's slow down and look at what actually happened: what time, what Ossa was trying to do, and what might make the door and the night safer without blaming anyone. You were asleep for the first time in a week — that is not neglect.",
+              "quality": "best",
+              "score": 5,
+              "method": "Safety-focused incident analysis and externalising blame",
+              "effects": { "trust": 7, "needs": 6, "risk": -3, "motivation": 5, "resources": 3, "ziki": 3 },
+              "feedback": "Takes the risk seriously, gathers the facts, and refuses to turn one exhausting night into a verdict of neglect.",
+              "next": "n2"
+            },
+            {
+              "text": "First: is Ossa safe right now, and how is everyone this morning? Then we can work out what would make the night feel less frightening for all of you.",
+              "quality": "good",
+              "score": 4,
+              "method": "Check-in and risk containment",
+              "effects": { "trust": 6, "needs": 5, "risk": -2, "motivation": 3 },
+              "feedback": "Checks immediate safety and the family's emotional state before planning.",
+              "next": "n2"
+            },
+            {
+              "text": "That must have been terrifying — on top of the week you have had. What did the neighbour say, and what did Ossa say when she came home? Her own account matters.",
+              "quality": "good",
+              "score": 3,
+              "method": "Gathering the cared-for person's perspective",
+              "effects": { "trust": 5, "needs": 4, "motivation": 3 },
+              "feedback": "Includes Ossa's experience, which is often lost in risk-driven discussions.",
+              "next": "n2"
+            },
+            {
+              "text": "It sounds like the nights are the breaking point. What have you tried already when she is restless — and what makes it better or worse?",
+              "quality": "good",
+              "score": 2,
+              "method": "Exploring existing strategies and exceptions",
+              "effects": { "trust": 4, "needs": 4, "motivation": 2 },
+              "feedback": "Looks for what the family already knows about Ossa's nights before introducing new measures.",
+              "next": "n2"
+            },
+            {
+              "text": "These things happen when someone isn't watched properly. Mirel, you need to be more vigilant at night — sleep lighter and check on her every hour.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Blaming the carer (non-recommended)",
+              "effects": { "trust": -6, "needs": -4, "risk": 2, "motivation": -3 },
+              "feedback": "Blaming an exhausted carer lowers trust and ignores the impossible arithmetic of hourly checks. The task is sustainable, dignified safety that supports the carer's sleep too.",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "client",
+          "text": "Mirel's voice wobbles. 'I work at the archive bindery four days a week, I cook, I manage the medicines, I sleep with one ear open. Bran works shifts. Tilo has school and has stopped bringing friends home. And my brother Dain visits at weekends and tells me I am doing it all wrong.' Bran says quietly: 'I want to help more. I just don't always know what to do.'",
+          "textVariants": [
+            {
+              "when": { "flagsAll": ["vere_all_voices"] },
+              "text": "Mirel's voice wobbles. 'I work at the bindery, I cook, I manage the medicines, I sleep with one ear open. Bran works shifts, Tilo has stopped bringing friends home, and my brother Dain visits at weekends and tells me I am doing it all wrong.' Bran says quietly: 'I want to help more — like we talked about last time. I just don't always know what to do.'"
+            },
+            {
+              "when": { "flagsAll": ["vere_consent_network"] },
+              "text": "Mirel rubs her eyes. 'I work at the bindery, I cook, I manage the medicines, I sleep with one ear open.' Bran says quietly: 'I want to help more. And Coordinator Sarn is due this week — maybe she could help us work out what to hand over?'"
+            }
+          ],
+          "options": [
+            {
+              "text": "That is a lot for one person to hold, Mirel — and Bran, wanting to help more is a real resource. Together, what could Bran take over that would actually lighten Mirel's load? And what would Mirel want to keep as hers?",
+              "quality": "best",
+              "score": 5,
+              "method": "Role renegotiation and caregiver support planning",
+              "effects": { "trust": 7, "needs": 6, "risk": -3, "motivation": 5, "resources": 5, "ziki": 4 },
+              "setFlags": ["vere_respite_plan"],
+              "feedback": "Names role strain without pathologising the family, turns Bran's goodwill into a concrete shared-care conversation and keeps Mirel choosing what she delegates.",
+              "next": "n3"
+            },
+            {
+              "text": "Let's make a list of everything on Mirel's plate, and then each of you marks what you can carry or share. Then we look at what still has nobody — that is where respite and support services come in.",
+              "quality": "good",
+              "score": 4,
+              "method": "Care-load mapping and task sharing",
+              "effects": { "trust": 6, "needs": 5, "motivation": 4, "resources": 4 },
+              "feedback": "Makes invisible labour visible and identifies where formal respite is genuinely needed, rather than assuming the family should do it all.",
+              "next": "n3"
+            },
+            {
+              "text": "Coordinator Sarn is already in the loop. What if the three of you met with Sarn this week to ask about a day activity for Ossa and morning visits — so Mirel could sleep, and Bran and Tilo could have some ordinary family time?",
+              "quality": "best",
+              "score": 4,
+              "method": "Formal respite brokerage building on the consented network",
+              "effects": { "trust": 6, "needs": 6, "risk": -3, "motivation": 4, "resources": 5, "ziki": 3 },
+              "setFlags": ["vere_respite_plan"],
+              "when": { "flagsAll": ["vere_consent_network"] },
+              "feedback": "Uses the consented home-care link to open real respite — day activity and morning visits — framing it as support for the whole family rather than failure.",
+              "next": "n3"
+            },
+            {
+              "text": "Dain should be part of this. What would you want him to hear from you, Mirel — not as an accusation, but as what you need from your brother?",
+              "quality": "good",
+              "score": 3,
+              "method": "Preparing a family mediation conversation",
+              "effects": { "trust": 5, "needs": 4, "motivation": 3 },
+              "feedback": "Prepares a constructive conversation with the brother, addressing the conflict without taking sides.",
+              "next": "n3"
+            },
+            {
+              "text": "Mirel, cutting your days at the bindery would ease the pressure. Even a temporary leave would help you rest.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Advice to reduce work hours",
+              "effects": { "trust": 1, "needs": 2, "resources": 1, "motivation": -1 },
+              "feedback": "Well-meant, but it presumes a financial and personal decision that belongs to Mirel and Bran; explore work and respite options with her rather than prescribing withdrawal.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "speaker": "client",
+          "text": "Bran leans forward. 'What about the night itself? I keep imagining her out there again.' Mirel says: 'We could bolt her door from the outside. Or put a chain on the front door at night. I hate even saying it, but I am scared.'",
+          "options": [
+            {
+              "text": "A bolt or a chain would frighten her, take away her dignity and be dangerous in a fire. Let's think of dignified, least-restrictive steps: a soft bell on the door to wake you, a note by the door — 'Mirel is asleep, breakfast is at seven' — and a calm bedtime routine with her blue cup and the lullaby.",
+              "quality": "best",
+              "score": 5,
+              "method": "Least-restrictive safety planning and shared reality anchors",
+              "effects": { "trust": 7, "needs": 6, "risk": -4, "motivation": 5, "resources": 4, "ziki": 4 },
+              "setFlags": ["vere_night_safety"],
+              "feedback": "Names restrictive practice as unacceptable and offers dignified alternatives that support both Ossa's need for anchors and the family's safety.",
+              "next": "n4"
+            },
+            {
+              "text": "Let's design a night plan together: which of you is on call on which nights, a soft door bell, an anchor note, and a plan to call the night-time home-care number if she is out. Write it in words Ossa would recognise as far as possible.",
+              "quality": "good",
+              "score": 4,
+              "method": "Collaborative safety plan with named responsibilities",
+              "effects": { "trust": 6, "needs": 5, "risk": -3, "motivation": 4, "resources": 4 },
+              "setFlags": ["vere_night_safety"],
+              "feedback": "Concrete and shared, so the night does not fall entirely on one weary person.",
+              "next": "n4"
+            },
+            {
+              "text": "What would keep Ossa from wanting to leave — and what should happen if she does? A note by the door, a bell, and calling a neighbour who knows her might be enough for tonight.",
+              "quality": "good",
+              "score": 3,
+              "method": "Practical risk reduction",
+              "effects": { "trust": 4, "needs": 4, "risk": -2, "motivation": 3 },
+              "setFlags": ["vere_night_safety"],
+              "feedback": "A modest, realistic plan; good as a first step before a fuller night plan.",
+              "next": "n4"
+            },
+            {
+              "text": "Instead of anything dramatic at night, let's just make sure the door is locked and you go to bed earlier, Mirel. You will feel better with more sleep.",
+              "quality": "mixed",
+              "score": 0,
+              "method": "Simplistic reassurance",
+              "effects": { "trust": 0, "needs": -1, "risk": 2, "motivation": -1 },
+              "feedback": "Going to bed earlier does not answer a safety risk and subtly blames Mirel's tiredness; planned practical safeguards are needed.",
+              "next": "n4"
+            },
+            {
+              "text": "Bolt her bedroom door from the outside at night, or chain the front door. When she sleeps, she cannot wander — and everyone gets some rest.",
+              "quality": "harmful",
+              "score": -3,
+              "method": "Restrictive practice (non-recommended and harmful)",
+              "effects": { "trust": -5, "needs": -3, "risk": 3, "motivation": -2 },
+              "setFlags": ["vere_restrictive_advised"],
+              "feedback": "Locking a person in is restrictive, dignity-denying and unsafe, especially with fire risk. It may look like calm, but it harms rights, trust and safety; least-restrictive night anchors are the alternative.",
+              "next": "n4"
+            }
+          ]
+        },
+        "n4": {
+          "speaker": "client",
+          "text": "Mirel lets out a breath. 'And Dain? He means well, but I cannot bear another weekend of being told what I am doing wrong. I don't want a family war.'",
+          "options": [
+            {
+              "text": "What if we invited Dain to a network meeting — with you, Bran, Coordinator Sarn and someone from the Long-Table Circle — and you set the agenda in advance? He would hear how you and Bran want to share care and what you need from him. He would also hear Ossa's wishes.",
+              "quality": "best",
+              "score": 4,
+              "method": "Network meeting preparation and family mediation",
+              "effects": { "trust": 6, "needs": 6, "risk": -3, "motivation": 4, "resources": 5, "ziki": 4 },
+              "setFlags": ["vere_network_planned"],
+              "feedback": "Structures the brother's involvement so it supports the family's plan rather than becoming another source of strain; the family sets the agenda.",
+              "next": "end"
+            },
+            {
+              "text": "Before any meeting, how do you want to answer Dain at the weekend? We can rehearse: 'this is what we have decided, this is what would help from you'. Your boundaries, not his judgement.",
+              "quality": "good",
+              "score": 4,
+              "method": "Preparing a family boundary conversation and rehearsal",
+              "effects": { "trust": 6, "needs": 5, "motivation": 4, "resources": 3 },
+              "feedback": "Empowers Mirel to set terms with her brother before a larger meeting.",
+              "next": "end"
+            },
+            {
+              "text": "Could Dain take one regular weekend block — or help pay for a day activity — so his care is real rather than advice?",
+              "quality": "good",
+              "score": 3,
+              "method": "Concrete role proposal for extended family",
+              "effects": { "trust": 5, "needs": 4, "motivation": 3, "resources": 3 },
+              "feedback": "Channels Dain's concern into specific, negotiated help rather than criticism.",
+              "next": "end"
+            },
+            {
+              "text": "Would it help to meet with Dain and Bran first, just the three of you, before involving services? You could tell him what the nights are like and let him ask questions.",
+              "quality": "good",
+              "score": 3,
+              "method": "Smaller preparatory family meeting",
+              "effects": { "trust": 5, "needs": 4, "motivation": 3 },
+              "feedback": "A gentler step if a full network meeting feels exposing.",
+              "next": "end"
+            },
+            {
+              "text": "Let me speak to Dain for you — I will explain that he needs to stop criticising and start helping. That should sort it out.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Worker taking over the family conflict",
+              "effects": { "trust": 0, "needs": -1, "motivation": -2, "resources": 1 },
+              "feedback": "Well-intentioned, but stepping between the siblings can deprive the family of direct negotiation and make you an advocate against Dain instead of a mediator.",
+              "next": "end"
+            }
+          ]
+        },
+        "end": { "end": true, "speaker": "narrator", "text": "Bran writes 'soft bell, note by door, call the night line' on the back of the home-care card, and Mirel adds, after a pause, 'and ask Dain to come to a meeting'." }
+      },
+      "outcomes": {
+        "strong": "The family leaves with a shared night plan that protects Ossa's dignity (a soft bell, a note by the door, a bedtime anchor), a renegotiated load between Mirel and Bran, a route to real respite through Coordinator Sarn and the Long-Table Circle, and a network meeting planned with Dain on the family's agenda.",
+        "mixed": "Some relief is in sight: a partial night plan or a promise of more sharing at home. But the load is still mostly Mirel's, and the network around the family remains half formed.",
+        "poor": "Mirel leaves feeling watched and blamed, or the family is left with a restrictive 'solution' that frightens Ossa and shames everyone. Without a dignified safety plan and real respite, the nights stay dangerous and the carer's exhaustion deepens."
+      },
+      "debrief": {
+        "method": "Safety-focused incident analysis, externalising carer blame, role renegotiation, least-restrictive night planning and network-meeting preparation",
+        "whatWentWell": "Refusing to blame Mirel for a night-time walk, mapping the family's care load and inviting Bran into concrete sharing, and offering dignified night-time anchors instead of locks and bolts.",
+        "alternatives": "If the family insists on a lock, explore what fear drives it and respond with door bells, sleep-on-call rotas and night-time home-care contacts. If Mirel resists respite as 'giving up', normalise respite as a way of keeping Ossa at home, not replacing her.",
+        "theory": "Carer strain and role reversal are relational and systemic: the caregiver's exhaustion is a family issue, not a personal failing. Restrictive measures such as locking doors raise rights, dignity and safety concerns and should be avoided in favour of least-restrictive alternatives. Shared reality anchors and predictable routines offer safety without arguing with a person's experience of time."
+      },
+      "documentation": {
+        "bio": {
+          "observations": ["bio_obs_sleep_disturbance"],
+          "needs": ["bio_need_sleep_routine"],
+          "protective": [],
+          "risks": ["bio_risk_self_neglect"],
+          "planned": ["bio_plan_sleep_hygiene"]
+        },
+        "psych": {
+          "observations": ["psy_obs_anxiety_worry", "psy_obs_shame_self_blame"],
+          "needs": ["psy_need_emotional_support", "psy_need_coping_skills"],
+          "protective": [],
+          "risks": ["psy_risk_emotional_overwhelm"],
+          "planned": ["psy_plan_safety_plan"]
+        },
+        "social": {
+          "observations": ["soc_obs_caring_burden", "soc_obs_family_conflict"],
+          "needs": ["soc_need_carer_support", "soc_need_family_mediation"],
+          "protective": ["soc_pro_family_support"],
+          "risks": ["soc_risk_caregiver_burnout"],
+          "planned": ["soc_plan_network_meeting", "soc_plan_safety_network"]
+        },
+        "feedback": "This record captures a night-time safety incident and its emotional aftermath: broken sleep, exhaustion, anxiety and self-blame in the carer. It documents the caring burden and family conflict around care, the risk of caregiver burnout, and the agreed plans for a night safety plan, network meeting, emotional support, coping skills and sleep hygiene."
+      }
+    },
+    {
+      "id": "s3",
+      "visit": 3,
+      "title": "Third meeting: A network that remembers the present",
+      "kind": "return",
+      "durationMin": 80,
+      "summary": "The network meeting brings Ossa, Mirel, Bran, Tilo, Dain, the home-care coordinator and a peer carer together to divide care, anchor the present and keep the family in charge.",
+      "requestMessage": "Dain has said he'll come to a network meeting if it helps. Coordinator Sarn is free on Thursday, and the Long-Table Circle can send someone too. Ossa will come for the first half — I want her voice in the room. Can you hold the meeting together? — Mirel",
+      "requires": { "session": "s2", "flagsAll": [], "flagsAny": [], "notFlags": [], "minTrust": null, "maxTrust": null },
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "family",
+          "text": "The quiet meeting room holds more people than usual: Mirel, Bran and Tilo; brother Dain, chair angled slightly away; Coordinator Sarn from home care with a folder; Tull, a calm peer carer from the Long-Table Circle; and Ossa, wrapped in her grey shawl, sitting by the window with her blue cup from home.",
+          "textVariants": [
+            {
+              "when": { "flagsAll": ["vere_restrictive_advised"] },
+              "text": "The quiet meeting room holds Mirel, Bran and Tilo; brother Dain; Coordinator Sarn; Tull from the Long-Table Circle; and Ossa by the window with her grey shawl and blue cup. Ossa is quiet this morning. 'I don't want to be locked in,' she said at home, and Mirel has not forgotten it."
+            },
+            {
+              "when": { "flagsAll": ["vere_network_planned"] },
+              "text": "The quiet meeting room is fuller than usual: Mirel, Bran and Tilo; Dain, who came because Mirel set the agenda herself; Coordinator Sarn; Tull from the Long-Table Circle; and Ossa by the window, her grey shawl around her shoulders and her blue cup in her hands."
+            }
+          ],
+          "options": [
+            {
+              "text": "Before anything else, let's hear Ossa. Then Mirel. Nothing about either of them gets decided here without them. Everyone will get a turn, and no one's words leave this room without agreement.",
+              "quality": "best",
+              "score": 5,
+              "method": "Facilitating participation of the cared-for person and carer at the centre",
+              "effects": { "trust": 7, "needs": 6, "risk": -2, "motivation": 5, "resources": 4, "ziki": 4 },
+              "setFlags": ["vere_ossa_heard"],
+              "feedback": "Starting with Ossa and Mirel puts the people at the heart of the plan first, reversing the usual pattern where professionals and relatives talk around them.",
+              "next": "n2"
+            },
+            {
+              "text": "Welcome, everyone. Let's introduce ourselves and say why we are here. Then I suggest we hear Ossa's wishes, Mirel and Bran's priorities, and what each of you can offer.",
+              "quality": "good",
+              "score": 4,
+              "method": "Meeting framing and agenda co-creation",
+              "effects": { "trust": 6, "needs": 5, "motivation": 4, "resources": 3 },
+              "feedback": "A clear, inclusive structure helps a bigger network meeting stay focused and fair.",
+              "next": "n2"
+            },
+            {
+              "text": "Thank you all for coming. Let's keep the focus on what will make life at home safer and kinder for Ossa and for the family. I'll start with Mirel, then go round the room.",
+              "quality": "good",
+              "score": 3,
+              "method": "Chair-led agenda",
+              "effects": { "trust": 5, "needs": 4, "motivation": 3 },
+              "feedback": "Keeps the purpose clear, though starting with Mirel risks keeping Ossa and the others as a supporting cast.",
+              "next": "n2"
+            },
+            {
+              "text": "Let's hear from the professionals first — Coordinator Sarn, your assessment and Tull, what your circle offers — and then the family can respond.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Professional-led meeting order",
+              "effects": { "trust": 1, "needs": 0, "motivation": -1, "resources": 1 },
+              "feedback": "The information is useful, but starting with services frames the family as recipients of a plan rather than its authors.",
+              "next": "n2"
+            },
+            {
+              "text": "Ossa gets tired, so perhaps she could wait in the next room while Dain and the professionals talk first. She can join us at the end and we'll tell her what we decided.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Excluding the cared-for person from the network meeting (non-recommended)",
+              "effects": { "trust": -6, "needs": -5, "risk": 2, "motivation": -4 },
+              "feedback": "Deciding about Ossa's life while she sits outside repeats exactly the exclusion the family came to change and undermines her rights and dignity.",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "family",
+          "text": "Ossa's voice is clear when she speaks, then drifts. 'I want my blue cup. I want the window. I don't want to be a locked door. I had a little girl once — Mirel, she's there, look.' Mirel's eyes shine. Then Coordinator Sarn opens the folder. 'We can offer morning visits three times a week and a place at the day activity garden for Ossa. Dain, you said you wanted to help. And Tull, perhaps the Circle's respite evenings are relevant?' Dain shifts in his chair. 'I can take Ossa every second weekend, if Mirel ever lets me.'",
+          "textVariants": [
+            {
+              "when": { "flagsAll": ["vere_consent_network"] },
+              "text": "'I want my blue cup. I want the window. I don't want to be a locked door,' Ossa says, clearly. Coordinator Sarn nods. 'Morning visits three times a week and a place at the day activity garden for Ossa. Tull, the Circle's respite evenings could give Mirel a regular evening off.' Dain shifts. 'I can take Ossa every second weekend — if Mirel lets me.'"
+            },
+            {
+              "when": { "flagsAll": ["vere_all_voices"] },
+              "text": "Ossa speaks, clear then drifting: 'Blue cup. The window. Don't lock my door. My little girl — Mirel, she's there.' Coordinator Sarn nods. 'Morning visits three times a week, and a place at the day activity garden.' Dain shifts in his chair. 'I can take Ossa every second weekend... and I could help pay for the garden.'"
+            }
+          ],
+          "options": [
+            {
+              "text": "Mirel, Bran — this builds on the respite plan we discussed last time: Sarn's morning visits, the day activity garden, Tull's Circle evenings and Dain's weekends. What would you each choose to hand over, and what stays with you? The plan is yours to shape.",
+              "quality": "best",
+              "score": 5,
+              "method": "Negotiating a shared care plan from the family's own priorities",
+              "effects": { "trust": 6, "needs": 6, "risk": -3, "motivation": 5, "resources": 5, "ziki": 4 },
+              "setFlags": ["vere_shared_plan"],
+              "when": { "flagsAll": ["vere_respite_plan"] },
+              "feedback": "Turns the earlier respite conversation into a concrete plan where Mirel chooses what to hand over, so help is accepted rather than imposed.",
+              "next": "n3"
+            },
+            {
+              "text": "Mirel, Bran, Tilo — this is your family. What would you each choose to hand over, and what stays yours? Dain, what does your help look like without advice? Sarn and Tull, what can you offer that the family can shape?",
+              "quality": "best",
+              "score": 4,
+              "method": "Multipartial negotiation of roles and shared care",
+              "effects": { "trust": 6, "needs": 5, "risk": -3, "motivation": 4, "resources": 4, "ziki": 3 },
+              "setFlags": ["vere_shared_plan"],
+              "feedback": "Puts the family's decisions at the centre and invites Dain and services to contribute rather than prescribe; a shared plan works when Mirel chooses what she lets go of.",
+              "next": "n3"
+            },
+            {
+              "text": "Dain, before you take Ossa anywhere, what would help you feel confident about her routines — the blue cup, the morning bell, the lullaby? Mirel, what would make handing over a weekend feel safe?",
+              "quality": "good",
+              "score": 4,
+              "method": "Enabling extended family care through practical handover",
+              "effects": { "trust": 5, "needs": 5, "motivation": 4, "resources": 3 },
+              "feedback": "Builds Dain's capacity and Mirel's trust at the same time, using the anchors the family already knows.",
+              "next": "n3"
+            },
+            {
+              "text": "Tilo, you have been quiet. What would make family life feel easier for you — and would having more people involved help?",
+              "quality": "good",
+              "score": 3,
+              "method": "Including the young carer's voice",
+              "effects": { "trust": 5, "needs": 4, "motivation": 3 },
+              "feedback": "Names Tilo's experience without making him responsible for care, and could open space for ordinary teenage life.",
+              "next": "n3"
+            },
+            {
+              "text": "Coordinator Sarn, you know best what a safe weekly arrangement looks like. Could you write the care plan down and we'll make sure it is followed?",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Delegating the plan to the professional",
+              "effects": { "trust": 0, "needs": -1, "motivation": -2, "resources": 2 },
+              "feedback": "Services have valuable expertise, but a plan authored by them without the family's choices risks becoming another thing done to the family rather than with them.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "speaker": "family",
+          "text": "Dain speaks up, a little awkward. 'She called me by the wrong name again at the weekend. What do I do? Correct her so she knows who I am?' Mirel looks at Tilo. Bran looks at the blue cup. 'We have been trying to anchor her in today without telling her she is wrong,' Mirel says. 'It is hard to explain.'",
+          "textVariants": [
+            {
+              "when": { "flagsAll": ["vere_night_safety"] },
+              "text": "Dain speaks up. 'She called me by the wrong name at the weekend, and I didn't know what to do. Correct her? Mirel says they have a night plan with the door bell and a note, and the morning anchors help. How do I use those without telling her she is wrong?'"
+            },
+            {
+              "when": { "flagsAll": ["vere_anchors_named"] },
+              "text": "Dain speaks up. 'She called me by the wrong name again at the weekend. Correct her?' Mirel smiles tiredly. 'We have been doing the morning bell, the blue cup, the lullaby. It helps. But how do we explain to Dain that we don't correct her every time?'"
+            }
+          ],
+          "options": [
+            {
+              "text": "Rather than correcting her every time she mixes the years, you could try adding a present-day anchor: 'Yes, I'm Dain — and look, Tilo's here with the lullaby music, and the blue cup is on the table.' Her memories are real to her; anchors give her a hand back to now without arguing.",
+              "quality": "best",
+              "score": 5,
+              "method": "Shared reality anchors and communication psychoeducation",
+              "effects": { "trust": 7, "needs": 6, "risk": -3, "motivation": 5, "resources": 5, "ziki": 4 },
+              "setFlags": ["vere_anchor_ritual"],
+              "feedback": "Models how to validate Ossa's experience while gently anchoring her in the present, and gives Dain a concrete script alongside a shared family ritual.",
+              "next": "n4"
+            },
+            {
+              "text": "What if the family made an anchor book for the house — a small album with today's photos, Ossa's blue cup, the lullaby, a line for each day? Each of you could add to it, Dain included. When she drifts, you can open it together.",
+              "quality": "best",
+              "score": 4,
+              "method": "Co-creating a shared present-anchor ritual",
+              "effects": { "trust": 6, "needs": 5, "risk": -3, "motivation": 5, "resources": 5, "ziki": 4 },
+              "setFlags": ["vere_anchor_ritual"],
+              "feedback": "A concrete, collaborative ritual that includes the wider family, honours Ossa's history and grounds everyone in the present.",
+              "next": "n4"
+            },
+            {
+              "text": "Dain, you might say: 'I'm Dain. I'm here today. Would you like to fold the cloth with me?' You are not denying her memory — you are offering her a real, present moment with you.",
+              "quality": "good",
+              "score": 4,
+              "method": "Practising present-moment anchoring responses",
+              "effects": { "trust": 5, "needs": 4, "motivation": 4, "resources": 3 },
+              "setFlags": ["vere_anchor_ritual"],
+              "feedback": "A simple script that works without correcting or colluding, and helps Dain feel competent.",
+              "next": "n4"
+            },
+            {
+              "text": "Mirel, you explained it well: anchoring her in today without telling her she is wrong. Could each person here say how they would like to try that?",
+              "quality": "good",
+              "score": 3,
+              "method": "Consolidating family expertise",
+              "effects": { "trust": 5, "needs": 4, "motivation": 4 },
+              "feedback": "Affirms the family's own skill and spreads it across the network.",
+              "next": "n4"
+            },
+            {
+              "text": "The simplest approach is reality orientation: correct her every time she gets a name or a year wrong, calmly but firmly. She needs to hear the truth to stay oriented.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Insisting on repeated correction (non-recommended)",
+              "effects": { "trust": -4, "needs": -3, "risk": 1, "motivation": -2 },
+              "feedback": "Relentless correction tends to increase distress, shame and withdrawal in a person whose time overlaps, and it dismisses the family's own successful discoveries. Add present-day anchors alongside her experience instead of arguing with it.",
+              "next": "n4"
+            }
+          ]
+        },
+        "n4": {
+          "speaker": "family",
+          "text": "Mirel looks around the table. 'So what happens on Monday? When everything goes back to normal — or whatever normal is for us now.' Coordinator Sarn closes the folder. Tull smiles. 'That is usually the real test, isn't it?'",
+          "textVariants": [
+            {
+              "when": { "flagsAll": ["vere_all_voices"] },
+              "text": "Mirel looks around the table. 'So what happens on Monday, when this meeting is over and everyone goes back to their own corners?' Tull smiles. 'That is usually the real test. And it helps that everyone in this room has had a voice today.'"
+            }
+          ],
+          "options": [
+            {
+              "text": "Monday is written here in your words: morning visits three times a week, the day activity garden, Dain's weekends, Tull's evening for Mirel, the anchor book and the night plan. And a review in a month — with a named person to call if it wobbles. Who does what, and who calls whom?",
+              "quality": "best",
+              "score": 4,
+              "method": "Written shared plan, role clarity and review point",
+              "effects": { "trust": 6, "needs": 6, "risk": -3, "motivation": 5, "resources": 5, "ziki": 4 },
+              "setFlags": ["vere_network_holds"],
+              "feedback": "Turns the meeting's energy into a concrete, named plan with a review and a contact, which is what makes networks hold after the meeting ends.",
+              "next": "end"
+            },
+            {
+              "text": "Before we leave, each of us says one thing they will do this week, and one thing they'll ask if they need help. Tull, would you be the Circle's contact for Mirel? Sarn, the first visit date?",
+              "quality": "good",
+              "score": 4,
+              "method": "Closing round and mutual commitments",
+              "effects": { "trust": 5, "needs": 5, "risk": -2, "motivation": 4, "resources": 4 },
+              "setFlags": ["vere_network_holds"],
+              "feedback": "A structured commitment round makes next steps visible and personal.",
+              "next": "end"
+            },
+            {
+              "text": "Mirel, what one thing will tell you in a month that this is working — for Ossa, for Tilo, and for you? We'll write that down as the review question.",
+              "quality": "good",
+              "score": 3,
+              "method": "Solution-focused outcome scaling",
+              "effects": { "trust": 5, "needs": 4, "motivation": 4 },
+              "feedback": "Gives the family a concrete, self-defined measure of success for the review.",
+              "next": "end"
+            },
+            {
+              "text": "Dain, you have been quiet most of the morning. Is there anything you want to say to Mirel before you leave — about the weekends or the past?",
+              "quality": "good",
+              "score": 3,
+              "method": "Facilitating direct dialogue between siblings",
+              "effects": { "trust": 5, "needs": 4, "motivation": 3, "resources": 2 },
+              "feedback": "Invites direct, supported dialogue between the siblings, turning the family network into an emotional support as well as a practical one.",
+              "next": "end"
+            },
+            {
+              "text": "That went well! I think we are all set — same time next month if anyone thinks they need it. You can all go home feeling much better.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Loose closure without clear commitments",
+              "effects": { "trust": 1, "needs": -2, "motivation": -1, "risk": 1 },
+              "feedback": "A warm ending without named roles, dates or a review question lets good intentions evaporate; even a short written plan with review points keeps the network accountable.",
+              "next": "end"
+            }
+          ]
+        },
+        "end": { "end": true, "speaker": "narrator", "text": "Ossa runs her thumb around the rim of the blue cup and smiles at the room. On the plan sheet, every line has a name beside it — including her own." }
+      },
+      "outcomes": {
+        "strong": "Ossa's voice is heard first, and the plan that follows is built around her blue cup, her window and her dignity. Mornings are shared between Coordinator Sarn's visits, the day garden, Dain's weekends and Tull's evenings for Mirel, and an anchor book waits in the front room for the hard moments. Mirel sleeps through her first full night in months, and the network has a review date.",
+        "mixed": "The network meeting produces real offers and some warmer feelings between family members, though roles and review points are still a little loose. Support has begun, but Mirel may need another conversation to let go of enough responsibility to rest.",
+        "poor": "Ossa is talked over or corrected into silence, and the family leaves the meeting with either nothing written down or a plan designed by others. Mirel's exhaustion and the family's fractures deepen, and the next night-time walk will find them no better prepared."
+      },
+      "debrief": {
+        "method": "Network meeting facilitation, ensuring participation of Ossa and Mirel, multipartial role negotiation, shared reality anchors and a written plan with review",
+        "whatWentWell": "Hearing Ossa first, giving every family member a voice, turning the family's own anchors (bell, blue cup, lullaby) into a shared ritual for wider relatives, and closing with a written plan and review contact.",
+        "alternatives": "If Dain keeps giving advice, acknowledge his concern and redirect to concrete tasks. If Mirel refuses to hand over any care, explore her fear of being replaced and agree one small, reversible handover first. If Ossa becomes tired, let her leave with dignity without deciding anything in her absence.",
+        "theory": "Network meetings mobilise the wider system around a family and work best when responsibilities, contact persons and review points are written down. Shared reality anchors and validation-based communication support a person whose experience of time overlaps, without arguing about facts. Participation of the cared-for person and the carer as authors of the plan is both an ethical principle and a practical condition for the plan to hold."
+      },
+      "documentation": {
+        "bio": {
+          "observations": ["bio_obs_low_energy"],
+          "needs": ["bio_need_sleep_routine"],
+          "protective": [],
+          "risks": ["bio_risk_self_neglect"],
+          "planned": ["bio_plan_sleep_hygiene"]
+        },
+        "psych": {
+          "observations": ["psy_obs_grief_loss", "psy_obs_hope_insight"],
+          "needs": ["psy_need_psychoeducation"],
+          "protective": ["psy_pro_coping", "psy_pro_hope"],
+          "risks": [],
+          "planned": ["psy_plan_psychoeducation"]
+        },
+        "social": {
+          "observations": ["soc_obs_caring_burden", "soc_obs_support_network"],
+          "needs": ["soc_need_carer_support", "soc_need_service_coordination"],
+          "protective": ["soc_pro_family_support", "soc_pro_services"],
+          "risks": [],
+          "planned": ["soc_plan_network_meeting", "soc_plan_followup"]
+        },
+        "feedback": "The network meeting record documents the carer's continuing tiredness alongside newly shared hope and coping, with psychoeducation and sleep support planned. Socially it notes caring burden and a now-active support network, needs for carer support and service coordination, protective family and service resources, and the written shared plan with its monthly review."
+      }
+    }
+  ]
+}

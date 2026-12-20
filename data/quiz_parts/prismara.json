@@ -1,0 +1,368 @@
+{
+  "questions": [
+    {
+      "id": "prismara_q01",
+      "category": "Key terms",
+      "difficulty": "core",
+      "question": "Which term describes an assessment framework that considers biological, psychological and social factors together, and how they interact?",
+      "options": [
+        "The biopsychosocial model",
+        "The biomedical model",
+        "The diagnostic model",
+        "The deficit model"
+      ],
+      "answer": 0,
+      "explanation": "The biopsychosocial model sees physical, psychological and social dimensions as intertwined and assesses them together. The biomedical model looks mainly at physical causes, the deficit model focuses on problems and shortcomings, and there is no assessment framework called the diagnostic model in social work."
+    },
+    {
+      "id": "prismara_q02",
+      "category": "Key terms",
+      "difficulty": "core",
+      "question": "Which concept describes the process of helping people gain the confidence, skills and power to influence the decisions and conditions that affect their lives?",
+      "options": [
+        "Paternalism",
+        "Empowerment",
+        "Brokerage",
+        "Fundraising"
+      ],
+      "answer": 1,
+      "explanation": "Empowerment means strengthening a person's own capacity and influence over their life. Paternalism is the opposite, deciding for someone what is good for them; brokerage means linking clients to services; fundraising has nothing to do with the concept."
+    },
+    {
+      "id": "prismara_q03",
+      "category": "Key terms",
+      "difficulty": "core",
+      "question": "What is the 'working alliance' in social work and counselling?",
+      "options": [
+        "A legal contract that obliges a client to attend every session",
+        "The collaborative bond between worker and client, together with their agreement on goals and tasks",
+        "A coalition of agencies that share responsibility for one case",
+        "The client's promise to follow the worker's advice"
+      ],
+      "answer": 1,
+      "explanation": "The working alliance combines an emotional bond of trust with agreement on the goals and tasks of the work. It is not a legal contract or a promise of obedience, and an inter-agency coalition is a network, not an alliance."
+    },
+    {
+      "id": "prismara_q04",
+      "category": "Key terms",
+      "difficulty": "core",
+      "question": "In a helping relationship, what does empathy mean?",
+      "options": [
+        "Feeling pity for a client's situation",
+        "Agreeing with everything the client says",
+        "Taking on the client's problems as one's own",
+        "Understanding the client's feelings and perspective, and communicating that understanding"
+      ],
+      "answer": 3,
+      "explanation": "Empathy is the ability to understand another person's feelings and perspective and to convey that understanding so the person feels seen. Pity keeps distance, agreeing with everything avoids honest work, and taking on the client's problems as your own blurs boundaries."
+    },
+    {
+      "id": "prismara_q05",
+      "category": "Key terms",
+      "difficulty": "core",
+      "question": "Which perspective starts from clients' abilities, resources and hopes rather than from their deficits and problems?",
+      "options": [
+        "The strengths perspective",
+        "The medical model",
+        "The deficit perspective",
+        "The paternalistic perspective"
+      ],
+      "answer": 0,
+      "explanation": "The strengths perspective explores what a person can do, knows, values and hopes for, and builds support on those resources. The deficit perspective and the medical model focus on what is missing or wrong, while paternalism decides for the person instead of working with their capacities."
+    },
+    {
+      "id": "prismara_q06",
+      "category": "Key terms",
+      "difficulty": "core",
+      "question": "What does resilience mean?",
+      "options": [
+        "Avoiding every stressful situation",
+        "A fixed trait that only some people are born with",
+        "The capacity to adapt, cope and recover in the face of adversity",
+        "Refusing help in order to stay independent"
+      ],
+      "answer": 2,
+      "explanation": "Resilience is the capacity to adapt and recover when facing difficulty, and it can be strengthened through relationships and resources. It is not about avoiding all stress, it is not a fixed trait, and refusing help is not a sign of resilience."
+    },
+    {
+      "id": "prismara_q07",
+      "category": "Key terms",
+      "difficulty": "core",
+      "question": "What are protective factors?",
+      "options": [
+        "Circumstances that guarantee a person will never face difficulties",
+        "Resources or conditions that reduce the impact of risk and support wellbeing",
+        "Signs that a problem has already become severe",
+        "Sanctions meant to deter risky behaviour"
+      ],
+      "answer": 1,
+      "explanation": "Protective factors are resources such as supportive relationships, stable housing or coping skills that buffer risk and strengthen wellbeing. They do not guarantee a trouble-free life, and they are different from warning signs or punishments."
+    },
+    {
+      "id": "prismara_q08",
+      "category": "Key terms",
+      "difficulty": "core",
+      "question": "What is a risk factor?",
+      "options": [
+        "Any difference from the majority culture",
+        "Proof that a negative outcome will happen",
+        "Only a genetic or biological feature",
+        "A characteristic, event or condition that increases the likelihood of a negative outcome"
+      ],
+      "answer": 3,
+      "explanation": "A risk factor is something that statistically raises the chance of a harmful outcome, such as school absence or isolation. It is not proof that harm will occur, it can be social or psychological as well as biological, and difference from the majority is not in itself a risk."
+    },
+    {
+      "id": "prismara_q09",
+      "category": "Key terms",
+      "difficulty": "applied",
+      "question": "Which term - ennaltaehkäisy in Finnish - describes prevention aimed at an entire population, such as a media-literacy lesson given to every pupil in a school?",
+      "options": [
+        "Universal prevention",
+        "Selective prevention",
+        "Indicated prevention",
+        "Tertiary prevention"
+      ],
+      "answer": 0,
+      "explanation": "Universal prevention is offered to everyone in a population regardless of individual risk. Selective prevention targets groups with elevated risk, indicated prevention targets individuals already showing early signs, and tertiary prevention refers to treatment or rehabilitation after a problem has developed."
+    },
+    {
+      "id": "prismara_q10",
+      "category": "Key terms",
+      "difficulty": "applied",
+      "question": "A peer-support group is offered to young people who are caring for an ill parent - not to every pupil, and not only to those already in crisis. Which level of prevention is this?",
+      "options": [
+        "Universal prevention",
+        "Indicated prevention",
+        "Selective prevention",
+        "Tertiary prevention"
+      ],
+      "answer": 2,
+      "explanation": "Selective prevention is aimed at a subgroup whose circumstances put them at higher risk than the general population. Universal prevention would address all pupils, indicated prevention would target those already showing clear difficulties, and tertiary prevention comes after a condition has developed."
+    },
+    {
+      "id": "prismara_q11",
+      "category": "Key terms",
+      "difficulty": "applied",
+      "question": "Which term describes prevention targeted at individuals who already show clear early signs of a problem, such as a pupil whose school attendance is collapsing?",
+      "options": [
+        "Universal prevention",
+        "Indicated prevention",
+        "Selective prevention",
+        "Structural prevention"
+      ],
+      "answer": 1,
+      "explanation": "Indicated prevention responds to identifiable early signs in a specific person before the problem becomes entrenched. Selective prevention targets at-risk groups rather than individuals showing signs, universal prevention addresses everyone, and 'structural prevention' is not one of the three standard levels."
+    },
+    {
+      "id": "prismara_q12",
+      "category": "Key terms",
+      "difficulty": "core",
+      "question": "What is psychoeducation?",
+      "options": [
+        "Interpreting clients' unconscious conflicts",
+        "Training clients to diagnose their friends and family",
+        "A written examination on psychological theories",
+        "Giving people understandable information about feelings, conditions and coping so they can understand and manage their situation"
+      ],
+      "answer": 3,
+      "explanation": "Psychoeducation provides accessible knowledge - for example about how stress or empathic mirroring works - so people can make sense of their experience and cope better. It is not interpretation of the unconscious, not a diagnostic training, and not an exam."
+    },
+    {
+      "id": "prismara_q13",
+      "category": "Key terms",
+      "difficulty": "applied",
+      "question": "A worker asks a client: 'On a scale from 0 to 10, how important is this change to you - and what would move it one step higher?' Which method does this question illustrate?",
+      "options": [
+        "Motivational interviewing",
+        "Psychoanalysis",
+        "Behavioural exposure",
+        "Cognitive restructuring"
+      ],
+      "answer": 0,
+      "explanation": "Motivational interviewing is a collaborative, goal-oriented style that evokes and strengthens the person's own reasons for change; importance and confidence rulers are typical tools. Psychoanalysis interprets the unconscious, exposure deliberately confronts feared situations, and cognitive restructuring targets unhelpful thoughts directly."
+    },
+    {
+      "id": "prismara_q14",
+      "category": "Key terms",
+      "difficulty": "applied",
+      "question": "A worker asks: 'Tell me about a time when this problem did not happen - what were you doing differently then?' Which approach does this question come from?",
+      "options": [
+        "Psychodynamic therapy",
+        "Behavioural exposure",
+        "Solution-focused brief therapy",
+        "Medical treatment"
+      ],
+      "answer": 2,
+      "explanation": "Solution-focused brief therapy looks for exceptions to the problem and builds on what already works. A psychodynamic approach would explore earlier experiences, exposure would deliberately confront a feared situation, and medical treatment is not a conversational method."
+    },
+    {
+      "id": "prismara_q15",
+      "category": "Key terms",
+      "difficulty": "core",
+      "question": "Which approach treats problems as separate from the person and uses externalising conversations so that people can rewrite their preferred stories?",
+      "options": [
+        "Behaviour modification",
+        "Narrative therapy",
+        "Psychoanalysis",
+        "The biomedical model"
+      ],
+      "answer": 1,
+      "explanation": "Narrative therapy externalises the problem - for example naming an inner critic or a 'mirror reflex' - so the person is not defined by it and can author a preferred story. Behaviour modification changes consequences, psychoanalysis seeks insight into unconscious conflict, and the biomedical model locates problems in the body."
+    },
+    {
+      "id": "prismara_q16",
+      "category": "Key terms",
+      "difficulty": "core",
+      "question": "Which term describes understanding a person's difficulties within their relationships, family, school or workplace and wider network, rather than as something located only inside the individual?",
+      "options": [
+        "Individual deficit approach",
+        "Trait approach",
+        "Symptom-focused approach",
+        "Systemic approach"
+      ],
+      "answer": 3,
+      "explanation": "The systemic approach sees people as part of interacting systems, so a child's behaviour is understood in the context of family, school and community. The individual deficit and trait approaches locate the problem inside the person, and a symptom-focused approach concentrates on the complaint without its relational context."
+    },
+    {
+      "id": "prismara_q17",
+      "category": "Key terms",
+      "difficulty": "core",
+      "question": "What does multi-professional collaboration mean?",
+      "options": [
+        "Professionals from different fields working together, sharing expertise and planning support jointly with the client",
+        "Several professionals competing to take the same client",
+        "A single professional working alone to avoid conflict",
+        "Only doctors and nurses cooperating in a hospital"
+      ],
+      "answer": 0,
+      "explanation": "Multi-professional collaboration means different professionals - such as a social worker, teacher and health professional - plan and work together with the client's participation. It is not competition or solo work, and it is not limited to medical settings."
+    },
+    {
+      "id": "prismara_q18",
+      "category": "Key terms",
+      "difficulty": "core",
+      "question": "What is a network meeting?",
+      "options": [
+        "A computer networking course for social workers",
+        "A meeting where only the client and the worker speak",
+        "A coordinated meeting of the people involved with a client - family, professionals and others - to share views and plan support together",
+        "A meeting to decide whether to close a case"
+      ],
+      "answer": 2,
+      "explanation": "A network meeting brings together the client's family, chosen family, professionals and other important people to share perspectives and agree on support together. It is wider than a one-to-one session and is not simply a case-closing decision, and it has nothing to do with computer networks."
+    },
+    {
+      "id": "prismara_q19",
+      "category": "Key terms",
+      "difficulty": "applied",
+      "question": "In Finnish social and health services, what does palveluohjaus (service guidance) mean?",
+      "options": [
+        "Selling private services to clients",
+        "Helping clients navigate and coordinate services so they receive the support they need, without taking over their decisions",
+        "Deciding for the client which service is best",
+        "Acting as a lawyer in court for a client"
+      ],
+      "answer": 1,
+      "explanation": "Palveluohjaus (service guidance or case management) helps people find, access and coordinate the services they need while keeping their right to decide. It is not selling services, not deciding on the client's behalf, and not legal representation."
+    },
+    {
+      "id": "prismara_q20",
+      "category": "Key terms",
+      "difficulty": "applied",
+      "question": "A worker supports a client in challenging a decision they believe is unfair and helps them make their case to the relevant body, speaking on their behalf only with their consent. Which method is this?",
+      "options": [
+        "Brokerage",
+        "Supervision",
+        "Mediation",
+        "Advocacy"
+      ],
+      "answer": 3,
+      "explanation": "Advocacy stands with or for a client to uphold their rights and make their voice heard. Brokerage links a client to services, supervision is professional support for the worker, and mediation aims to resolve conflict between parties."
+    },
+    {
+      "id": "prismara_q21",
+      "category": "Key terms",
+      "difficulty": "core",
+      "question": "What is a referral?",
+      "options": [
+        "Directing or connecting a client to another service or professional for assessment or support, with their consent",
+        "A formal diagnosis made by a social worker",
+        "A penalty for missing an appointment",
+        "A type of counselling contract"
+      ],
+      "answer": 0,
+      "explanation": "A referral passes a client's need to another appropriate service or professional, ideally with the client's consent and involvement. Social workers do not make medical diagnoses, and a referral is not a sanction or a contract."
+    },
+    {
+      "id": "prismara_q22",
+      "category": "Key terms",
+      "difficulty": "core",
+      "question": "What is informed consent?",
+      "options": [
+        "A form the worker signs to confirm a client attended",
+        "An agreement given by a client's relatives on the client's behalf",
+        "A client's voluntary agreement to a service or intervention after receiving clear information about it, including risks, alternatives and the right to refuse",
+        "A court order requiring a person to accept treatment"
+      ],
+      "answer": 2,
+      "explanation": "Informed consent means the client agrees voluntarily after understanding what is proposed, why, what the alternatives are and that they may say no. It cannot be given on an adult client's behalf by relatives, it is not attendance verification, and a court order is not consent."
+    },
+    {
+      "id": "prismara_q23",
+      "category": "Key terms",
+      "difficulty": "applied",
+      "question": "Which statement best describes the duty of confidentiality in social work?",
+      "options": [
+        "A worker must never share information with anyone under any circumstances",
+        "Confidentiality applies only to written records, not to conversations",
+        "Information is shared only with the client's consent or when the law, safety or serious risk requires it, and clients are told about these limits",
+        "A client decides whether the worker may keep their information private"
+      ],
+      "answer": 2,
+      "explanation": "Confidentiality protects client information, but it is not absolute: consent, legal duties or serious safety concerns can require sharing, and clients should be told this from the start. It covers conversations as well as records, and the duty belongs to the worker rather than being optional for the client."
+    },
+    {
+      "id": "prismara_q24",
+      "category": "Key terms",
+      "difficulty": "applied",
+      "question": "A worker begins a friendship with a client and accepts expensive gifts from them. Which professional issue does this raise?",
+      "options": [
+        "Networking",
+        "Advocacy",
+        "Brokerage",
+        "A dual relationship that blurs professional boundaries"
+      ],
+      "answer": 3,
+      "explanation": "When a professional relationship is combined with another role such as friendship, or with gifts that create obligation, it becomes a dual relationship that can harm trust and the client's interests. Networking, advocacy and brokerage are legitimate professional activities that do not involve personal entanglement or gifts."
+    },
+    {
+      "id": "prismara_q25",
+      "category": "Key terms",
+      "difficulty": "core",
+      "question": "What is a kuraattori?",
+      "options": [
+        "A school social worker who supports pupils' wellbeing, attendance, friendships and cooperation with families and teachers",
+        "A school subject teacher of ethics",
+        "A private tutor paid by parents",
+        "A medical doctor who treats only teachers"
+      ],
+      "answer": 0,
+      "explanation": "The kuraattori is the school's social worker, providing pupil welfare support and working with pupils, families, teachers and other professionals. The term does not refer to a teacher, a private tutor or a doctor."
+    },
+    {
+      "id": "prismara_q26",
+      "category": "Key terms",
+      "difficulty": "core",
+      "question": "What does the Finnish term itsemääräämisoikeus mean?",
+      "options": [
+        "The duty to obey a social worker's plan",
+        "The right of the state to decide for a person",
+        "A person's right to self-determination - to make their own decisions about their own life and care",
+        "The obligation to keep a client's secrets forever"
+      ],
+      "answer": 2,
+      "explanation": "Itsemääräämisoikeus is the right to self-determination: people have the right to decide about their own life, care and services, and workers must respect that right. It is the opposite of obeying orders or state control, and it is not the same as the duty of confidentiality."
+    }
+  ]
+}

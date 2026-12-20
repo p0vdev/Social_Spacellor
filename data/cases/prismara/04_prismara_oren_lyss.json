@@ -1,0 +1,1133 @@
+{
+  "id": "prismara_oren_lyss",
+  "name": "Oren Lyss",
+  "planetId": "prismara",
+  "role": "art_based",
+  "species": "Prismari",
+  "pronouns": "he/him",
+  "ageStage": "Commission artist and mask-maker, late twenties",
+  "tagline": "He can paint any colour a buyer wants - except one that is his own.",
+  "summary": "Oren is a gifted Prismari commission painter and festival mask-maker in the Lantern Quarter. He works late, sells well and earns praise, yet alone in his studio his hand stops: an inner 'buyer's voice' reviews every colour before he can choose it. He describes himself as 'just the mask' and has lost touch with his own hue. He is perceptive, funny and ready to experiment, and he asks for art-based sessions to find a way back to painting that nobody ordered.",
+  "portrait": {
+    "body": "pear",
+    "limbs": "tentacle",
+    "eyes": "cluster",
+    "mouth": "soft",
+    "pattern": "stars",
+    "primary": "#47e0ff",
+    "secondary": "#ff6fb5",
+    "accent": "#ffe066"
+  },
+  "situation": {
+    "developmentalStage": "Early adulthood; establishing a creative career under market pressure",
+    "serviceNeeds": [
+      "Art-based counselling",
+      "Support for creative identity and self-compassion",
+      "Boundary work around commissions and online validation"
+    ],
+    "preventionLevel": "selective",
+    "wishes": [
+      "To put a colour on a canvas without asking permission",
+      "To make one thing that nobody ordered",
+      "To stop feeling like a mask with no face behind it"
+    ],
+    "biological": "Oren is healthy but drained: he paints commissions until two in the morning to meet orders, sleeps unevenly, and has stopped noticing hunger or tiredness while working.",
+    "psychological": "A harsh internal critic he calls 'the Curator' reviews every choice before he makes it. Beneath the shame and anxiety about being seen plainly there is real insight, wry humour and a strong wish to reclaim his own colour.",
+    "social": "Oren works alone in a rented studio behind the glass market arcade. His commissions are slowing as the tariff standoff makes tourists careful with their money, and a gallery curator, Vane, presses him for a series of popular 'sunset drops'. A friend in the Lantern Quarter pointed him to the service.",
+    "riskFactors": [
+      "Exhausting work rhythm and late nights",
+      "Harsh inner critic and self-neglect",
+      "Shrinking income amid the tariff standoff",
+      "Isolation in the studio"
+    ],
+    "protectiveFactors": [
+      "Supportive friend in the Lantern Quarter",
+      "Established craft and steady commissions",
+      "Insight and humour",
+      "Willingness to experiment"
+    ],
+    "strengths": [
+      "Exceptional craft and colour sense",
+      "Playfulness with materials",
+      "Honesty and self-reflection",
+      "Willingness to try imperfect things"
+    ]
+  },
+  "hidden": {
+    "trust": 36,
+    "needs": 52,
+    "risk": 46,
+    "motivation": 54,
+    "resources": 50
+  },
+  "methods": [
+    "art-based experimentation",
+    "externalising the inner critic",
+    "audience-free studio work",
+    "mask-making",
+    "self-compassion practice",
+    "values clarification and boundary rehearsal"
+  ],
+  "political": {
+    "isLeader": false,
+    "stakes": "None directly; the tariff standoff reaches Oren's order book and the gallery's appetite for safe, saleable work."
+  },
+  "sessions": [
+    {
+      "id": "s1",
+      "visit": 1,
+      "title": "First meeting: The buyer's voice",
+      "kind": "initial",
+      "durationMin": 60,
+      "summary": "Oren brings his brush but his hand stops when nobody is watching. We name the inner 'Curator', hear what masks mean to him, and test ten minutes of painting without an audience.",
+      "requestMessage": "Hello. A friend from the Lantern Quarter said you work with makers who have lost their colour. I paint commissions all day and I am good at it, but when I sit down alone with a canvas my hand just waits for someone to tell it what to do. I would like to try the art-based sessions. - Oren Lyss",
+      "requires": {
+        "session": null,
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
+      "start": "n1",
+      "startVariants": [],
+      "nodes": {
+        "n1": {
+          "speaker": "client",
+          "text": "I brought a brush. The problem is that when I sit down alone with a canvas, my hand stops. I can paint anything anyone asks for - a gold sunset for the Glasslight Hotel, a cyan lantern for a wedding, forty smiles for a festival troupe. I paint until two in the morning to meet the orders. But the moment nobody is watching, I cannot decide what colour to put down. I'm not sure I even have one.",
+          "textVariants": [],
+          "options": [
+            {
+              "text": "You came, and you brought your brush. In this room nothing you make has to please anyone - including me. You decide what it means, and we can stop at any point you choose.",
+              "quality": "best",
+              "score": 4,
+              "method": "Joining and framing the art space",
+              "effects": {
+                "trust": 8,
+                "needs": 5,
+                "motivation": 3
+              },
+              "setFlags": [
+                "art_space_framed"
+              ],
+              "feedback": "Framing the art space as free from evaluation, and returning authorship of meaning to Oren, creates the safety that art-based work depends on. It also makes clear that he is in control of pace.",
+              "next": "n2"
+            },
+            {
+              "text": "Before we make anything - when you stop trying to decide, what colour does your hand drift towards?",
+              "quality": "good",
+              "score": 3,
+              "method": "Curious exploration of colour",
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 2
+              },
+              "setFlags": [
+                "colour_noticed"
+              ],
+              "feedback": "Curiosity about his body's impulse rather than his decisions begins to reconnect him with his own colour sense. It is a gentle opening, though the space is not yet clearly framed as evaluation-free.",
+              "next": "n2"
+            },
+            {
+              "text": "That sounds like creative block. Make a list of things you love and paint those.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Premature advice",
+              "effects": {
+                "trust": -5,
+                "needs": -3,
+                "risk": 2,
+                "motivation": -2
+              },
+              "setFlags": [
+                "premature_advice"
+              ],
+              "feedback": "A generic technique skips over the meaning of the block and tells Oren he has failed at something simple. The list would become another brief he cannot satisfy.",
+              "next": "n2"
+            },
+            {
+              "text": "I'll write a brief for your first artwork, so you don't have to decide.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Taking over the creative direction",
+              "effects": {
+                "trust": -4,
+                "needs": -3,
+                "motivation": -2
+              },
+              "setFlags": [
+                "overdirected"
+              ],
+              "feedback": "Providing a brief repeats the very commission dynamic that has silenced him. The work is to recover his own choosing, not to replace one buyer with another.",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "client",
+          "text": "See - even now I'm watching your face to see what you want me to say. There is a voice in my head like a buyer with a credit chip. I call it 'the Curator'. It says: not that green, green doesn't sell; more gold; make it look like Tavi's sunset drops. It never stops. I made masks for the festival troupes last month - forty of them, all the same smile - and I wonder if I am just the mask.",
+          "textVariants": [],
+          "options": [
+            {
+              "text": "So the Curator reviews every colour before you do. That is not a lack of talent - it is like a client standing over your easel. What might change if the studio were closed to the Curator for ten minutes?",
+              "quality": "best",
+              "score": 5,
+              "method": "Externalising the inner critic",
+              "effects": {
+                "trust": 6,
+                "needs": 6,
+                "motivation": 4
+              },
+              "setFlags": [
+                "buyer_voice_named"
+              ],
+              "feedback": "Externalising the critic as 'the Curator' separates Oren's own colour sense from the internalised buyer and restores his sense of agency. It also turns the critic into something he can set a boundary with.",
+              "next": "n3"
+            },
+            {
+              "text": "You made forty smiling masks for everyone but yourself. I hear how much of you goes into fitting other people's faces - and how lonely that leaves you.",
+              "quality": "good",
+              "score": 4,
+              "method": "Empathic reflection",
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 2
+              },
+              "setFlags": [
+                "mask_meaning_heard"
+              ],
+              "feedback": "Reflecting the loneliness under the mask metaphor deepens the emotional work. It does not yet give him a tool against the reviewing voice.",
+              "next": "n3"
+            },
+            {
+              "text": "Nothing you make here needs a buyer's approval. If the Curator starts to speak, you could name it aloud - and we will both know whose opinion is actually in the room.",
+              "quality": "good",
+              "score": 4,
+              "method": "Externalisation in the art space",
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 3
+              },
+              "setFlags": [
+                "buyer_voice_named"
+              ],
+              "when": {
+                "flagsAll": [
+                  "art_space_framed"
+                ]
+              },
+              "feedback": "Because the space was already framed as evaluation-free, naming the Curator aloud turns the earlier contract into a shared tool that Oren can use in the moment.",
+              "next": "n3"
+            },
+            {
+              "text": "I think the mask is really your mother, and the green you avoid is your true self. That is what the painting is telling us.",
+              "quality": "poor",
+              "score": -3,
+              "method": "Imposing interpretation on the artwork",
+              "effects": {
+                "trust": -6,
+                "needs": -3,
+                "motivation": -3
+              },
+              "setFlags": [
+                "artwork_interpreted_for_him"
+              ],
+              "feedback": "Art-based work belongs to the maker: imposing a symbolic interpretation takes authorship of meaning away from Oren and risks feeling like another expert telling him what to make.",
+              "next": "n3"
+            },
+            {
+              "text": "Tavi's sunset drops are overrated anyway. You are better than that - just ignore the comments.",
+              "quality": "mixed",
+              "score": 0,
+              "method": "Rival-bashing and dismissive reassurance",
+              "effects": {
+                "trust": -1,
+                "needs": -2,
+                "risk": 1
+              },
+              "feedback": "Putting Tavi down and telling Oren to ignore the voice does not help him understand it. It also replaces his judgement with the counsellor's taste.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "speaker": "client",
+          "text": "Could we try something? You said nothing here has to please anyone. If I made a mark right now - a colour nobody chose - would you... not look? Or look without buying anything?",
+          "textVariants": [],
+          "options": [
+            {
+              "text": "Let's set a tray of pigments between us and a timer you control for ten minutes. I'll sit turned away and say nothing about the marks. Afterwards I'd like to ask what it felt like - not what it means.",
+              "quality": "best",
+              "score": 5,
+              "method": "Audience-free art experiment",
+              "effects": {
+                "trust": 7,
+                "needs": 6,
+                "motivation": 5,
+                "resources": 2
+              },
+              "setFlags": [
+                "audience_free_trial",
+                "colour_noticed"
+              ],
+              "feedback": "A time-limited, closed-studio experiment gives Oren a first-hand experience of making without a buyer's gaze. The counsellor's non-evaluative presence and the question about feeling rather than meaning protect his authorship.",
+              "next": "end"
+            },
+            {
+              "text": "I'll sit outside the studio door with the clock while you paint alone for ten minutes. You decide whether I ever see the result.",
+              "quality": "good",
+              "score": 4,
+              "method": "Boundaried art space",
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 4
+              },
+              "setFlags": [
+                "audience_free_trial"
+              ],
+              "feedback": "Physical privacy makes the absence of an audience unmistakable and respects his control over what is shown. It offers less containment than staying nearby for a first attempt.",
+              "next": "end"
+            },
+            {
+              "text": "Before you paint - if the Curator starts talking, try saying aloud 'closed for ten minutes', and we neither of us answers it.",
+              "quality": "good",
+              "score": 4,
+              "method": "Ritual for containing the inner critic",
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "motivation": 4
+              },
+              "setFlags": [
+                "audience_free_trial"
+              ],
+              "when": {
+                "flagsAll": [
+                  "buyer_voice_named"
+                ]
+              },
+              "feedback": "A small ritual phrase gives Oren an active way to respond when the internalised buyer intrudes during the exercise. It builds directly on the name he has accepted for the critic.",
+              "next": "end"
+            },
+            {
+              "text": "Let me paint alongside you, and then you can copy what I do. That will show you how to loosen up.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Modelling that recreates the commission dynamic",
+              "effects": {
+                "trust": -4,
+                "needs": -3,
+                "motivation": -2
+              },
+              "feedback": "Painting for him to copy installs the counsellor as the next person whose approval he must match. It is the opposite of an audience-free experiment.",
+              "next": "end"
+            },
+            {
+              "text": "You don't need to try anything yet - let's just keep talking about your career for now.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Talking-only shift",
+              "effects": {
+                "trust": 1,
+                "needs": -1
+              },
+              "feedback": "Respecting his pace is right, but he has just asked, in his own way, for an experiment. Declining it keeps the work in the very talking-about-work mode that has not touched his colour.",
+              "next": "end"
+            }
+          ]
+        },
+        "end": {
+          "end": true,
+          "speaker": "narrator",
+          "text": "For ten minutes the room is quiet except for a brush moving over paper. When the timer rings, Oren has filled one sheet with a green-teal patch and a wobbly dark line. He looks at it as though it belongs to someone else - and asks to keep it."
+        }
+      },
+      "outcomes": {
+        "strong": "Oren leaves with a first-hand experience of painting without a buyer in the room. The reviewing voice has a name - the Curator - and the 'I am just the mask' ache has been heard. He takes the sheet with him, nervous but curious to try ten minutes alone at home.",
+        "mixed": "The session makes contact with something real, and Oren is willing to come back, but the naming of the critic or the experiment itself lands only partly. He leaves curious and a little uncertain whether anything can change.",
+        "poor": "The Curator is still running the studio, and in the room the counsellor has made it worse - by interpreting Oren's art, handing him a brief, or declining his invitation to experiment. He leaves with the familiar sense that there is no colour that is his."
+      },
+      "debrief": {
+        "method": "Joining and framing the art space, externalising the inner critic, and an audience-free art experiment",
+        "whatWentWell": "Framing the studio as free of evaluation and returning the meaning of the artwork to Oren made the room safe. Naming 'the Curator' as an internalised buyer and offering a time-limited, privacy-respecting experiment turned insight into a direct experience.",
+        "alternatives": "If Oren had not felt ready to paint, a colour-mixing or mask-sorting task with no outcome would have offered the same freedom with less exposure. If he had become anxious during the experiment, the counsellor would have paused and checked his wish to continue.",
+        "theory": "Art-based work treats making as a way of knowing, and the client as the author of what the creation means. Externalisation widens the gap between Oren and the internalised critic, while the audience-free experiment is a behavioural test of the belief that a colour only exists once someone approves it."
+      },
+      "documentation": {
+        "bio": {
+          "observations": [
+            "bio_obs_sleep_disturbance",
+            "bio_obs_low_energy"
+          ],
+          "needs": [
+            "bio_need_sleep_routine"
+          ],
+          "protective": [],
+          "risks": [
+            "bio_risk_self_neglect"
+          ],
+          "planned": []
+        },
+        "psych": {
+          "observations": [
+            "psy_obs_shame_self_blame",
+            "psy_obs_anxiety_worry",
+            "psy_obs_hope_insight"
+          ],
+          "needs": [
+            "psy_need_identity_exploration",
+            "psy_need_self_compassion"
+          ],
+          "protective": [
+            "psy_pro_insight",
+            "psy_pro_help_seeking"
+          ],
+          "risks": [
+            "psy_risk_withdrawal_isolation"
+          ],
+          "planned": []
+        },
+        "social": {
+          "observations": [
+            "soc_obs_work_study_stress",
+            "soc_obs_support_network"
+          ],
+          "needs": [
+            "soc_need_network_building"
+          ],
+          "protective": [
+            "soc_pro_meaningful_activity",
+            "soc_pro_friends"
+          ],
+          "risks": [],
+          "planned": [
+            "soc_plan_followup"
+          ]
+        },
+        "feedback": "The first art-based session documents late-night overwork, the harsh internal critic and shame, creative isolation and the friend who supported the referral, and an audience-free art experiment planned as the next step."
+      }
+    },
+    {
+      "id": "s2",
+      "visit": 2,
+      "title": "Second meeting: The mask that fits everyone",
+      "kind": "return",
+      "durationMin": 60,
+      "summary": "The audience-free trial produced a messy teal patch - which Oren posted online for a jury of comments. We connect the Curator to the feed, hear the mask metaphor, and begin a mask made for nobody.",
+      "requestMessage": "I did what we talked about - ten minutes, nobody watching. It was a mess. A green-teal mess that looked like nobody's. Then I posted it on my HueMarket page without thinking and now I keep refreshing it to see if it is allowed to exist. Can we meet? - Oren",
+      "requires": {
+        "session": "s1",
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
+      "start": "n1",
+      "startVariants": [],
+      "nodes": {
+        "n1": {
+          "speaker": "client",
+          "text": "I tried the ten minutes with nobody watching. It came out as a green-teal thing, messy, with a wobbly line through it - like a nursery painting. Then I posted it on HueMarket without thinking, and now I keep refreshing the comments to see if it is allowed to exist.",
+          "textVariants": [
+            {
+              "when": {
+                "flagsAll": [
+                  "audience_free_trial"
+                ]
+              },
+              "text": "I did the ten minutes with nobody watching, like we practised. It came out a green-teal mess with a wobbly line through it - and for a moment something in my chest loosened. Then I posted it on HueMarket without thinking and sat refreshing the comments. I felt like I had handed my nursery drawing to a jury."
+            }
+          ],
+          "options": [
+            {
+              "text": "So the loosening in your chest was yours, and then the jury arrived. What did the painting feel like in your hand, before the comments existed?",
+              "quality": "best",
+              "score": 4,
+              "method": "Emotion-focused reflection and externalising",
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "motivation": 3
+              },
+              "setFlags": [
+                "post_critic_linked"
+              ],
+              "feedback": "Returning Oren to the bodily memory of making before he posted keeps the genuine experience of freedom in view and helps him see the feed as a new outlet for the Curator.",
+              "next": "n2"
+            },
+            {
+              "text": "The Curator has just found new work: judging your posts. Did the green-teal patch look 'wrong' to you before the comments started coming in?",
+              "quality": "best",
+              "score": 4,
+              "method": "Externalising the inner critic online",
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "motivation": 3
+              },
+              "setFlags": [
+                "post_critic_linked"
+              ],
+              "when": {
+                "flagsAll": [
+                  "buyer_voice_named"
+                ]
+              },
+              "feedback": "Since the Curator is already a familiar figure, linking the online jury to it shows how the inner critic recruits the feed. The question also prompts Oren to separate his own view of the work from the audience's.",
+              "next": "n2"
+            },
+            {
+              "text": "It makes sense to want your work seen. What did you hope the comments would give you?",
+              "quality": "good",
+              "score": 4,
+              "method": "Curiosity about the function of sharing",
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "motivation": 2
+              },
+              "setFlags": [
+                "post_critic_linked"
+              ],
+              "feedback": "Exploring what he hoped to receive turns the posting into understandable striving for recognition rather than a mistake. It deepens the work on whose approval he is seeking.",
+              "next": "n2"
+            },
+            {
+              "text": "Tell me about the green-teal colour itself. Is it a hue you have seen before - somewhere, on anyone?",
+              "quality": "good",
+              "score": 4,
+              "method": "Colour-focused art enquiry",
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 3
+              },
+              "setFlags": [
+                "colour_noticed"
+              ],
+              "feedback": "Asking about the colour as a sensory experience honours his own perception and may reconnect him with a personal hue. It leaves the online jury untouched for now.",
+              "next": "n2"
+            },
+            {
+              "text": "Posting it was a mistake - you undid the whole exercise. Delete your account and focus.",
+              "quality": "poor",
+              "score": -3,
+              "method": "Punitive direction",
+              "effects": {
+                "trust": -7,
+                "needs": -3,
+                "risk": 2,
+                "motivation": -4
+              },
+              "setFlags": [
+                "worker_took_charge"
+              ],
+              "feedback": "Shaming him for seeking connection repeats the critic's voice in the room and turns a human impulse into a failure. The task is to understand the pull of validation, not to police it.",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "client",
+          "text": "Now the masks. I'm making twelve festival masks for a sponsor this week - smiling, gold, all the same. I finish each one and I can't feel my own face. I used to make masks to try on different selves. Now I make them so nobody has to see mine. What if I took one blank mask and made it for nobody? No sponsor, no buyer, no post.",
+          "textVariants": [],
+          "options": [
+            {
+              "text": "I like it. One blank mask, colours chosen by feel, no sketch and no post. It is allowed to be ugly, unfinished - and yours. Let's call it the nobody mask.",
+              "quality": "best",
+              "score": 5,
+              "method": "Art-based experimentation with imperfection",
+              "effects": {
+                "trust": 6,
+                "needs": 6,
+                "motivation": 5
+              },
+              "setFlags": [
+                "nobody_mask_started",
+                "imperfection_allowed"
+              ],
+              "feedback": "Co-designing the nobody mask as an experiment in imperfection gives Oren a concrete, protected space to make without an audience, and keeps him in charge of the materials and the outcome.",
+              "next": "n3"
+            },
+            {
+              "text": "Last time you wondered whether you were just the mask. If you made one that fits nobody but you, for nobody's eyes - what would it need?",
+              "quality": "best",
+              "score": 4,
+              "method": "Extending the mask metaphor",
+              "effects": {
+                "trust": 5,
+                "needs": 6,
+                "motivation": 4
+              },
+              "setFlags": [
+                "nobody_mask_started"
+              ],
+              "when": {
+                "flagsAll": [
+                  "mask_meaning_heard"
+                ]
+              },
+              "feedback": "Picking up the image Oren himself offered in the first meeting gives the experiment a personal meaning and shows that his own words are being carried forward.",
+              "next": "n3"
+            },
+            {
+              "text": "Stay with that sentence for a moment - 'I make them so nobody has to see mine'. That sounds like a very old way of staying safe.",
+              "quality": "good",
+              "score": 4,
+              "method": "Empathic reflection",
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "motivation": 3
+              },
+              "setFlags": [
+                "mask_meaning_heard"
+              ],
+              "feedback": "Slowing down at the insight lets Oren feel understood at a deeper level before the task begins. The nobody-mask idea is not yet taken up as a plan.",
+              "next": "n3"
+            },
+            {
+              "text": "What would the mask look like if the Curator had to wear it instead of you?",
+              "quality": "good",
+              "score": 4,
+              "method": "Playful externalisation through art",
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "motivation": 3
+              },
+              "setFlags": [
+                "curator_mask_idea"
+              ],
+              "feedback": "The playful reversal gives Oren a way to depict and mock the critic instead of obeying it. It is creative and engaging, though it does not yet give him a mask that is his own.",
+              "next": "n3"
+            },
+            {
+              "text": "Masks are just your job - don't overthink it. I'll help you design the gold ones so they sell faster.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Dismissing the symbol and joining the market",
+              "effects": {
+                "trust": -4,
+                "needs": -3
+              },
+              "feedback": "Brushing off the meaning of the masks and optimising the product repeats the market's logic. Oren's own words about not feeling his face deserved curiosity, not efficiency advice.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "speaker": "client",
+          "text": "Okay. I brought a blank mask into the studio. If I make it and it turns out bad - lopsided, the colours mud - I will want to throw it away. I always throw away the ones that are not perfect. How do I stop doing that?",
+          "textVariants": [],
+          "options": [
+            {
+              "text": "Let's agree one rule for this mask: whatever happens, it is not thrown away and it is not 'fixed'. When the urge to throw it comes, we look at that feeling together first.",
+              "quality": "best",
+              "score": 5,
+              "method": "Working with imperfection and self-compassion",
+              "effects": {
+                "trust": 6,
+                "needs": 7,
+                "motivation": 5
+              },
+              "setFlags": [
+                "imperfection_allowed",
+                "nobody_mask_started"
+              ],
+              "feedback": "A clear rule that protects the imperfect object turns self-compassion from a concept into a concrete, shared practice. The counsellor stays alongside the difficult feeling instead of demanding a perfect result.",
+              "next": "end"
+            },
+            {
+              "text": "You work on it while I stay in the room, not watching the mask, just present. When it's done, you decide whether I see it and what happens to it.",
+              "quality": "good",
+              "score": 4,
+              "method": "Studio-style art making with boundaried presence",
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "motivation": 4
+              },
+              "setFlags": [
+                "nobody_mask_started"
+              ],
+              "feedback": "Making side by side without evaluation gives Oren a lived experience of company without an audience. The right to decide what happens to the mask keeps his authorship intact.",
+              "next": "end"
+            },
+            {
+              "text": "What would you say to a pupil whose mask went lopsided - and could you say something like that to yourself?",
+              "quality": "good",
+              "score": 4,
+              "method": "Self-compassion question",
+              "effects": {
+                "trust": 4,
+                "needs": 5,
+                "motivation": 3
+              },
+              "setFlags": [
+                "self_compassion_seed"
+              ],
+              "feedback": "The perspective-taking question seeds a kinder inner voice and prepares self-compassion work. It stays verbal, so the mask itself is not made in this session.",
+              "next": "end"
+            },
+            {
+              "text": "Don't worry, it will be fine - I'm sure it will turn out beautiful.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Reassurance",
+              "effects": {
+                "trust": 1,
+                "needs": -1
+              },
+              "feedback": "Promising beauty quietly confirms that the mask must be beautiful to be worth keeping, which is precisely the standard the Curator uses. The reassurance is kind in tone but feeds perfectionism.",
+              "next": "end"
+            }
+          ]
+        },
+        "end": {
+          "end": true,
+          "speaker": "client",
+          "text": "Not thrown away and not fixed. Okay. I can try that for one mask."
+        }
+      },
+      "outcomes": {
+        "strong": "Oren connects the online jury to the Curator without shame and chooses to make a nobody mask on his own terms. The rule that protects a lopsided mask - not thrown away, not fixed - gives him his first real chance to tolerate imperfection and keep something simply because it is his.",
+        "mixed": "The session gives Oren some relief and the nobody-mask idea is begun, but the pull of validation and the habit of discarding imperfect work remain largely unaddressed. He leaves willing to keep going, but unsure whether the mask will survive the week.",
+        "poor": "Oren leaves either scolded or dismissed. The nobody mask is not started, the post is remembered mainly as a failure, and the Curator still decides what is worth keeping."
+      },
+      "debrief": {
+        "method": "Linking the inner critic to online validation, exploring the mask metaphor and agreeing a rule that protects the imperfect object",
+        "whatWentWell": "Reflecting the moment of freedom before the posting preserved the success of the audience-free trial. The nobody mask and the 'not thrown away, not fixed' rule turned self-compassion into a concrete studio practice Oren owns.",
+        "alternatives": "If Oren had felt too exposed to make a mask, a low-stakes colour-swatch experiment could have been used. If the urge to post had dominated, a trial week with a 'show nobody' rule could be negotiated before any sharing.",
+        "theory": "Online validation offers intermittent reinforcement, which keeps the seeking behaviour strong. Art-based work with imperfection draws on self-compassion: noticing the critic, common humanity and allowing the flawed object to exist. The mask is used as an external object he can relate to differently."
+      },
+      "documentation": {
+        "bio": {
+          "observations": [
+            "bio_obs_low_energy",
+            "bio_obs_sleep_disturbance"
+          ],
+          "needs": [
+            "bio_need_sleep_routine"
+          ],
+          "protective": [],
+          "risks": [
+            "bio_risk_self_neglect"
+          ],
+          "planned": []
+        },
+        "psych": {
+          "observations": [
+            "psy_obs_shame_self_blame",
+            "psy_obs_anxiety_worry"
+          ],
+          "needs": [
+            "psy_need_self_compassion",
+            "psy_need_identity_exploration"
+          ],
+          "protective": [
+            "psy_pro_insight",
+            "psy_pro_motivation"
+          ],
+          "risks": [
+            "psy_risk_emotional_overwhelm"
+          ],
+          "planned": [
+            "psy_plan_self_compassion"
+          ]
+        },
+        "social": {
+          "observations": [
+            "soc_obs_work_study_stress",
+            "soc_obs_social_isolation"
+          ],
+          "needs": [
+            "soc_need_network_building"
+          ],
+          "protective": [
+            "soc_pro_meaningful_activity",
+            "soc_pro_friends"
+          ],
+          "risks": [],
+          "planned": [
+            "soc_plan_followup"
+          ]
+        },
+        "feedback": "The second session documents the pull of online validation, the internal critic and emerging self-compassion, isolation in the studio, and the self-compassion practice of keeping an imperfect nobody mask."
+      }
+    },
+    {
+      "id": "s3",
+      "visit": 3,
+      "title": "Third meeting: A painting nobody ordered",
+      "kind": "return",
+      "durationMin": 60,
+      "summary": "The lopsided mask stayed on the studio wall. Oren plans a closed-studio hour, a private sketchbook and a negotiation with the gallery that protects his own work.",
+      "requestMessage": "I finished the mask. It is lopsided, one side went mud-brown, and I did not throw it away - I hung it on the studio wall. Now Curator Vane wants twelve 'sunset drops' by next week. I want to keep painting the teal thing. Could we meet before I answer her? - Oren",
+      "requires": {
+        "session": "s2",
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
+      "start": "n1",
+      "startVariants": [],
+      "nodes": {
+        "n1": {
+          "speaker": "client",
+          "text": "I haven't made the nobody mask yet, but I keep picking up the blank one. And the gallery wants twelve sunset drops by next week. I need to find a way to answer Curator Vane without losing the gallery - and to find a way to keep painting the other thing, the teal thing.",
+          "textVariants": [
+            {
+              "when": {
+                "flagsAll": [
+                  "nobody_mask_started"
+                ]
+              },
+              "text": "I finished the mask. It is lopsided, one side went mud-brown, and I did not throw it away - I hung it on the studio wall. Now Curator Vane wants twelve sunset drops by next week. I need a way to answer her without losing the gallery, and a way to keep painting the teal thing."
+            },
+            {
+              "when": {
+                "flagsAll": [
+                  "nobody_mask_started",
+                  "imperfection_allowed"
+                ]
+              },
+              "text": "I finished the mask. It is lopsided, one side went mud-brown, and I did not throw it away or fix it - I hung it on the studio wall. Now Curator Vane wants twelve sunset drops by next week. I slept better since I stopped scrolling HueMarket at night, but I still need a way to answer her without losing the gallery - and to keep painting the teal thing."
+            }
+          ],
+          "options": [
+            {
+              "text": "It's on your wall. What is it like to let something lopsided stay where you can see it?",
+              "quality": "best",
+              "score": 4,
+              "method": "Affirmation and meaning-making",
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "motivation": 4
+              },
+              "setFlags": [
+                "mask_kept"
+              ],
+              "feedback": "Savourer the achievement and asking what it means consolidates Oren's new relationship with imperfection before the session moves on to planning.",
+              "next": "n2"
+            },
+            {
+              "text": "You once said what you would tell a pupil with a lopsided mask. The mask is lopsided and it is on your wall - what would you say to yourself tonight?",
+              "quality": "good",
+              "score": 4,
+              "method": "Generalising self-compassion",
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "motivation": 3
+              },
+              "setFlags": [
+                "mask_kept"
+              ],
+              "when": {
+                "flagsAll": [
+                  "self_compassion_seed"
+                ]
+              },
+              "feedback": "Returning to the kind voice Oren imagined for a pupil helps him apply it to himself at the moment his imperfect mask has survived. It makes the earlier seed concrete.",
+              "next": "n2"
+            },
+            {
+              "text": "Tell me about the teal painting - what does it need from you now, and what would 'finished' even mean if it is nobody's order?",
+              "quality": "good",
+              "score": 4,
+              "method": "Art-based goal exploration",
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 3
+              },
+              "setFlags": [
+                "own_work_named"
+              ],
+              "feedback": "Turning to the teal painting gives his own work a name and a direction, which strengthens intrinsic motivation. The mask or the gallery decision is left for later in the session.",
+              "next": "n2"
+            },
+            {
+              "text": "What would saying no to twelve drops cost you - money, visibility, the relationship with the gallery?",
+              "quality": "good",
+              "score": 3,
+              "method": "Reality-structuring question",
+              "effects": {
+                "trust": 3,
+                "needs": 3,
+                "motivation": 2
+              },
+              "setFlags": [
+                "gallery_dilemma_named"
+              ],
+              "feedback": "Naming the real costs of a boundary makes the decision honest rather than romantic. It works best when followed by exploring what is negotiable rather than only what can be lost.",
+              "next": "n2"
+            },
+            {
+              "text": "Curator Vane sounds exploitative. You should leave the gallery.",
+              "quality": "poor",
+              "score": -3,
+              "method": "Precipitate advice",
+              "effects": {
+                "trust": -6,
+                "needs": -3,
+                "motivation": -3
+              },
+              "setFlags": [
+                "worker_took_charge"
+              ],
+              "feedback": "A sweeping instruction takes the decision away from Oren and ignores his real financial and professional stakes. It also replaces negotiation with flight.",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "client",
+          "text": "Here is what I want, and I'm ashamed of it: I want a closed-studio hour. One hour a week where the door says 'Making - not for sale', no phone, no HueMarket, no Curator. And I want a sketchbook that is nobody's business. But it feels like stealing time from my real work.",
+          "textVariants": [],
+          "options": [
+            {
+              "text": "Rest and play are not theft from your work - they are where your own colour comes from. What would make that closed hour hard to cancel?",
+              "quality": "best",
+              "score": 5,
+              "method": "Reframing self-care as creative practice",
+              "effects": {
+                "trust": 6,
+                "needs": 6,
+                "motivation": 5
+              },
+              "setFlags": [
+                "closed_studio_hour_planned"
+              ],
+              "feedback": "Reframing the hour as the source of his colour rather than a guilty luxury answers the shame directly, and asking what would make it hard to cancel turns the wish into a robust boundary.",
+              "next": "n3"
+            },
+            {
+              "text": "Let's plan the details together: which hour of the week, what the sign on the door says, and where the phone lives during that hour.",
+              "quality": "good",
+              "score": 4,
+              "method": "Implementation planning",
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 4
+              },
+              "setFlags": [
+                "closed_studio_hour_planned"
+              ],
+              "feedback": "Concrete if-then planning greatly raises the chance the closed hour actually happens. The shame underneath the 'stealing' feeling is not yet addressed.",
+              "next": "n3"
+            },
+            {
+              "text": "Why do you think you have to earn the right to paint for yourself?",
+              "quality": "good",
+              "score": 4,
+              "method": "Emotion-focused exploration of guilt",
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "motivation": 3
+              },
+              "setFlags": [
+                "shame_explored"
+              ],
+              "feedback": "The question opens up the belief that a colour only has worth when it sells, which is worth understanding. It works best followed by a plan that tests a different way of treating the hour.",
+              "next": "n3"
+            },
+            {
+              "text": "That's easy - block two hours every morning in your calendar and tell me next week whether you did it.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Directive goal-setting",
+              "effects": {
+                "trust": -2,
+                "needs": -1,
+                "motivation": -1
+              },
+              "feedback": "A brisk goal skips the shame and doubles the dose without his input, which sets him up to 'fail' and feed the critic. Even the closed hour should be a size he chooses himself.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "speaker": "client",
+          "text": "And the gallery? If I say no to the sunset drops, Vane might stop calling. With the tariff standoff my commissions are already slowing - the tourists are holding on to their money. I keep imagining walking in and just... saying no.",
+          "textVariants": [],
+          "options": [
+            {
+              "text": "What if you didn't say a flat no? We could explore a counter-offer - say, three commissions instead of twelve, at a fair price, with your own studio time protected - and rehearse the conversation right now.",
+              "quality": "best",
+              "score": 5,
+              "method": "Negotiation rehearsal and boundary setting",
+              "effects": {
+                "trust": 6,
+                "needs": 6,
+                "motivation": 5,
+                "resources": 2
+              },
+              "setFlags": [
+                "gallery_boundary_planned"
+              ],
+              "feedback": "Exploring a realistic counter-offer and rehearsing it builds a boundary that protects Oren's time without forcing him to sacrifice the gallery. It respects his judgement of what he can afford.",
+              "next": "end"
+            },
+            {
+              "text": "You mentioned a makers' circle in the Lantern Quarter. Alongside the gallery, what would it mean to have peers who value work that isn't for sale?",
+              "quality": "good",
+              "score": 4,
+              "method": "Community referral and network thinking",
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "motivation": 3,
+                "resources": 2
+              },
+              "setFlags": [
+                "peer_circle_suggested"
+              ],
+              "when": {
+                "flagsAll": [
+                  "mask_kept"
+                ]
+              },
+              "feedback": "Linking the gallery question to a wider community widens Oren's support beyond one gatekeeper and gives the closed hour a social home. It does not replace practical boundary planning.",
+              "next": "end"
+            },
+            {
+              "text": "Before you go in, let's plan two things for your own work: a sentence you can say to the Curator when it shows up - 'this can be imperfect and still be mine' - and a friend you can ring after a hard studio day.",
+              "quality": "good",
+              "score": 4,
+              "method": "Self-compassion and support plan",
+              "effects": {
+                "trust": 4,
+                "needs": 5,
+                "motivation": 3
+              },
+              "setFlags": [
+                "self_compassion_plan"
+              ],
+              "feedback": "A self-compassion sentence and a support person are practical resources for keeping the critic in its place. The gallery conversation itself is still left to be worked out.",
+              "next": "end"
+            },
+            {
+              "text": "You said the teal painting needs you. What is the smallest thing you could finish on it this week - without showing it to anyone?",
+              "quality": "best",
+              "score": 4,
+              "method": "Creative goal-setting",
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "motivation": 4
+              },
+              "setFlags": [
+                "teal_step_agreed"
+              ],
+              "when": {
+                "flagsAll": [
+                  "own_work_named"
+                ]
+              },
+              "feedback": "Because Oren has already named his own work, a small private creative step turns it from a wish into a commitment and keeps the focus on painting that nobody ordered.",
+              "next": "end"
+            },
+            {
+              "text": "I'll ring Curator Vane myself and explain that you need a break from the sunset drops.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Taking over advocacy",
+              "effects": {
+                "trust": -5,
+                "needs": -2,
+                "motivation": -2
+              },
+              "setFlags": [
+                "worker_speaks_for_him"
+              ],
+              "feedback": "Stepping in front of Oren robs him of the chance to use his own negotiating voice. Advocacy should be offered as an agreed resource, not as a takeover.",
+              "next": "end"
+            }
+          ]
+        },
+        "end": {
+          "end": true,
+          "speaker": "client",
+          "text": "A closed hour, a private sketchbook, and a counter-offer to Vane. And the teal thing stays on the table. It feels less like stealing now - more like breathing."
+        }
+      },
+      "outcomes": {
+        "strong": "Oren leaves with a practical, self-authored structure for his creative life: a weekly closed-studio hour with a sign on the door, a private sketchbook, a self-compassion practice for the Curator's visits, and a realistic counter-offer to the gallery he has rehearsed aloud. He is ready to keep painting the teal thing - nobody's order.",
+        "mixed": "The session leaves Oren clearer about what he wants and some pieces of the plan are set, but the gallery answer is still unresolved and the closed hour may not yet survive a busy week. He leaves with more hope than he came with, and with work still to do.",
+        "poor": "Oren leaves either over-directed or flattered into nothing concrete. No boundary with the gallery is prepared, the closed hour is not planned, and the Curator still rules the studio."
+      },
+      "debrief": {
+        "method": "Consolidating the imperfect mask, self-compassion planning and rehearsing a realistic boundary with the gallery",
+        "whatWentWell": "Marking the lopsided mask on the wall consolidated Oren's changed relationship with imperfection. Exploring a counter-offer and rehearsing it gave him a boundary that fits his real circumstances, and the closed-studio hour was framed as the source of his own colour rather than stolen time.",
+        "alternatives": "If Oren had wanted to leave the gallery, the worker could have supported a planned exit and referred him to the makers' circle and local creative networks. If the shame about self-directed work had dominated, longer self-compassion or narrative work on the Curator would come before any negotiation.",
+        "theory": "Self-determination theory distinguishes external rewards (sales, likes) from intrinsic motivation; a protected closed-studio hour rebuilds the latter. Boundary setting is most effective when it is specific, rehearsed and chosen by the client, while self-compassion practice softens the inner critic that blocks creative freedom."
+      },
+      "documentation": {
+        "bio": {
+          "observations": [
+            "bio_obs_sleep_disturbance"
+          ],
+          "needs": [
+            "bio_need_sleep_routine"
+          ],
+          "protective": [],
+          "risks": [
+            "bio_risk_self_neglect"
+          ],
+          "planned": [
+            "bio_plan_sleep_hygiene"
+          ]
+        },
+        "psych": {
+          "observations": [
+            "psy_obs_hope_insight"
+          ],
+          "needs": [
+            "psy_need_self_compassion",
+            "psy_need_empowerment"
+          ],
+          "protective": [
+            "psy_pro_hope",
+            "psy_pro_insight",
+            "psy_pro_motivation"
+          ],
+          "risks": [],
+          "planned": [
+            "psy_plan_self_compassion",
+            "psy_plan_empowerment_plan"
+          ]
+        },
+        "social": {
+          "observations": [
+            "soc_obs_work_study_stress"
+          ],
+          "needs": [
+            "soc_need_network_building"
+          ],
+          "protective": [
+            "soc_pro_meaningful_activity",
+            "soc_pro_friends"
+          ],
+          "risks": [],
+          "planned": [
+            "soc_plan_community_referral",
+            "soc_plan_followup"
+          ]
+        },
+        "feedback": "The final session documents improving sleep and reduced self-neglect, restored hope and creative agency, self-compassion and boundary plans, the closed-studio hour with a private sketchbook, and referral to the makers' circle for peer support."
+      }
+    }
+  ]
+}

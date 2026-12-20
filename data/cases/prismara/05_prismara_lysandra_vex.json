@@ -1,0 +1,1190 @@
+{
+  "id": "prismara_lysandra_vex",
+  "name": "Lysandra Vex",
+  "planetId": "prismara",
+  "role": "service_guidance",
+  "species": "Prismari",
+  "pronouns": "she/her",
+  "ageStage": "Mid-life political leader, President of the Concord Table",
+  "tagline": "All colours, one table - and one leader holding it together with her bare hands.",
+  "summary": "Lysandra Vex is President of the Concord Table and host of the Tariff Table talks between the Concord and the Free Trade Bloc. A leaked back-channel annex and a personal smear about her famous magenta hue have shaken her authority just as the talks are collapsing. Vex is brilliant, theatrical, quick and privately exhausted; she asks the spacellor for an hour of clear thinking as she weighs performance, confrontation and a patient back-channel compromise.",
+  "portrait": {
+    "body": "bean",
+    "limbs": "long",
+    "eyes": "visor",
+    "mouth": "grin",
+    "pattern": "stars",
+    "primary": "#ff6fb5",
+    "secondary": "#3fd0e8",
+    "accent": "#ffe066"
+  },
+  "situation": {
+    "developmentalStage": "Mid-life leadership under acute political crisis",
+    "serviceNeeds": [
+      "Service guidance and mediation support during the Tariff Table crisis",
+      "Confidential reflective space for a public leader",
+      "Structured options and de-escalation planning"
+    ],
+    "preventionLevel": "selective",
+    "wishes": [
+      "To keep the Concord Table and the Free Trade Bloc at the table",
+      "To protect the welfare floor without letting the talks collapse into blockade",
+      "To be seen as more than a performance - and to keep her own colour through the pressure"
+    ],
+    "biological": "Vex is in good health but running on little sleep: dawn briefings, late sittings, skipped meals and a body that holds the tension of the room long after the delegates have gone.",
+    "psychological": "She is sharp, resilient and self-aware, but the smear about her 'rented magenta' has touched something raw about whether she is more than a performance. She swings between defiant energy and a wish to become small and grey.",
+    "social": "Her chief of staff Kel Orun is loyal and poll-driven; the Concord welfare wing under Sorel distrusts concessions, while the Free Trade Bloc threatens to walk out. Prismawire turns every private draft into a public story, and her Cabinet is ready to sign a blockade order if the talks fail.",
+    "riskFactors": [
+      "Talks collapse and blockade escalation",
+      "Personalised media attack on her identity",
+      "Doubt from her own delegates and cabinet",
+      "Exhaustion and isolation at the top"
+    ],
+    "protectiveFactors": [
+      "Her negotiating skill and political legitimacy",
+      "A credible welfare annex already drafted",
+      "Loyal chief of staff and a working back channel",
+      "A network of delegations still at the table"
+    ],
+    "strengths": [
+      "Negotiating instinct and command of detail",
+      "Capacity to hold many perspectives",
+      "Self-awareness and willingness to reflect",
+      "Resilience through previous crises"
+    ]
+  },
+  "hidden": {
+    "trust": 45,
+    "needs": 42,
+    "risk": 60,
+    "motivation": 58,
+    "resources": 60
+  },
+  "methods": [
+    "confidential reflective space",
+    "empathic reflection under crisis",
+    "structuring crisis into parts",
+    "option weighing and self-determination",
+    "back-channel and de-escalation planning",
+    "integrative negotiation",
+    "sequencing diplomacy"
+  ],
+  "political": {
+    "isLeader": true,
+    "stakes": "If the Tariff Table collapses, the Concord Table and the Free Trade Bloc slide from tariffs into blockades - and the galaxy toward war. Every word Vex chooses moves public tension."
+  },
+  "sessions": [
+    {
+      "id": "s1",
+      "visit": 1,
+      "title": "First meeting: The colour of the story",
+      "kind": "initial",
+      "durationMin": 60,
+      "summary": "A leaked annex and a smear about her magenta hue have Vex cornered before the third sitting. We hold both hits, separate the leak from the smear, and weigh a quiet next step.",
+      "requestMessage": "Spacellor. I am told you are the one person on Prismara who does not want anything from me. Prismawire has leaked our Lantern Corridor annex and dressed it as a sell-out, and the Free Trade Bloc is drafting a walkout statement. Before the third sitting I need an hour of clear thinking, not a rally. The Lantern Room, first hour. - Lysandra Vex",
+      "requires": {
+        "session": null,
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
+      "start": "n1",
+      "startVariants": [],
+      "nodes": {
+        "n1": {
+          "speaker": "leader",
+          "text": "You have seen the morning Prismawire, I imagine. 'Vex paints herself magenta while the Table goes grey.' They leaked our Lantern Corridor annex and dyed my hue into the same headline. The Free Trade Bloc envoy says she will walk out before the third sitting. So - tell me honestly how this looks, and what I should do.",
+          "textVariants": [],
+          "options": [
+            {
+              "text": "You have been hit twice in one morning - as a leader and as a person. Before we talk strategy, what do you need from this hour?",
+              "quality": "best",
+              "score": 4,
+              "method": "Empathic reflection and agenda setting",
+              "effects": {
+                "trust": 8,
+                "needs": 5,
+                "motivation": 3,
+                "tension": -2
+              },
+              "setFlags": [
+                "agenda_shared"
+              ],
+              "feedback": "Acknowledging both the political and the personal blow, then asking what she needs, gives Vex a rare space that is not instrumental and keeps her in charge of the conversation.",
+              "next": "n2"
+            },
+            {
+              "text": "There are two different problems in the same headline: a leaked annex that threatens the talks, and a smear about your colour that attacks who you are. Which one shall we take first?",
+              "quality": "good",
+              "score": 4,
+              "method": "Structuring the crisis into parts",
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 2,
+                "tension": -1
+              },
+              "setFlags": [
+                "crisis_split"
+              ],
+              "feedback": "Breaking an overwhelming morning into workable parts restores a sense of control and lets Vex choose the entry point. It is clear and useful, though it does not yet name the personal sting.",
+              "next": "n2"
+            },
+            {
+              "text": "Forget the smear - it is tabloid nonsense. Focus entirely on the talks.",
+              "quality": "mixed",
+              "score": 0,
+              "method": "Dismissing the personal attack",
+              "effects": {
+                "trust": -3,
+                "needs": -2
+              },
+              "feedback": "Dismissing the smear ignores what it attacks: for a Prismari, a claim that your hue is rented cuts at identity and authority at once. Vex is likely to feel unheard even if the advice is sensible.",
+              "next": "n2"
+            },
+            {
+              "text": "Hold a dramatic press conference tonight and call the Free Trade Bloc's bluff. Show the galaxy who is in charge.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Escalatory advice",
+              "effects": {
+                "trust": -4,
+                "risk": 3,
+                "tension": 5
+              },
+              "setFlags": [
+                "combative_path"
+              ],
+              "feedback": "A public dare plays to Vex's strengths but raises the temperature exactly when the Bloc is looking for a reason to walk. Performance-first escalation makes compromise look like surrender.",
+              "next": "n2"
+            },
+            {
+              "text": "Honestly, President, your brand is the problem. Step back and let the Table's deputies negotiate.",
+              "quality": "harmful",
+              "score": -3,
+              "method": "Undermining the leader's mandate",
+              "effects": {
+                "trust": -6,
+                "needs": -3,
+                "risk": 2,
+                "tension": 2
+              },
+              "feedback": "Telling an elected leader to step aside strips her self-determination at the moment she asked for counsel, not abdication. It also confuses her public image with the substance of the negotiations.",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "leader",
+          "text": "Everyone has advice. Kel, my chief of staff, says hit back hard - 'traitor' is a word that sticks. My own instinct is to go live tonight, all magenta, and give the performance of my life. The Bloc only respects strength. And yet I keep thinking of the annex. It was a good annex.",
+          "textVariants": [],
+          "options": [
+            {
+              "text": "You called it a good annex. What in it is worth saving - and who could carry it quietly, away from the stage?",
+              "quality": "best",
+              "score": 5,
+              "method": "Solution-focused refocus on substance",
+              "effects": {
+                "trust": 6,
+                "needs": 6,
+                "motivation": 4,
+                "tension": -2
+              },
+              "setFlags": [
+                "annex_explored"
+              ],
+              "feedback": "Picking up Vex's own judgement that the annex is good draws attention to the substance she can still influence. Looking for a quiet carrier opens a back channel without asking her to abandon her public role.",
+              "next": "n3"
+            },
+            {
+              "text": "You have already split the two problems. The annex belongs to the negotiating problem: what would a quiet, non-humiliating next step on it look like?",
+              "quality": "good",
+              "score": 4,
+              "method": "Problem-focused reframing",
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "motivation": 3,
+                "tension": -2
+              },
+              "setFlags": [
+                "annex_explored"
+              ],
+              "when": {
+                "flagsAll": [
+                  "crisis_split"
+                ]
+              },
+              "feedback": "Because Vex has already separated the leak from the smear, the annex can be approached as a practical problem rather than a wound. The question keeps momentum toward a workable step.",
+              "next": "n3"
+            },
+            {
+              "text": "Kel knows the mood of the Table, and your instinct has won elections. What would it cost you to listen to both for a moment before choosing?",
+              "quality": "good",
+              "score": 3,
+              "method": "Empathic reflection of internal conflict",
+              "effects": {
+                "trust": 4,
+                "needs": 3,
+                "motivation": 2,
+                "tension": -1
+              },
+              "feedback": "Naming the pressure from Kel and from her own instinct normalises the conflict without endorsing either. It builds trust, though it does not yet redirect attention to the annex.",
+              "next": "n3"
+            },
+            {
+              "text": "If you were advising a first-time leader in your chair tomorrow, what would you tell her to do with that annex?",
+              "quality": "good",
+              "score": 4,
+              "method": "Self-distancing perspective question",
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 3,
+                "tension": -1
+              },
+              "setFlags": [
+                "self_distanced"
+              ],
+              "feedback": "Taking the adviser's perspective lowers the heat of ego and lets Vex access her own negotiating wisdom. It is a clever detour that often yields a clearer answer than direct advice.",
+              "next": "n3"
+            },
+            {
+              "text": "Kel is right - hit back hard. Call the Bloc's envoy a liar and leak her private messages in return.",
+              "quality": "poor",
+              "score": -3,
+              "method": "Joining the attack / escalation",
+              "effects": {
+                "trust": -4,
+                "risk": 4,
+                "tension": 6
+              },
+              "setFlags": [
+                "combative_path"
+              ],
+              "feedback": "Counter-leaking private messages would confirm that nothing said at the Table is safe, giving the Bloc every reason to walk. It escalates the conflict and destroys Vex's credibility as a mediator.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "speaker": "leader",
+          "text": "Say I don't go live. The Bloc envoy is at the Mirror Canal hotel tonight, unofficially. If I send a back-channel message, it could be screenshotted and leaked by morning. And if I sit still, the Concord hardliners will say I have gone soft. What would you do in my chair?",
+          "textVariants": [],
+          "options": [
+            {
+              "text": "It is your call, President. I would help you weigh a patient back-channel message: small, specific, no photo-ops, a time and a place for the next sitting, one point of contact. What would make it safe enough to try?",
+              "quality": "best",
+              "score": 5,
+              "method": "Informed self-determination and option weighing",
+              "effects": {
+                "trust": 6,
+                "needs": 6,
+                "motivation": 4,
+                "tension": -3
+              },
+              "setFlags": [
+                "backchannel_ready"
+              ],
+              "feedback": "Offering a structured, low-risk option while leaving the decision with Vex respects her authority and lowers the temperature. Asking what would make it safe turns a leap of faith into a designed step.",
+              "next": "end"
+            },
+            {
+              "text": "I would go on the record at dawn - not a rally, just three plain sentences: the annex is real, I stand by the welfare floor, and my door stays open. No more theatre.",
+              "quality": "good",
+              "score": 4,
+              "method": "Reframing public communication as plain transparency",
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "motivation": 3,
+                "tension": -2
+              },
+              "setFlags": [
+                "plain_address_tested"
+              ],
+              "feedback": "Plain, verifiable honesty can steady the moderates and deny Prismawire a circus. It asks Vex to step out of her most familiar register, so it works best if she chooses it herself.",
+              "next": "end"
+            },
+            {
+              "text": "You have already felt the pull of the stage and the hard line. Before you choose, what would a calm person do with that annex tonight?",
+              "quality": "good",
+              "score": 3,
+              "method": "De-escalation check",
+              "effects": {
+                "trust": 3,
+                "needs": 4,
+                "motivation": 2,
+                "tension": -2
+              },
+              "setFlags": [
+                "backchannel_ready"
+              ],
+              "when": {
+                "flagsAll": [
+                  "combative_path"
+                ]
+              },
+              "feedback": "Since Vex is drawn toward confrontation, an invitation to imagine a calm response gently slows the escalation and returns her to the annex without confronting her.",
+              "next": "end"
+            },
+            {
+              "text": "Say nothing to anyone and let the leak die down. This story will be forgotten by the weekend.",
+              "quality": "mixed",
+              "score": 0,
+              "method": "Avoidance strategy",
+              "effects": {
+                "trust": -2,
+                "risk": 2,
+                "tension": 1
+              },
+              "feedback": "Waiting can be a tactic, but here silence would leave the floor to Prismawire and the hardliners for a whole news cycle. It is a passive option, not a strategy.",
+              "next": "end"
+            },
+            {
+              "text": "Go live tonight. Give them the magenta performance of your life - the galaxy loves a star, not a manager.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Performance-first escalation",
+              "effects": {
+                "trust": 1,
+                "risk": 3,
+                "tension": 5
+              },
+              "setFlags": [
+                "combative_path"
+              ],
+              "feedback": "The advice flatters her gift, but it makes the story about her image rather than the annex. Any quiet compromise afterwards would look like a retreat from her own performance.",
+              "next": "end"
+            }
+          ]
+        },
+        "end": {
+          "end": true,
+          "speaker": "leader",
+          "text": "Thank you. I came in braced for another speech and instead I have thought for an hour. Let us speak again before the third sitting."
+        }
+      },
+      "outcomes": {
+        "strong": "Vex leaves the Lantern Room steadier than she came in. She has been met as a person as well as a president, separated the leak from the smear, and chosen a next step she owns - a quiet back-channel step or a plain public address. The temperature of the crisis has cooled by a degree.",
+        "mixed": "Some of the weight of the morning is acknowledged and Vex considers her options seriously, but she leaves with her instinct for the stage still loud in her ears. The next step is half-decided, and the pull toward confrontation remains strong.",
+        "poor": "Vex leaves feeling either dismissed, diminished or pushed toward a spectacle. She is more isolated than when she arrived, the escalatory path has gained ground, and the room for a quiet compromise has narrowed."
+      },
+      "debrief": {
+        "method": "Confidential reflective space, structuring the crisis into parts and option weighing without taking over the decision",
+        "whatWentWell": "Holding the political and personal hits together lowered the temperature, and refocusing on the annex Vex herself valued surfaced a substantive route. Best options left the final choice with the President while making one option concrete and safe.",
+        "alternatives": "If Vex had insisted on a public performance, the worker could have helped her design a speech that lowered rather than raised tension. If she had been too agitated to weigh options, a short pause and grounding would come first.",
+        "theory": "Principled negotiation separates people from problems and focuses on interests rather than positions. With leaders, the worker's task is not to decide but to create reflective space, widen options and protect self-determination, while naming how escalatory moves would raise public tension."
+      },
+      "documentation": {
+        "bio": {
+          "observations": [
+            "bio_obs_sleep_disturbance",
+            "bio_obs_low_energy"
+          ],
+          "needs": [
+            "bio_need_sleep_routine"
+          ],
+          "protective": [],
+          "risks": [
+            "bio_risk_self_neglect"
+          ],
+          "planned": []
+        },
+        "psych": {
+          "observations": [
+            "psy_obs_anxiety_worry",
+            "psy_obs_shame_self_blame"
+          ],
+          "needs": [
+            "psy_need_identity_exploration",
+            "psy_need_motivation"
+          ],
+          "protective": [
+            "psy_pro_insight",
+            "psy_pro_values"
+          ],
+          "risks": [
+            "psy_risk_emotional_overwhelm"
+          ],
+          "planned": [
+            "psy_plan_empowerment_plan"
+          ]
+        },
+        "social": {
+          "observations": [
+            "soc_obs_work_study_stress",
+            "soc_obs_legal_pressure"
+          ],
+          "needs": [
+            "soc_need_network_building"
+          ],
+          "protective": [],
+          "risks": [
+            "soc_risk_stigma"
+          ],
+          "planned": [
+            "soc_plan_followup"
+          ]
+        },
+        "feedback": "This first meeting documents the toll of the crisis on sleep and energy, the personal sting of the smear alongside Vex's insight and values, the institutional and legal pressure of the talks and the blockade order, and a follow-up before the third sitting."
+      }
+    },
+    {
+      "id": "s2",
+      "visit": 2,
+      "title": "Second meeting: Rented magenta",
+      "kind": "political",
+      "durationMin": 60,
+      "summary": "Prismawire now attacks Vex's hue itself while the Bloc calls the annex a trick. With Kel's polling pressure, Sorel's rebellion and three paths on the table, we design the move that determines the third sitting.",
+      "requestMessage": "The annex is all over Prismawire and my chief of staff says the Bloc envoy is drafting a walkout statement. Also, apparently my magenta is 'a rented costume'. I need a clear head and a plan before the third sitting. Meet me in the Lantern Room at noon. - Lysandra Vex",
+      "requires": {
+        "session": "s1",
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
+      "start": "n1",
+      "startVariants": [],
+      "nodes": {
+        "n1": {
+          "speaker": "leader",
+          "text": "By noon the story had a new headline: 'RENTED MAGENTA: Is Vex's famous hue a costume?' They are not attacking my policy now - they are attacking whether I have a colour of my own. The Bloc envoy has called the annex 'a Concord trick', Kel wants us to sue the feed, and Sorel from our own welfare wing says I should walk out of my own talks. I have never wanted to shift into something small and grey so badly in my life.",
+          "textVariants": [
+            {
+              "when": {
+                "globalFlagsAll": [
+                  "prismara_backchannel_open"
+                ]
+              },
+              "text": "Your back-channel message reached the envoy - one line came back at midnight: 'Talk at dawn?' And then Prismawire dropped the second headline: 'RENTED MAGENTA: Is Vex's famous hue a costume?' They are attacking whether I have a colour of my own. Sorel from our own welfare wing says I should walk out of my own talks, and I have never wanted to become something small and grey so badly."
+            },
+            {
+              "when": {
+                "flagsAll": [
+                  "backchannel_ready"
+                ]
+              },
+              "text": "The envoy answered my quiet note with one line at midnight: 'Talk at dawn?' Then Prismawire dropped the second headline: 'RENTED MAGENTA: Is Vex's famous hue a costume?' Now they are attacking whether I have a colour of my own. Sorel from our own welfare wing says I should walk out of my own talks, and I have never wanted to become small and grey so badly."
+            },
+            {
+              "when": {
+                "flagsAll": [
+                  "plain_address_tested"
+                ]
+              },
+              "text": "My three plain sentences at dawn steadied the moderates - and then Prismawire dropped a new headline: 'RENTED MAGENTA: Is Vex's famous hue a costume?' They are attacking whether I have a colour of my own. The Bloc envoy calls the annex a trick, and Sorel from our own welfare wing says I should walk out of my own talks."
+            }
+          ],
+          "options": [
+            {
+              "text": "This smear says a shapeshifter has no true self, and it is aimed straight at your legitimacy. It hurts because it is an identity attack, not a policy argument. What response would let you keep both your authority and your own hue?",
+              "quality": "best",
+              "score": 4,
+              "method": "Empathic reflection and naming the identity attack",
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "motivation": 3,
+                "tension": -1
+              },
+              "setFlags": [
+                "smear_named"
+              ],
+              "feedback": "Naming the smear as an identity attack rather than 'tabloid nonsense' takes it seriously without letting it define her. The question links her response to her sense of self, which is the heart of the Prismari test here.",
+              "next": "n2"
+            },
+            {
+              "text": "Let's put the substance back in the story. Tell me what the annex would actually do for ordinary families along the corridor.",
+              "quality": "good",
+              "score": 4,
+              "method": "Solution-focused focus on substance",
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 3,
+                "tension": -1
+              },
+              "setFlags": [
+                "annex_explored"
+              ],
+              "feedback": "Turning to the concrete benefits of the annex gives Vex a message she can defend with conviction and moves the frame from personality to policy. It does not directly address the smear's sting.",
+              "next": "n2"
+            },
+            {
+              "text": "Is any of it true? Did you take a colourist's dye before the first sitting?",
+              "quality": "mixed",
+              "score": 0,
+              "method": "Repeating the tabloid question",
+              "effects": {
+                "trust": -3,
+                "needs": -2
+              },
+              "feedback": "Echoing the smear's question treats Vex's identity as something to be cross-examined. Even asked innocently, it invites Prismawire's frame into the confidential room.",
+              "next": "n2"
+            },
+            {
+              "text": "Sue Prismawire and demand a retraction by morning. Make an example of them.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Confrontation through the courts",
+              "effects": {
+                "trust": -3,
+                "risk": 2,
+                "tension": 3
+              },
+              "setFlags": [
+                "combative_path"
+              ],
+              "feedback": "A lawsuit would keep the story alive for weeks, make Vex look defensive and feed the narrative that the leak was something to hide. It escalates instead of de-escalating.",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "colleague",
+          "text": "Madam President, the polling is brutal: trust in your colour is down nine points. The Bloc envoy has said she will walk if you refuse to pull the welfare clauses, and seven of our own delegates want you to refuse to pull them. Whichever way you move, one of them calls you a liar. Give us something we can put out tonight.",
+          "textVariants": [],
+          "options": [
+            {
+              "text": "Kel, you know the mood of the Table better than any poll. What do you actually recommend, and what evidence sits behind it?",
+              "quality": "good",
+              "score": 4,
+              "method": "Consulting the colleague and gathering information",
+              "effects": {
+                "trust": 4,
+                "needs": 3,
+                "resources": 2,
+                "tension": -1
+              },
+              "setFlags": [
+                "staff_consulted"
+              ],
+              "feedback": "Giving the chief of staff a genuine hearing turns him into an ally and surfaces the institutional constraints Vex must work with. It strengthens the planning, though it does not yet address the smear.",
+              "next": "n3"
+            },
+            {
+              "text": "Kel, the story is 'she has no true colour'. So tonight's message should be something she could say with her own hue at rest - true, short, hers. What can she put out that meets that test?",
+              "quality": "best",
+              "score": 4,
+              "method": "Authentic communication strategy",
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "motivation": 3,
+                "tension": -1
+              },
+              "setFlags": [
+                "staff_consulted",
+                "plain_message_drafted"
+              ],
+              "when": {
+                "flagsAll": [
+                  "smear_named"
+                ]
+              },
+              "feedback": "Because the smear has been named, the reply can be designed around truthfulness rather than image repair. It turns the chief of staff's polling question into a test of integrity.",
+              "next": "n3"
+            },
+            {
+              "text": "Can't you see she is under attack? Do not add your polling to the pile.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Dismissing the colleague",
+              "effects": {
+                "trust": -3,
+                "needs": -2,
+                "risk": 1,
+                "tension": 1
+              },
+              "setFlags": [
+                "isolated_from_staff"
+              ],
+              "feedback": "Scolding the colleague isolates the President from the institutional information she needs and models the very silencing she is complaining about. The pressure he brings is real and has to be worked with.",
+              "next": "n3"
+            },
+            {
+              "text": "Find out who leaked the annex. Everything else can wait until we know.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Focusing on the leak hunt",
+              "effects": {
+                "trust": 1,
+                "risk": 2,
+                "tension": 1
+              },
+              "feedback": "Finding the leaker feels satisfying and may matter later, but a witch-hunt now turns attention inward while the third sitting is on the clock.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "speaker": "leader",
+          "text": "Then let's decide what I actually do. Three paths are on the table: go live tonight in full magenta and dare them to walk - performance. Put out a line blaming the Free Trade Bloc for sabotaging the talks - confrontation. Or go back to the envoy quietly and try to save the annex - patience. Which one would you choose?",
+          "textVariants": [],
+          "options": [
+            {
+              "text": "Patience. Reply to the envoy through the channel you already have, offer to adjust the two words the Bloc finds hardest while keeping the welfare floor intact, and tell the public one honest sentence: the inspectors verify the annex before anyone signs. No headlines tonight.",
+              "quality": "best",
+              "score": 5,
+              "method": "Back-channel compromise and patient de-escalation",
+              "effects": {
+                "trust": 6,
+                "needs": 6,
+                "motivation": 4,
+                "tension": -5
+              },
+              "setFlags": [
+                "patient_path_chosen"
+              ],
+              "globalFlags": [
+                "prismara_backchannel_open"
+              ],
+              "feedback": "A patient, concrete back-channel step keeps the substance alive, verifies the facts before commitments are public, and lowers tension. The channel stays confidential, which gives the third sitting a real chance.",
+              "next": "end"
+            },
+            {
+              "text": "Use Kel's polling: announce a short, verifiable pause with the annex published in full and the inspectors invited in, and work the envoy's back channel in parallel. You sign nothing that weakens the welfare floor, and you say so plainly.",
+              "quality": "best",
+              "score": 4,
+              "method": "Verified pause with parallel back channel",
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "motivation": 3,
+                "tension": -3
+              },
+              "setFlags": [
+                "patient_path_chosen"
+              ],
+              "globalFlags": [
+                "prismara_backchannel_open"
+              ],
+              "when": {
+                "flagsAll": [
+                  "staff_consulted"
+                ]
+              },
+              "feedback": "With the chief of staff consulted, a verified pause answers both the public leak and the Bloc's suspicion, while the parallel back channel keeps negotiation alive. It is transparency and diplomacy at once.",
+              "next": "end"
+            },
+            {
+              "text": "Confrontation, but a controlled one: hold the welfare floor and publicly invite the Bloc to name, in writing, which clause they object to. No insults - a challenge to negotiate in daylight.",
+              "quality": "good",
+              "score": 4,
+              "method": "Transparent confrontation / public challenge to negotiate",
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "motivation": 3,
+                "tension": -1
+              },
+              "setFlags": [
+                "confrontation_limited"
+              ],
+              "feedback": "A controlled public challenge shifts pressure onto the Bloc to argue specifics rather than walk, without escalating the tone. It still keeps the spotlight on confrontation, so the quiet channel is not opened.",
+              "next": "end"
+            },
+            {
+              "text": "Quietly send the envoy a back-channel message - but deny the annex exists if anyone asks. Keep both tracks separate.",
+              "quality": "poor",
+              "score": -1,
+              "method": "Half-honest back channel",
+              "effects": {
+                "trust": -2,
+                "needs": -1,
+                "risk": 2,
+                "tension": 1
+              },
+              "feedback": "Denying a document that Prismawire has already printed hands the feed a future scandal and makes Vex look deceitful when the truth comes out. Back channels need a truthful public frame to be durable.",
+              "next": "end"
+            },
+            {
+              "text": "Performance. Go live in full magenta tonight and show the galaxy that no leak can make you small.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Performance-first escalation",
+              "effects": {
+                "trust": 1,
+                "risk": 3,
+                "tension": 5
+              },
+              "setFlags": [
+                "combative_path"
+              ],
+              "feedback": "The rally will thrill her supporters but raise tension and leave no room for the compromise she privately knows is needed. It makes her hue the story again instead of the annex.",
+              "next": "end"
+            }
+          ]
+        },
+        "end": {
+          "end": true,
+          "speaker": "narrator",
+          "text": "The Lantern Room empties slowly. On the table, three paths have become one decision, and somewhere across the mirror canal a single lamp is lit in the envoy's window."
+        }
+      },
+      "outcomes": {
+        "strong": "Vex leaves with a strategy she chose herself: the smear has been named rather than denied, the chief of staff is brought inside, and a calm, verifiable path is opened toward the envoy. Tension eases, and the third sitting has a genuine chance.",
+        "mixed": "Vex gets a clearer picture of her options and some of the pressure is absorbed, but the choice between image and substance remains half-made. The talks survive for now, though the next move is still uncertain.",
+        "poor": "Vex leaves more embattled than she arrived - committed to performance, confrontation or an isolated circle of advisers. Tension climbs and the quiet channel to the envoy stays closed, putting the third sitting in serious jeopardy."
+      },
+      "debrief": {
+        "method": "Naming the identity attack, consulting the chief of staff, and sequencing a patient back channel against escalation",
+        "whatWentWell": "Treating the smear as an identity attack and then turning to the substance of the annex kept the session both personal and practical. The chosen path paired a verifiable public message with a quiet, confidential channel, lowering tension without asking the President to give up her floor.",
+        "alternatives": "If Vex had chosen a controlled public challenge, the worker could have helped draft a precise invitation to name clauses. If Kel had been dismissed, the worker could later repair the relationship with the chief of staff, since his polling and networks are essential to implementing any plan.",
+        "theory": "Escalation is driven by public commitment to a position; back channels create room for face-saving adjustments. Integrative negotiation looks for language that meets both sides' core interests (a welfare floor and open markets), and tension effects reflect how each move changes the risk of blockade and war."
+      },
+      "documentation": {
+        "bio": {
+          "observations": [
+            "bio_obs_sleep_disturbance",
+            "bio_obs_low_energy"
+          ],
+          "needs": [
+            "bio_need_sleep_routine"
+          ],
+          "protective": [],
+          "risks": [
+            "bio_risk_self_neglect"
+          ],
+          "planned": []
+        },
+        "psych": {
+          "observations": [
+            "psy_obs_shame_self_blame",
+            "psy_obs_hope_insight"
+          ],
+          "needs": [
+            "psy_need_identity_exploration",
+            "psy_need_emotional_support"
+          ],
+          "protective": [
+            "psy_pro_insight",
+            "psy_pro_values"
+          ],
+          "risks": [
+            "psy_risk_emotional_overwhelm"
+          ],
+          "planned": [
+            "psy_plan_coping_strategies"
+          ]
+        },
+        "social": {
+          "observations": [
+            "soc_obs_work_study_stress",
+            "soc_obs_discrimination"
+          ],
+          "needs": [
+            "soc_need_network_building"
+          ],
+          "protective": [],
+          "risks": [
+            "soc_risk_stigma"
+          ],
+          "planned": [
+            "soc_plan_network_meeting",
+            "soc_plan_followup"
+          ]
+        },
+        "feedback": "The second session documents the identity-based media attack and its stigma, Vex's exhaustion and emotional strain alongside her insight, pressure from her own delegates and staff, and the planned network meeting and follow-up that carry the chosen path forward."
+      }
+    },
+    {
+      "id": "s3",
+      "visit": 3,
+      "title": "Third meeting: All colours, one table",
+      "kind": "political",
+      "durationMin": 60,
+      "summary": "The decisive hour before the third sitting. Whether a back channel is open or the hardliners are rising, Vex must choose the sentence she carries into the Tariff Table.",
+      "requestMessage": "Dawn at the Lantern Room. The inspectors arrive in six hours. If the third sitting collapses, my Cabinet signs the blockade order before midnight. I need one last hour of clear thinking - not another speech. - Lysandra",
+      "requires": {
+        "session": "s2",
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
+      "start": "n1",
+      "startVariants": [],
+      "nodes": {
+        "n1": {
+          "speaker": "leader",
+          "text": "Dawn at the Lantern Room. The inspectors arrive in six hours. The Free Trade Bloc envoy has publicly torn up the sitting agenda and eight Concord delegates are calling for the talks to be suspended. If we do not have something by tonight, my Cabinet signs the blockade order. And Prismawire still wants to know what colour I really am.",
+          "textVariants": [
+            {
+              "when": {
+                "globalFlagsAll": [
+                  "prismara_backchannel_open"
+                ]
+              },
+              "text": "Dawn at the Lantern Room. The back channel is open and the envoy has agreed to meet before the sitting - but Prismawire found out, and now prints that I do secret diplomacy 'because I cannot bear to be seen as anything but the hero'. Eight Concord delegates want the third sitting suspended. If we have nothing by tonight, my Cabinet signs the blockade order."
+            },
+            {
+              "when": {
+                "flagsAll": [
+                  "confrontation_limited"
+                ]
+              },
+              "text": "Dawn at the Lantern Room. My public challenge forced the Bloc to name two clauses in writing - progress, of a kind. But eight Concord delegates still want the third sitting suspended, Prismawire keeps asking what colour I really am, and if we have nothing by tonight the Cabinet signs the blockade order."
+            }
+          ],
+          "options": [
+            {
+              "text": "This hour carries the weight of a planet and a personal attack at once. Whatever happens today, what do you want your leadership to be remembered for when the lanterns are lit tonight?",
+              "quality": "best",
+              "score": 4,
+              "method": "Empathic reflection and values question",
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "motivation": 3,
+                "tension": -1
+              },
+              "setFlags": [
+                "leadership_values_named"
+              ],
+              "feedback": "Grounding the decision in values steadies a leader under pressure and reminds her that integrity is not contingent on the headline. It lowers tension and frames the rest of the hour around purpose.",
+              "next": "n2"
+            },
+            {
+              "text": "Six hours is short. Let's list what you can control today - the agenda, one message, one call - and what you cannot: leaks, polls, Prismawire. Then we spend the hour on the first list.",
+              "quality": "good",
+              "score": 4,
+              "method": "Solution-focused focus on what can be controlled",
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 3,
+                "tension": -1
+              },
+              "setFlags": [
+                "control_split"
+              ],
+              "feedback": "Sorting the controllable from the uncontrollable reduces overwhelm and directs energy where it can still make a difference. It is practical, though it skips the personal meaning of the smear.",
+              "next": "n2"
+            },
+            {
+              "text": "The channel is open. Who needs to hear the truth from you before Prismawire prints its version - the delegates, the envoy, or the public?",
+              "quality": "best",
+              "score": 4,
+              "method": "Confidential channel sequencing",
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "motivation": 3,
+                "tension": -1
+              },
+              "setFlags": [
+                "channel_sequenced"
+              ],
+              "when": {
+                "globalFlagsAll": [
+                  "prismara_backchannel_open"
+                ]
+              },
+              "feedback": "With a back channel already open, sequencing who hears what and when protects the confidential track from the news cycle. It turns secrecy into orderly, honest communication.",
+              "next": "n2"
+            },
+            {
+              "text": "Forget the talks and save your presidency. Call an election now and let the voters decide.",
+              "quality": "poor",
+              "score": -3,
+              "method": "Defeatist deflection",
+              "effects": {
+                "trust": -5,
+                "needs": -3,
+                "risk": 3,
+                "tension": 4
+              },
+              "feedback": "Calling an election in the middle of a tariff standoff escalates uncertainty and abdicates the mediating role the planet needs from her. It replaces one hard choice with a bigger crisis.",
+              "next": "n2"
+            },
+            {
+              "text": "Play hard: sign the blockade order now, before the Cabinet does it for you. Show them you are still in command.",
+              "quality": "poor",
+              "score": -3,
+              "method": "Pre-emptive escalation",
+              "effects": {
+                "trust": -5,
+                "needs": -3,
+                "risk": 5,
+                "tension": 8
+              },
+              "setFlags": [
+                "combative_path"
+              ],
+              "feedback": "A blockade order before the final sitting would end the talks and push the galaxy toward war. It mistakes domination for leadership and raises tension sharply.",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "leader",
+          "text": "Here is what is still standing: the annex, the Table, and a handful of delegates who will follow me if I give them a reason. The envoy says she will come to the third sitting, but only if the welfare floor is written in language her markets can read as 'fair, not charity'. Sorel's wing wants that language tightened. Both can be true at once if someone writes the sentence. Kel says nobody trusts a leader who hides; Sorel says nobody trusts a leader who gives away the floor.",
+          "textVariants": [],
+          "options": [
+            {
+              "text": "Then let's write the sentence together: a welfare floor that both a Concord delegate and a Bloc trader can read aloud without lying. What words would each side need to hear?",
+              "quality": "best",
+              "score": 5,
+              "method": "Collaborative drafting and integrative negotiation",
+              "effects": {
+                "trust": 6,
+                "needs": 7,
+                "motivation": 5,
+                "resources": 2,
+                "tension": -3
+              },
+              "setFlags": [
+                "shared_sentence_drafted"
+              ],
+              "feedback": "Drafting the exact wording together is integrative negotiation in action: it seeks language that satisfies both the welfare floor and the Bloc's need for fairness rather than splitting the difference. It also gives Vex a concrete artefact to carry into the sitting.",
+              "next": "n3"
+            },
+            {
+              "text": "Before the sitting, hold a short leadership meeting with the delegates, then the envoy, with the same three facts on one page. Nobody can claim they were not told.",
+              "quality": "good",
+              "score": 4,
+              "method": "Sequenced shuttle diplomacy structure",
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 3,
+                "tension": -2
+              },
+              "setFlags": [
+                "same_page_brief"
+              ],
+              "feedback": "Pre-briefing both camps with identical facts reduces the scope for rumour and makes later accusations of ambush harder. It manages the process well without yet solving the wording of the floor.",
+              "next": "n3"
+            },
+            {
+              "text": "Invite Sorel and two Bloc delegates to co-sign a one-page summary of the facts and the open questions before the sitting begins.",
+              "quality": "good",
+              "score": 4,
+              "method": "Multi-party pre-briefing",
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "motivation": 3,
+                "tension": -1
+              },
+              "setFlags": [
+                "same_page_brief"
+              ],
+              "feedback": "Jointly signing a factual summary creates a small shared commitment before the hard bargaining starts. It builds good faith, though a hostile delegate could still refuse to sign.",
+              "next": "n3"
+            },
+            {
+              "text": "Let Sorel and the Bloc envoy meet at the Table with the cameras on, and see who blinks first.",
+              "quality": "mixed",
+              "score": 0,
+              "method": "Public confrontation by proxy",
+              "effects": {
+                "trust": -1,
+                "risk": 3,
+                "tension": 3
+              },
+              "feedback": "A televised showdown rewards posturing and gives both sides an audience they must not disappoint. It may look like strength, but it makes a quiet compromise much harder to reach.",
+              "next": "n3"
+            },
+            {
+              "text": "Promise the Bloc privately that you will quietly drop the welfare clause later - just get them back to the Table now.",
+              "quality": "harmful",
+              "score": -3,
+              "method": "Deceptive back-channel promise",
+              "effects": {
+                "trust": -4,
+                "needs": -3,
+                "risk": 4,
+                "tension": 2
+              },
+              "setFlags": [
+                "deceptive_pledge"
+              ],
+              "feedback": "A secret pledge to abandon the welfare floor would betray the Concord's core mandate and, once leaked, destroy Vex's credibility on both sides. Trust is the currency of mediation; spending it on a trick ends the truce before it begins.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "speaker": "leader",
+          "text": "This is the hour. If I walk into the third sitting with a sentence that holds, we may have a truce by lantern-light. If I walk in with a performance or an ultimatum, the Tariff Table ends and the blockade order is signed at midnight. What do I do, spacellor?",
+          "textVariants": [],
+          "options": [
+            {
+              "text": "Walk in quietly. Put the shared sentence on the table and let the welfare floor and open markets sit in the same document. You do not need a spectacle today - you need a signature. Offer the Concord Table's signature first, as your own.",
+              "quality": "best",
+              "score": 5,
+              "method": "Integrative negotiation and patient leadership",
+              "effects": {
+                "trust": 7,
+                "needs": 7,
+                "motivation": 5,
+                "resources": 3,
+                "tension": -6,
+                "reputation": 3
+              },
+              "setFlags": [
+                "truce_secured"
+              ],
+              "globalFlags": [
+                "prismara_tariff_truce"
+              ],
+              "feedback": "Leading with her own signature and a document that serves both sides turns the third sitting into a signing rather than a showdown. It secures the truce, lowers tension sharply and earns respect for substance over theatre.",
+              "next": "end"
+            },
+            {
+              "text": "The sentence is already written in both their languages. Open the sitting by reading it aloud as your own, without a headline, and ask both delegations to sign before the lanterns are lit.",
+              "quality": "best",
+              "score": 5,
+              "method": "Ownership of the integrative agreement",
+              "effects": {
+                "trust": 6,
+                "needs": 6,
+                "motivation": 5,
+                "tension": -5,
+                "reputation": 3
+              },
+              "setFlags": [
+                "truce_secured"
+              ],
+              "globalFlags": [
+                "prismara_tariff_truce"
+              ],
+              "when": {
+                "flagsAll": [
+                  "shared_sentence_drafted"
+                ]
+              },
+              "feedback": "Since the shared sentence was drafted in the previous hour, Vex can put her name to wording that both delegations already recognise. Reading it without theatre invites signatures and de-escalates the standoff.",
+              "next": "end"
+            },
+            {
+              "text": "Open with a ten-minute speech in full magenta, then leave the room and let the delegates fight it out.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Performance plus withdrawal",
+              "effects": {
+                "trust": -1,
+                "needs": -1,
+                "risk": 2,
+                "tension": 2
+              },
+              "feedback": "The spectacle may hold the room for ten minutes, but withdrawing from the table at the decisive hour abandons the mediation role. The delegates are left without the one person who can close the gap.",
+              "next": "end"
+            },
+            {
+              "text": "Say nothing and cancel the third sitting for 'further consultation'. Live to negotiate another day.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Avoidance and delay",
+              "effects": {
+                "trust": -4,
+                "needs": -2,
+                "risk": 3,
+                "tension": 3
+              },
+              "setFlags": [
+                "talks_delayed"
+              ],
+              "feedback": "Cancelling the sitting hands the initiative to the Cabinet's blockade timetable and to Prismawire's narrative of drift. Delay can be a tactic, but here it leaves the table empty at the decisive moment.",
+              "next": "end"
+            },
+            {
+              "text": "Draw the line: announce that if the Bloc will not accept the annex as written, the Concord Table leaves the talks and sanctions begin.",
+              "quality": "poor",
+              "score": -3,
+              "method": "Ultimatum",
+              "effects": {
+                "trust": -4,
+                "needs": -2,
+                "risk": 5,
+                "tension": 7,
+                "reputation": -2
+              },
+              "setFlags": [
+                "combative_path"
+              ],
+              "feedback": "An ultimatum converts a negotiable gap into a public test of strength, and the Bloc is likely to walk rather than capitulate. It raises tension sharply and brings the blockade order closer.",
+              "next": "end"
+            }
+          ]
+        },
+        "end": {
+          "end": true,
+          "speaker": "narrator",
+          "text": "The doors of the Lantern Room open at lantern-light. Delegates from every colour take their seats around one long table, and the President of the Concord Table walks in carrying a single sheet of paper."
+        }
+      },
+      "outcomes": {
+        "strong": "The third sitting produces a truce by lantern-light. Vex leads with a sentence that holds the welfare floor and open markets together, signs first, and lets the delegations follow. Tension falls, her reputation rises, and Prismara's motto - all colours, one table - becomes briefly, improbably true.",
+        "mixed": "The sitting is tense and imperfect. The talks survive, perhaps through a procedural pause or a partial agreement, but the blockade order is only shelved rather than withdrawn and Vex's authority is still contested. There is a tomorrow for the Table, though nothing is settled.",
+        "poor": "The third sitting collapses. A performance, an ultimatum, a cancellation or a half-truth leaves both delegations unable to sign, and the Cabinet's blockade order is prepared for midnight. Tension climbs and the Tariff Table passes from standoff toward open conflict."
+      },
+      "debrief": {
+        "method": "Values grounding, integrative drafting of a shared sentence, and choosing between performance, ultimatum and patient signature",
+        "whatWentWell": "Grounding the hour in what Vex wanted her leadership to be remembered for steadied her, and drafting the welfare-floor wording in both sides' languages produced a concrete agreement she could own. The best final moves turned the sitting into a signing, lowering tension and securing the truce.",
+        "alternatives": "If the shared sentence had not been drafted, a shorter verified pause and a joint factual statement would have been the fallback. If Vex had chosen a public speech, it should have been written to lower rather than raise tension, with the back channel kept open.",
+        "theory": "Integrative negotiation expands the pie by finding language that meets both sides' core interests, while an ultimatum or spectacle locks each side into a public position. In high-tension standoffs, a mediator-leader lowers the temperature by modelling restraint, owning the agreement first and giving the other side room to sign without humiliation."
+      },
+      "documentation": {
+        "bio": {
+          "observations": [
+            "bio_obs_sleep_disturbance"
+          ],
+          "needs": [
+            "bio_need_sleep_routine"
+          ],
+          "protective": [],
+          "risks": [
+            "bio_risk_self_neglect"
+          ],
+          "planned": [
+            "bio_plan_sleep_hygiene"
+          ]
+        },
+        "psych": {
+          "observations": [
+            "psy_obs_hope_insight",
+            "psy_obs_anxiety_worry"
+          ],
+          "needs": [
+            "psy_need_empowerment"
+          ],
+          "protective": [
+            "psy_pro_hope",
+            "psy_pro_insight",
+            "psy_pro_values",
+            "psy_pro_resilience"
+          ],
+          "risks": [],
+          "planned": [
+            "psy_plan_empowerment_plan"
+          ]
+        },
+        "social": {
+          "observations": [
+            "soc_obs_work_study_stress"
+          ],
+          "needs": [
+            "soc_need_network_building"
+          ],
+          "protective": [],
+          "risks": [],
+          "planned": [
+            "soc_plan_network_meeting",
+            "soc_plan_service_coordination",
+            "soc_plan_followup"
+          ]
+        },
+        "feedback": "The final political session documents Vex's restored hope and sense of agency, the planned network meeting of the third sitting with coordinated follow-up, and continuing attention to sleep and self-neglect after the crisis hour."
+      }
+    }
+  ]
+}

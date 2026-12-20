@@ -1,0 +1,1141 @@
+{
+  "id": "prismara_marlo_qen",
+  "name": "Marlo Qen",
+  "planetId": "prismara",
+  "role": "family_counselling",
+  "species": "Prismari",
+  "pronouns": "they/them",
+  "ageStage": "Mid-life parent, market broker",
+  "tagline": "A market broker trying to be two people at once while their child turns into a pebble.",
+  "summary": "Marlo is a senior broker at the Glasslight Market, living with their partner Ysia and eight-year-old Pip in a blended, chosen-family household. As evening sittings for the tariff standoff keep Marlo late, Pip has begun rolling into a tiny, silent 'Pebble' form - and sometimes copying tall market brokers - to hold the family together. Marlo is loving, torn and quick to blame themself; Ysia carries the daily care and feels unrecognised as a chosen parent. Both want a family plan that makes Pip feel secure.",
+  "portrait": {
+    "body": "tall",
+    "limbs": "long",
+    "eyes": "lantern",
+    "mouth": "soft",
+    "pattern": "stripes",
+    "primary": "#ff6fb5",
+    "secondary": "#3fd0e8",
+    "accent": "#ffe066"
+  },
+  "situation": {
+    "developmentalStage": "Mid-life parenting; blended household under work-care strain",
+    "serviceNeeds": [
+      "Family counselling and family meetings",
+      "Care-arrangement planning",
+      "Network meeting with school and chosen family"
+    ],
+    "preventionLevel": "selective",
+    "wishes": [
+      "To stop missing the evenings that matter to Pip",
+      "To share care fairly with Ysia and feel like a whole family",
+      "For Pip to feel safe enough to be whatever shape they are"
+    ],
+    "biological": "Marlo is healthy but running on late market sittings: they skip evening meals, sleep badly after tariff briefings, and arrive home with the tense shoulders of someone still at the negotiating table.",
+    "psychological": "Marlo feels constant guilt and fears being judged an unfit parent; Ysia carries resentment and exhaustion along with real generosity. Both are insightful and quick to reach for each other when reminded of their shared care for Pip.",
+    "social": "The household includes Auntie Bo, Marlo's oldest friend and chosen aunt, who is a regular carer. Ysia's step-parent role is not reflected in the school's contact list, which adds daily friction at the school gate. The Glasslight Market's evening tariff sittings are the immediate pressure.",
+    "riskFactors": [
+      "Work-care collision at the market",
+      "Pip's habit of going 'Pebble' when evenings feel empty",
+      "Step-parent exclusion at school",
+      "Guilt and blame between the adults"
+    ],
+    "protectiveFactors": [
+      "Chosen family and Auntie Bo's active support",
+      "Stable home and family income",
+      "Both parents engaged and reflective",
+      "School's readiness to meet"
+    ],
+    "strengths": [
+      "Marlo's negotiation skill and love for Pip",
+      "Ysia's daily commitment and generosity",
+      "Pip's clear expressive drawing",
+      "A wider chosen-family network"
+    ]
+  },
+  "hidden": {
+    "trust": 44,
+    "needs": 50,
+    "risk": 55,
+    "motivation": 52,
+    "resources": 48
+  },
+  "methods": [
+    "family meetings with a talking object",
+    "externalising the child's signal",
+    "circular questioning",
+    "care-arrangement mapping",
+    "network meeting",
+    "child's voice and expressive drawing"
+  ],
+  "political": {
+    "isLeader": false,
+    "stakes": "Marlo's market sits at the edge of the tariff standoff; the political crisis enters the family through evening sittings."
+  },
+  "sessions": [
+    {
+      "id": "s1",
+      "visit": 1,
+      "title": "First meeting: When Pip turns into Pebble",
+      "kind": "initial",
+      "durationMin": 60,
+      "summary": "Marlo, Ysia and Pip come together after Pip spent an evening as a small, silent orb. We hear both parents and give Pebble a name and a meaning.",
+      "requestMessage": "Hello. I'm the one who called. Pip came home as a tiny orb last week and stayed like that all evening. My partner Ysia says it is because I am always at the market. I think Pip needs someone outside the house to help us. Can we all come in? - Marlo Qen",
+      "requires": {
+        "session": null,
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
+      "start": "n1",
+      "startVariants": [],
+      "nodes": {
+        "n1": {
+          "speaker": "client",
+          "text": "I'm the one who rang, so I suppose I should start. Pip came home from school last week as a tiny round orb - hardly any limbs, wouldn't speak - and stayed like that all evening. Our home is usually loud, full of colour. My first thought was: what have I done wrong? I haven't slept properly since.",
+          "textVariants": [],
+          "options": [
+            {
+              "text": "You rang because you are worried, and you came. That already says something about what Pip has. Can you tell me what the evening was like just before the orb appeared?",
+              "quality": "best",
+              "score": 4,
+              "method": "Joining and exception-oriented curiosity",
+              "effects": {
+                "trust": 8,
+                "needs": 5,
+                "motivation": 3
+              },
+              "setFlags": [
+                "joining_established"
+              ],
+              "feedback": "Affirming that Marlo acted on their worry and asking for the sequence of events creates safety and begins a careful assessment. It treats the parent as a caring expert on their child, not a suspect.",
+              "next": "n2"
+            },
+            {
+              "text": "Prismari children try on forms the way others try on coats. What was different about this orb that worried you enough to ring?",
+              "quality": "good",
+              "score": 3,
+              "method": "Psychoeducation and curiosity",
+              "effects": {
+                "trust": 5,
+                "needs": 3,
+                "motivation": 2
+              },
+              "setFlags": [
+                "orb_described"
+              ],
+              "feedback": "Normalising shape-trying lowers alarm and opens assessment, though it can sound a little breezy if the parent's fear is not acknowledged first.",
+              "next": "n2"
+            },
+            {
+              "text": "So what did you do to make Pip shrink like that?",
+              "quality": "poor",
+              "score": -3,
+              "method": "Parent-blaming question",
+              "effects": {
+                "trust": -7,
+                "needs": -3,
+                "risk": 3,
+                "motivation": -2
+              },
+              "setFlags": [
+                "marlo_blamed"
+              ],
+              "feedback": "Opening with blame hardens Marlo's guilt and puts the parent on the defensive. It also presumes that a child's shifting form is caused by one parent's behaviour.",
+              "next": "n2"
+            },
+            {
+              "text": "Let's not dramatise - children go through phases. Perhaps the orb was just a game.",
+              "quality": "mixed",
+              "score": 0,
+              "method": "Minimising",
+              "effects": {
+                "trust": -2,
+                "needs": -2,
+                "risk": 1
+              },
+              "setFlags": [
+                "dismissed_orb"
+              ],
+              "feedback": "Dismissing the concern as a phase may calm things briefly, but it tells the family their worry is unwelcome. The orb stayed all evening and worried the adults; it deserves attention.",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "partner",
+          "text": "I'll be honest. I think Pip goes small because the house goes quiet when Marlo is at the market. I work from the dye-house at home, I do the school run, I'm the one who sees it - and still I'm the 'step-parent' who has to explain herself at the school gate. Maybe if Marlo were home before lantern-light, none of this would happen.",
+          "textVariants": [],
+          "options": [
+            {
+              "text": "Ysia, you carry the daily load and you are not always seen for it. Marlo, the market is asking a lot of you too. What is it like to hear what Ysia just said?",
+              "quality": "best",
+              "score": 5,
+              "method": "Circular questioning and multipartiality",
+              "effects": {
+                "trust": 6,
+                "needs": 6,
+                "motivation": 3
+              },
+              "setFlags": [
+                "both_parents_heard"
+              ],
+              "feedback": "Naming both realities without taking sides lowers the blame and invites Marlo to respond rather than defend. This is the core of staying multipartial in family conflict.",
+              "next": "n3"
+            },
+            {
+              "text": "You have both come, and both of you clearly care about that orb. Ysia, what do you imagine Marlo feels when Pip goes small - and Marlo, what do you imagine Ysia feels?",
+              "quality": "good",
+              "score": 4,
+              "method": "Circular perspective-taking",
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "motivation": 3
+              },
+              "setFlags": [
+                "both_parents_heard"
+              ],
+              "when": {
+                "flagsAll": [
+                  "joining_established"
+                ]
+              },
+              "feedback": "Because the family already feels joined to the work, a perspective-taking question can build empathy in both directions. It moves the focus from blame to mutual understanding.",
+              "next": "n3"
+            },
+            {
+              "text": "Ysia, stepping in at the school gate sounds exhausting. What do you wish the school knew about your place in Pip's life?",
+              "quality": "good",
+              "score": 3,
+              "method": "Validation and exploration of chosen-family recognition",
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "motivation": 2
+              },
+              "setFlags": [
+                "chosen_family_named"
+              ],
+              "feedback": "Attending to Ysia's experience as a step-parent in a chosen family gives her a voice she rarely has. It leaves Marlo's position a little to one side for now.",
+              "next": "n3"
+            },
+            {
+              "text": "Ysia, Marlo is the one who called, so let's hear what Marlo wants to change first.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Alliance with the referrer",
+              "effects": {
+                "trust": -3,
+                "needs": -2,
+                "motivation": -1
+              },
+              "feedback": "Privileging the referrer makes Ysia feel like a guest in her own family's counselling. The two adults need to be heard as partners.",
+              "next": "n3"
+            },
+            {
+              "text": "Ysia, if the care at home is too much, perhaps you should cut your hours at the dye-house.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Advising on work-care arrangement",
+              "effects": {
+                "trust": -5,
+                "needs": -3,
+                "motivation": -2
+              },
+              "setFlags": [
+                "worker_took_charge"
+              ],
+              "feedback": "Telling Ysia to shrink her own work to solve a shared problem is an uninvited solution that ignores her needs. It also lets Marlo's schedule off the hook.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "speaker": "family",
+          "text": "I drew the house. This is Pebble - Pebble is me at night. When the house has loud colours and then goes empty, I roll up small so the empty doesn't get in. Do you want to see my drawing?",
+          "textVariants": [],
+          "options": [
+            {
+              "text": "I would love to see it. Pip, what does Pebble need when it visits? And what helps Pebble feel like unrolling again?",
+              "quality": "best",
+              "score": 4,
+              "method": "Child-centred expressive exploration and externalising",
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "motivation": 4
+              },
+              "setFlags": [
+                "pebble_named",
+                "pip_voice_heard"
+              ],
+              "feedback": "Taking the drawing seriously and asking the child what Pebble needs gives Pip an expert voice and turns Pebble into a signal that can be talked about, not a behaviour to scold. It strengthens both the child's participation and the parents' empathy.",
+              "next": "end"
+            },
+            {
+              "text": "That is a very clear drawing, Pip. Does Pebble have a favourite place to be - and something that makes Pebble feel safe enough to unroll?",
+              "quality": "good",
+              "score": 4,
+              "method": "Solution-focused child questions",
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 3
+              },
+              "setFlags": [
+                "pebble_named"
+              ],
+              "feedback": "The question respects Pip's image and looks for what already helps, which is the beginning of a coping plan. It misses the chance to make the adults respond directly to Pebble's message.",
+              "next": "end"
+            },
+            {
+              "text": "Pip, can you show me Pebble right now, so I can see what it looks like?",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Requesting a performance",
+              "effects": {
+                "trust": -2,
+                "needs": -1,
+                "risk": 1
+              },
+              "feedback": "Asking a child to demonstrate the distressing form can feel like being put on display, and it risks reinforcing the very retreat the family is worried about. Pip should be invited, never pressed, to show.",
+              "next": "end"
+            },
+            {
+              "text": "Both of you have just heard how the other feels. Pip has drawn Pebble for you. What might Pebble need from each of you this coming week?",
+              "quality": "good",
+              "score": 4,
+              "method": "Family sculpting through drawing",
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "motivation": 4
+              },
+              "setFlags": [
+                "pebble_named",
+                "pip_voice_heard"
+              ],
+              "when": {
+                "flagsAll": [
+                  "both_parents_heard"
+                ]
+              },
+              "feedback": "Anchoring the perspective-taking the parents have just done in Pip's drawing turns insight into an action question. It keeps the child at the centre of the family's attention.",
+              "next": "end"
+            },
+            {
+              "text": "Children draw all sorts of things. Let's leave the drawing for now and get back to the adults' plan.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Ignoring the child's voice",
+              "effects": {
+                "trust": -6,
+                "needs": -3,
+                "risk": 3
+              },
+              "setFlags": [
+                "child_voice_ignored"
+              ],
+              "feedback": "Setting aside the child's own communication in family counselling tells Pip that adults do not really want to hear from them. It also discards the clearest information in the room about what Pebble means.",
+              "next": "end"
+            }
+          ]
+        },
+        "end": {
+          "end": true,
+          "speaker": "narrator",
+          "text": "Pip's drawing of the house goes up on the table for the adults to see, and Pebble - drawn as a tiny round figure with one calm dot in its middle - stays in the room as something to understand, not to punish."
+        }
+      },
+      "outcomes": {
+        "strong": "All three members of the household are heard. Marlo and Ysia feel understood from both sides, and Pip's Pebble drawing is received with respect and curiosity: Pebble is re-framed as a signal with a message. The family agrees to meet again, and the pathway to a school network meeting opens.",
+        "mixed": "There is warmth in the room and the drawing is seen, but the adults spent much of the time defending their own positions. Something important has begun, yet the family leaves with an unclear sense of what happens next.",
+        "poor": "The first meeting leaves Marlo blamed or minimised, Ysia on the sidelines, or Pip's drawing passed over. The distrust between the adults grows, and the 'Pebble' evenings are likely to continue without anyone understanding them any better."
+      },
+      "debrief": {
+        "method": "Joining, circular perspective-taking, and child-led expressive exploration of the 'Pebble' drawing",
+        "whatWentWell": "Validating both parents' reality and inviting Marlo to hear Ysia without blame kept the session multipartial. Giving Pip's drawing central stage and asking what Pebble needs turned a worrying symptom into a shared, meaningful signal.",
+        "alternatives": "If the parents had escalated, a timed turn-taking structure with a talking object could have contained the exchange. If Pip had not been ready to draw, play-based observation with Marlo and Ysia together could have been offered later.",
+        "theory": "In family counselling the child's symptom is read as communication within the whole system, not as a defect. Externalising the child's 'Pebble' form and asking what it needs protects the child from being defined by it, while multipartiality keeps both caregivers engaged as partners."
+      },
+      "documentation": {
+        "bio": {
+          "observations": [
+            "bio_obs_sleep_disturbance",
+            "bio_obs_low_energy"
+          ],
+          "needs": [
+            "bio_need_sleep_routine"
+          ],
+          "protective": [],
+          "risks": [
+            "bio_risk_self_neglect"
+          ],
+          "planned": []
+        },
+        "psych": {
+          "observations": [
+            "psy_obs_shame_self_blame",
+            "psy_obs_anger_irritability"
+          ],
+          "needs": [
+            "psy_need_emotional_support"
+          ],
+          "protective": [
+            "psy_pro_help_seeking",
+            "psy_pro_motivation"
+          ],
+          "risks": [
+            "psy_risk_emotional_overwhelm"
+          ],
+          "planned": []
+        },
+        "social": {
+          "observations": [
+            "soc_obs_family_conflict",
+            "soc_obs_work_study_stress"
+          ],
+          "needs": [
+            "soc_need_family_mediation"
+          ],
+          "protective": [
+            "soc_pro_family_support",
+            "soc_pro_stable_housing"
+          ],
+          "risks": [
+            "soc_risk_family_breakdown",
+            "soc_risk_caregiver_burnout"
+          ],
+          "planned": [
+            "soc_plan_followup"
+          ]
+        },
+        "feedback": "The first family meeting documents broken sleep and guilt, conflict between the parents and work strain at the market, the family's stable home and readiness for help, and the child's 'Pebble' signal, with family counselling and follow-up planned."
+      }
+    },
+    {
+      "id": "s2",
+      "visit": 2,
+      "title": "Second meeting: Pebble and the market clock",
+      "kind": "return",
+      "durationMin": 60,
+      "summary": "Evening tariff sittings have kept Marlo away three bedtimes in a row and Pebble has returned. We explore the dilemma, Ysia's generosity and Pip's wish to be chosen.",
+      "requestMessage": "The market has evening sittings for the tariff talks now and I missed bedtime three times this week. Pebble came back twice. Ysia says I choose the market. Can we come in before the school meeting? - Marlo",
+      "requires": {
+        "session": "s1",
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
+      "start": "n1",
+      "startVariants": [],
+      "nodes": {
+        "n1": {
+          "speaker": "client",
+          "text": "The Glasslight Market has evening sittings for the tariff standoff and I missed bedtime three times this week. Pip went Pebble twice. Ysia says I choose the market. I look at Pip and I don't know how to be a broker and a parent at the same time.",
+          "textVariants": [
+            {
+              "when": {
+                "flagsAll": [
+                  "pebble_named"
+                ]
+              },
+              "text": "You know Pebble now - Pebble came back twice this week. The market has evening sittings for the tariff standoff and I missed bedtime three nights running. Ysia says I choose the market. I look at Pip and I don't know how to be a broker and a parent at once."
+            }
+          ],
+          "options": [
+            {
+              "text": "Being a broker and being a parent both matter to you, and right now each one makes you feel you are failing the other. That is a heavy thing to carry alone.",
+              "quality": "best",
+              "score": 4,
+              "method": "Emotion-focused reflection",
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "motivation": 3
+              },
+              "setFlags": [
+                "dilemma_named"
+              ],
+              "feedback": "Reflecting the bind without solving it lets Marlo feel understood rather than judged, which is especially important for a parent carrying guilt. It opens the way to think about what can change.",
+              "next": "n2"
+            },
+            {
+              "text": "Pebble is back because the evenings feel empty to Pip - so what is Pebble asking of you as a family when it visits?",
+              "quality": "good",
+              "score": 4,
+              "method": "Externalising the signal with parents",
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "motivation": 3
+              },
+              "setFlags": [
+                "pebble_as_signal",
+                "dilemma_named"
+              ],
+              "feedback": "The question treats Pebble as a message about the family's evenings rather than a misbehaviour, which invites the adults to respond to the need underneath.",
+              "next": "n2"
+            },
+            {
+              "text": "Work is work. We all do what we must - Pip will adapt.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Normalising and minimising",
+              "effects": {
+                "trust": -4,
+                "needs": -3,
+                "risk": 2
+              },
+              "feedback": "Normalising absence may sound supportive to a tired parent, but it dismisses the cost to Pip and to Ysia. Giving the family permission to carry on unchanged ignores what brought them here.",
+              "next": "n2"
+            },
+            {
+              "text": "You need better work-life balance. Leave the market at five sharp, phone off, and stick to it.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Prescriptive advice",
+              "effects": {
+                "trust": -2,
+                "needs": 0,
+                "motivation": -1
+              },
+              "feedback": "A tidy rule sounds helpful but ignores the reality of evening tariff sittings and treats the problem as a lack of discipline. Marlo is likely to nod politely and feel more alone.",
+              "next": "n2"
+            },
+            {
+              "text": "You called Pebble a signal last time. What would it take for a Pebble visit to be met by a calm adult body - whoever happens to be home that night?",
+              "quality": "good",
+              "score": 4,
+              "method": "Externalising and care-focused questioning",
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "motivation": 3
+              },
+              "setFlags": [
+                "pebble_as_signal"
+              ],
+              "when": {
+                "flagsAll": [
+                  "pebble_named"
+                ]
+              },
+              "feedback": "Building on the name the family accepted in the first meeting, this turns Pebble into a shared responsibility of the household and opens the door to a wider care circle including Auntie Bo.",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "partner",
+          "text": "I'm tired of being the one who holds everything, and of being the 'extra' parent at school. But Marlo, I don't think you chose the market over Pip. I think the market lets you do something you're good at and feel chosen. At home you just feel guilty. Maybe that's what we should be talking about.",
+          "textVariants": [],
+          "options": [
+            {
+              "text": "Ysia, that was a generous thing to say when you are exhausted. Marlo, what is it like to hear that Ysia sees what the market gives you?",
+              "quality": "best",
+              "score": 5,
+              "method": "Relational reframing and emotionally focused listening",
+              "effects": {
+                "trust": 7,
+                "needs": 6,
+                "motivation": 4
+              },
+              "setFlags": [
+                "ysia_generosity_seen",
+                "care_shared_understood"
+              ],
+              "feedback": "Highlighting Ysia's generosity without ignoring her fatigue softens the couple's defensive pattern and invites Marlo to respond from warmth rather than guilt. This is a classic emotionally focused move.",
+              "next": "n3"
+            },
+            {
+              "text": "Let's make the week visible: who does the mornings, the pickups, the bedtimes - and where could Auntie Bo step in without being taken for granted?",
+              "quality": "good",
+              "score": 4,
+              "method": "Care-arrangement mapping",
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "resources": 2
+              },
+              "setFlags": [
+                "care_map_made"
+              ],
+              "feedback": "Mapping the actual care arrangement makes the invisible load visible and turns resentment into a concrete planning task. It is practical, though it does not by itself soften the emotional distance between the parents.",
+              "next": "n3"
+            },
+            {
+              "text": "If you could ask Marlo for one thing this month - without resentment and without apologising for asking - what would it be?",
+              "quality": "good",
+              "score": 4,
+              "method": "Solution-focused request question",
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "motivation": 3
+              },
+              "setFlags": [
+                "one_request_named"
+              ],
+              "feedback": "A clear, resentment-free request gives the couple something specific to negotiate. It works well when Ysia can name one thing rather than a list of grievances.",
+              "next": "n3"
+            },
+            {
+              "text": "Last time you both heard how much the other cares. Ysia, what is the one request you would make of Marlo now - without the tiredness attached?",
+              "quality": "good",
+              "score": 4,
+              "method": "Solution-focused request question",
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "motivation": 3
+              },
+              "setFlags": [
+                "one_request_named"
+              ],
+              "when": {
+                "flagsAll": [
+                  "both_parents_heard"
+                ]
+              },
+              "feedback": "Because both parents felt heard in the first meeting, Ysia can now risk a direct request instead of a complaint, which moves the couple toward negotiation.",
+              "next": "n3"
+            },
+            {
+              "text": "Ysia, put your foot down. Marlo needs to be told that family comes first.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Coalition-building / taking sides",
+              "effects": {
+                "trust": -6,
+                "needs": -3,
+                "risk": 2,
+                "motivation": -2
+              },
+              "setFlags": [
+                "worker_took_charge"
+              ],
+              "feedback": "Coaching one partner against the other splits the family and turns the counsellor into a weapon in their conflict. Ysia's own words were far more generous than the advice given her.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "speaker": "family",
+          "text": "Mumma Ysia and Poppy Marlo keep doing the serious faces. When Poppy is at the market I make myself look like a tall market person, so when Poppy looks at me it is like looking at work. Then maybe Poppy stays.",
+          "textVariants": [],
+          "options": [
+            {
+              "text": "Pip, that is a very clear way of saying you miss Poppy and want to be chosen. Poppy, what would you like to say to Pip right now?",
+              "quality": "best",
+              "score": 5,
+              "method": "Facilitating the child's voice and repair",
+              "effects": {
+                "trust": 7,
+                "needs": 7,
+                "motivation": 5
+              },
+              "setFlags": [
+                "pip_wish_heard",
+                "family_meeting_agreed"
+              ],
+              "feedback": "Pip's message is received and passed directly to the parent it is meant for, creating a moment of emotional repair. It also sets up a family meeting where the child's voice can be part of the plan.",
+              "next": "end"
+            },
+            {
+              "text": "Pip, that is a clever way of trying to keep Poppy close. Copying a market shape does not make Poppy stay, though - the grown-ups are working on being home more. You can be Pip at home.",
+              "quality": "good",
+              "score": 4,
+              "method": "Child-centred psychoeducation",
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 3
+              },
+              "setFlags": [
+                "pip_wish_heard"
+              ],
+              "feedback": "Explaining in child-sized language that copying is not needed to earn a parent's presence reassures Pip and validates the wish underneath. It does not yet give the parents a place to respond.",
+              "next": "end"
+            },
+            {
+              "text": "Pip, what would a really good evening look like with your family - who is there, and what do you all do?",
+              "quality": "good",
+              "score": 4,
+              "method": "Solution-focused miracle question for children",
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 3
+              },
+              "setFlags": [
+                "good_evening_pictured"
+              ],
+              "feedback": "The question gives the family a positive picture to aim at and lets Pip describe belonging in their own words. It works best when paired with a direct response from the parents.",
+              "next": "end"
+            },
+            {
+              "text": "That is a lovely way to explain it, Pip. Let me talk with your parents alone for a few minutes - maybe Auntie Bo can help you draw outside.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Setting the child aside to talk with parents",
+              "effects": {
+                "trust": -3,
+                "needs": -2
+              },
+              "feedback": "Some parent-only time can be useful, but it should be planned with the child rather than done at the moment of their most important message. Otherwise Pip learns that their voice is welcome only in safe doses.",
+              "next": "end"
+            },
+            {
+              "text": "Pip, it is not kind to make your parents feel guilty on purpose.",
+              "quality": "harmful",
+              "score": -3,
+              "method": "Shaming the child",
+              "effects": {
+                "trust": -8,
+                "needs": -4,
+                "risk": 4,
+                "motivation": -3
+              },
+              "setFlags": [
+                "child_misread"
+              ],
+              "feedback": "Reading a child's bid for closeness as manipulation shames Pip, blames the child for a family-wide dynamic, and silences the very message the family needs to hear.",
+              "next": "end"
+            }
+          ]
+        },
+        "end": {
+          "end": true,
+          "speaker": "client",
+          "text": "Poppy is here. I keep saying I will be home, and then the market calls. I think we need a real family meeting - and maybe Auntie Bo should be in it."
+        }
+      },
+      "outcomes": {
+        "strong": "Marlo's dilemma is understood rather than judged, Ysia's generosity is named aloud, and Pip's heartbreakingly clear message reaches both parents and is answered. The family leaves ready to plan a family meeting with Auntie Bo and to face the school together.",
+        "mixed": "The session touches something real - Pip's wish, Ysia's tiredness, Marlo's guilt - but the adults keep sliding back into their familiar positions. The family agrees to keep going, yet the practical care arrangements remain unresolved.",
+        "poor": "Marlo or Ysia leaves feeling blamed or ganged up on, and Pip's message is brushed aside or shamed. Pebble is still seen as misbehaviour rather than a signal, and the family approaches the school meeting divided."
+      },
+      "debrief": {
+        "method": "Emotion-focused reflection, care-arrangement mapping and facilitating the child's voice",
+        "whatWentWell": "Reflecting Marlo's bind and highlighting Ysia's generous reading of it softened the couple's blame pattern. Passing Pip's message directly to Marlo opened a moment of emotional repair that became the heart of the session.",
+        "alternatives": "If Pip had been too shy to speak, a drawing of a 'good evening' could have carried the message. If the couple had argued, the counsellor could have returned to the care map and the agreed talking object to structure the exchange.",
+        "theory": "Emotionally focused family work looks beneath blame (here, guilt and exhaustion) for attachment needs such as being chosen and being seen. A child's symptom is treated as communication, and planning is only durable when it is built from the child's own wishes and a realistic map of who does what."
+      },
+      "documentation": {
+        "bio": {
+          "observations": [
+            "bio_obs_sleep_disturbance",
+            "bio_obs_low_energy"
+          ],
+          "needs": [],
+          "protective": [],
+          "risks": [
+            "bio_risk_self_neglect"
+          ],
+          "planned": []
+        },
+        "psych": {
+          "observations": [
+            "psy_obs_shame_self_blame",
+            "psy_obs_hope_insight"
+          ],
+          "needs": [
+            "psy_need_emotional_support"
+          ],
+          "protective": [
+            "psy_pro_insight",
+            "psy_pro_values"
+          ],
+          "risks": [
+            "psy_risk_emotional_overwhelm"
+          ],
+          "planned": []
+        },
+        "social": {
+          "observations": [
+            "soc_obs_work_study_stress",
+            "soc_obs_caring_burden"
+          ],
+          "needs": [
+            "soc_need_family_mediation",
+            "soc_need_carer_support"
+          ],
+          "protective": [
+            "soc_pro_family_support",
+            "soc_pro_stable_housing"
+          ],
+          "risks": [
+            "soc_risk_caregiver_burnout"
+          ],
+          "planned": [
+            "soc_plan_network_meeting",
+            "soc_plan_followup"
+          ]
+        },
+        "feedback": "This session documents the continuing work-care collision and broken sleep, guilt and exhaustion in both parents, the caring burden on Ysia, the child's wish to be chosen, and the network meeting and follow-up planned with Auntie Bo."
+      }
+    },
+    {
+      "id": "s3",
+      "visit": 3,
+      "title": "Third meeting: A chair for Pip",
+      "kind": "return",
+      "durationMin": 60,
+      "summary": "A network meeting with school and chosen family. Pip's voice shapes a lift-home rota, a speaking pebble for family meetings, and Marlo negotiates a boundary with the market.",
+      "requestMessage": "The school meeting is today and Auntie Bo is coming. Honestly, I am scared they will decide I am an unfit parent. Can you help us keep Pip in the middle of it, not on the outside? - Marlo",
+      "requires": {
+        "session": "s2",
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
+      "start": "n1",
+      "startVariants": [],
+      "nodes": {
+        "n1": {
+          "speaker": "client",
+          "text": "We have the school network meeting today. Ms. Ondrey wants a plan before Pip stops shifting freely at school altogether, and our Auntie Bo is coming as Pip's chosen aunt. Honestly, I am scared the school will decide I am an unfit parent. I have been sleeping badly all week, too.",
+          "textVariants": [
+            {
+              "when": {
+                "flagsAll": [
+                  "family_meeting_agreed"
+                ]
+              },
+              "text": "We held the family meeting you suggested - Ysia rang the glass pebble, and Pip answered as Pip, not Pebble. Now Ms. Ondrey wants a network meeting, and our Auntie Bo is coming as Pip's chosen aunt. I am still scared the school will decide I am an unfit parent. I have been sleeping badly all week, too."
+            },
+            {
+              "when": {
+                "flagsAll": [
+                  "family_meeting_agreed",
+                  "care_map_made"
+                ]
+              },
+              "text": "The family meeting worked - Ysia rang the glass pebble and Pip stayed Pip all evening. Now Ms. Ondrey wants a network meeting, and Auntie Bo is coming. We have our care map ready, but I am still scared the school will decide I am an unfit parent. I have been sleeping badly all week, too."
+            }
+          ],
+          "options": [
+            {
+              "text": "Then let's prepare it together first: who says what, what Auntie Bo's role is, what Pip wants shared, and what question each adult is there to answer.",
+              "quality": "best",
+              "score": 5,
+              "method": "Network meeting preparation and participation",
+              "effects": {
+                "trust": 6,
+                "needs": 6,
+                "motivation": 4
+              },
+              "setFlags": [
+                "network_prepared"
+              ],
+              "feedback": "Preparing the family for a multi-professional meeting and giving each person a clear role turns anxiety into participation. It also protects against the school meeting feeling like a tribunal.",
+              "next": "n2"
+            },
+            {
+              "text": "You already mapped who covers which day. Let's bring that map and ask Auntie Bo and the school to help fill the gaps together.",
+              "quality": "best",
+              "score": 4,
+              "method": "Care-map based network preparation",
+              "effects": {
+                "trust": 5,
+                "needs": 6,
+                "motivation": 4,
+                "resources": 2
+              },
+              "setFlags": [
+                "network_prepared"
+              ],
+              "when": {
+                "flagsAll": [
+                  "care_map_made"
+                ]
+              },
+              "feedback": "Bringing the care map the family already built makes them the authors of the meeting's agenda, and framing the school and Auntie Bo as gap-fillers keeps the tone collaborative.",
+              "next": "n2"
+            },
+            {
+              "text": "It is frightening to feel judged as a parent, especially when you are already stretched. What would you want the school to understand about your family before the meeting starts?",
+              "quality": "good",
+              "score": 4,
+              "method": "Empathic reflection and normalising",
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 3
+              },
+              "setFlags": [
+                "judgement_fear_named"
+              ],
+              "feedback": "Naming Marlo's fear of being judged lowers defensiveness and surfaces what the family wants professionals to know. It leaves the practical meeting preparation for later.",
+              "next": "n2"
+            },
+            {
+              "text": "Don't worry - the school cannot do anything here. I will make sure this stays out of any child welfare record.",
+              "quality": "harmful",
+              "score": -3,
+              "method": "Overpromising / false reassurance",
+              "effects": {
+                "trust": 1,
+                "needs": -2,
+                "risk": 5
+              },
+              "setFlags": [
+                "overpromised"
+              ],
+              "feedback": "A counsellor cannot promise that a child welfare notification will never be made, and should not try. False reassurance invites betrayal; the family should instead be told honestly what the school can and must do, and what their rights are.",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "family",
+          "text": "Ms. Ondrey asked what I need. I said: I want to know who picks me up. If the pebble is the talking one at home, I want Poppy to hold it on Thursdays and Auntie Bo on market nights. And I don't want to be called 'the shrinking one' at school.",
+          "textVariants": [],
+          "options": [
+            {
+              "text": "Pip has just told us exactly what they need. Let's build the plan around it: a predictable lift-home rota, the speaking pebble at family meetings, and words at school that do not label Pip.",
+              "quality": "best",
+              "score": 5,
+              "method": "Person-centred network planning with the child's voice",
+              "effects": {
+                "trust": 6,
+                "needs": 7,
+                "motivation": 5,
+                "resources": 4
+              },
+              "setFlags": [
+                "care_rota_agreed"
+              ],
+              "feedback": "Organising the network plan around the child's own stated needs makes the child's voice real rather than decorative, and turns a rota into an act of security for Pip.",
+              "next": "n3"
+            },
+            {
+              "text": "We prepared this meeting around Pip's question. Ms. Ondrey, Auntie Bo - which of you can own Thursday pickups, and who can cover market nights?",
+              "quality": "best",
+              "score": 4,
+              "method": "Structured network meeting",
+              "effects": {
+                "trust": 5,
+                "needs": 6,
+                "motivation": 4,
+                "resources": 4
+              },
+              "setFlags": [
+                "care_rota_agreed"
+              ],
+              "when": {
+                "flagsAll": [
+                  "network_prepared"
+                ]
+              },
+              "feedback": "Putting the question the family prepared directly to the network turns each professional and kin member into a concrete resource, and makes commitments public and specific.",
+              "next": "n3"
+            },
+            {
+              "text": "Auntie Bo and Ms. Ondrey, what can each of you realistically offer over the next month - and what can wait?",
+              "quality": "good",
+              "score": 4,
+              "method": "Resourcing the network",
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "resources": 3
+              },
+              "setFlags": [
+                "network_resources_mapped"
+              ],
+              "feedback": "Asking network members to name realistic, time-limited contributions prevents vague promises and spreads the load. The rota is not yet pinned down around Pip's own request.",
+              "next": "n3"
+            },
+            {
+              "text": "Pip, these are decisions for the adults. Let's let them talk now, and you can wait with Auntie Bo outside.",
+              "quality": "poor",
+              "score": -3,
+              "method": "Excluding the child from planning",
+              "effects": {
+                "trust": -6,
+                "needs": -3,
+                "risk": 3,
+                "motivation": -2
+              },
+              "setFlags": [
+                "child_voice_ignored"
+              ],
+              "feedback": "At the very moment Pip named what they need, sending them out teaches that their voice does not count in decisions about their own life. Participation means the child stays at the table when the plan is made.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "speaker": "client",
+          "text": "The market wants me back for the late tariff watch on Tuesdays and Thursdays for the next month. I said I need to think. If I say no, someone else gets the lead seat. If I say yes, I miss the pebble nights.",
+          "textVariants": [],
+          "options": [
+            {
+              "text": "What is actually negotiable with the market - arriving after the opening sitting, two fixed home nights, a colleague covering the second sitting? You choose what to ask for, and what you will protect.",
+              "quality": "best",
+              "score": 5,
+              "method": "Empowerment and boundary negotiation",
+              "effects": {
+                "trust": 5,
+                "needs": 6,
+                "motivation": 4,
+                "resources": 3
+              },
+              "setFlags": [
+                "market_boundary_agreed"
+              ],
+              "feedback": "Helping Marlo see the options inside the market's demand and leaving the decision with them respects self-determination while turning a guilty dilemma into a negotiable boundary.",
+              "next": "end"
+            },
+            {
+              "text": "The rota you agreed only holds if market nights stay at two. What can you ask the market for so the rota holds - and what will you promise Pip?",
+              "quality": "best",
+              "score": 4,
+              "method": "Boundary negotiation anchored in the care plan",
+              "effects": {
+                "trust": 5,
+                "needs": 6,
+                "motivation": 4
+              },
+              "setFlags": [
+                "market_boundary_agreed"
+              ],
+              "when": {
+                "flagsAll": [
+                  "care_rota_agreed"
+                ]
+              },
+              "feedback": "Because the care rota is already agreed, Marlo can negotiate from a concrete commitment instead of guilt. The question links the market boundary directly to what Pip has been promised.",
+              "next": "end"
+            },
+            {
+              "text": "What matters most to you here - the lead seat and what it means for your career, the income, or being home? All three are real, and it is worth saying which one you are choosing.",
+              "quality": "good",
+              "score": 4,
+              "method": "Values exploration",
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "motivation": 3
+              },
+              "setFlags": [
+                "market_dilemma_explored"
+              ],
+              "feedback": "Naming the values in tension removes some of the guilt-driven fog and helps Marlo choose consciously. It stops at clarity, leaving the actual boundary with the market still to be set.",
+              "next": "end"
+            },
+            {
+              "text": "Could Auntie Bo simply take over all the evenings until the tariff talks end? That would solve it.",
+              "quality": "poor",
+              "score": -1,
+              "method": "Offloading care",
+              "effects": {
+                "trust": -2,
+                "needs": -2,
+                "risk": 2
+              },
+              "feedback": "Chosen family is a resource, not a replacement for parents, and handing every evening to Auntie Bo risks her burnout and removes the predictability Pip asked for. It also avoids the real work-care decision.",
+              "next": "end"
+            },
+            {
+              "text": "Family comes first - tell the market no, and I will write that into the plan for you.",
+              "quality": "poor",
+              "score": -3,
+              "method": "Deciding for the parent",
+              "effects": {
+                "trust": -6,
+                "needs": -3,
+                "risk": 2,
+                "motivation": -3
+              },
+              "setFlags": [
+                "worker_took_charge"
+              ],
+              "feedback": "Moralising and deciding for Marlo removes their self-determination and ignores the real career and income stakes. A boundary that is imposed from outside is unlikely to hold when the next crisis arrives.",
+              "next": "end"
+            }
+          ]
+        },
+        "end": {
+          "end": true,
+          "speaker": "narrator",
+          "text": "The plan is pinned to the wall: a lift-home rota with names in every box, a smooth glass pebble that gives everyone at the family meeting a turn, and two home nights Marlo will ask the market to protect. Pip draws a chair at the table with a small teal lantern on it."
+        }
+      },
+      "outcomes": {
+        "strong": "The network meeting becomes a turning point. Pip's own words shape the plan, Auntie Bo and the school each take a named role, Ysia is listed as a parent, and Marlo leaves ready to negotiate a real boundary with the Glasslight Market. The family is no longer carrying the evening alone.",
+        "mixed": "There is a respectful meeting and some useful commitments, but parts of the plan stay vague and Marlo's decision about the market remains unresolved. Pip is heard at the table, though not every adult takes up the child's message fully. The family plans to review in two weeks.",
+        "poor": "The meeting leaves Marlo judged or overruled, Pip sidelined, or the plan built on vague promises and false reassurance. The risk of the family's evenings fracturing - and of a child welfare concern escalating - remains high."
+      },
+      "debrief": {
+        "method": "Prepared network meeting centred on the child's voice, plus empowerment-based boundary negotiation",
+        "whatWentWell": "Preparing the family with roles and an agenda turned fear into participation, and building the plan around Pip's stated needs gave the child genuine influence. Marlo was supported to explore options with the market without the counsellor deciding for them.",
+        "alternatives": "If the school had arrived with a deficit view of Marlo, the counsellor could have advocated for the family's strengths and clarified the school's legal duties and the family's rights. If Auntie Bo had not been available, the rota would need a contingency with the school's after-care.",
+        "theory": "A network meeting works when roles, information-sharing and the child's participation are planned in advance. Chosen-family practice recognises that care is distributed across a network, while the worker's role is to strengthen that network rather than replace it, and to uphold each parent's self-determination."
+      },
+      "documentation": {
+        "bio": {
+          "observations": [
+            "bio_obs_sleep_disturbance",
+            "bio_obs_low_energy"
+          ],
+          "needs": [
+            "bio_need_sleep_routine"
+          ],
+          "protective": [],
+          "risks": [
+            "bio_risk_self_neglect"
+          ],
+          "planned": [
+            "bio_plan_sleep_hygiene"
+          ]
+        },
+        "psych": {
+          "observations": [
+            "psy_obs_hope_insight"
+          ],
+          "needs": [],
+          "protective": [
+            "psy_pro_hope",
+            "psy_pro_insight",
+            "psy_pro_motivation"
+          ],
+          "risks": [],
+          "planned": [
+            "psy_plan_empowerment_plan"
+          ]
+        },
+        "social": {
+          "observations": [
+            "soc_obs_support_network"
+          ],
+          "needs": [
+            "soc_need_network_building"
+          ],
+          "protective": [
+            "soc_pro_family_support",
+            "soc_pro_stable_housing",
+            "soc_pro_services"
+          ],
+          "risks": [
+            "soc_risk_caregiver_burnout"
+          ],
+          "planned": [
+            "soc_plan_network_meeting",
+            "soc_plan_followup"
+          ]
+        },
+        "feedback": "The final session documents the strengths of the chosen-family and school network, a co-owned care rota and speaking-pebble family meeting, reduced but still present strain and poor sleep, and the negotiation of a work boundary with the market."
+      }
+    }
+  ]
+}

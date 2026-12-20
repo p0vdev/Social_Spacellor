@@ -1,0 +1,877 @@
+{
+  "id": "epoch_sera_voss",
+  "name": "Sera Voss",
+  "planetId": "epoch",
+  "role": "service_guidance",
+  "species": "Chronid",
+  "pronouns": "she/her",
+  "ageStage": "Young adult, mid-twenties in her own timeline",
+  "tagline": "A Tuesday that arrived twice — and a woman no ledger can find.",
+  "summary": "Sera arrived on Epoch from a timeline that no longer exists, and the same Tuesday has now arrived twice. With no records the Arrival Office can resolve, she has no confirmed housing, income or study entitlement, yet she is articulate, resourceful and determined to build a present she can stand in.",
+  "portrait": {
+    "body": "bean",
+    "limbs": "long",
+    "eyes": "lantern",
+    "mouth": "soft",
+    "pattern": "waves",
+    "primary": "#b58cff",
+    "secondary": "#2b1e52",
+    "accent": "#ffd97d"
+  },
+  "situation": {
+    "developmentalStage": "Young adulthood: establishing independence, study and a place to belong",
+    "serviceNeeds": [
+      "service coordination",
+      "advocacy and records",
+      "emergency housing",
+      "benefits guidance",
+      "study entitlement",
+      "orientation to a new present",
+      "peer network"
+    ],
+    "preventionLevel": "indicated",
+    "wishes": [
+      "To be registered as a person who exists here",
+      "A safe room of her own",
+      "To finish the clockwright studies she began in her old timeline",
+      "To be believed without having to prove her Tuesday"
+    ],
+    "biological": "Sleeps lightly on a friend's floor and wakes at the faintest chime; appetite is irregular because she does not want to outstay her friend's food. Generally good health and no medication, but visibly tired.",
+    "psychological": "Articulate and observant with a dry, sharp humour. Grief for her lost timeline comes in waves, mixed with disorientation when the same Tuesday seems to repeat. She fears being seen as a fraud or a ghost.",
+    "social": "Staying with a former study-mate, Tavi, who can host her only briefly. She has no valid records, benefits or study right in this timeline; her mentor Vell and several friends were left behind when her timeline folded, and she has not yet connected with other time-displaced people.",
+    "riskFactors": [
+      "No valid records or residence anchor",
+      "Imminent loss of temporary lodging",
+      "No income or study entitlement",
+      "Grief and disorientation after timeline displacement",
+      "Risk of exploitation by informal landlords or fixers"
+    ],
+    "protectiveFactors": [
+      "A friend willing to host her short-term",
+      "Strong communication and self-advocacy skills",
+      "Clockwright training that transfers in practice",
+      "Awareness that structure and anchors help her"
+    ],
+    "strengths": [
+      "Articulate self-advocate",
+      "Clockwright precision and patience",
+      "Dry humour",
+      "Loyal to people who help her",
+      "Clear sense of what she wants"
+    ]
+  },
+  "hidden": { "trust": 30, "needs": 25, "risk": 62, "motivation": 72, "resources": 22 },
+  "methods": ["service coordination", "advocacy", "benefits check", "network mapping", "warm handover", "anchor-based planning"],
+  "political": {
+    "isLeader": false,
+    "stakes": "Sera's personal survival and right to study depend on services for the time-displaced that barely exist while Epoch argues over the Unraveling Accord."
+  },
+  "sessions": [
+    {
+      "id": "s1",
+      "visit": 1,
+      "title": "First meeting: A Tuesday that arrived twice",
+      "kind": "initial",
+      "durationMin": 60,
+      "summary": "Sera arrives with a library card from a timeline that no longer exists and a Tuesday that has already happened twice.",
+      "requestMessage": "Hello — I was told the service guidance desk helps people whose records 'don't resolve'. I have a library card from a place that isn't here anymore and a Tuesday I've now lived twice. I don't know if I legally exist on Epoch. Please, can someone see me? — Sera Voss",
+      "requires": { "session": null, "flagsAll": [], "flagsAny": [], "notFlags": [], "minTrust": null, "maxTrust": null },
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "client",
+          "text": "Sera sits with two identical paper cups from the lobby dispenser, moving one slightly left, then back again. 'One of these is from yesterday. At least, I think it was yesterday. I keep waking up on the same Tuesday, and every record of my old life stopped existing before I got here. The clerk at the Arrival Office said my file doesn't resolve. So... what happens now?'",
+          "options": [
+            {
+              "text": "Arriving twice and still having to prove you were here once — that's a lot to hold. Before we open any forms, what would make today feel a little more solid: somewhere to sleep, your records, or your studies?",
+              "quality": "best",
+              "score": 4,
+              "method": "Reflecting feeling and collaborative agenda-setting",
+              "effects": { "trust": 8, "needs": 5, "motivation": 3, "risk": -2 },
+              "feedback": "This names the weight of her experience and lets Sera choose the first priority, protecting her self-determination instead of taking over.",
+              "next": "n2"
+            },
+            {
+              "text": "I'm glad you came to the guidance desk. Tell me what happened on your Tuesday — at your pace, and only what you want to share.",
+              "quality": "good",
+              "score": 3,
+              "method": "Open invitation and pacing",
+              "effects": { "trust": 6, "needs": 3, "motivation": 2 },
+              "feedback": "An unhurried, open invitation shows she will be heard and keeps her in charge of how much she tells.",
+              "next": "n2"
+            },
+            {
+              "text": "Let me explain what service guidance can and cannot do, so you know exactly what you are agreeing to before we start.",
+              "quality": "good",
+              "score": 2,
+              "method": "Role clarification and informed consent to service",
+              "effects": { "trust": 4, "needs": 3, "motivation": 2, "resources": 1 },
+              "feedback": "Transparent information about the worker's mandate builds realistic expectations and supports informed participation.",
+              "next": "n2"
+            },
+            {
+              "text": "Let's not dwell on timelines. What matters now is the housing form and the benefits form — one practical step at a time.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Structured task focus",
+              "effects": { "trust": 1, "needs": 1, "resources": 1 },
+              "feedback": "A practical focus can feel grounding, but steering straight to forms risks skipping her story and the priority she would have chosen.",
+              "next": "n2"
+            },
+            {
+              "text": "If you have no records that resolve, I'm not sure there is much I can do. The system needs something to work with.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Eligibility gatekeeping (non-recommended)",
+              "effects": { "trust": -6, "needs": -4, "motivation": -3, "risk": 3 },
+              "feedback": "Closing the door before assessing her situation leaves Sera without help and confirms her fear of being a ghost in the ledger. Service guidance starts by mapping what exists, not by listing what is missing.",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "client",
+          "text": "Sera lays three things on the table: a library card stamped with a year nobody recognises, a soft hand-woven scarf, and a small brass gear from her apprenticeship. 'I trained as a clockwright. My mentor Vell wove this scarf. How do I prove I was a person when my whole year was folded away?'",
+          "options": [
+            {
+              "text": "Let's build an anchor-map together — the people, places, skills and objects that carry your story into this present. You choose what goes on it and what stays private.",
+              "quality": "best",
+              "score": 5,
+              "method": "Anchored biographical mapping (strengths-based assessment)",
+              "effects": { "trust": 8, "needs": 7, "risk": -3, "motivation": 4, "resources": 4, "ziki": 3 },
+              "setFlags": ["sera_anchors_mapped"],
+              "feedback": "Objects, relationships and skills become evidence that she exists and can cope. Mapping them with her, with her consent, turns a vague grief into something usable for records, benefits and orientation.",
+              "next": "n3"
+            },
+            {
+              "text": "The scarf and the gear are not nothing. What do they mean to you — and would you be willing to show them to the Arrival Office as supporting evidence?",
+              "quality": "good",
+              "score": 3,
+              "method": "Strengths and resources exploration",
+              "effects": { "trust": 4, "needs": 3, "motivation": 3, "resources": 2 },
+              "feedback": "Recognises her own objects as meaningful resources and asks permission before anything is shared with another office.",
+              "next": "n3"
+            },
+            {
+              "text": "Tell me about your clockwright training. Your skills travelled with you even if the paperwork did not.",
+              "quality": "good",
+              "score": 3,
+              "method": "Transferable-skills exploration",
+              "effects": { "trust": 5, "needs": 4, "motivation": 3, "resources": 3 },
+              "feedback": "Naming her skills supports hope and opens practical next steps such as guest studies or repair work.",
+              "next": "n3"
+            },
+            {
+              "text": "Give me the card and the gear — I'll forward them to the Arrival Office today. They'll have to add you to the ledger then.",
+              "quality": "mixed",
+              "score": 0,
+              "method": "Overpromising and bypassing process",
+              "effects": { "trust": 2, "needs": -2, "risk": 2 },
+              "setFlags": ["sera_overpromised"],
+              "feedback": "This sounds helpful but promises an outcome the worker cannot guarantee and sidesteps Sera's own decision about her belongings. Later disappointment can cost trust.",
+              "next": "n3"
+            },
+            {
+              "text": "The old timeline is not real anymore. You need to stop living in it and start over here like everyone else.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Premature 'start over' advice (non-recommended)",
+              "effects": { "trust": -6, "needs": -5, "motivation": -3, "risk": 2 },
+              "setFlags": ["sera_told_start_over"],
+              "feedback": "Being told her history is not real teaches Sera to hide her past and rejects the grief that shapes her present. Grounding happens through anchors, not erasure.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "speaker": "client",
+          "text": "Sera's shoulders drop a little. 'The clerk at the Arrival Office said my case doesn't resolve. I don't want to sit in another waiting room being a problem. There is a caseworker there, Ilse Marrow — someone from the soup kitchen said she listens.'",
+          "options": [
+            {
+              "text": "Then let's ask Ilse to a joint meeting — with you in the room, and only the information you agree to share. Before we go, we decide together what you want to ask for.",
+              "quality": "best",
+              "score": 5,
+              "method": "Consent-based warm handover and advocacy planning",
+              "effects": { "trust": 8, "needs": 6, "risk": -3, "motivation": 4, "resources": 4, "ziki": 4 },
+              "setFlags": ["sera_handover_agreed"],
+              "feedback": "Collaboration with the caseworker works because Sera stays the author of her case: she sets the agenda and decides what is shared.",
+              "next": "n4"
+            },
+            {
+              "text": "I can help you prepare for that conversation: what to bring, what to ask, and what you are entitled to request. You stay in the lead.",
+              "quality": "good",
+              "score": 3,
+              "method": "Advocacy coaching and empowerment",
+              "effects": { "trust": 5, "needs": 4, "motivation": 3, "resources": 2 },
+              "feedback": "Builds her capacity to speak for herself and treats her as the expert on her own life.",
+              "next": "n4"
+            },
+            {
+              "text": "I'll write to Ilse today, copying you in, and ask which forms of alternative evidence her office accepts for someone in your situation.",
+              "quality": "good",
+              "score": 3,
+              "method": "Inter-agency enquiry and information seeking",
+              "effects": { "trust": 5, "needs": 4, "resources": 3 },
+              "feedback": "A concrete, consent-transparent enquiry can open a pathway without making promises on the caseworker's behalf.",
+              "next": "n4"
+            },
+            {
+              "text": "I could go to the Arrival Office for you and deal with Ilse myself. You have enough on your plate.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Taking over (over-protective helping)",
+              "effects": { "trust": 2, "needs": 0, "motivation": -2, "risk": 1 },
+              "feedback": "Meant kindly, but taking over can leave Sera passive and unaware of her own rights. Partnership would keep her involved.",
+              "next": "n4"
+            },
+            {
+              "text": "I'd rather not contact Ilse — offices like that can make things complicated. Let's just keep meeting here and see how it goes.",
+              "quality": "mixed",
+              "score": 0,
+              "method": "Avoiding inter-agency contact",
+              "effects": { "trust": 1, "needs": -2, "motivation": -1, "resources": -1 },
+              "feedback": "Protecting her from bureaucracy also keeps her cut off from the very service that can resolve her records. Coordination should be offered, not avoided.",
+              "next": "n4"
+            }
+          ]
+        },
+        "n4": {
+          "speaker": "client",
+          "text": "'All right. But what happens after today? I have a hostel voucher for three nights and a calendar I don't trust. I need something to do with tomorrow.'",
+          "options": [
+            {
+              "text": "Let's write a first-week anchor plan in your words: tonight's bed, one witness who remembers your Tuesday and will say so in writing, one fixed point each day, and who to call if the week starts to spin.",
+              "quality": "best",
+              "score": 4,
+              "method": "Collaborative anchoring and safety-net planning",
+              "effects": { "trust": 6, "needs": 6, "risk": -4, "motivation": 4, "resources": 5, "ziki": 3 },
+              "feedback": "The plan is concrete, written with her, and covers shelter, evidence and orientation at once; it reduces risk while keeping her authorship.",
+              "next": "end"
+            },
+            {
+              "text": "First step is the hostel voucher for tonight. Second, when you are ready, a short written statement from someone who shared your old Tuesday — a witness who can say they remember you.",
+              "quality": "good",
+              "score": 3,
+              "method": "Sequenced practical planning",
+              "effects": { "trust": 4, "needs": 4, "risk": -3, "resources": 3 },
+              "feedback": "Breaks an overwhelming week into steps and introduces witnessed testimony as possible evidence, without pushing.",
+              "next": "end"
+            },
+            {
+              "text": "One fixed point a day is a good anchor: the library opens at nine, the soup kitchen at noon. Would a written timetable help you hold on to that?",
+              "quality": "good",
+              "score": 2,
+              "method": "Routine and grounding support",
+              "effects": { "trust": 3, "needs": 3, "risk": -2, "resources": 2 },
+              "feedback": "Predictable daily anchors support orientation and are offered as a choice rather than imposed.",
+              "next": "end"
+            },
+            {
+              "text": "Before you go, would you like me to introduce you to the Unraveled Threads circle — other people who arrived from Tuesdays that no longer exist? It is your choice.",
+              "quality": "good",
+              "score": 2,
+              "method": "Peer-network brokerage",
+              "effects": { "trust": 3, "needs": 2, "motivation": 2, "resources": 2 },
+              "feedback": "Offers connection to people with shared experience while leaving the decision to Sera.",
+              "next": "end"
+            },
+            {
+              "text": "Take these leaflets: emergency housing, food aid, legal advice, the Unraveled Threads circle. Call them when you are ready.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Information giving only",
+              "effects": { "trust": 1, "needs": -1, "motivation": -1, "resources": 1 },
+              "feedback": "Information can be useful, but handing over leaflets without a warm plan or follow-up leaves Sera to navigate unfamiliar systems alone.",
+              "next": "end"
+            }
+          ]
+        },
+        "end": { "end": true, "speaker": "narrator", "text": "Sera folds her anchor-map carefully and tucks it beside the brass gear. She will come back on Thursday — if the week lets her." }
+      },
+      "outcomes": {
+        "strong": "Sera leaves with a handwritten anchor-map folded in her coat, a hostel bed for three nights, and the name of a caseworker she is willing to meet on her own terms. She says the room feels a little more like it has a date on it. The first thread back into the present is hers to hold.",
+        "mixed": "Sera leaves with contacts and good intentions, but the plan leans heavily on her own follow-through. She thanks you politely; you suspect she has learned more about what the guidance desk cannot do than what it can.",
+        "poor": "Sera leaves quickly, the library card back in her pocket. She came hoping to be treated as real and leaves feeling like a file that will not open. Without a plan or a witness to her history, she is likely to withdraw from services altogether."
+      },
+      "debrief": {
+        "method": "Reflecting feeling, collaborative agenda-setting, strengths-based anchor mapping and consent-based warm handover (service coordination)",
+        "whatWentWell": "Starting from Sera's own account and her choice of priority, treating objects and relationships as legitimate resources, and offering collaboration with the Arrival Office only on her terms.",
+        "alternatives": "If trust is low or she is overwhelmed, agree one concrete anchor for the next 48 hours — a bed and a fixed daily point — before any paperwork. Avoid taking over the case or promising a registration outcome.",
+        "theory": "Service guidance and case management emphasise client participation, strengths and rights (empowerment and self-determination). Chronid-inclusive practice adds anchors of sequence — predictable routines, witnesses and objects that help a person orient to the present after timeline disruption, without pathologising their experience."
+      },
+      "documentation": {
+        "bio": {
+          "observations": ["bio_obs_sleep_disturbance", "bio_obs_low_energy"],
+          "needs": ["bio_need_sleep_routine"],
+          "protective": ["bio_pro_good_health"],
+          "risks": [],
+          "planned": []
+        },
+        "psych": {
+          "observations": ["psy_obs_grief_loss", "psy_obs_confusion_disorientation"],
+          "needs": ["psy_need_empowerment", "psy_need_identity_exploration"],
+          "protective": ["psy_pro_humour"],
+          "risks": [],
+          "planned": []
+        },
+        "social": {
+          "observations": ["soc_obs_housing_instability", "soc_obs_financial_strain", "soc_obs_legal_pressure"],
+          "needs": ["soc_need_advocacy", "soc_need_service_coordination"],
+          "protective": ["soc_pro_friends"],
+          "risks": ["soc_risk_eviction"],
+          "planned": ["soc_plan_housing_referral", "soc_plan_advocacy"]
+        },
+        "feedback": "The session documents light sleep and fatigue, grief and disorientation after time-displacement, and the social realities of a woman with no resolvable records: unstable lodging, no income, institutional pressure and the threat of housing loss. It also records her strengths (humour, good health, a hosting friend) and the concrete advocacy and housing steps agreed."
+      }
+    },
+    {
+      "id": "s2",
+      "visit": 2,
+      "title": "Second meeting: The records that do not exist",
+      "kind": "return",
+      "durationMin": 60,
+      "summary": "The Common Purse refuses Sera's application for insufficient records; together you plan alternative evidence, an entitlements check and an appeal she leads.",
+      "requestMessage": "The letter from the Common Purse came. One line: 'insufficient records'. I have an appointment with Ilse Marrow this week and I want to walk in knowing what I'm asking for. Can I see you before then? — Sera",
+      "requires": { "session": "s1", "flagsAll": [], "flagsAny": [], "notFlags": [], "minTrust": null, "maxTrust": null },
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "client",
+          "text": "Sera puts a thin grey letter on the table. 'The Common Purse refused my application: insufficient records. I exist enough to be refused, apparently. I felt like a ghost all morning.'",
+          "textVariants": [
+            {
+              "when": { "flagsAll": ["sera_handover_agreed"] },
+              "text": "Sera puts the grey letter on the table. 'I called Ilse Marrow, like we planned. She says the refusal is a checklist decision, not a verdict, and she can sit with me at the appeal desk. Insufficient records — I felt like a ghost all morning anyway.'"
+            },
+            {
+              "when": { "flagsAll": ["sera_overpromised"] },
+              "text": "Sera slides a thin grey letter across the table. 'You said the ledger would have to take me,' she says quietly. 'It didn't. Insufficient records.' She is not angry so much as careful, as if she has been proved right about something she hoped she was wrong about."
+            },
+            {
+              "when": { "flagsAll": ["sera_told_start_over"] },
+              "text": "Sera puts the grey letter on the table and keeps her coat buttoned. 'Insufficient records. I know you thought I should stop living in the old timeline. But the old timeline is the only place my papers exist.'"
+            }
+          ],
+          "options": [
+            {
+              "text": "Let's read the letter line by line and separate what it actually says from what it feels like it says. A refusal is a decision you can appeal — it is not proof that you are a ghost.",
+              "quality": "best",
+              "score": 4,
+              "method": "Reframing and practical information giving",
+              "effects": { "trust": 7, "needs": 6, "risk": -2, "motivation": 4, "resources": 3 },
+              "feedback": "Validation plus accurate information: the letter is a bureaucratic decision that can be appealed, and knowing this restores a sense of agency.",
+              "next": "n2"
+            },
+            {
+              "text": "That letter landed hard. What did it feel like when you read it — and what do you want to do about it?",
+              "quality": "good",
+              "score": 3,
+              "method": "Reflecting feeling and exploring wishes",
+              "effects": { "trust": 5, "needs": 4, "motivation": 3 },
+              "feedback": "Acknowledges the emotional impact before problem-solving and invites Sera to name her own goal.",
+              "next": "n2"
+            },
+            {
+              "text": "I'm sorry. Let's find out exactly what evidence the Common Purse accepts when ordinary records do not exist. There are routes besides the standard register.",
+              "quality": "good",
+              "score": 2,
+              "method": "Pathways navigation",
+              "effects": { "trust": 4, "needs": 4, "resources": 2 },
+              "feedback": "Normalises the situation and points toward alternative routes without overpromising.",
+              "next": "n2"
+            },
+            {
+              "text": "Before anything else: have you eaten today, and do you have a roof over your head tonight? Let's make sure the basics are steady before we fight the letter.",
+              "quality": "good",
+              "score": 3,
+              "method": "Basic-needs check",
+              "effects": { "trust": 4, "needs": 4, "risk": -2, "resources": 2 },
+              "feedback": "Checking housing and food first is sound: an appeal is hard to fight from a precarious base.",
+              "next": "n2"
+            },
+            {
+              "text": "These things happen with new applications. Just send the same papers again — it may go through with a different officer.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Reapplication without analysis",
+              "effects": { "trust": 1, "needs": 0, "motivation": -1, "resources": 1 },
+              "feedback": "Repeating the same application rarely changes an eligibility decision; it spends Sera's energy without addressing why the records were judged insufficient.",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "client",
+          "text": "Sera taps the library card. 'So what counts as evidence in a timeline that has never heard of me? Ilse mentioned something called a witness statement — someone who remembers me from the old Tuesday, swearing to it. My mentor Vell isn't here. But my study-mate Tavi, who lets me sleep on their floor, remembers me. Would that work?'",
+          "options": [
+            {
+              "text": "Yes — and we already have the anchor-map you built last time. Let's use it to draft your own statement first, then ask Tavi to add a witness statement in their own words, with your consent.",
+              "quality": "best",
+              "score": 5,
+              "method": "Biographical evidence building (anchored testimony)",
+              "effects": { "trust": 7, "needs": 7, "risk": -2, "motivation": 5, "resources": 5, "ziki": 4 },
+              "setFlags": ["sera_testimony_given"],
+              "when": { "flagsAll": ["sera_anchors_mapped"] },
+              "feedback": "This builds directly on the anchor-map Sera made in the first meeting, turning her own work into a statement and a witnessed account that fit the appeal.",
+              "next": "n3"
+            },
+            {
+              "text": "A witnessed statement from someone who remembers you can be exactly the alternative evidence this needs. Would you like to invite Tavi — and let me show you both how to put it in writing?",
+              "quality": "best",
+              "score": 4,
+              "method": "Plain-language explanation of alternative evidence",
+              "effects": { "trust": 6, "needs": 6, "motivation": 4, "resources": 4, "ziki": 3 },
+              "setFlags": ["sera_testimony_given"],
+              "feedback": "Explains the process in plain words, treats a missing record as something that can be substituted, and respects her decision about involving Tavi.",
+              "next": "n3"
+            },
+            {
+              "text": "It could work. I can give you a template for the statement so Tavi knows what to include: who you were, what changed, and how they know you are the same person.",
+              "quality": "good",
+              "score": 3,
+              "method": "Structured evidence guidance",
+              "effects": { "trust": 4, "needs": 4, "resources": 3, "motivation": 2 },
+              "feedback": "A clear structure helps the witness statement carry weight while keeping Sera and Tavi as the authors.",
+              "next": "n3"
+            },
+            {
+              "text": "Also worth gathering: the library card, the gear from your apprenticeship, anything from the old timeline that a witness can connect to you. A file of small anchors can be stronger than one grand document.",
+              "quality": "good",
+              "score": 2,
+              "method": "Portfolio of evidence planning",
+              "effects": { "trust": 4, "needs": 3, "resources": 3, "motivation": 2 },
+              "feedback": "Collecting concrete anchors enriches the application and strengthens her sense of continuity.",
+              "next": "n3"
+            },
+            {
+              "text": "Let's not get your friend involved. I'll write the statement for you and sign it as your worker — that should carry more weight.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Taking over the statement",
+              "effects": { "trust": 0, "needs": 1, "motivation": -2, "resources": 1 },
+              "feedback": "A worker's letter may help, but writing her testimony for her removes her voice, and a witness who was there may carry more weight than a professional's summary.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "speaker": "client",
+          "text": "'Suppose the appeal takes months. What do I live on while the ledger decides whether I am allowed to be hungry?'",
+          "options": [
+            {
+              "text": "Let's do an entitlements check right now, on paper: emergency subsistence and a hostel referral from the county social services, a health check at the wellbeing centre, and guest-student status at the Archive Guild so you can sit in on clockwright lectures. Then we rank them together.",
+              "quality": "best",
+              "score": 4,
+              "method": "Entitlements check and benefits guidance",
+              "effects": { "trust": 6, "needs": 7, "risk": -4, "motivation": 4, "resources": 6, "ziki": 5 },
+              "setFlags": ["sera_benefits_mapped"],
+              "feedback": "Maps immediate, real entitlements that do not depend on the appeal, reducing risk while building a bridge to study and stability.",
+              "next": "n4"
+            },
+            {
+              "text": "The county has an emergency social assistance route for people with no settled status, and a hostel referral. It is not much, but it is yours by right while the appeal is pending.",
+              "quality": "good",
+              "score": 3,
+              "method": "Rights-based benefits information",
+              "effects": { "trust": 4, "needs": 5, "risk": -3, "resources": 4 },
+              "setFlags": ["sera_benefits_mapped"],
+              "feedback": "Names concrete, rights-based options that can stabilise her week while the appeal runs.",
+              "next": "n4"
+            },
+            {
+              "text": "The Archive Guild has a guest-listener arrangement: you can attend lectures without being enrolled. It won't pay rent, but it keeps your craft moving.",
+              "quality": "good",
+              "score": 2,
+              "method": "Study pathway navigation",
+              "effects": { "trust": 4, "needs": 3, "motivation": 4, "resources": 2 },
+              "feedback": "Reconnects her with her professional identity and gives a meaningful daily anchor, though it does not solve income.",
+              "next": "n4"
+            },
+            {
+              "text": "We should also ask whether the charity that runs the soup kitchen can write a letter confirming you have been staying in the district. Small confirmations add up.",
+              "quality": "good",
+              "score": 3,
+              "method": "Third-sector resource mapping",
+              "effects": { "trust": 3, "needs": 3, "resources": 3 },
+              "feedback": "Community organisations can provide practical proof of presence and are a legitimate part of her support network.",
+              "next": "n4"
+            },
+            {
+              "text": "There's a leaflet on emergency aid. The print is small, but the number is on the back. Call them tomorrow and see what they say.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Information giving without follow-up",
+              "effects": { "trust": 1, "needs": -1, "resources": 1 },
+              "feedback": "Handing over a leaflet without checking what she is eligible for leaves her to decode the system alone.",
+              "next": "n4"
+            }
+          ]
+        },
+        "n4": {
+          "speaker": "client",
+          "text": "'Ilse can give me an hour on Thursday. I'm scared I'll go quiet in the room, or that I'll talk too much. What if they just see a woman with a library card and no year?'",
+          "options": [
+            {
+              "text": "Then let's make Thursday yours. We'll prepare a one-page agenda in your words — what you want, what evidence you bring, what you ask Ilse to do — and you open the meeting. I'll sit beside you and only speak if you pass me the pen.",
+              "quality": "best",
+              "score": 5,
+              "method": "Self-advocacy preparation and structured case advocacy",
+              "effects": { "trust": 7, "needs": 6, "risk": -2, "motivation": 5, "resources": 4, "reputation": 2, "ziki": 4 },
+              "setFlags": ["sera_leads_appeal"],
+              "feedback": "She leads and you support: preparing the agenda builds her confidence and keeps the appeal in her voice, which is also what the panel needs to hear.",
+              "next": "end"
+            },
+            {
+              "text": "We can role-play the first five minutes. You say your piece, I'll play Ilse, and we can swap. Practising can make the room feel less like a waiting room.",
+              "quality": "good",
+              "score": 3,
+              "method": "Role rehearsal",
+              "effects": { "trust": 5, "needs": 4, "motivation": 3, "resources": 2 },
+              "feedback": "Rehearsal lowers anxiety and builds a sense of control ahead of a formal meeting.",
+              "next": "end"
+            },
+            {
+              "text": "Before Thursday, write down three things you want Ilse to know and one thing you want to ask her. Keep the paper in your pocket — a script for when the room spins.",
+              "quality": "good",
+              "score": 2,
+              "method": "Anxiety coping and preparation",
+              "effects": { "trust": 3, "needs": 3, "motivation": 2, "resources": 2 },
+              "feedback": "A small written script is a portable anchor that helps her stay in the room and in her own story.",
+              "next": "end"
+            },
+            {
+              "text": "I'll be there as a second pair of ears and take notes if you want, so you don't have to remember everything afterwards.",
+              "quality": "good",
+              "score": 2,
+              "method": "Supportive attendance and note-taking with consent",
+              "effects": { "trust": 4, "needs": 3, "resources": 2 },
+              "feedback": "Practical support without taking over, as long as Sera decides what is written down and shared.",
+              "next": "end"
+            },
+            {
+              "text": "Honestly, it might be easier if I go alone and explain everything. You can stay home and rest; I'll tell you what they say.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Paternalistic case-taking (non-recommended)",
+              "effects": { "trust": -3, "needs": -2, "motivation": -3, "resources": -1 },
+              "setFlags": ["sera_benched"],
+              "feedback": "Going alone removes her voice from a decision about her life and leaves her dependent on second-hand summaries. Advocacy means standing beside her, not in her place.",
+              "next": "end"
+            }
+          ]
+        },
+        "end": { "end": true, "speaker": "narrator", "text": "Thursday is written in Sera's own handwriting on the top of the grey letter. She folds it into her pocket with the anchor-map." }
+      },
+      "outcomes": {
+        "strong": "On Thursday Sera opens the meeting herself. The anchor-map, Tavi's witnessed statement and the entitlements list sit on the table like a spine, and Ilse asks for copies. It is not yet a residence anchor, but for the first time the ledger has a page with her name on it — and she was the one holding the pen.",
+        "mixed": "The appeal papers go in and the entitlements are partly mapped, though Sera's voice in the meeting is uneven. She has enough to keep going, but the process still leans more on your energy than on hers.",
+        "poor": "Sera leaves with the grey letter still folded in her pocket and a sense that the ledger decided before hearing her. The appeal stalls for lack of evidence, and the distance between her and the services she needs grows wider."
+      },
+      "debrief": {
+        "method": "Validation and reframing, plain-language information on appeals and alternative evidence, an entitlements check (benefits guidance), and self-advocacy preparation with consent-based case advocacy",
+        "whatWentWell": "Reading the refusal without catastrophising, building evidence from relationships and anchors instead of waiting for a miracle document, and preparing Sera to lead her own meeting.",
+        "alternatives": "If Sera is too anxious to lead, prepare a written agenda with her and agree a signal for when you should speak for her. If she lacks a witness, explore other acceptable evidence such as objects, community letters or a Chronid archivist's testimony.",
+        "theory": "Case management and advocacy distinguish speaking for a client from taking over. Strengths-based, rights-based practice holds both: the worker navigates systems and explains entitlements while the client remains the decision-maker. Recognising cumulative bureaucratic exclusion — sometimes called paper blindness — explains why each small refusal feels like proof of non-existence."
+      },
+      "documentation": {
+        "bio": {
+          "observations": ["bio_obs_low_energy"],
+          "needs": [],
+          "protective": [],
+          "risks": ["bio_risk_self_neglect"],
+          "planned": ["bio_plan_health_check"]
+        },
+        "psych": {
+          "observations": ["psy_obs_low_mood", "psy_obs_anxiety_worry"],
+          "needs": ["psy_need_emotional_support", "psy_need_empowerment"],
+          "protective": ["psy_pro_insight"],
+          "risks": [],
+          "planned": ["psy_plan_empowerment_plan"]
+        },
+        "social": {
+          "observations": ["soc_obs_financial_strain"],
+          "needs": ["soc_need_benefits_advice", "soc_need_advocacy"],
+          "protective": ["soc_pro_friends"],
+          "risks": ["soc_risk_eviction"],
+          "planned": ["soc_plan_benefits_support", "soc_plan_advocacy"]
+        },
+        "feedback": "The record captures the emotional blow of the refusal (low mood, worry), her underlying insight and low energy, and the concrete social-work response: an entitlements check, a health check, benefits guidance and preparing Sera to lead her own appeal with a witness statement from her friend."
+      }
+    },
+    {
+      "id": "s3",
+      "visit": 3,
+      "title": "Third meeting: A present tense",
+      "kind": "return",
+      "durationMin": 65,
+      "summary": "With an appeal under way and a temporary anchor card in hand, Sera weighs a shared flat, a peer circle and a return to study — and chooses what her new Tuesdays will hold.",
+      "requestMessage": "Good news, mostly: Ilse says the appeal panel wants to interview me, and I've been offered a room in a shared flat in the Violet Quarter. It's real. That's the frightening part. Can we meet before I decide? — Sera",
+      "requires": { "session": "s2", "flagsAll": [], "flagsAny": [], "notFlags": [], "minTrust": null, "maxTrust": null },
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "client",
+          "text": "Sera has a temporary anchor card in her name — a thin violet slip valid for ninety days — and a key to a room she has been offered in a shared flat. 'It's in the Violet Quarter. There's a window, a shelf, and a housemate who works nights. I keep waiting for the Tuesday to repeat and take it back.'",
+          "textVariants": [
+            {
+              "when": { "flagsAll": ["sera_testimony_given"] },
+              "text": "'The panel accepted Tavi's witnessed statement,' Sera says, almost laughing. 'They asked about the library card. They called it a corroborating anchor, not a fake. And now there's a room — a real one — and I'm terrified I'll lose it by waking up.'"
+            },
+            {
+              "when": { "flagsAll": ["sera_benched"] },
+              "text": "'Ilse told me what happened at the desk after I stayed home,' Sera says. 'It sounded like a good meeting. I wasn't in it. Now there's a room on offer, and I want to be the one who decides yes or no.'"
+            }
+          ],
+          "options": [
+            {
+              "text": "A room and a ninety-day card are real, and so is the fear of losing them. Let's look at the offer together: what would make the flat feel like an anchor rather than a trap?",
+              "quality": "best",
+              "score": 4,
+              "method": "Exploration of ambivalence (decisional balance)",
+              "effects": { "trust": 6, "needs": 5, "risk": -2, "motivation": 4, "resources": 3 },
+              "feedback": "Treats both the wish for a home and the fear of settling as understandable, and lets Sera weigh the offer with you rather than being pushed.",
+              "next": "n2"
+            },
+            {
+              "text": "I noticed you said 'terrified'. The last time you were given something good, a timeline folded. It makes sense that hope feels dangerous now.",
+              "quality": "good",
+              "score": 3,
+              "method": "Reflecting feeling and normalising",
+              "effects": { "trust": 5, "needs": 4, "motivation": 2 },
+              "feedback": "Normalises fear without pathologising it and connects it to her history.",
+              "next": "n2"
+            },
+            {
+              "text": "Before you decide, what would you need to take the room — and what would you need from the housemate or the landlord to feel safe there?",
+              "quality": "good",
+              "score": 3,
+              "method": "Practical problem-solving",
+              "effects": { "trust": 4, "needs": 4, "resources": 3, "risk": -2 },
+              "feedback": "Turns dread into concrete conditions she can negotiate.",
+              "next": "n2"
+            },
+            {
+              "text": "You get to set the pace. Some people take a room straight away; others ask to see the flat twice before they sign anything. Both are allowed.",
+              "quality": "good",
+              "score": 2,
+              "method": "Permission-giving and self-determination support",
+              "effects": { "trust": 3, "needs": 3, "motivation": 2, "resources": 1 },
+              "feedback": "Reinforces that Sera, not the worker or the clock, controls the pace of her own resettlement.",
+              "next": "n2"
+            },
+            {
+              "text": "You're inside the system now — the card is issued and the room is yours. I wouldn't overthink it; just take the room and see how it goes.",
+              "quality": "mixed",
+              "score": 0,
+              "method": "Reassurance without exploration",
+              "effects": { "trust": 0, "needs": -1, "motivation": 1, "risk": 1 },
+              "feedback": "Well-intentioned cheerleading skips the ambivalence that usually accompanies new stability after displacement; small practical conditions would be more helpful.",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "client",
+          "text": "'I keep thinking about the old timeline, too. My friends, the workshop, Vell. If I build a life here, am I letting them go? And there is the Unraveled Threads circle — someone from the circle wrote to me. I haven't answered.'",
+          "options": [
+            {
+              "text": "Building a Tuesday you can live in is not a betrayal of what you lost. You can carry Vell's scarf and your craft forward — and if you want, I can pass your name to the circle's welcome host so they come and meet you. Would that help?",
+              "quality": "best",
+              "score": 5,
+              "method": "Meaning-making, loyalty reframing and peer-network brokerage",
+              "effects": { "trust": 6, "needs": 6, "risk": -2, "motivation": 5, "resources": 4, "ziki": 4 },
+              "setFlags": ["sera_peer_circle"],
+              "feedback": "Reframes stability as loyal remembrance rather than abandonment, and offers a warm, low-threshold introduction to peer support that she can accept or refuse.",
+              "next": "n3"
+            },
+            {
+              "text": "It is your decision whether to step into the circle. People who arrived from other Tuesdays often say it helps simply not to be the only one at the table. Would you like me to introduce you to the host?",
+              "quality": "good",
+              "score": 4,
+              "method": "Peer-network brokerage",
+              "effects": { "trust": 4, "needs": 4, "motivation": 4, "resources": 3 },
+              "setFlags": ["sera_peer_circle"],
+              "feedback": "Offers peer belonging in a low-threshold way while keeping the choice firmly with Sera.",
+              "next": "n3"
+            },
+            {
+              "text": "Grieving the old timeline and building a new one can happen at the same time. Shall we set aside a few minutes of our next meeting for the people you lost?",
+              "quality": "good",
+              "score": 3,
+              "method": "Validating grief and inviting grief work",
+              "effects": { "trust": 5, "needs": 4, "motivation": 2 },
+              "feedback": "Making room for loss prevents 'moving on' from becoming a split between the old life and the new.",
+              "next": "n3"
+            },
+            {
+              "text": "Why don't we leave the circle for now and focus on the flat? One big change at a time.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Sequencing change",
+              "effects": { "trust": 1, "needs": 0, "motivation": 0, "resources": 0 },
+              "feedback": "Sequencing can be respectful, but postponing connection removes support that might carry her through the very change she is making.",
+              "next": "n3"
+            },
+            {
+              "text": "Honestly? The old timeline is gone, and the circle is full of people stuck in theirs. Take the room, take the card, and don't look back.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Dismissing grief and peer support (non-recommended)",
+              "effects": { "trust": -4, "needs": -4, "motivation": -1, "risk": 2 },
+              "feedback": "Telling her not to look back sets her present against her past and dismisses a peer network that buffers displacement stress. Grief does not shrink when it is forbidden.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "speaker": "client",
+          "text": "'I want to go back to my clockwright studies. The Archive Guild said I can sit in on lectures as a guest listener, but full study rights wait for the appeal. If I start again and the appeal fails, I don't know what I'll do.'",
+          "textVariants": [
+            {
+              "when": { "flagsAll": ["sera_benefits_mapped"] },
+              "text": "'You made me that entitlements list,' Sera says, unfolding the paper. 'Guest listener at the Guild, emergency support, the health check. I have been carrying it around like a ticket. Now I want to know which of these I can actually turn into a life while the appeal drags on.'"
+            }
+          ],
+          "options": [
+            {
+              "text": "Start as a guest listener now — it carries no risk to the appeal and keeps your craft alive — and choose one or two lectures a week you can reach from the flat. We can ask the Guild for a mentor who trained in the old clockwright style.",
+              "quality": "best",
+              "score": 5,
+              "method": "Graded re-entry planning and strengths-based goal-setting",
+              "effects": { "trust": 6, "needs": 6, "risk": -2, "motivation": 5, "resources": 4, "ziki": 4 },
+              "setFlags": ["sera_study_return"],
+              "feedback": "A low-risk, concrete step that protects her identity and motivation without betting everything on the appeal.",
+              "next": "n4"
+            },
+            {
+              "text": "Before you decide, what would you lose by waiting for full study rights? And what would you gain by starting as a guest now? You don't have to choose all at once.",
+              "quality": "good",
+              "score": 4,
+              "method": "Decisional balance questioning",
+              "effects": { "trust": 5, "needs": 4, "motivation": 3 },
+              "feedback": "Helps her step back from the all-or-nothing choice and weigh the options herself.",
+              "next": "n4"
+            },
+            {
+              "text": "I can ask the Guild's student adviser to meet you and explain what guest listeners may use — the workshops, the library, the practice rooms. That way you know what you are stepping into.",
+              "quality": "good",
+              "score": 3,
+              "method": "Warm handover to study support",
+              "effects": { "trust": 4, "needs": 4, "resources": 3, "motivation": 2 },
+              "feedback": "Concrete information and a human contact reduce the fear of the unknown.",
+              "next": "n4"
+            },
+            {
+              "text": "Let's park the studies until the appeal is settled — it is safer not to start anything you might have to stop.",
+              "quality": "mixed",
+              "score": 0,
+              "method": "Over-protective caution",
+              "effects": { "trust": 1, "needs": -1, "motivation": -3, "resources": 0 },
+              "feedback": "Meant to protect her from disappointment, but waiting keeps her identity and daily structure on hold and may deepen isolation.",
+              "next": "n4"
+            },
+            {
+              "text": "I'll speak to the Guild and get you enrolled as a full student — I'm sure they'll make an exception once I explain.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Overpromising beyond mandate",
+              "effects": { "trust": -3, "needs": -2, "motivation": -1, "risk": 2 },
+              "feedback": "Promising an outcome you cannot deliver undermines trust and sets her up for a second rejection; honest brokerage of the guest-listener route is the alternative.",
+              "next": "n4"
+            }
+          ]
+        },
+        "n4": {
+          "speaker": "client",
+          "text": "'If I take the room, I want some small thing that makes it mine. And I want to stop being afraid that every Tuesday is the same one.'",
+          "options": [
+            {
+              "text": "What if we design a Tuesday ritual together — something small you choose to do each week that marks the day as it comes: tea by the window, winding your brass gear, one line in a notebook? A way to say: this Tuesday is new.",
+              "quality": "best",
+              "score": 4,
+              "method": "Anchoring ritual and grounding in the present",
+              "effects": { "trust": 5, "needs": 5, "risk": -3, "motivation": 4, "resources": 3, "ziki": 3 },
+              "setFlags": ["sera_tuesday_ritual"],
+              "feedback": "A self-chosen ritual turns the repeating Tuesday from a threat into a marker of her own present; rituals are concrete, portable grounding tools.",
+              "next": "end"
+            },
+            {
+              "text": "Take the key today, and before you sleep there, put three of your own things on the shelf — the scarf, the gear, the library card. Root the room in what travelled with you.",
+              "quality": "best",
+              "score": 4,
+              "method": "Home-making as grounding",
+              "effects": { "trust": 5, "needs": 5, "risk": -3, "motivation": 4, "resources": 4, "ziki": 3 },
+              "setFlags": ["sera_home_anchor"],
+              "feedback": "A concrete act of taking up space with her own objects fosters belonging and continuity between the life she lost and the room she has now.",
+              "next": "end"
+            },
+            {
+              "text": "Would it help to write down what you will do if a Tuesday repeats? One page: what you will notice, who you will call, and one thing that stays the same.",
+              "quality": "good",
+              "score": 3,
+              "method": "Early-warning and coping plan",
+              "effects": { "trust": 4, "needs": 4, "risk": -2, "motivation": 2 },
+              "setFlags": ["sera_tuesday_ritual"],
+              "feedback": "A written coping plan converts a frightening possibility into something with steps and contacts.",
+              "next": "end"
+            },
+            {
+              "text": "Before you answer the landlord, ask to see the flat once more and meet the housemate. You are allowed to take a day to decide.",
+              "quality": "good",
+              "score": 3,
+              "method": "Supported decision-making",
+              "effects": { "trust": 4, "needs": 3, "risk": -2, "resources": 2 },
+              "feedback": "Encourages an informed, unhurried decision about housing without deciding for her.",
+              "next": "end"
+            },
+            {
+              "text": "You've got the card and the room. I think we're done here — you won't need the guidance desk anymore.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Premature closure",
+              "effects": { "trust": 0, "needs": -2, "motivation": -1, "risk": 1 },
+              "feedback": "Her practical gains are real, but ending contact abruptly ignores review points and the new support network still taking shape.",
+              "next": "end"
+            }
+          ]
+        },
+        "end": { "end": true, "speaker": "client", "text": "Sera turns the brass gear once between her fingers and smiles. 'Next Tuesday, then. I'll let you know which one it is.'" }
+      },
+      "outcomes": {
+        "strong": "Sera signs for the room and buys a second-hand kettle. She starts as a guest listener at the Archive Guild, meets two members of the Unraveled Threads circle, and leaves with a key and a small Tuesday ritual of her own. She still grieves the old timeline, but she no longer waits for the week to fold her back.",
+        "mixed": "Sera takes some steps — a room, or a lecture, or a reply to the circle — while other threads wait until the appeal is decided. The card in her pocket makes the week feel steadier, though she still flinches each time Tuesday comes around.",
+        "poor": "Sera hesitates, and the room goes to another applicant. She cancels the Guild visit and does not answer the circle's letter. The anchor card is a beginning, but with her supports left dangling she is likely to retreat into waiting for the next Tuesday, wherever it leads."
+      },
+      "debrief": {
+        "method": "Decisional balance, grief validation, graded re-entry into study, peer-network brokerage and co-designed anchoring rituals",
+        "whatWentWell": "Holding both grief for the lost timeline and commitment to a new present, turning a frightening repetition into a self-chosen weekly ritual, and keeping every step at a pace Sera set.",
+        "alternatives": "If she chooses the flat reluctantly, explore what safety conditions would make it genuinely hers; if she avoids the circle, leave the door open and revisit at follow-up. Avoid premature closure: agree a check-in after the appeal interview.",
+        "theory": "Meaning-making approaches understand adaptation after loss as re-authoring rather than forgetting. Peer support from people with shared experience reduces isolation, and grounding rituals give a tangible anchor of sequence — an idea tailored to Chronids whose past, present and future overlap."
+      },
+      "documentation": {
+        "bio": {
+          "observations": ["bio_obs_low_energy"],
+          "needs": ["bio_need_sleep_routine"],
+          "protective": ["bio_pro_good_health"],
+          "risks": [],
+          "planned": []
+        },
+        "psych": {
+          "observations": ["psy_obs_hope_insight", "psy_obs_grief_loss"],
+          "needs": ["psy_need_grief_support", "psy_need_empowerment"],
+          "protective": ["psy_pro_motivation"],
+          "risks": [],
+          "planned": ["psy_plan_grief_work"]
+        },
+        "social": {
+          "observations": ["soc_obs_community_connection", "soc_obs_support_network"],
+          "needs": ["soc_need_community_belonging", "soc_need_school_support", "soc_need_housing_support"],
+          "protective": ["soc_pro_friends", "soc_pro_community"],
+          "risks": [],
+          "planned": ["soc_plan_community_referral", "soc_plan_followup"]
+        },
+        "feedback": "This session shows a shift from crisis to participation: emerging hope and insight alongside continuing grief, growing community connection and a widening support network. The picks record needs for belonging, study and housing support and the planned grief work, community referral and follow-up."
+      }
+    }
+  ]
+}

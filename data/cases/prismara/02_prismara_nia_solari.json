@@ -1,0 +1,1144 @@
+{
+  "id": "prismara_nia_solari",
+  "name": "Nia Solari",
+  "planetId": "prismara",
+  "role": "school_counselling",
+  "species": "Prismari",
+  "pronouns": "she/her",
+  "ageStage": "Pupil in lower secondary school, mid-adolescence",
+  "tagline": "She turns every colour at the lunch table and forgets which one is hers.",
+  "summary": "Nia is a bright, observant Prismari pupil who shifts her hue constantly to match the moods of her friend group, and posts about her 'plain grey' day on a school gossip feed have left her ashamed. She is exhausted, eats lunch alone in the lantern conservatory and has started skipping afternoon classes to avoid being seen. She is creative, self-aware and close to her mother and little brother, and wants school to feel less like a performance.",
+  "portrait": {
+    "body": "bean",
+    "limbs": "long",
+    "eyes": "button",
+    "mouth": "tiny",
+    "pattern": "spots",
+    "primary": "#47e0ff",
+    "secondary": "#ff6fb5",
+    "accent": "#ffe066"
+  },
+  "situation": {
+    "developmentalStage": "Adolescence; identity formation, peer belonging and school attendance",
+    "serviceNeeds": [
+      "School counselling (kuraattori) conversations",
+      "Pupil welfare planning with home and school",
+      "Media literacy and belonging support"
+    ],
+    "preventionLevel": "indicated",
+    "wishes": [
+      "For lunch to stop being a performance",
+      "To find out what colour is actually hers",
+      "To be seen by her mother without it becoming a big school case"
+    ],
+    "biological": "Nia is physically healthy but worn out: long school days of involuntary colour matching leave her drained by afternoon, and scrolling through the gossip feed at night has crept into her sleep.",
+    "psychological": "She carries shame about being seen as 'plain' or 'colourless' and worries about becoming 'the pupil with the problem'. Yet she is insightful, funny and able to notice what helps, especially the calm teal she turns at home with her little brother.",
+    "social": "Her class is dominated by a high-status friend group, the Chroma Crew, and a student-run gossip feed called the Glint. At home her mother Tavi and little brother Bo are warm supports, though her mother's first instinct is to ring the school.",
+    "riskFactors": [
+      "Skipping afternoon classes",
+      "Shame and self-blame after online gossip",
+      "Exhaustion and poor sleep",
+      "Dominant peer clique"
+    ],
+    "protectiveFactors": [
+      "Warm relationship with her mother and brother",
+      "Insight and willingness to talk",
+      "Creative strengths in poster and lantern art",
+      "A place at home where her own colour settles"
+    ],
+    "strengths": [
+      "Self-awareness",
+      "Creativity and eye for colour",
+      "Sense of humour",
+      "Loyalty to her brother and readiness to help classmates"
+    ]
+  },
+  "hidden": {
+    "trust": 38,
+    "needs": 48,
+    "risk": 55,
+    "motivation": 45,
+    "resources": 58
+  },
+  "methods": [
+    "solution-focused conversations",
+    "externalising the problem",
+    "exception questioning",
+    "psychoeducation on empathic mirroring",
+    "media literacy",
+    "pupil welfare meeting",
+    "family collaboration with the pupil's consent"
+  ],
+  "political": {
+    "isLeader": false,
+    "stakes": "None directly; Nia's story shows how Prismara's image culture reaches its schools."
+  },
+  "sessions": [
+    {
+      "id": "s1",
+      "visit": 1,
+      "title": "First meeting: Plain Nia",
+      "kind": "initial",
+      "durationMin": 45,
+      "summary": "A tired pupil who eats lunch by the lanterns and skips afternoon classes. We make the room safe, separate the 'mirror reflex' from Nia, and agree a small first plan.",
+      "requestMessage": "Hi. Ms. Orla said I could talk to you without it becoming a big thing. I keep missing afternoon classes and at lunch I just sit in the lantern conservatory. I'm not trying to be a problem. Please don't make this huge. - Nia",
+      "requires": {
+        "session": null,
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
+      "start": "n1",
+      "startVariants": [],
+      "nodes": {
+        "n1": {
+          "speaker": "client",
+          "text": "I don't really know why I'm here. Ms. Orla thinks something is wrong because I eat lunch by the lanterns and skip afternoon classes. I'm just tired. Everyone's colours are so loud at school, and by lunchtime I'm nothing at all.",
+          "textVariants": [],
+          "options": [
+            {
+              "text": "Tired makes sense if you have been carrying everyone else's colours all morning. This is your time, and nothing gets shared with anyone unless we agree on it together. What would make today useful for you?",
+              "quality": "best",
+              "score": 4,
+              "method": "Empathic reflection and contracting",
+              "effects": {
+                "trust": 8,
+                "needs": 5,
+                "motivation": 3
+              },
+              "setFlags": [
+                "safe_space_named"
+              ],
+              "feedback": "Reflecting Nia's tiredness and explaining the boundaries of the counselling space honestly lower her defensiveness. Inviting her to say what would make the meeting useful puts her in charge of it.",
+              "next": "n2"
+            },
+            {
+              "text": "Tired is real. What does tired feel like for you as a Prismari - in your hue, your shoulders, your hands?",
+              "quality": "good",
+              "score": 3,
+              "method": "Normalising and bodily enquiry",
+              "effects": {
+                "trust": 5,
+                "needs": 3,
+                "motivation": 2
+              },
+              "setFlags": [
+                "noticed_body"
+              ],
+              "feedback": "Normalising her tiredness and inviting her to describe it in her own way shows genuine interest. It opens her experience up a little, though it leaves the frame of the meeting unclear.",
+              "next": "n2"
+            },
+            {
+              "text": "The answer is simple: just be yourself and sit with your friends at lunch. Nobody can make you feel small without your permission.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Minimising advice",
+              "effects": {
+                "trust": -6,
+                "needs": -4,
+                "risk": 3,
+                "motivation": -2
+              },
+              "setFlags": [
+                "told_just_be_yourself"
+              ],
+              "feedback": "'Just be yourself' tells an adolescent that her real difficulty is a failure of effort. It ignores the power of the peer group and the involuntary side of colour matching, and Nia is likely to feel dismissed.",
+              "next": "n2"
+            },
+            {
+              "text": "Everything you tell me stays strictly between us. No one will hear a word - not Ms. Orla, not your mother, nobody.",
+              "quality": "harmful",
+              "score": -3,
+              "method": "Overpromising confidentiality",
+              "effects": {
+                "trust": 1,
+                "needs": -2,
+                "risk": 5
+              },
+              "setFlags": [
+                "confidentiality_overpromised"
+              ],
+              "feedback": "Absolute secrecy is a promise a kuraattori cannot keep: if Nia's safety or attendance escalates, adults with a duty of care must act. Overpromising invites betrayal later; explaining the real limits honestly protects trust.",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "client",
+          "text": "It's the lunch table. Halo is the leader - when she's excited everyone goes gold, when she's bored it's cold blue. I just turn into whatever the table needs. Last week I went grey and Vessa put a picture of me on the Glint: 'What happened to Nia? Did her colour die?' So now I skip afternoon classes and sit by the conservatory lanterns where nobody looks.",
+          "textVariants": [],
+          "options": [
+            {
+              "text": "Before you tell me more, I want you to know honestly what stays between us and when I would need to bring someone else in. Then you decide what to share.",
+              "quality": "best",
+              "score": 4,
+              "method": "Informed consent and confidentiality limits",
+              "effects": {
+                "trust": 6,
+                "needs": 3,
+                "motivation": 2
+              },
+              "setFlags": [
+                "limits_explained"
+              ],
+              "when": {
+                "notFlags": [
+                  "confidentiality_overpromised"
+                ]
+              },
+              "feedback": "Being open about the limits of confidentiality - safety, escalation, and who needs to know - respects Nia's right to informed consent and gives her real choice about what to disclose.",
+              "next": "n3"
+            },
+            {
+              "text": "So your skin goes into mirror-mode at that table because it is working overtime to keep you safe. It sounds like a mirror reflex that runs the room for you - not something you do on purpose.",
+              "quality": "best",
+              "score": 4,
+              "method": "Externalising the problem",
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "motivation": 3
+              },
+              "setFlags": [
+                "mirror_reflex_externalised"
+              ],
+              "feedback": "Externalising the colour matching as a 'mirror reflex' separates Nia from the problem and reduces self-blame. It gives the counselling a shared, non-judgemental name for what happens at the table.",
+              "next": "n3"
+            },
+            {
+              "text": "Is there anywhere, or anyone, with whom you don't have to do that - where your colour just rests?",
+              "quality": "good",
+              "score": 4,
+              "method": "Exception questioning",
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "motivation": 4
+              },
+              "setFlags": [
+                "exception_named"
+              ],
+              "feedback": "Looking for an exception begins to locate the conditions in which Nia's own colour can settle. It feeds hope and gives the next sessions a positive starting point.",
+              "next": "n3"
+            },
+            {
+              "text": "Could you draw the lunch table for me - who sits where, and what colour you become next to each person?",
+              "quality": "good",
+              "score": 3,
+              "method": "Mapping the support circle",
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "motivation": 2
+              },
+              "setFlags": [
+                "table_mapped"
+              ],
+              "feedback": "Drawing the table turns a vague sense of pressure into something visible the pupil can examine. It is engaging for a creative young person, though it does not yet lower the shame about the Glint post.",
+              "next": "n3"
+            },
+            {
+              "text": "Vessa and Halo sound like bullies. Don't worry - I'll call them in and sort this out for you.",
+              "quality": "poor",
+              "score": -3,
+              "method": "Deciding for the pupil / confronting peers",
+              "effects": {
+                "trust": -7,
+                "needs": -3,
+                "risk": 4,
+                "motivation": -3
+              },
+              "setFlags": [
+                "worker_took_charge"
+              ],
+              "feedback": "Acting on the peer group without Nia's agreement risks retaliation and breaks her trust. It also removes the agency that is already fragile, and a pupil's own words carry far more weight than a counsellor's intervention.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "speaker": "client",
+          "text": "So what happens now? I can't stop my skin doing it. And I don't want people to think I'm getting a school-counsellor thing just for attention.",
+          "textVariants": [],
+          "options": [
+            {
+              "text": "Let's make a small plan for the next two weeks that you shape: which moments cost you most, one safe person or quiet place for lunch, and exactly what - if anything - gets shared with the school. You decide.",
+              "quality": "best",
+              "score": 5,
+              "method": "Solution-focused co-planning",
+              "effects": {
+                "trust": 6,
+                "needs": 7,
+                "motivation": 5,
+                "resources": 3
+              },
+              "setFlags": [
+                "small_plan_coauthored"
+              ],
+              "feedback": "A modest plan that Nia shapes herself respects her self-determination and gives her something achievable to test before the next meeting. Explicit consent about sharing guards against the fear of gossip.",
+              "next": "end"
+            },
+            {
+              "text": "Now that the mirror reflex has a name: when is it useful to you, and when does it cost too much? Could we find one moment a day where you try to call it off?",
+              "quality": "good",
+              "score": 4,
+              "method": "Externalisation-based coping",
+              "effects": {
+                "trust": 4,
+                "needs": 5,
+                "motivation": 4
+              },
+              "setFlags": [
+                "small_plan_coauthored"
+              ],
+              "when": {
+                "flagsAll": [
+                  "mirror_reflex_externalised"
+                ]
+              },
+              "feedback": "Building directly on the name Nia already accepted, the question turns the externalised problem into a small experiment. It is a neat bridge from insight to action.",
+              "next": "end"
+            },
+            {
+              "text": "What if you kept a colour-cost diary for two weeks: when you shift, what it costs you, and what helps? No changes demanded yet.",
+              "quality": "good",
+              "score": 3,
+              "method": "Self-monitoring and psychoeducation",
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "motivation": 3
+              },
+              "setFlags": [
+                "colour_diary"
+              ],
+              "feedback": "A diary with no pressure to change can build confidence and is attractive for a thoughtful pupil. It is gentler than a full plan, though by itself it offers no relief at lunchtime.",
+              "next": "end"
+            },
+            {
+              "text": "Here are three strategies you can try: wash your hands in cool water, breathe ten times, and tell yourself 'I don't need to match them'.",
+              "quality": "good",
+              "score": 2,
+              "method": "Coping advice",
+              "effects": {
+                "trust": 2,
+                "needs": 2,
+                "motivation": 1
+              },
+              "feedback": "Coping tips are harmless and can help a little, but offered without exploring what Nia wants they feel generic. Strategies work better when they are chosen and practised together.",
+              "next": "end"
+            },
+            {
+              "text": "I'll write to your mum and Ms. Orla today and tell them everything you've told me so they can fix the lunch situation.",
+              "quality": "harmful",
+              "score": -3,
+              "method": "Unilateral disclosure / taking over",
+              "effects": {
+                "trust": -8,
+                "needs": -4,
+                "risk": 4,
+                "motivation": -4
+              },
+              "setFlags": [
+                "worker_took_charge"
+              ],
+              "feedback": "Sharing Nia's story with home and school without consent - when there is no immediate safety concern - breaks her confidence and could expose her to the very gossip she fears. Information should be shared only with consent or need-to-know.",
+              "next": "end"
+            }
+          ]
+        },
+        "end": {
+          "end": true,
+          "speaker": "client",
+          "text": "Okay. So I'm not in trouble, and the mirror thing has a name. Maybe I can try again at lunch - just a little."
+        }
+      },
+      "outcomes": {
+        "strong": "Nia leaves the room lighter, surprised that she was not told off or asked to 'just smile'. She has a name for what her skin does at the lunch table, a sense that her own exceptions matter, and a small plan she helped shape for the next two weeks.",
+        "mixed": "Nia engages and some of her exhaustion is acknowledged, but she holds back a little. There is the beginning of a plan, and the room is safe enough to return to, though the big theme of being 'plain' is only half-spoken.",
+        "poor": "Nia leaves feeling either lectured, exposed or taken over - and possibly less safe than when she came. The counselling relationship is fragile, and skipping afternoon classes remains her only answer to the pressure at school."
+      },
+      "debrief": {
+        "method": "Empathic reflection, contracting, externalising the 'mirror reflex' and co-planning",
+        "whatWentWell": "Warmth and clear boundaries lowered defensiveness, and naming the mirror reflex separated Nia from the problem. Her exception and her own voice in the small plan were treated as the foundation for the work.",
+        "alternatives": "If Nia had been reluctant to talk, art-based card or drawing work could have been offered first. If a safety issue had emerged, the limits of confidentiality would have been explained and the pupil welfare team informed with Nia told what would be shared and why.",
+        "theory": "School social work (kuraattori) combines a trusting one-to-one relationship with attention to the school community. Narrative externalisation reduces shame, solution-focused exception questions build agency, and informed consent about confidentiality is an ethical minimum, not a formality."
+      },
+      "documentation": {
+        "bio": {
+          "observations": [
+            "bio_obs_low_energy",
+            "bio_obs_sleep_disturbance"
+          ],
+          "needs": [
+            "bio_need_sleep_routine"
+          ],
+          "protective": [],
+          "risks": [
+            "bio_risk_self_neglect"
+          ],
+          "planned": []
+        },
+        "psych": {
+          "observations": [
+            "psy_obs_shame_self_blame",
+            "psy_obs_anxiety_worry"
+          ],
+          "needs": [
+            "psy_need_emotional_support",
+            "psy_need_identity_exploration"
+          ],
+          "protective": [
+            "psy_pro_insight",
+            "psy_pro_help_seeking"
+          ],
+          "risks": [
+            "psy_risk_withdrawal_isolation"
+          ],
+          "planned": []
+        },
+        "social": {
+          "observations": [
+            "soc_obs_school_attendance"
+          ],
+          "needs": [
+            "soc_need_school_support",
+            "soc_need_community_belonging"
+          ],
+          "protective": [
+            "soc_pro_family_support"
+          ],
+          "risks": [
+            "soc_risk_school_dropout",
+            "soc_risk_stigma"
+          ],
+          "planned": [
+            "soc_plan_followup"
+          ]
+        },
+        "feedback": "The first meeting documents exhaustion and broken sleep, shame and withdrawal alongside insight and help-seeking, the attendance concerns and peer pressure at school, and a co-planned, consent-based next step with follow-up."
+      }
+    },
+    {
+      "id": "s2",
+      "visit": 2,
+      "title": "Second meeting: The Glint and the golden hours",
+      "kind": "return",
+      "durationMin": 45,
+      "summary": "A post on the school gossip feed keeps Nia hiding in the conservatory. We explore what skipping protects her from, map her energy costs and prepare her voice for her mother.",
+      "requestMessage": "Hi again. The Glint thing got worse - Vessa posted another picture and the comments are still going up. I sat in the conservatory again instead of afternoon classes. Can we meet before I have to talk to Mum? - Nia",
+      "requires": {
+        "session": "s1",
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
+      "start": "n1",
+      "startVariants": [],
+      "nodes": {
+        "n1": {
+          "speaker": "client",
+          "text": "Someone posted a picture of me on the Glint after I went grey: 'What happened to Nia? Did her colour die?' The comments are still going up. I skipped afternoon classes again and sat by the lantern conservatory until the bell. I know we made a plan, but when I saw the post I just couldn't walk into the classroom.",
+          "textVariants": [
+            {
+              "when": {
+                "flagsAll": [
+                  "colour_diary"
+                ]
+              },
+              "text": "I did the colour diary, look - but then Vessa posted a picture of me on the Glint, grey, with 'What happened to Nia? Did her colour die?' I skipped afternoon classes again and sat by the lantern conservatory. Even writing it down didn't quiet the noise."
+            },
+            {
+              "when": {
+                "flagsAll": [
+                  "small_plan_coauthored"
+                ]
+              },
+              "text": "We made that plan, and I tried the quiet lunch spot for three days. Then someone posted a picture of me on the Glint after I went grey: 'What happened to Nia? Did her colour die?' I skipped afternoon classes again and sat by the conservatory until the bell."
+            }
+          ],
+          "options": [
+            {
+              "text": "That post hurt, and walking into class after it must have felt impossible. What do you think skipping protected you from - and what did it cost you?",
+              "quality": "best",
+              "score": 4,
+              "method": "Emotion-focused exploration of avoidance",
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "motivation": 3
+              },
+              "setFlags": [
+                "avoidance_understood"
+              ],
+              "feedback": "Naming the hurt first and then exploring the function of skipping treats her avoidance with curiosity rather than discipline. It builds understanding of the vicious cycle between shame and avoidance.",
+              "next": "n2"
+            },
+            {
+              "text": "That Glint post is a cruel piece of gossip, and it is not your fault that your colour dipped. No wonder you hid.",
+              "quality": "good",
+              "score": 3,
+              "method": "Validation and externalising stigma",
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 1
+              },
+              "setFlags": [
+                "glint_discussed"
+              ],
+              "feedback": "Validating the harm and placing the blame on the gossip rather than on Nia reduces shame. It does not yet help her see what keeps the avoidance going.",
+              "next": "n2"
+            },
+            {
+              "text": "You mentioned your colours rest at home with your little brother. What is different about him - and about you when you are with him?",
+              "quality": "good",
+              "score": 4,
+              "method": "Exception questioning",
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 3
+              },
+              "setFlags": [
+                "exception_named"
+              ],
+              "feedback": "Returning to the exception keeps hope alive and reminds Nia that her own colour exists somewhere. It may need to circle back to the Glint post later.",
+              "next": "n2"
+            },
+            {
+              "text": "You know the mirror reflex by now. When you stood outside that classroom, what do you think it was trying to protect you from?",
+              "quality": "best",
+              "score": 4,
+              "method": "Externalising inquiry",
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "motivation": 3
+              },
+              "setFlags": [
+                "avoidance_understood"
+              ],
+              "when": {
+                "flagsAll": [
+                  "mirror_reflex_externalised"
+                ]
+              },
+              "feedback": "Because Nia already owns the name 'mirror reflex', the question turns it into something she can question and direct, which strengthens her sense of agency.",
+              "next": "n2"
+            },
+            {
+              "text": "If you skip afternoon classes again, I will have to call your mum today. Attendance is not optional.",
+              "quality": "poor",
+              "score": -3,
+              "method": "Threat and attendance policing",
+              "effects": {
+                "trust": -7,
+                "needs": -3,
+                "risk": 4,
+                "motivation": -3
+              },
+              "setFlags": [
+                "attendance_policed"
+              ],
+              "feedback": "A threat turns the counsellor into an enforcer and teaches Nia to hide her skipping. It misses the shame and fear driving the avoidance, which is exactly what needs attention.",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "client",
+          "text": "The Glint isn't even the whole thing. At the table, if I'm quiet Halo asks if I'm 'cold'; if I'm bright Vessa says I'm 'doing too much'. So I match all of them at once and by fourth lesson my hands feel like static. With my little brother Bo at home, he doesn't care what colour I am. I go this soft teal... I think it's mine. But I can't sit with a seven-year-old at school.",
+          "textVariants": [],
+          "options": [
+            {
+              "text": "So the teal with Bo is a place where your own colour is safe. What does he do that lets you settle - and what are you like when you are that teal?",
+              "quality": "best",
+              "score": 4,
+              "method": "Exception and strengths exploration",
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "motivation": 4
+              },
+              "setFlags": [
+                "exception_named",
+                "own_colour_clue"
+              ],
+              "feedback": "Detailed exploration of the exception makes Nia's own colour tangible and shows her the conditions that allow it. It is a powerful antidote to the idea that she has no colour of her own.",
+              "next": "n3"
+            },
+            {
+              "text": "Let's map a whole school day: which lessons, people and places drain you most, and where the mirror reflex is strongest.",
+              "quality": "good",
+              "score": 4,
+              "method": "Energy-cost mapping",
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "motivation": 3
+              },
+              "setFlags": [
+                "mapped_energy_costs"
+              ],
+              "feedback": "Mapping the day turns a global feeling of exhaustion into specific, workable situations. It gives Nia and the school concrete targets for change.",
+              "next": "n3"
+            },
+            {
+              "text": "Mirroring is a social skill that has gone into overdrive. You can learn to notice it in your body and choose when to turn the volume down.",
+              "quality": "good",
+              "score": 3,
+              "method": "Psychoeducation",
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "motivation": 2
+              },
+              "setFlags": [
+                "mirror_reflex_externalised"
+              ],
+              "feedback": "Reframing mirroring as an overdrive of a normal social skill protects Nia's self-image. On its own it is more explanation than the concrete tools she needs.",
+              "next": "n3"
+            },
+            {
+              "text": "Honestly, Halo and Vessa don't sound like real friends. You would be better off eating alone in the conservatory.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Prescribing friendship choices",
+              "effects": {
+                "trust": -5,
+                "needs": -3,
+                "risk": 2
+              },
+              "feedback": "Telling a lonely adolescent to withdraw from her peer group decides for her and risks deepening isolation. It also ignores the belonging she still hopes for.",
+              "next": "n3"
+            },
+            {
+              "text": "Look at the table you drew last time. Is there a seat in it where you can keep even a little of your teal?",
+              "quality": "good",
+              "score": 4,
+              "method": "Sociogram-based questioning",
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "motivation": 3
+              },
+              "setFlags": [
+                "mapped_energy_costs"
+              ],
+              "when": {
+                "flagsAll": [
+                  "table_mapped"
+                ]
+              },
+              "feedback": "Using the map Nia herself drew makes the session feel continuous and turns her own work into the basis for new discoveries about where she can breathe.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "speaker": "client",
+          "text": "Mum has noticed I'm not eating lunch at school and she keeps asking if I'm being bullied. I don't want her to call the school and make it huge. But I also can't keep doing this. What do I even say to her?",
+          "textVariants": [],
+          "options": [
+            {
+              "text": "You get to decide what your mum hears, and how. Shall we work out what you want to tell her, and whether you would like me to sit with you both when you do?",
+              "quality": "best",
+              "score": 5,
+              "method": "Empowerment and family collaboration with consent",
+              "effects": {
+                "trust": 6,
+                "needs": 6,
+                "motivation": 5,
+                "resources": 2
+              },
+              "setFlags": [
+                "mum_meeting_planned"
+              ],
+              "feedback": "Letting Nia choose both the content and the setting of the disclosure with her mother keeps her in charge and turns her mother into an ally rather than a threat.",
+              "next": "end"
+            },
+            {
+              "text": "Let's rehearse a couple of sentences you could say to her about being tired and matching everyone's colours - in your own words, not mine.",
+              "quality": "good",
+              "score": 4,
+              "method": "Behavioural rehearsal",
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 3
+              },
+              "setFlags": [
+                "mum_meeting_planned"
+              ],
+              "feedback": "Practising the conversation lowers the barrier to speaking with her mother and respects her voice. It works even better when she decides what to ask for as well as what to say.",
+              "next": "end"
+            },
+            {
+              "text": "You found your teal with Bo. Could your mum be someone who gets to see a little of that teal too - starting with one sentence you choose?",
+              "quality": "best",
+              "score": 4,
+              "method": "Strengths-based family bridge",
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "motivation": 4
+              },
+              "setFlags": [
+                "mum_meeting_planned"
+              ],
+              "when": {
+                "flagsAll": [
+                  "own_colour_clue"
+                ]
+              },
+              "feedback": "Since Nia has just located her own colour with Bo, offering her mother as a second safe witness builds on a strength and gives the family work an emotional anchor.",
+              "next": "end"
+            },
+            {
+              "text": "Would you like to look at how the Glint actually works - how posts get chosen and why comments feel louder than they are? It might make it easier to talk about with your mum.",
+              "quality": "good",
+              "score": 3,
+              "method": "Media literacy psychoeducation",
+              "effects": {
+                "trust": 3,
+                "needs": 4,
+                "motivation": 2
+              },
+              "setFlags": [
+                "glint_discussed"
+              ],
+              "feedback": "Understanding the mechanics of a gossip feed can shrink its power and is a good media-literacy tool. It does not by itself prepare Nia for the conversation she is asking about.",
+              "next": "end"
+            },
+            {
+              "text": "Leave it with me. I'll ring your mum this afternoon and explain everything, so you don't have to worry about it.",
+              "quality": "poor",
+              "score": -3,
+              "method": "Taking over / disclosure without consent",
+              "effects": {
+                "trust": -6,
+                "needs": -3,
+                "risk": 3,
+                "motivation": -3
+              },
+              "setFlags": [
+                "worker_took_charge"
+              ],
+              "feedback": "Taking the conversation out of Nia's hands removes her agency at the exact moment she is trying to find it. Her mother should be brought in with Nia, not behind her back, when there is no emergency.",
+              "next": "end"
+            }
+          ]
+        },
+        "end": {
+          "end": true,
+          "speaker": "client",
+          "text": "I think I can say something to her. Not all of it. But the bit about lunch - and maybe the teal."
+        }
+      },
+      "outcomes": {
+        "strong": "Nia feels believed and no longer alone with the Glint post. She has mapped where her energy goes, located her own teal with Bo, and decided - in her own words - what she will tell her mother and how. She leaves with a real sense of authorship over her story.",
+        "mixed": "The session gives Nia some relief and a few useful insights, though the conversation drifts between the gossip, her family and her exhaustion. She is still unsure what she will tell her mother, but she trusts the counsellor enough to return.",
+        "poor": "Nia leaves feeling threatened, exposed or unheard. The shame from the Glint post is heavier than before, she has no clearer idea what to tell her mother, and the conservatory remains the only place she can imagine spending a lunchtime."
+      },
+      "debrief": {
+        "method": "Exploring the function of avoidance, exception and energy-cost mapping, and rehearsing family disclosure with the pupil's consent",
+        "whatWentWell": "Validating the hurt of the Glint post before exploring the avoidance kept Nia from feeling blamed. Mapping her day and naming her own teal with Bo turned vague exhaustion into concrete, hopeful information.",
+        "alternatives": "If Nia had been unwilling to involve her mother, the counsellor could have supported a written note or a meeting with the pupil welfare team first. If the skipping had continued without any safe adult knowing, confidentiality limits would have required sharing her safety concerns, with Nia told in advance.",
+        "theory": "Avoidance is maintained by relief: skipping removes the feared exposure and teaches the pupil to repeat it. Exception questioning and energy-cost mapping make alternatives visible, while media literacy reframes online gossip as a systemic pressure rather than a personal defect."
+      },
+      "documentation": {
+        "bio": {
+          "observations": [
+            "bio_obs_low_energy",
+            "bio_obs_hyperarousal"
+          ],
+          "needs": [],
+          "protective": [],
+          "risks": [
+            "bio_risk_sensory_overload"
+          ],
+          "planned": []
+        },
+        "psych": {
+          "observations": [
+            "psy_obs_shame_self_blame",
+            "psy_obs_hope_insight"
+          ],
+          "needs": [
+            "psy_need_emotional_support",
+            "psy_need_coping_skills"
+          ],
+          "protective": [
+            "psy_pro_insight"
+          ],
+          "risks": [
+            "psy_risk_withdrawal_isolation"
+          ],
+          "planned": [
+            "psy_plan_coping_strategies"
+          ]
+        },
+        "social": {
+          "observations": [
+            "soc_obs_school_attendance",
+            "soc_obs_support_network"
+          ],
+          "needs": [
+            "soc_need_school_support",
+            "soc_need_community_belonging"
+          ],
+          "protective": [
+            "soc_pro_family_support"
+          ],
+          "risks": [
+            "soc_risk_school_dropout",
+            "soc_risk_stigma"
+          ],
+          "planned": [
+            "soc_plan_followup"
+          ]
+        },
+        "feedback": "This session documents repeated skipping and sensory overload, shame and anxiety about online gossip, the supportive sibling and family bond, and coping and follow-up steps that prepare a consented family and school meeting."
+      }
+    },
+    {
+      "id": "s3",
+      "visit": 3,
+      "title": "Third meeting: A colour of her own",
+      "kind": "return",
+      "durationMin": 60,
+      "summary": "Mother and pupil welfare team come together with Nia in the chair. A lunch plan, a class media-literacy session and a two-week review are agreed with Nia's voice at the centre.",
+      "requestMessage": "Mum wants to meet you and Ms. Orla. I'm nervous - I don't want them planning my life over my head. Can we do it your way, with me in the room? - Nia",
+      "requires": {
+        "session": "s2",
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
+      "start": "n1",
+      "startVariants": [],
+      "nodes": {
+        "n1": {
+          "speaker": "client",
+          "text": "Mum rang the school after I wore my greyest hue for three days, and now she's waiting outside. I don't want to be 'the pupil with the problem' - but I also can't keep sitting in the conservatory alone.",
+          "textVariants": [
+            {
+              "when": {
+                "flagsAll": [
+                  "mum_meeting_planned"
+                ]
+              },
+              "text": "I said a little to Mum - the tiredness, and a bit about matching everyone. She didn't make it huge. She said she had been watching me 'turn into wallpaper' for months and didn't know what to say. She wants to meet Ms. Orla too, and I'm scared they'll make a plan about me without me."
+            },
+            {
+              "when": {
+                "flagsAll": [
+                  "mum_meeting_planned",
+                  "own_colour_clue"
+                ]
+              },
+              "text": "I told Mum about the teal - the one I turn with Bo. She cried a little and said she remembers that colour from when I was small. Now she wants to meet Ms. Orla, and I'm scared they'll make a plan about me without me."
+            }
+          ],
+          "options": [
+            {
+              "text": "Let's set the agenda before anyone joins us: what you want shared, what stays between us, who sits where, and what you want to say first. You are the chair of this meeting as much as I am.",
+              "quality": "best",
+              "score": 5,
+              "method": "Participation and agenda setting",
+              "effects": {
+                "trust": 6,
+                "needs": 6,
+                "motivation": 5
+              },
+              "setFlags": [
+                "nia_sets_agenda"
+              ],
+              "feedback": "Preparing the meeting with Nia and giving her real control over her information and her voice turns a potentially intimidating forum into an experience of participation.",
+              "next": "n2"
+            },
+            {
+              "text": "You are afraid of being labelled 'the pupil with the problem'. That fear is understandable - and it is something we can keep in view when we plan.",
+              "quality": "good",
+              "score": 4,
+              "method": "Empathic reflection and contracting",
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 2
+              },
+              "setFlags": [
+                "labelling_fear_named"
+              ],
+              "feedback": "Naming her fear of labels brings her experience into the room and lowers the risk of her feeling talked about. It does not yet give her a concrete way to shape the meeting.",
+              "next": "n2"
+            },
+            {
+              "text": "Don't be dramatic, Nia. A support plan is not a label - it just means people want to help you.",
+              "quality": "poor",
+              "score": -1,
+              "method": "Dismissing worry",
+              "effects": {
+                "trust": -4,
+                "needs": -2
+              },
+              "feedback": "Telling Nia she is being dramatic dismisses a real and common worry among pupils who meet the kuraattori. It risks silencing her just as she is about to meet the adults.",
+              "next": "n2"
+            },
+            {
+              "text": "Let's invite your mum in now and see what she wants to say.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Premature family joining",
+              "effects": {
+                "trust": -5,
+                "needs": -2,
+                "risk": 2
+              },
+              "setFlags": [
+                "nia_left_out"
+              ],
+              "feedback": "Bringing the parent in before Nia has decided what to share puts the adults in charge of the story. It risks the exact outcome she fears - a plan made over her head.",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "family",
+          "text": "I didn't know it was this bad. At home she's the brightest light in the house, and then I hear she's eating lunch by the lanterns alone. What does she need from me? Should I call the Chroma Crew's parents?",
+          "textVariants": [],
+          "options": [
+            {
+              "text": "It is clear how much you care. Before we answer that, can Nia tell you herself what she needs from you - and what she would rather you didn't do?",
+              "quality": "best",
+              "score": 5,
+              "method": "Facilitated family dialogue and the child's voice",
+              "effects": {
+                "trust": 6,
+                "needs": 6,
+                "motivation": 4,
+                "resources": 2
+              },
+              "setFlags": [
+                "child_voice_heard"
+              ],
+              "feedback": "Creating space for Nia to answer her mother directly hands the family back its own expertise. It also keeps the child's voice at the centre of the network meeting.",
+              "next": "n3"
+            },
+            {
+              "text": "Before anything else - what does Nia's colour do at home that tells you she feels safe? What do you already do that helps her settle?",
+              "quality": "good",
+              "score": 4,
+              "method": "Strengths-based family inquiry",
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 3
+              },
+              "setFlags": [
+                "mum_strengths_named"
+              ],
+              "feedback": "Starting with the mother's existing strengths positions her as a resource rather than a problem and uncovers the family conditions where Nia's own colour appears.",
+              "next": "n3"
+            },
+            {
+              "text": "You don't need to sort this out alone. Before anyone rings another parent, let's agree together what school needs to know and what stays in the family.",
+              "quality": "good",
+              "score": 4,
+              "method": "Boundary setting with consent",
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "motivation": 2
+              },
+              "setFlags": [
+                "mum_strengths_named"
+              ],
+              "feedback": "Calming the mother's urge to escalate and agreeing what is shared builds a thoughtful boundary around the family. It supports collaboration with home while protecting Nia's information.",
+              "next": "n3"
+            },
+            {
+              "text": "Calling other parents won't help. Vessa and Halo are the ones harming her - the school should discipline them.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Escalation and blaming peers",
+              "effects": {
+                "trust": -4,
+                "needs": -2,
+                "risk": 3
+              },
+              "feedback": "Fuelling a blame-and-punish response from the mother makes the school sound adversarial and risks a conflict that Nia will have to live through in class. Peer behaviour must be addressed through the pupil welfare plan.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "speaker": "client",
+          "text": "So the plan... I want lunch to stop being a performance. And I want the Glint thing to stop being only my problem. Maybe the whole class could talk about how those posts feel? Not me being the poster child - just all of us.",
+          "textVariants": [],
+          "options": [
+            {
+              "text": "Let's write the pupil welfare plan together: a quiet lunch option you choose, one adult at school you pick as a safe contact, a gentle return to afternoon classes, and a two-week review with you and your mum.",
+              "quality": "best",
+              "score": 5,
+              "method": "Multi-professional pupil welfare planning",
+              "effects": {
+                "trust": 6,
+                "needs": 7,
+                "motivation": 5,
+                "resources": 4
+              },
+              "setFlags": [
+                "pupil_welfare_plan"
+              ],
+              "feedback": "A concrete, co-signed plan with a named safe adult and a review date converts good intentions into reliable support, and every element is chosen with Nia rather than for her.",
+              "next": "end"
+            },
+            {
+              "text": "Nia has set the agenda for this meeting. Let's keep to it: what she shares, the lunch break she chooses, the class-level media-literacy session she suggested, and a review date.",
+              "quality": "best",
+              "score": 4,
+              "method": "Participation-led network meeting",
+              "effects": {
+                "trust": 5,
+                "needs": 6,
+                "motivation": 4
+              },
+              "setFlags": [
+                "pupil_welfare_plan",
+                "media_literacy_pledged"
+              ],
+              "when": {
+                "flagsAll": [
+                  "nia_sets_agenda"
+                ]
+              },
+              "feedback": "Because Nia set the agenda herself, following it closely models genuine participation and shows the adults that a pupil-led plan can hold the room.",
+              "next": "end"
+            },
+            {
+              "text": "I'll take your idea about the class to the pupil welfare team and propose a media-literacy session on gossip feeds for every class, with you deciding whether to be involved.",
+              "quality": "good",
+              "score": 4,
+              "method": "Advocacy and universal media literacy",
+              "effects": {
+                "trust": 4,
+                "needs": 5,
+                "motivation": 4
+              },
+              "setFlags": [
+                "media_literacy_pledged"
+              ],
+              "feedback": "Taking Nia's idea to the whole class as a universal session both advances her idea and avoids exposing her. It does not by itself cover the individual lunch and attendance support.",
+              "next": "end"
+            },
+            {
+              "text": "Let's start with one small piece: a two-week lunch plan where you eat in the conservatory with one friend and tell me how it goes.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Narrow behavioural task",
+              "effects": {
+                "trust": 2,
+                "needs": 1,
+                "motivation": 1
+              },
+              "feedback": "A small first step is better than none, but it leaves the mother, the school and the class-level pressure unaddressed while Nia still has to carry the change alone.",
+              "next": "end"
+            },
+            {
+              "text": "Leave it to me - I'll speak to the head and get the Glint banned at school by Friday.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Overpromising and top-down fix",
+              "effects": {
+                "trust": -4,
+                "needs": -2,
+                "risk": 2
+              },
+              "setFlags": [
+                "overpromised"
+              ],
+              "feedback": "Promising a ban the counsellor cannot deliver is an empty pledge, and a top-down ban would drive gossip underground without teaching anyone media literacy. It also lets adults avoid the harder relational work.",
+              "next": "end"
+            }
+          ]
+        },
+        "end": {
+          "end": true,
+          "speaker": "narrator",
+          "text": "The plan is written in Nia's own words on the lantern-patterned paper. Her mother signs it, Ms. Orla signs it, and Nia signs last, with a small drawing of a teal lantern in the corner."
+        }
+      },
+      "outcomes": {
+        "strong": "The network meeting is a genuine piece of pupil welfare work. Nia's voice leads the conversation, her mother's care is channelled into collaboration rather than escalation, and the school commits to a lunch option, a safe adult, a class media-literacy session and a review. A 'pupil with a problem' has become a pupil with a plan of her own.",
+        "mixed": "The adults around Nia agree that something must change and the meeting is respectful, but parts of the plan remain vague and Nia still feels the adults were mostly talking about her. They agree to meet again in two weeks.",
+        "poor": "The meeting leaves Nia feeling labelled, overruled or let down by the adults in the room. No trustworthy plan is in place, the idea of a class media-literacy session is not taken up, and the risk of Nia withdrawing further from school remains high."
+      },
+      "debrief": {
+        "method": "Participation-led pupil welfare meeting with home and school, advocacy and universal media literacy",
+        "whatWentWell": "Setting the agenda with Nia before her mother joined protected her voice, and inviting Nia to answer her mother directly turned a worried parent into a partner. The plan combined individual support with a whole-class response to the Glint.",
+        "alternatives": "If the mother had come ready to escalate, a preliminary meeting with her alone (with Nia's agreement) could have prepared her. If the school could not offer an alternative lunch place, the plan would need to focus on safe adults and classroom culture.",
+        "theory": "Participation means pupils having real influence over decisions that affect them, not merely being heard. Multi-professional pupil welfare meetings work best when roles and confidentiality are clear, the child's voice is centred, and the plan names concrete supports, a review date and someone responsible."
+      },
+      "documentation": {
+        "bio": {
+          "observations": [],
+          "needs": [
+            "bio_need_sleep_routine"
+          ],
+          "protective": [],
+          "risks": [],
+          "planned": []
+        },
+        "psych": {
+          "observations": [
+            "psy_obs_hope_insight"
+          ],
+          "needs": [
+            "psy_need_empowerment"
+          ],
+          "protective": [
+            "psy_pro_hope",
+            "psy_pro_insight",
+            "psy_pro_motivation"
+          ],
+          "risks": [],
+          "planned": [
+            "psy_plan_empowerment_plan"
+          ]
+        },
+        "social": {
+          "observations": [
+            "soc_obs_support_network"
+          ],
+          "needs": [
+            "soc_need_school_support",
+            "soc_need_community_belonging"
+          ],
+          "protective": [
+            "soc_pro_family_support",
+            "soc_pro_school_engagement",
+            "soc_pro_services"
+          ],
+          "risks": [
+            "soc_risk_stigma",
+            "soc_risk_school_dropout"
+          ],
+          "planned": [
+            "soc_plan_school_meeting",
+            "soc_plan_network_meeting",
+            "soc_plan_followup"
+          ]
+        },
+        "feedback": "The final session documents restored hope and agency, attention to rest and routines, the home-school network and a co-signed pupil welfare plan with a quiet lunch option, a class media-literacy session and a two-week review."
+      }
+    }
+  ]
+}
