@@ -1,0 +1,363 @@
+{
+  "questions": [
+    {
+      "id": "ferrosol_q01",
+      "category": "Intervention methods",
+      "difficulty": "core",
+      "question": "In motivational interviewing, the core counselling skills summarised by the acronym OARS are:",
+      "options": [
+        "Open questions, Affirmations, Reflections and Summaries",
+        "Ordering, Advising, Reassuring and Solving",
+        "Observation, Assessment, Referral and Signposting",
+        "Openness, Acceptance, Respect and Support"
+      ],
+      "answer": 0,
+      "explanation": "OARS stands for open questions, affirmations, reflections and summaries, the relational and technical skills used to guide conversation and evoke change talk. The other lists either describe expert-driven or directive responses (ordering, advising, solving) or general professional attitudes that are not the MI acronym."
+    },
+    {
+      "id": "ferrosol_q02",
+      "category": "Intervention methods",
+      "difficulty": "applied",
+      "question": "A client says: 'I know the emberbrew is causing problems at home, but I'm not ready to change anything yet.' Using the stages-of-change model, which stage best describes this person?",
+      "options": ["Action", "Contemplation", "Preparation", "Maintenance"],
+      "answer": 1,
+      "explanation": "In the contemplation stage a person is aware of a problem and weighing reasons for and against change but is not yet committed to acting. Action and maintenance describe people already making or sustaining change, and preparation involves intending and planning concrete steps in the near future."
+    },
+    {
+      "id": "ferrosol_q03",
+      "category": "Intervention methods",
+      "difficulty": "applied",
+      "question": "Which of these client statements is an example of change talk in motivational interviewing?",
+      "options": [
+        "I can't sleep without emberbrew — it's the only thing that works.",
+        "My partner is the one who worries; I'm fine.",
+        "I've noticed I get my evenings back with my son on the nights I don't drink.",
+        "Everyone at the foundry has a cup after shift, so what's the problem?"
+      ],
+      "answer": 2,
+      "explanation": "Change talk expresses the client's own desire, ability, reasons or need for change, as in noticing a real benefit of not drinking. The other statements are sustain talk or minimisation: they defend the status quo, redirect concern to someone else, or normalise the behaviour."
+    },
+    {
+      "id": "ferrosol_q04",
+      "category": "Intervention methods",
+      "difficulty": "challenge",
+      "question": "A client says sharply: 'You're just another official who is going to tell me what to do.' Which response is most consistent with 'rolling with resistance' in motivational interviewing?",
+      "options": [
+        "I'm not telling you what to do, so there's no need to be defensive.",
+        "If you don't follow the plan, you'll end up like the others.",
+        "Maybe you should come back when you're serious about changing.",
+        "It sounds as if people have decided things for you before. What would be different if you were the one deciding here?"
+      ],
+      "answer": 3,
+      "explanation": "Rolling with resistance means reflecting the client's concern without arguing, judging or meeting force with force, and returning the choice to the client. The first option is defensive, the second threatens, and the third withdraws support, each of which fuels discord."
+    },
+    {
+      "id": "ferrosol_q05",
+      "category": "Intervention methods",
+      "difficulty": "core",
+      "question": "What is the main purpose of the 'miracle question' in solution-focused brief therapy?",
+      "options": [
+        "To test whether the client's hopes are realistic",
+        "To help the client describe a detailed preferred future so that workable goals and next steps can be built from it",
+        "To uncover the unconscious cause of the problem",
+        "To persuade the client to accept the worker's plan"
+      ],
+      "answer": 1,
+      "explanation": "The miracle question invites the client to picture how life would be different once the problem were solved, generating a rich, concrete description of preferred outcomes. It is not a test of realism, an interpretive technique for unconscious causes, or a persuasive device; the client's own description guides goal setting."
+    },
+    {
+      "id": "ferrosol_q06",
+      "category": "Intervention methods",
+      "difficulty": "applied",
+      "question": "A worker asks: 'On a scale of 0 to 10, where would you put things today? ... You said 4. What is keeping you at 4 rather than 0, and what would 5 look like?' Which solution-focused technique is being used?",
+      "options": [
+        "Scaling questions that identify existing resources and small next steps",
+        "A confrontational challenge to the client's excuses",
+        "A diagnostic assessment of symptom severity",
+        "The miracle question"
+      ],
+      "answer": 0,
+      "explanation": "Scaling questions help clients rate where they are, notice what is already working, and identify a small, achievable next step. They are not a challenge, a diagnostic instrument, or the miracle question, which asks the client to picture life after the problem is gone."
+    },
+    {
+      "id": "ferrosol_q07",
+      "category": "Intervention methods",
+      "difficulty": "applied",
+      "question": "A teenager says: 'Mum and I didn't argue at supper on Tuesday.' Which response best uses the solution-focused idea of exceptions?",
+      "options": [
+        "Let's come back to the arguments — that's the real problem.",
+        "That was probably just luck; it won't last.",
+        "You should have supper together every evening from now on.",
+        "What was different about Tuesday, and how did each of you make that happen?"
+      ],
+      "answer": 3,
+      "explanation": "Exceptions are times when the problem could have occurred but did not. Exploring what was different and how the client contributed widens the exception into a usable strategy. Focusing on the problem, calling it luck, or prescribing a rule misses the client's own agency."
+    },
+    {
+      "id": "ferrosol_q08",
+      "category": "Intervention methods",
+      "difficulty": "core",
+      "question": "A client feels overwhelmed and says nothing has improved. Which question is the best example of a solution-focused coping question?",
+      "options": [
+        "Why haven't you managed to solve this yet?",
+        "What would your miracle look like?",
+        "How have you managed to keep things from getting worse during this difficult time?",
+        "Whose fault do you think this is?"
+      ],
+      "answer": 2,
+      "explanation": "Coping questions presume that the client is already doing something useful just to keep going, and they surface those hidden resources and efforts. Asking why they have not solved it or whose fault it is is blaming, and the miracle question aims at a preferred future rather than present coping."
+    },
+    {
+      "id": "ferrosol_q09",
+      "category": "Intervention methods",
+      "difficulty": "core",
+      "question": "Which statement best captures the cognitive-behavioural premise used in social-work interventions?",
+      "options": [
+        "Behaviour is fixed by early childhood experiences and cannot be changed.",
+        "Changing thoughts is unnecessary; only practical benefits matter.",
+        "People need to be told by an expert what to think.",
+        "Thoughts, feelings, behaviour and bodily reactions influence one another, so identifying and testing unhelpful thoughts and trying new behaviours can reduce distress."
+      ],
+      "answer": 3,
+      "explanation": "Cognitive-behavioural approaches see thoughts, emotions, behaviour and physical reactions as interacting, and use collaborative identification and testing of unhelpful thoughts plus behavioural experiments. They are not deterministic about childhood, do not dismiss thinking, and are collaborative rather than expert-prescriptive."
+    },
+    {
+      "id": "ferrosol_q10",
+      "category": "Intervention methods",
+      "difficulty": "applied",
+      "question": "A man with ongoing pain has withdrawn from his friends and spends most days at home. What does behavioural activation emphasise?",
+      "options": [
+        "Waiting until motivation returns before resuming activities",
+        "Avoiding all activity until the distress has fully passed",
+        "Scheduling small, meaningful and valued activities and monitoring mood and achievement to rebuild rewarding contact with life",
+        "Analysing his relationship with his mother before doing anything else"
+      ],
+      "answer": 2,
+      "explanation": "Behavioural activation breaks the withdrawal–low mood cycle by planning achievable, valued activities and reviewing their effect on mood and sense of achievement, rather than waiting for motivation. It does not require complete symptom relief first, and it is present-focused rather than an open-ended exploration of childhood."
+    },
+    {
+      "id": "ferrosol_q11",
+      "category": "Intervention methods",
+      "difficulty": "applied",
+      "question": "Which question is the best example of externalising in narrative therapy?",
+      "options": [
+        "Why do you always ruin things for yourself?",
+        "When 'the wall of silence' takes hold at work, what does it talk you into doing?",
+        "You are a stubborn and defensive person.",
+        "What diagnosis do you think fits you best?"
+      ],
+      "answer": 1,
+      "explanation": "Externalising language treats the problem as separate from the person's identity, so the client can examine how it operates and what it persuades them to do. Blaming 'why' questions, identity labels such as 'stubborn' and diagnostic questions all locate the problem inside the person."
+    },
+    {
+      "id": "ferrosol_q12",
+      "category": "Intervention methods",
+      "difficulty": "core",
+      "question": "What is the primary purpose of a network meeting in social work?",
+      "options": [
+        "To bring the client and relevant members of their formal and informal network together, with clear goals and ground rules, to share information, coordinate support and agree tasks with the client at the centre",
+        "To allow professionals to make decisions about the client without involving them",
+        "To settle legal disputes between family members",
+        "To confront the client about their behaviour"
+      ],
+      "answer": 0,
+      "explanation": "A network meeting gathers the people around the client for a structured, goal-directed conversation that improves coordination and support while safeguarding the client's participation and voice. It is not a decision-making body behind the client's back, a court, or a confrontation."
+    },
+    {
+      "id": "ferrosol_q13",
+      "category": "Intervention methods",
+      "difficulty": "challenge",
+      "question": "Which principle most clearly distinguishes family mediation from adjudication or individual therapy?",
+      "options": [
+        "The mediator decides what outcome is fair and instructs the family accordingly.",
+        "The work focuses only on individual feelings and never on practical agreements.",
+        "The family must forgive each other before any practical discussion may begin.",
+        "The mediator is neutral and multipartial, and helps the parties negotiate their own voluntary agreement within clear ground rules and confidentiality limits."
+      ],
+      "answer": 3,
+      "explanation": "Mediation is a structured, voluntary negotiation process in which a neutral practitioner helps the parties hear each other's interests and craft their own agreement; it is not the mediator's job to impose a verdict. It attends to feelings and interests but aims at practical agreements, and it does not make forgiveness a precondition."
+    },
+    {
+      "id": "ferrosol_q14",
+      "category": "Intervention methods",
+      "difficulty": "core",
+      "question": "What is psychoeducation in social work practice?",
+      "options": [
+        "Long-term psychoanalytic exploration of early life",
+        "Giving clients a reading list of classic texts",
+        "Providing structured, understandable information about a situation, its effects and available options to strengthen understanding, coping and informed choice, usually within a supportive relationship",
+        "Assigning a diagnostic label so services will accept a referral"
+      ],
+      "answer": 2,
+      "explanation": "Psychoeducation conveys relevant, accessible knowledge — for example about pain, sleep, stress responses or recovery options — in a way that supports the client's understanding, coping and choices. It is not psychoanalysis, a bibliography, or diagnostic labelling, and it works best as a dialogue rather than a lecture."
+    },
+    {
+      "id": "ferrosol_q15",
+      "category": "Intervention methods",
+      "difficulty": "applied",
+      "question": "Which activity best illustrates strengths-based case management?",
+      "options": [
+        "The case manager defines the goals and directs the client to follow them.",
+        "The worker maps the client's own goals, strengths and resources, agrees roles and tasks together, coordinates services and reviews progress regularly.",
+        "The case manager records mainly deficits so that eligibility is easier to prove.",
+        "The case is closed as soon as the first referral has been sent."
+      ],
+      "answer": 1,
+      "explanation": "Strengths-based case management is a collaborative, goal-oriented process: the client's goals and resources guide planning, tasks are agreed together, and coordination and review continue over time. It is not expert-directed, deficit-focused, or finished at the point of referral."
+    },
+    {
+      "id": "ferrosol_q16",
+      "category": "Intervention methods",
+      "difficulty": "challenge",
+      "question": "Which situation is the best example of advocacy in social work?",
+      "options": [
+        "With the client's explicit consent and instruction, the worker represents the client's views to an institution and challenges a rule or practice that is being applied unfairly.",
+        "The worker tells the institution what the client needs without consulting the client.",
+        "The worker advises the client to accept whatever the institution offers to avoid trouble.",
+        "The worker campaigns on a policy issue for personal publicity, without telling the client whose case is involved."
+      ],
+      "answer": 0,
+      "explanation": "Advocacy means acting with and for the client, on their instruction and with consent, to uphold rights and challenge unjust treatment. Acting without consultation, pressuring the client to accept, or using a case without consent are examples of paternalism, collusion or exploitation rather than advocacy."
+    },
+    {
+      "id": "ferrosol_q17",
+      "category": "Intervention methods",
+      "difficulty": "applied",
+      "question": "Which feature is most characteristic of task-centred social work?",
+      "options": [
+        "Explicit, limited and mutually agreed tasks, negotiated with the client within a time-limited frame and reviewed together",
+        "Open-ended exploration of childhood experiences with no agenda",
+        "The worker chooses the tasks and keeps them secret from the client",
+        "No review is needed once tasks are agreed"
+      ],
+      "answer": 0,
+      "explanation": "Task-centred practice is brief and structured: worker and client agree on specific, manageable tasks linked to the client's goals, set a review date and assess progress together. It is not open-ended, secretive or unreviewed, since the client's participation and review are central."
+    },
+    {
+      "id": "ferrosol_q18",
+      "category": "Intervention methods",
+      "difficulty": "core",
+      "question": "Which statement best reflects an ethical, client-centred use of art or music-based methods?",
+      "options": [
+        "The worker interprets the artwork and tells the client what it really means.",
+        "The process matters more than the product, participation is voluntary, and the client is the expert on what their creation means.",
+        "Only clients with artistic talent can benefit from these methods.",
+        "The artwork is used mainly as a diagnostic test."
+      ],
+      "answer": 1,
+      "explanation": "In expressive and arts-based social work, the making matters more than a polished output, and meaning belongs to the client rather than to the worker's interpretation. Talent is not required, and using creative work as a covert diagnostic tool would violate the voluntary, empowering ethos of the method."
+    },
+    {
+      "id": "ferrosol_q19",
+      "category": "Intervention methods",
+      "difficulty": "applied",
+      "question": "Which set of principles best describes trauma-informed practice?",
+      "options": [
+        "Toughness, compliance, efficiency and emotional distance",
+        "Confidentiality, professional distance, diagnosis and worker control",
+        "Safety, trustworthiness and transparency, peer support, collaboration and mutuality, empowerment, voice and choice, and attention to cultural, historical and gender issues",
+        "Immediate detailed retelling of the trauma before any other work"
+      ],
+      "answer": 2,
+      "explanation": "Trauma-informed practice is organised around safety, trustworthiness, peer support, collaboration, empowerment and choice, with cultural and historical responsiveness, and it aims to avoid re-traumatisation. Compliance-based or distant approaches, narrow diagnostic framings and forced disclosure contradict these principles."
+    },
+    {
+      "id": "ferrosol_q20",
+      "category": "Intervention methods",
+      "difficulty": "applied",
+      "question": "A client becomes tearful, disoriented and 'far away' during a session. What is the most appropriate first response?",
+      "options": [
+        "Ask them to describe the traumatic event in full detail while it is fresh.",
+        "Leave the room so they can compose themselves alone.",
+        "Tell them firmly to snap out of it.",
+        "Stay calm and present, orient them to the here and now, offer sensory grounding such as noticing things they can see, hear and feel, give choices, and check safety before moving on."
+      ],
+      "answer": 3,
+      "explanation": "When a client is dissociating or overwhelmed, the priority is stabilisation: calm presence, orientation to the present, grounding through the senses and restoration of choice and safety. Pressing for trauma detail can re-traumatise, leaving them alone removes support, and scolding them adds shame."
+    },
+    {
+      "id": "ferrosol_q21",
+      "category": "Intervention methods",
+      "difficulty": "challenge",
+      "question": "Which statement best describes harm reduction as an approach in social work with substance use?",
+      "options": [
+        "Clients must commit to complete abstinence before any practical help is offered.",
+        "It accepts that people use substances and take risks, and works collaboratively to reduce harm and improve quality of life without making abstinence a precondition.",
+        "It means ignoring all risks because people have the right to choose.",
+        "It is mainly about warning clients that they are morally failing."
+      ],
+      "answer": 1,
+      "explanation": "Harm reduction meets people where they are and focuses on reducing concrete harms — such as withdrawal risk, blood-borne infection or overdose — while respecting autonomy and not requiring abstinence as a gateway to help. It neither ignores risks nor moralises; it also links people to health services when withdrawal or medical risk is involved."
+    },
+    {
+      "id": "ferrosol_q22",
+      "category": "Intervention methods",
+      "difficulty": "applied",
+      "question": "In relapse prevention, why does a worker help a client identify high-risk situations and develop an 'if–then' plan?",
+      "options": [
+        "To anticipate triggers and rehearse coping responses, so a lapse is less likely and is less likely to develop into a full relapse",
+        "To prove to the client that they will eventually fail",
+        "To avoid discussing difficult situations altogether",
+        "To have grounds for punishing the client if they slip"
+      ],
+      "answer": 0,
+      "explanation": "Relapse prevention treats high-risk situations as predictable challenges, so the client can prepare specific coping responses in advance and treat a lapse as a learning opportunity rather than a failure. It is not a test of failure, an avoidance strategy or a disciplinary tool."
+    },
+    {
+      "id": "ferrosol_q23",
+      "category": "Intervention methods",
+      "difficulty": "applied",
+      "question": "Which factor most contributes to an effective group led by a social worker?",
+      "options": [
+        "A dominant leader who does most of the talking",
+        "An absence of ground rules so that members can speak freely",
+        "An open group with no stated purpose so that anyone can drop in",
+        "A clear purpose and ground rules, a safe environment, facilitation of mutual aid between members, and attention to the group's stage of development"
+      ],
+      "answer": 3,
+      "explanation": "Effective groups have a clear purpose, agreed ground rules and safety, and the worker facilitates mutual aid among members rather than dominating or leaving the group unstructured. Attention to stages such as forming, storming, norming and performing helps the worker match interventions to what the group needs."
+    },
+    {
+      "id": "ferrosol_q24",
+      "category": "Intervention methods",
+      "difficulty": "core",
+      "question": "What is the main focus of community social work?",
+      "options": [
+        "Only individual casework with residents",
+        "Only academic policy analysis",
+        "Working with communities to identify shared concerns, strengthen local networks and participation, and advocate for structural change",
+        "Enforcing institutional rules on local residents"
+      ],
+      "answer": 2,
+      "explanation": "Community work shifts the unit of attention from the individual case to the community, mobilising residents and local networks to act on shared issues and advocate for structural change. It can include casework and policy, but it is not reduced to either, nor to enforcing rules."
+    },
+    {
+      "id": "ferrosol_q25",
+      "category": "Intervention methods",
+      "difficulty": "challenge",
+      "question": "In crisis intervention, what is the most appropriate early focus?",
+      "options": [
+        "Establish safety and rapport, reduce acute distress, help the client mobilise practical supports and coping, and agree concrete next steps",
+        "Take a full childhood history before addressing the immediate situation",
+        "Present a complete long-term treatment plan within the first ten minutes",
+        "Avoid contact until the client contacts the service again"
+      ],
+      "answer": 0,
+      "explanation": "Crisis intervention is present-focused and time-limited: safety, connection, emotional first aid, practical coping and a clear plan for the next hours or days come first. Longer-term exploration and treatment planning belong after the acute crisis has been stabilised, and withdrawal of contact would abandon the person."
+    },
+    {
+      "id": "ferrosol_q26",
+      "category": "Intervention methods",
+      "difficulty": "challenge",
+      "question": "What does reflective practice mean for a social worker?",
+      "options": [
+        "Memorising theory and applying it the same way in every situation",
+        "Critically examining one's own assumptions, emotions, power and cultural context during and after practice, using supervision and feedback to improve and avoid imposing personal values",
+        "Trusting intuition completely and never questioning one's own reactions",
+        "Writing only technical case notes and leaving feelings out of professional development"
+      ],
+      "answer": 1,
+      "explanation": "Reflectivity means noticing and questioning how one's own history, values, power and emotional reactions shape professional judgements, and using supervision, feedback and theory to act more justly. It is not mechanical rule-following, unfiltered intuition or purely technical record-keeping."
+    }
+  ]
+}

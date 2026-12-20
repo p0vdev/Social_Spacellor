@@ -1,0 +1,368 @@
+{
+  "questions": [
+    {
+      "id": "thalassar_q01",
+      "category": "Ethics and values",
+      "difficulty": "core",
+      "question": "In Finnish social work, the principle of itsemääräämisoikeus (self-determination) means that the client…",
+      "options": [
+        "must always follow the worker's professional recommendation once it has been explained.",
+        "has the right to make their own choices and to receive support in understanding the options and consequences, provided the safety of others is not endangered.",
+        "may demand any service they want regardless of resources, law or safety.",
+        "should not be given information about risks, so that their independence is preserved."
+      ],
+      "answer": 1,
+      "explanation": "Self-determination means respecting the client's own will and supporting informed choice, not abandoning them or deciding for them. The first option is paternalistic, the third ignores legal and resource limits and the rights of others, and the fourth withholds exactly the information needed for genuine autonomy."
+    },
+    {
+      "id": "thalassar_q02",
+      "category": "Ethics and values",
+      "difficulty": "applied",
+      "question": "A client tells you they intend to seriously harm a named person. Which response is most ethically defensible?",
+      "options": [
+        "Keep the disclosure strictly confidential, because trust is the highest value.",
+        "Tell all of the client's neighbours so that everyone can protect themselves.",
+        "Take the threat seriously, explain honestly that confidentiality has limits when life or safety is at risk, and share only the information necessary with those who need it to protect the threatened person, following the law and agency guidance.",
+        "Promise the client you will never tell anyone, and then quietly warn the other person yourself."
+      ],
+      "answer": 2,
+      "explanation": "Salassapito (confidentiality) protects trust, but it has legal and ethical limits when there is a serious threat to life or safety. The third option is transparent with the client and proportionate; the first and fourth ignore the danger, and the second breaches confidentiality far more widely than necessary."
+    },
+    {
+      "id": "thalassar_q03",
+      "category": "Ethics and values",
+      "difficulty": "applied",
+      "question": "Which of the following best reflects valid informed consent for a social work intervention?",
+      "options": [
+        "Explaining the purpose, methods, risks and benefits of the work, its voluntary nature and the right to withdraw, checking that the client understands, and recording consent in an accessible way.",
+        "Asking the client to sign a consent form at the first meeting without discussion, because the signature is the legal proof.",
+        "Accepting that consent given once can never be withdrawn, as this would undermine the intervention.",
+        "Assuming consent because another professional referred the client to your service."
+      ],
+      "answer": 0,
+      "explanation": "Informed consent is an ongoing process rather than a signature: it requires information, understanding, voluntariness and the right to withdraw at any time. The second option reduces consent to paperwork, the third denies the right to withdraw, and the fourth treats a referral as if it were the client's own agreement."
+    },
+    {
+      "id": "thalassar_q04",
+      "category": "Ethics and values",
+      "difficulty": "applied",
+      "question": "At the end of a successful period of work, a client gives you a small handmade ornament as thanks. What is the most ethically sound approach?",
+      "options": [
+        "Always refuse any gift, because accepting anything automatically creates a dual relationship.",
+        "Accept it quietly and do not tell your supervisor or colleagues, so nobody can question your motives.",
+        "Accept it only if the client is wealthy enough to afford something much bigger.",
+        "Consider the gift's meaning, value and cultural significance, check agency policy, reflect on any risk of obligation or favouritism, discuss it in supervision if needed, and decide openly and transparently."
+      ],
+      "answer": 3,
+      "explanation": "Small gifts often carry cultural meaning and gratitude, and an absolute ban can wound a client; the key is proportionate, policy-compliant reflection in the open. The first option is rigid and ignores the meaning of the gesture, the second hides a boundary issue, and the third applies an irrelevant and discriminatory criterion."
+    },
+    {
+      "id": "thalassar_q05",
+      "category": "Ethics and values",
+      "difficulty": "applied",
+      "question": "A social worker is asked to start counselling the family of a close personal friend, at the friend's request. What is the best response?",
+      "options": [
+        "Accept, because knowing the family gives the worker useful information and saves time.",
+        "Decline the counselling role, explore the request with the friend, and refer to another professional or service where possible, while acknowledging that boundaries can change over time.",
+        "Accept the role, but ask the friend not to tell the rest of the family about the personal relationship.",
+        "Accept the request but charge a lower fee to balance the conflict of interest."
+      ],
+      "answer": 1,
+      "explanation": "Counselling a close friend's family creates a dual relationship that can compromise objectivity, confidentiality and the family's freedom to disagree. Referring on avoids harm; accepting for convenience, hiding the relationship or cutting the fee would only disguise an unresolved conflict of interest."
+    },
+    {
+      "id": "thalassar_q06",
+      "category": "Ethics and values",
+      "difficulty": "core",
+      "question": "Which statement best reflects the ethical principle of social justice in social work?",
+      "options": [
+        "Treat every client exactly the same way, without looking at their circumstances or needs.",
+        "Keep the focus on individual feelings and avoid commenting on laws, policies or institutions.",
+        "Challenge unjust laws, policies and practices, promote fair access to resources, and work with people who are disadvantaged to claim their rights.",
+        "Let clients carry responsibility for navigating structural barriers without the worker getting involved."
+      ],
+      "answer": 2,
+      "explanation": "Social justice commits social workers to equity, rights and structural change, not only to helping individuals adjust. Treating everyone identically ignores unequal starting points, staying neutral about unjust structures leaves oppression untouched, and leaving clients alone with barriers abandons them."
+    },
+    {
+      "id": "thalassar_q07",
+      "category": "Ethics and values",
+      "difficulty": "applied",
+      "question": "In a network meeting, a client from a minority group is repeatedly talked over and the professionals make decisions without asking them. What would an anti-oppressive response do first?",
+      "options": [
+        "Name the power imbalance in the room, advocate for the client's voice, and adapt the process so the client can participate on their own terms.",
+        "Advise the client to speak more assertively next time.",
+        "Ignore the group dynamics so the meeting stays calm and professional.",
+        "Explain to the client that hierarchical cultures are not the worker's concern."
+      ],
+      "answer": 0,
+      "explanation": "Anti-oppressive practice attends to how power operates in the room and takes action to centre the person using the service. Placing the responsibility on the client, ignoring the dynamics or dismissing hierarchy all reproduce the very exclusion that is harming them."
+    },
+    {
+      "id": "thalassar_q08",
+      "category": "Ethics and values",
+      "difficulty": "applied",
+      "question": "Which documentation entry is most consistent with ethical recording in social work?",
+      "options": [
+        "A note describing the client as 'manipulative' and recording only the problems they caused.",
+        "A note completed three weeks later and backdated to the session date.",
+        "A note containing the worker's personal guesses about the client's childhood.",
+        "A concise, timely note that separates observable facts and client statements from professional assessment, includes relevant strengths and records agreed next steps."
+      ],
+      "answer": 3,
+      "explanation": "Ethical records are timely, accurate, relevant and respectful, distinguish fact from interpretation, and are shared with the client where law allows. Labels and one-sided problem lists, backdating and unfounded speculation are inaccurate and can harm clients when others read the file."
+    },
+    {
+      "id": "thalassar_q09",
+      "category": "Ethics and values",
+      "difficulty": "applied",
+      "question": "During a session, a client discloses that a child in their household is being seriously harmed. The worker is bound by mandatory reporting duties. What should they do?",
+      "options": [
+        "Promise not to tell anyone, because the helping relationship comes first.",
+        "Follow the mandatory reporting law and agency procedure, tell the client honestly what the duty requires and what will happen next, and share only the information necessary to protect the child.",
+        "Wait until there is clear proof before filing a report, because a report would be destructive to the family.",
+        "Investigate the family personally before deciding whether the matter is serious enough."
+      ],
+      "answer": 1,
+      "explanation": "Mandatory reporting is a legal duty, and good practice is to act within it transparently so the client knows what is happening and why. Promising silence is impossible to keep and endangers the child, while waiting for certainty or investigating personally can delay protection and exceeds the worker's role."
+    },
+    {
+      "id": "thalassar_q10",
+      "category": "Ethics and values",
+      "difficulty": "challenge",
+      "question": "A competent adult client with stable housing decides to spend their savings on a long-desired trip instead of saving for a new home. The worker thinks this is unwise. What is the most ethically sound response?",
+      "options": [
+        "Tell the client that the service will not help them if they spend the money unwisely.",
+        "Contact the client's family to stop the decision, without the client's consent.",
+        "Respect the client's right to decide, explore the risks and alternatives openly and without pressure, and document the conversation.",
+        "Quietly delay the paperwork so the client has time to reconsider."
+      ],
+      "answer": 2,
+      "explanation": "Competent adults may make decisions the worker considers unwise; self-determination requires exploring risks non-coercively, not controlling the outcome. Conditioning help, secretly involving family or stalling the paperwork are paternalistic forms of interference that damage trust and the client's rights."
+    },
+    {
+      "id": "thalassar_q11",
+      "category": "Ethics and values",
+      "difficulty": "challenge",
+      "question": "A social worker faces an ethical dilemma in which a client's wish for confidentiality conflicts with a duty to protect someone's safety. What does eettinen harkinta (ethical deliberation) require?",
+      "options": [
+        "Following the supervisor's instruction without questioning it, because the supervisor carries the responsibility.",
+        "Choosing the quickest option so that the client is not kept waiting.",
+        "Relying only on personal intuition and past habit.",
+        "Weighing the relevant principles, facts, laws, stakeholders and likely consequences, consulting colleagues or a supervisory or ethics body, choosing the least harmful justified option and documenting the reasoning."
+      ],
+      "answer": 3,
+      "explanation": "Ethical deliberation is a structured, reflective process that combines principles, facts, law and consequences with consultation and documentation. Obedience, speed and intuition alone are not sufficient when fundamental rights and duties clash."
+    },
+    {
+      "id": "thalassar_q12",
+      "category": "Ethics and values",
+      "difficulty": "applied",
+      "question": "A social worker is allocated a client who needs support in a specialist area outside the worker's competence. What is the best response?",
+      "options": [
+        "Acknowledge the limits of one's competence, seek consultation or training, use an interpreter or specialist as needed, and arrange a warm referral where appropriate without abandoning the client.",
+        "Proceed as if competent, because clients rarely notice the difference.",
+        "Refuse any contact with the client and ask for the case to be closed immediately.",
+        "Learn on the client by practising new techniques on them, while avoiding supervision so it is not recorded."
+      ],
+      "answer": 0,
+      "explanation": "Competence is bounded, and the ethical response is to be honest about limits while connecting the client to suitable help. Pretending to be competent and practising unsupervised on the client risk harm, while abruptly refusing contact abandons the client without a handover."
+    },
+    {
+      "id": "thalassar_q13",
+      "category": "Ethics and values",
+      "difficulty": "challenge",
+      "question": "At a multi-agency meeting, a colleague from another service asks you to share full session details about a shared client 'because we are all professionals'. What do salassapito (confidentiality) and osallisuus (participation) require?",
+      "options": [
+        "Share everything, because all the professionals in the meeting are bound by confidentiality.",
+        "Ensure the client knows about the meeting and its purpose, obtain their informed consent where required, bring forward the client's own view and goals, and share only the information necessary for the agreed purpose.",
+        "Share nothing at all and refuse to co-operate across services, to be on the safe side.",
+        "Share only with the agencies the worker thinks are most important and leave the client out of the decision."
+      ],
+      "answer": 1,
+      "explanation": "Confidentiality does not end at the door of a multi-agency meeting: information is shared on a need-to-know basis with a lawful basis or consent, and the client's participation should be safeguarded. Sharing everything breaches data minimisation, refusing all co-operation can harm co-ordination, and deciding without the client excludes them."
+    },
+    {
+      "id": "thalassar_q14",
+      "category": "Crisis work",
+      "difficulty": "core",
+      "question": "Which description best captures psychological first aid (PFA)?",
+      "options": [
+        "A single session in which people are required to recount the traumatic event in detail so they can 'process' it immediately.",
+        "A diagnostic interview used to identify who will develop a psychiatric disorder.",
+        "An evidence-informed, empathic and practical approach that reduces distress and supports safety, calm, connectedness, coping and hope during the hours and days after a crisis.",
+        "A form of therapy that should only be delivered after trauma symptoms have persisted for at least six months."
+      ],
+      "answer": 2,
+      "explanation": "PFA is immediate, practical and non-intrusive support that connects people to what they need and strengthens their own coping. Forced detailed recounting and immediate diagnostic labelling are not PFA, and delaying support by months misunderstands its purpose."
+    },
+    {
+      "id": "thalassar_q15",
+      "category": "Crisis work",
+      "difficulty": "core",
+      "question": "Which sequence best describes the typical phases of a psychological crisis (as described, for example, by Johan Cullberg)?",
+      "options": [
+        "Resolution, reaction, shock, working-through.",
+        "Working-through, shock, reorientation, reaction.",
+        "Reaction, reorientation, shock, working-through.",
+        "Shock, reaction, working-through, reorientation."
+      ],
+      "answer": 3,
+      "explanation": "Crisis reactions typically move from shock and disbelief, through a reaction phase of strong emotion and possible disorganisation, into working-through and reorientation. The other sequences reverse or scramble these phases and do not match the typical progression."
+    },
+    {
+      "id": "thalassar_q16",
+      "category": "Crisis work",
+      "difficulty": "core",
+      "question": "A client says life feels pointless and hints that they 'won't be around much longer'. What is the best next step?",
+      "options": [
+        "Ask directly, calmly and plainly whether they are having thoughts of suicide, using clear words such as 'Are you having thoughts of ending your life?'",
+        "Avoid the word suicide so that you do not plant the idea in the client's mind.",
+        "Wait several months to build stronger rapport before asking about suicide.",
+        "Ask only whether someone else in their family has felt this way."
+      ],
+      "answer": 0,
+      "explanation": "Asking directly does not increase suicidal thoughts; it gives permission to talk and provides information needed to keep the person safe. Avoiding the word leaves dangerous ambiguity, waiting delays help, and asking about someone else misses the actual risk."
+    },
+    {
+      "id": "thalassar_q17",
+      "category": "Crisis work",
+      "difficulty": "applied",
+      "question": "Which approach is most consistent with safe suicide risk assessment?",
+      "options": [
+        "Rely on one indirect question such as 'You're not thinking of doing anything silly, are you?'",
+        "Ask directly and plainly about thoughts of suicide, their frequency, plans, intent and timeframe, and also ask about protective factors and supports, without describing or detailing methods.",
+        "Assess risk once at the first meeting and do not repeat the questions, to avoid distressing the client.",
+        "Ask for detailed information about any methods the client has considered."
+      ],
+      "answer": 1,
+      "explanation": "Safe assessment is direct, structured and repeated over time as risk fluctuates, balancing risk factors with protective factors. Indirect questions invite denial, assessing only once misses change, and asking for details of methods is unnecessary and unsafe."
+    },
+    {
+      "id": "thalassar_q18",
+      "category": "Crisis work",
+      "difficulty": "applied",
+      "question": "Which set of elements belongs in a collaborative safety plan?",
+      "options": [
+        "Warning signs, things the person can do themselves to cope, people and places that help them feel safe or distracted, support people to contact, crisis line and emergency numbers, and steps to make the environment safer.",
+        "A written promise signed by the client that they will not harm themselves, with no further plan.",
+        "A list of the worker's own solutions, kept by the worker and not shared with the client.",
+        "A diagnosis, a risk score and a date for discharge."
+      ],
+      "answer": 0,
+      "explanation": "A safety plan is a practical, written, client-owned list of warning signs, coping strategies, supports, crisis contacts and means-safety steps. No-suicide contracts have no evidence of effectiveness, a hidden professional plan is not collaborative, and diagnosis or scores are not safety plans."
+    },
+    {
+      "id": "thalassar_q19",
+      "category": "Crisis work",
+      "difficulty": "applied",
+      "question": "What does 'means safety' mean in suicide prevention?",
+      "options": [
+        "Hiding all information about support from the client so that they cannot be harmed by it.",
+        "Telling the client to rely on willpower instead of changing anything in their environment.",
+        "A legal restriction that only courts can impose, with no role for the worker.",
+        "Working collaboratively with the person, and with a trusted helper if the person consents, to put time and distance between them and items or situations that could be used to self-harm, while respecting their dignity."
+      ],
+      "answer": 3,
+      "explanation": "Means safety is a concrete, collaborative measure — such as having a trusted person help lock away or temporarily remove means — and is one of the strongest evidence-based suicide-prevention practices. Withholding support and relying on willpower are not means safety, and courts are not required for it."
+    },
+    {
+      "id": "thalassar_q20",
+      "category": "Crisis work",
+      "difficulty": "applied",
+      "question": "A client in crisis is shouting, pacing and refusing to sit down. Which approach best reflects de-escalation?",
+      "options": [
+        "Match their volume to show you are in charge and order them to sit down immediately.",
+        "Approach quickly and take hold of their arm so that they cannot hurt themselves or others.",
+        "Reduce stimulation, keep a calm and respectful tone and safe physical distance, acknowledge their feelings in short clear sentences, offer simple choices, and make sure help is nearby.",
+        "Threaten them with consequences first so that they know who is in control."
+      ],
+      "answer": 2,
+      "explanation": "De-escalation works by lowering stimulation and threat, validating feelings and restoring a sense of control through clear choices and calm presence. Matching volume or issuing orders, early physical contact and threats tend to escalate rather than calm."
+    },
+    {
+      "id": "thalassar_q21",
+      "category": "Crisis work",
+      "difficulty": "core",
+      "question": "A client is panicking and starting to dissociate, saying they feel far away from the room. What is the most helpful immediate response?",
+      "options": [
+        "Ask them to describe the worst part of a traumatic memory in detail right now.",
+        "Speak calmly, orient them to the present and guide them to use their senses — for example naming things they can see, feeling their feet on the floor or holding something cool — to help them return to the here and now.",
+        "Leave them alone for a while so that they can pull themselves together.",
+        "Tell them to snap out of it and stop being dramatic."
+      ],
+      "answer": 1,
+      "explanation": "Grounding techniques use the senses and the present environment to help a person who is dissociating or panicking reconnect to here and now. Detailed trauma narrative work is not appropriate during acute dissociation, leaving them alone is unsafe, and shaming escalates distress."
+    },
+    {
+      "id": "thalassar_q22",
+      "category": "Crisis work",
+      "difficulty": "applied",
+      "question": "In the first days after a distressing event, which response is most consistent with good crisis work?",
+      "options": [
+        "Provide practical, calm support: help people feel safe, connected and able to cope, normalise common acute stress reactions, offer information and arrange follow-up, without forcing everyone to talk through the event in detail.",
+        "Require every survivor to attend a single-session psychological debriefing in which they describe the event in detail.",
+        "Encourage people to use alcohol to sleep and to avoid mentioning the event to anyone.",
+        "Tell everyone that they will certainly develop a serious disorder so that they are prepared."
+      ],
+      "answer": 0,
+      "explanation": "In the immediate aftermath, practical support, safety, connection and normalising acute stress are helpful, with follow-up and no pressure to recount details. Mandatory single-session debriefing is not recommended, alcohol is harmful, and predicting a disorder for everyone is inaccurate and frightening."
+    },
+    {
+      "id": "thalassar_q23",
+      "category": "Crisis work",
+      "difficulty": "challenge",
+      "question": "Which feature most clearly distinguishes an acute crisis reaction from ordinary grief after a loss?",
+      "options": [
+        "Tearfulness and sadness when reminded of the person who died.",
+        "Missing the person and wanting to hear their voice.",
+        "Taking part in remembrance rituals and finding them painful.",
+        "A collapse of usual coping, persistent disorganisation and helplessness, or serious risk to safety or functioning — for example suicidal thoughts or an inability to meet basic needs — that requires crisis support."
+      ],
+      "answer": 3,
+      "explanation": "Grief can be intense and painful, and sadness, longing and difficulty with rituals are common and not automatically a crisis. A crisis is distinguished by the breakdown of coping, disorganisation and threat to safety or basic functioning, which calls for crisis support alongside grief-sensitive care."
+    },
+    {
+      "id": "thalassar_q24",
+      "category": "Crisis work",
+      "difficulty": "core",
+      "question": "In Finland, which option correctly pairs generic sources of urgent crisis help?",
+      "options": [
+        "The emergency number 112 for immediate danger to life or safety, and a national crisis chat or crisis helpline for urgent emotional support and talk.",
+        "112 for emotional support, and social media comments for immediate danger.",
+        "A dental helpline for emergencies, with no chat or crisis line available.",
+        "Calling the client's employer first in every situation."
+      ],
+      "answer": 0,
+      "explanation": "In Finland, 112 is the general emergency number for immediate danger, while crisis chats and helplines offer urgent emotional support and can be used alongside it. The second option reverses the roles and relies on social media, the third names an irrelevant service, and the fourth is neither urgent nor appropriate."
+    },
+    {
+      "id": "thalassar_q25",
+      "category": "Crisis work",
+      "difficulty": "challenge",
+      "question": "A school social worker notices signs of acute suicide risk in a pupil during a conversation. What does 'duty to act within one's role' mean?",
+      "options": [
+        "Ignore the signs because the worker is not a therapist and only therapy can address risk.",
+        "Wait until the next scheduled pupil welfare meeting to decide what to do.",
+        "Stay calm and ensure the pupil is not left alone if risk is immediate, ask directly about risk, and escalate without delay to the appropriate safeguarding route — guardians and emergency health or crisis services as needed — transparently, documenting and following up.",
+        "Promise the pupil absolute secrecy and take over long-term therapy outside the worker's role."
+      ],
+      "answer": 2,
+      "explanation": "Duty to act within one's role means responding safely and promptly within one's competence: direct inquiry, supervision and escalation to guardians, health or emergency services when needed, and follow-up. Passivity abandons the pupil, while secrecy and practising beyond one's role are unsafe and unethical."
+    },
+    {
+      "id": "thalassar_q26",
+      "category": "Crisis work",
+      "difficulty": "applied",
+      "question": "After several months of crisis sessions, a social worker notices intrusive thoughts, broken sleep and dread before work. What is the most professional response?",
+      "options": [
+        "Keep it hidden, because experiencing stress is a sign of personal weakness.",
+        "Recognise these as possible signs of vicarious trauma or secondary traumatic stress, seek supervision or debriefing, use self-care and workload adjustments, and maintain healthy boundaries — discussing client details only in appropriate confidential settings.",
+        "Post detailed client stories on social media to release the tension.",
+        "Cancel all self-care and take on more crisis cases to become hardened to it."
+      ],
+      "answer": 1,
+      "explanation": "Vicarious trauma and secondary traumatic stress are recognised occupational hazards of crisis work, and the professional response is supervision, support, boundaries and workload care. Hiding distress leads to burnout and poorer care, posting client stories breaches confidentiality, and increasing exposure without support is harmful."
+    }
+  ]
+}

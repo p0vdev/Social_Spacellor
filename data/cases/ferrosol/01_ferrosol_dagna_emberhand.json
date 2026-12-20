@@ -1,0 +1,711 @@
+{
+  "id": "ferrosol_dagna_emberhand",
+  "name": "Dagna Emberhand",
+  "planetId": "ferrosol",
+  "role": "rehabilitation",
+  "species": "Forgari",
+  "pronouns": "she/her",
+  "ageStage": "Foundry smelter operator, mid-career",
+  "tagline": "She can bank a furnace in her sleep — it's the sleeping she can't do without a cup.",
+  "summary": "Dagna has worked the smelter floor for twenty-two years and is proud of being the one who shows up. Lately she needs emberbrew to fall asleep after late shifts and to keep pace with the next one. Her partner Hesk and daughter Mira are worried; Dagna has come for her sleep and is not yet sure she wants to give up the cup.",
+  "portrait": {
+    "body": "bean",
+    "limbs": "stubby",
+    "eyes": "lantern",
+    "mouth": "soft",
+    "pattern": "scales",
+    "primary": "#b5653d",
+    "secondary": "#4a2c22",
+    "accent": "#ffb347"
+  },
+  "situation": {
+    "developmentalStage": "Mid-adulthood: long-serving guild worker renegotiating her relationship with work, sleep and family roles.",
+    "serviceNeeds": [
+      "Withdrawal and harm-reduction support alongside forge health services",
+      "Sleep routine and health check",
+      "Family communication and rebuilding trust at home",
+      "Peer recovery and a sustainable shift routine"
+    ],
+    "preventionLevel": "indicated",
+    "wishes": [
+      "Sleep through the night without emberbrew",
+      "Keep her place on the smelter floor and her guild standing",
+      "Be present again at the family table instead of surviving until the next shift",
+      "Feel steady in the morning without needing a cup to start the day"
+    ],
+    "biological": "Sleeps only a few broken hours after late shifts; uses emberbrew to wind down and fall asleep, and lies awake with a racing heart when she skips it. Tired by afternoon, appetite irregular, no diagnosed condition.",
+    "psychological": "Proud, stoic and ashamed of needing anything; ambivalent rather than in denial. Fears being seen as weak by her guild and as a failure by her family, yet is relieved that someone finally asked.",
+    "social": "Guild smelter worker with strong crew ties and a culture that treats emberbrew as an open secret. Partner Hesk and daughter Mira are worried; the family has stopped talking about the cups rather than about each other. Steady income, good practical resources.",
+    "riskFactors": [
+      "Sleep debt and reliance on emberbrew to function across shift work",
+      "Secrecy and guild stigma around asking for help",
+      "Withdrawal discomfort after previous abrupt attempts to stop",
+      "Worry and growing distance at home"
+    ],
+    "protectiveFactors": [
+      "Strong guild identity, steady employment and income",
+      "Caring partner and daughter; Hesk noticed and raised concern",
+      "She initiated contact herself and wants her sleep back",
+      "Existing health service at the forge clinic"
+    ],
+    "strengths": [
+      "Reliable, practical and honest once she trusts someone",
+      "Deep knowledge of her body and shift routine",
+      "Long-standing guild relationships she can draw on",
+      "Warm, dry humour that surfaces when she feels respected"
+    ]
+  },
+  "hidden": { "trust": 30, "needs": 55, "risk": 62, "motivation": 48, "resources": 58 },
+  "methods": ["Motivational interviewing", "Harm reduction", "Sleep routine support", "Health check liaison", "Withdrawal support with health services", "Peer recovery", "Relapse prevention"],
+  "political": { "isLeader": false, "stakes": "Dagna's recovery plays out inside Ferrosol's guild culture of silence around emberbrew; progress in ordinary foundry families gives weight to arguments for funded recovery services in the Foundry Safety Pact debate." },
+  "sessions": [
+    {
+      "id": "s1",
+      "visit": 1,
+      "title": "First meeting: The ember that won't cool",
+      "kind": "initial",
+      "durationMin": 60,
+      "summary": "Dagna asks for help sleeping and is wary of being asked to give up emberbrew.",
+      "requestMessage": "Spacellor — the guild clerk said you're the one who listens without writing it on the shift board. I haven't slept properly in three moons and Hesk is worried. I'll come and talk, but I'm not promising to pour my emberbrew down the vent. — Dagna Emberhand",
+      "requires": { "session": null, "flagsAll": [], "flagsAny": [], "notFlags": [], "minTrust": null, "maxTrust": null },
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "client",
+          "text": "I'm not here because I think I'm broken. I'm here because I haven't slept properly in three moons, and the emberbrew I take after late shift is the only thing that shuts my head up. My Hesk says I should talk to someone. So — I'm talking. But I'm not promising to stop.",
+          "options": [
+            {
+              "text": "You're here for your sleep, and you're not willing to hand me your emberbrew on the first night. That sounds like someone who knows what she needs and is careful about what she promises.",
+              "quality": "best",
+              "score": 5,
+              "method": "Reflecting ambivalence (MI)",
+              "effects": { "trust": 8, "needs": 5, "motivation": 5 },
+              "setFlags": ["named_brew_openly"],
+              "feedback": "Reflecting both sides of Dagna's ambivalence honours her autonomy, lowers defensiveness and lets her say more without feeling cornered.",
+              "next": "n2"
+            },
+            {
+              "text": "You came here on your own steam, Dagna. For someone raised in a guild that says 'keep showing up and don't make a fuss', walking through this door is not nothing.",
+              "quality": "good",
+              "score": 3,
+              "method": "Affirmation (MI)",
+              "effects": { "trust": 5, "motivation": 3 },
+              "feedback": "Affirming the step she has taken builds confidence, though it does not yet reflect the ambivalence she has just put on the table.",
+              "next": "n2"
+            },
+            {
+              "text": "Let's start with facts. Exactly how many cups of emberbrew do you have a day, and at what times?",
+              "quality": "good",
+              "score": 2,
+              "method": "Direct assessment",
+              "effects": { "trust": 1, "needs": 4 },
+              "feedback": "A focused assessment is reasonable, but leading with quantities can feel like an audit before Dagna has decided what she wants from you.",
+              "next": "n2"
+            },
+            {
+              "text": "Emberbrew is harming your health and your family. The only answer is to stop cold tonight, before you go back on shift.",
+              "quality": "harmful",
+              "score": -3,
+              "method": "Confrontational advice-giving",
+              "effects": { "trust": -8, "needs": -4, "motivation": -6 },
+              "feedback": "Dagna has already told you she is not promising to stop; prescribing abstinence ignores her ambivalence and her safety, and invites her to shut down.",
+              "next": "n2"
+            },
+            {
+              "text": "You build your day around shifts and furnaces. What does your week look like — and when do you first reach for the brew?",
+              "quality": "good",
+              "score": 2,
+              "method": "Functional assessment / curious open questions",
+              "effects": { "needs": 5, "trust": 1, "resources": 2 },
+              "feedback": "This gathers useful functional information without judgement; it sits alongside reflection rather than replacing it.",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "client",
+          "text": "It started as a guild custom. A cup after the furnace is banked, everyone does it. Now it's two, sometimes three, just to get from the gates to my bunk. If I don't, I lie there with my heart going like a bellows and the whole day spinning. The only thing that helps is another cup.",
+          "options": [
+            {
+              "text": "Thank you for telling me. Needing it to sleep, and lying awake without it, both make sense for a body that has been running hot for years.",
+              "quality": "best",
+              "score": 4,
+              "method": "Validation and gentle psychoeducation",
+              "effects": { "trust": 6, "needs": 5, "motivation": 3 },
+              "setFlags": ["named_brew_openly"],
+              "feedback": "Normalising her experience without minimising the risk helps Dagna feel understood and explains the sleep cycle in plain terms.",
+              "next": "n3"
+            },
+            {
+              "text": "Could we map the last hour before bed together — what you eat, what light you see, what's on your mind? A simple wind-down diary for a week would tell us where to start.",
+              "quality": "best",
+              "score": 4,
+              "method": "Functional assessment and self-monitoring",
+              "effects": { "trust": 2, "needs": 6, "resources": 4 },
+              "setFlags": ["sleep_diary_agreed"],
+              "feedback": "A concrete, low-burden self-monitoring task gives Dagna useful data and an active role, which supports motivation.",
+              "next": "n3"
+            },
+            {
+              "text": "What else has the brew quietly taken from you — evenings with Hesk and Mira, mornings you can actually remember?",
+              "quality": "best",
+              "score": 4,
+              "method": "Optimism and values exploration",
+              "effects": { "trust": 4, "needs": 5, "motivation": 6 },
+              "feedback": "Inviting Dagna to notice the gap between the brew and what she values evokes her own reasons for change rather than yours.",
+              "next": "n3"
+            },
+            {
+              "text": "Honestly? Everyone on Ferrosol has a cup after shift. If it's only about sleep, you're probably worrying too much.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Normalising without exploring risk",
+              "effects": { "trust": 3, "needs": -2, "risk": 4 },
+              "feedback": "Echoing 'everyone does it' may briefly make Dagna feel less alone, but it minimises the pattern she brought here and leaves the risk unexamined.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "speaker": "client",
+          "text": "You're not going to tell me to pour it all down the vent, are you? Because I've tried that. By the third night I was shaking, and I went back to it with my tail between my legs. I don't think I could stand failing again with everyone watching.",
+          "options": [
+            {
+              "text": "Nobody's pouring anything down the vent today. You know what you've tried and why it was hard. What would a smaller, steadier change look like this week — with a health check at the forge clinic to keep an eye on you?",
+              "quality": "best",
+              "score": 5,
+              "method": "MI: autonomy support and small-step goal setting",
+              "effects": { "trust": 5, "needs": 5, "motivation": 6, "resources": 3 },
+              "setFlags": ["chose_gradual_change"],
+              "feedback": "Respecting her past experience, offering a gradual option and linking her to health monitoring turns a feared ultimatum into a doable first step.",
+              "next": "end"
+            },
+            {
+              "text": "If stopping cold is unsafe for you, we can focus on keeping you safer while you cut back: spacing the cups, eating before you sleep, and seeing the forge clinic before anything changes.",
+              "quality": "good",
+              "score": 4,
+              "method": "Harm reduction",
+              "effects": { "trust": 3, "needs": 6, "risk": -4, "resources": 4 },
+              "feedback": "Harm reduction meets Dagna where she is and reduces risk without demanding abstinence; alone it is slightly less motivating than asking her for her own next step.",
+              "next": "end"
+            },
+            {
+              "text": "You mentioned Hesk noticed. What would it mean to let him in on this plan, just the part he needs to know so he stops being afraid?",
+              "quality": "good",
+              "score": 3,
+              "method": "Support network mobilisation",
+              "effects": { "trust": 2, "resources": 5, "needs": 3 },
+              "feedback": "Bringing in a trusted person supports sustainability and lowers secrecy, though it works best after a plan exists for Hesk to support.",
+              "next": "end"
+            },
+            {
+              "text": "I'll book you into the foundry withdrawal ward for next week. They'll manage the taper for you, so you don't have to.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Premature referral / deciding for the client",
+              "effects": { "trust": -4, "needs": 1, "motivation": -2 },
+              "feedback": "A withdrawal service may well be useful, but arranging it without Dagna's agreement repeats the 'everyone watching' fear and tells her she cannot decide for herself.",
+              "next": "end"
+            },
+            {
+              "text": "Anything you tell me stays between us, no matter what. There's no need to tell Hesk or the clinic anything at all.",
+              "quality": "harmful",
+              "score": -3,
+              "method": "Overpromising confidentiality",
+              "effects": { "trust": 2, "risk": 7, "needs": -3 },
+              "feedback": "This misstates the limits of confidentiality and colludes with secrecy. Dagna needs to know that health information is shared with her consent and that serious risk would change what you must do.",
+              "next": "end"
+            }
+          ]
+        },
+        "end": {
+          "end": true,
+          "speaker": "client",
+          "text": "A smaller change, a health check, and nobody watching me fail. All right, Dagna. I'll bring the wind-down diary back and we can see what it says."
+        }
+      },
+      "outcomes": {
+        "strong": "Dagna leaves with her ambivalence named rather than argued away. She has agreed to a wind-down diary and a health check, and she named a smaller, steadier change as her own idea. On the step outside she pauses to look at the diary pages as if they were a tool, not a verdict.",
+        "mixed": "Dagna talks, and some of it lands, but she leaves with the plan half-formed. She takes the diary with her, though she is unsure whether she will use it, and the question of how quickly to cut back is still open.",
+        "poor": "Dagna leaves feeling got at rather than heard. She keeps her coat buttoned and her answers short, and it is far from certain she will come back — or that she will tell anyone else at the forge that she tried."
+      },
+      "debrief": {
+        "method": "Motivational interviewing (OARS), validation, functional assessment and harm reduction",
+        "whatWentWell": "Reflecting ambivalence helped Dagna say the difficult thing without being labelled. Asking about triggers and the hour before bed gave her a concrete, low-burden experiment and connected her to health monitoring with her consent.",
+        "alternatives": "Opening with quantities or labels, prescribing immediate abstinence, overpromising secrecy or booking a ward without her agreement would each have raised defensiveness. Where a worker catches themselves wanting to 'fix' quickly, the alternative is to return to an open question about what Dagna wants for her mornings.",
+        "theory": "Motivational interviewing treats ambivalence as normal and works with the person's own reasons for change. Harm reduction accepts that people make changes gradually and prioritises safety over abstinence. Functional assessment links triggers, routine and sleep to the behaviour, while only health staff assess withdrawal risk; social workers do not diagnose."
+      },
+      "documentation": {
+        "bio": {
+          "observations": ["bio_obs_sleep_disturbance", "bio_obs_substance_use"],
+          "needs": ["bio_need_sleep_routine", "bio_need_health_check", "bio_need_withdrawal_support"],
+          "protective": [],
+          "risks": ["bio_risk_substance_harm", "bio_risk_withdrawal"],
+          "planned": ["bio_plan_health_check", "bio_plan_withdrawal_support"]
+        },
+        "psych": {
+          "observations": ["psy_obs_shame_self_blame"],
+          "needs": [],
+          "protective": ["psy_pro_help_seeking", "psy_pro_values"],
+          "risks": [],
+          "planned": ["psy_plan_motivational_work"]
+        },
+        "social": {
+          "observations": ["soc_obs_work_study_stress"],
+          "needs": [],
+          "protective": ["soc_pro_family_support", "soc_pro_culture"],
+          "risks": ["soc_risk_stigma"],
+          "planned": []
+        },
+        "feedback": "Picks reflect what the first session actually shows: sleep disturbance linked to emberbrew after shifts, withdrawal discomfort after abrupt stops, shame and stigma, but also help-seeking, family support and a strong guild identity to build on. No diagnosis is recorded, and a health check and withdrawal support are planned with health services."
+      }
+    },
+    {
+      "id": "s2",
+      "visit": 2,
+      "title": "Return: The taper and the tea kettle",
+      "kind": "return",
+      "durationMin": 60,
+      "summary": "Dagna reviews the diary and health check, meets guild stigma and plans a steady taper.",
+      "requestMessage": "I did the health check — the forge clinic medic is kinder than I expected. I've got the diary pages too, even the ones I'd rather not show anyone. Same time this week? — Dagna",
+      "requires": { "session": "s1", "flagsAll": [], "flagsAny": [], "notFlags": [], "minTrust": null, "maxTrust": null },
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "client",
+          "text": "I kept the diary, mostly. Some nights it was one cup, some nights three. And I'll say it plainly: I'm not sure I want to stop the brew altogether. I want to stop needing it the way I need it now.",
+          "textVariants": [
+            {
+              "when": { "flagsAll": ["chose_gradual_change"] },
+              "text": "I did the health check like we said. The forge clinic medic was kinder than I expected. She said cutting down slowly is safer for me than another cold stop, and she'll see me every week while I do it. The wind-down diary was eye-opening too: I was having my first cup standing at the stove, still in my boots, before I'd even sat down."
+            },
+            {
+              "when": { "flagsAll": ["sleep_diary_agreed"], "notFlags": ["chose_gradual_change"] },
+              "text": "I kept the diary — most nights, anyway. Some nights it was one cup, some nights three. One thing it showed me: my first cup happens standing at the stove, still in my boots, before I've even sat down."
+            }
+          ],
+          "options": [
+            {
+              "text": "You came back, and you kept the diary even on the nights it wasn't pretty. What did you notice about the hour before you first reach for the brew?",
+              "quality": "good",
+              "score": 4,
+              "method": "Affirmation and open questions (OARS)",
+              "effects": { "trust": 5, "needs": 4, "motivation": 4 },
+              "feedback": "Affirming the effort and asking an open question keeps Dagna exploring her own pattern rather than reporting to an authority.",
+              "next": "n2"
+            },
+            {
+              "text": "You wanted to stop needing it the way you need it now. That's a clear goal — not 'never again', but 'not like this'. What would 'not like this' look like on a normal Thursday?",
+              "quality": "best",
+              "score": 4,
+              "method": "MI: clarifying goals and eliciting change talk",
+              "effects": { "trust": 5, "needs": 3, "motivation": 6 },
+              "feedback": "Picking up Dagna's own wording turns a vague wish into a concrete, achievable picture and strengthens change talk.",
+              "next": "n2"
+            },
+            {
+              "text": "The first cup happens before you've sat down. What need is that cup meeting — warmth, quiet, a signal that the shift is over?",
+              "quality": "best",
+              "score": 4,
+              "method": "Functional analysis of triggers",
+              "effects": { "trust": 3, "needs": 6, "motivation": 3 },
+              "feedback": "Understanding the function of the first cup opens the door to a substitute ritual that meets the same need without the risks.",
+              "next": "n2"
+            },
+            {
+              "text": "How many cups in total this week? I need the exact number to measure whether this is working.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Premature quantification / external control",
+              "effects": { "trust": -3, "needs": 1, "motivation": -2 },
+              "feedback": "Turning the conversation into a league table makes Dagna perform for you and hides the bad nights. Monitoring is useful when she owns it, so it needs to stay collaborative and low-key.",
+              "next": "n2"
+            },
+            {
+              "text": "You chose a steady taper with the forge clinic watching over your health. What did the medic say about pacing it — and what are you meant to watch out for?",
+              "quality": "best",
+              "score": 5,
+              "method": "Harm reduction and withdrawal monitoring with health services",
+              "effects": { "trust": 5, "needs": 6, "risk": -5, "resources": 4 },
+              "setFlags": ["taper_with_health_service"],
+              "when": { "flagsAll": ["chose_gradual_change"] },
+              "feedback": "Withdrawal can be medically risky, so linking the taper explicitly to the clinic's monitoring is the safest and most empowering option here.",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "client",
+          "text": "Hesk has stopped asking if I've had a cup. I think he's afraid of the answer. And I don't like the thought of being the one who needs the forge clinic every week — folk talk, and the guild hall has long ears.",
+          "options": [
+            {
+              "text": "So part of the weight is the watching — being seen as someone who needs help, when your whole life has been about being the one who shows up.",
+              "quality": "best",
+              "score": 4,
+              "method": "Reflecting feeling and normalising shame",
+              "effects": { "trust": 6, "needs": 5, "risk": -2 },
+              "feedback": "Naming the shame without judging it lets Dagna feel known and loosens the guild code of silence that feeds secrecy.",
+              "next": "n3"
+            },
+            {
+              "text": "There's a recovery circle of foundry hands that meets in the old bathhouse — people who've been where you are, and it stays between them. Would you like me to introduce you to a peer mentor?",
+              "quality": "best",
+              "score": 4,
+              "method": "Peer recovery referral",
+              "effects": { "trust": 3, "resources": 6, "motivation": 3 },
+              "setFlags": ["peer_mentor_contacted"],
+              "feedback": "Peer recovery offers credible, non-clinical support from people who share Dagna's world, which is especially powerful where guild stigma is high.",
+              "next": "n3"
+            },
+            {
+              "text": "Would it help to plan how you talk to Hesk? Not the whole story — just the part he needs so he can stop being afraid and be on your side.",
+              "quality": "good",
+              "score": 4,
+              "method": "Family communication planning",
+              "effects": { "trust": 4, "resources": 5, "risk": -2, "needs": 3 },
+              "setFlags": ["family_conversation_planned"],
+              "feedback": "Coaching a first conversation lowers secrecy and mobilises Dagna's closest support; it should stay her choice what she shares.",
+              "next": "n3"
+            },
+            {
+              "text": "If folk talk, let them. Real guild folk respect someone who keeps working and keeps her head down.",
+              "quality": "mixed",
+              "score": 2,
+              "method": "Strengths reframing without addressing stigma",
+              "effects": { "trust": 2, "motivation": 2, "needs": 1 },
+              "feedback": "Appealing to her resilience can encourage her, but it leaves the stigma untouched and may reinforce the silence that makes her isolation worse.",
+              "next": "n3"
+            },
+            {
+              "text": "I can keep the clinic visits completely off your guild record. Nobody will ever know you were there.",
+              "quality": "harmful",
+              "score": -3,
+              "method": "Overpromising and colluding with secrecy",
+              "effects": { "trust": 2, "risk": 5, "needs": -3 },
+              "feedback": "You cannot promise what other services record, and secrecy framing feeds shame. The honest approach is to explain what is shared, with her consent, and why.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "speaker": "client",
+          "text": "And what if I slip? The medic says there will be bad nights. Hesk would be crushed, and I'd be back at the start with everyone watching.",
+          "options": [
+            {
+              "text": "A slip isn't the end of the taper. Could we write a plan now for a bad night — who you ring, what you do before a second cup, and how you get back on track the next day?",
+              "quality": "best",
+              "score": 5,
+              "method": "Relapse prevention planning",
+              "effects": { "trust": 3, "needs": 6, "risk": -4, "motivation": 5 },
+              "feedback": "A written if–then plan normalises setbacks and makes them less likely to become a full return to old patterns; having it before the bad night is key.",
+              "next": "end"
+            },
+            {
+              "text": "On a bad night, what could stand in for emberbrew for the first twenty minutes — a kettle of spiced tea, a hot foot-soak, stepping outside for five slow breaths?",
+              "quality": "good",
+              "score": 4,
+              "method": "Coping routine and substitution",
+              "effects": { "needs": 5, "motivation": 3, "resources": 2 },
+              "feedback": "Offering concrete, culturally familiar substitutes gives the craving somewhere to go; it works best combined with a plan for who to contact.",
+              "next": "end"
+            },
+            {
+              "text": "A craving rises and passes like furnace heat. Could we practise noticing it, riding it for ten minutes, and deciding nothing in that window?",
+              "quality": "good",
+              "score": 4,
+              "method": "Cognitive-behavioural urge surfing and psychoeducation",
+              "effects": { "needs": 4, "risk": -3, "motivation": 3 },
+              "feedback": "Urge surfing teaches Dagna that cravings are time-limited and need not be obeyed, building a sense of control without confrontation.",
+              "next": "end"
+            },
+            {
+              "text": "You mentioned Hesk. Should we bring him in on the plan, just for the bad nights, so he knows what to do instead of looking worried?",
+              "quality": "good",
+              "score": 3,
+              "method": "Network involvement with consent",
+              "effects": { "trust": 2, "resources": 4, "risk": -1 },
+              "setFlags": ["family_conversation_planned"],
+              "feedback": "With Dagna's consent, a partner can become a calm ally in a relapse plan; without her lead it could feel like surveillance.",
+              "next": "end"
+            },
+            {
+              "text": "No cups at all from tonight, and that's the agreement. Half-measures are what got you here. If you slip, you'll have let yourself down.",
+              "quality": "poor",
+              "score": -2,
+              "method": "All-or-nothing goal setting and shaming",
+              "effects": { "trust": -4, "risk": 3, "motivation": -4 },
+              "feedback": "An imposed zero-tolerance rule ignores withdrawal risk and Dagna's own goal. Linking a slip to shame makes her more likely to hide it and abandon the plan.",
+              "next": "end"
+            }
+          ]
+        },
+        "end": {
+          "end": true,
+          "speaker": "client",
+          "text": "So we put the kettle on before the second cup, and Hesk gets a job on bad nights instead of a worry. And the clinic keeps an eye on me. I can work with that."
+        }
+      },
+      "outcomes": {
+        "strong": "Dagna leaves with a taper that is hers and a health service keeping watch. She has a substitute ritual, people to ring on a hard night, and a way to talk to Hesk that makes him an ally rather than a judge.",
+        "mixed": "Some pieces of the plan stick and others stay vague. Dagna is still weighing whether to lean on the clinic, the peer circle or Hesk, and a bad night could still catch her without a plan she trusts.",
+        "poor": "Dagna leaves with the plan feeling like a set of rules laid on her. The shame she came in with is louder than when she arrived, and she is more likely to hide a hard night than to ring anyone."
+      },
+      "debrief": {
+        "method": "Motivational interviewing, harm reduction with health-service monitoring, relapse prevention planning and peer recovery linking",
+        "whatWentWell": "The worker stayed with Dagna's own goal ('not like this') and linked the taper to the forge clinic, since withdrawal risk belongs to health professionals. Naming guild shame and offering peer recovery and family communication addressed the social side of the pattern.",
+        "alternatives": "Asking for exact cup counts, imposing zero tolerance, or promising that clinic visits could be hidden would have undermined trust and safety. A slip can be met with curiosity and a return to the plan rather than a verdict.",
+        "theory": "Relapse prevention uses antecedents, high-risk situations and if–then plans to keep a lapse from becoming a collapse. Harm reduction prioritises reducing harm without requiring abstinence. Peer recovery works through credibility and mutual identification, and family communication planning reduces secrecy that sustains substance-related harm."
+      },
+      "documentation": {
+        "bio": {
+          "observations": ["bio_obs_substance_use", "bio_obs_low_energy"],
+          "needs": ["bio_need_withdrawal_support", "bio_need_sleep_routine"],
+          "protective": ["bio_pro_reduced_substance_use", "bio_pro_healthcare_contact"],
+          "risks": ["bio_risk_sleep_problems"],
+          "planned": ["bio_plan_withdrawal_support"]
+        },
+        "psych": {
+          "observations": ["psy_obs_shame_self_blame"],
+          "needs": ["psy_need_coping_skills"],
+          "protective": ["psy_pro_motivation"],
+          "risks": ["psy_risk_substance_cravings"],
+          "planned": ["psy_plan_coping_strategies", "psy_plan_urge_plan"]
+        },
+        "social": {
+          "observations": [],
+          "needs": [],
+          "protective": ["soc_pro_family_support", "soc_pro_community"],
+          "risks": ["soc_risk_stigma"],
+          "planned": ["soc_plan_community_referral"]
+        },
+        "feedback": "The record notes emberbrew use and low energy alongside a health check, monitored withdrawal and reduced use as protective developments. Cravings and shame are risks to watch; peer recovery, coping plans and family communication are the planned supports."
+      }
+    },
+    {
+      "id": "s3",
+      "visit": 3,
+      "title": "Return: A place at the table",
+      "kind": "return",
+      "durationMin": 60,
+      "summary": "Dagna consolidates a new routine, prepares for the guild feast and plans a step-down.",
+      "requestMessage": "Two cups this week, down from... well, a lot. Hesk came with me to the clinic once and sat outside the whole time. The spiced tea kettle has become a family joke. I want to talk about how to keep this going — especially with the guild feast coming. — Dagna",
+      "requires": { "session": "s2", "flagsAll": [], "flagsAny": [], "notFlags": [], "minTrust": null, "maxTrust": null },
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "client",
+          "text": "I had two cups this week, down from... well, a lot. Hesk came with me to the forge clinic once and sat outside the whole time. The spiced tea kettle has become a bit of a joke at home. It's not fixed. But I slept without being knocked out, and that's new.",
+          "textVariants": [
+            {
+              "when": { "flagsAll": ["taper_with_health_service"] },
+              "text": "Two cups this week, down from... well, a lot. The forge clinic medic says my taper is on track, and Hesk came with me once and sat outside the whole time. The spiced tea kettle has become a bit of a joke at home. I'm not fixed. But I slept without being knocked out, and that's new."
+            },
+            {
+              "when": { "flagsAll": ["family_conversation_planned"] },
+              "text": "Two cups this week, down from... well, a lot. I talked to Hesk the way we planned — not the whole story, just enough so he stopped looking at me like a cracked bell. He even walked me to the clinic. I slept without being knocked out, and that's new."
+            },
+            {
+              "when": { "flagsAll": ["peer_mentor_contacted"] },
+              "text": "Two cups this week, down from... well, a lot. I went to the recovery circle at the bathhouse. I didn't speak, I just listened to a foundry hand who'd been exactly where I am. I slept without being knocked out, and that's new."
+            }
+          ],
+          "options": [
+            {
+              "text": "You did this, Dagna — the diary, the clinic, the kettle, talking to Hesk. What are you most surprised by in yourself?",
+              "quality": "best",
+              "score": 5,
+              "method": "Affirmation and strengths consolidation",
+              "effects": { "trust": 6, "needs": 4, "motivation": 6 },
+              "feedback": "Attributing change to Dagna's own actions builds durable confidence and invites her to name the resources she now knows she has.",
+              "next": "n2"
+            },
+            {
+              "text": "You've been to the recovery circle. What did you hear there that you want to carry with you into the next month?",
+              "quality": "good",
+              "score": 4,
+              "method": "Peer recovery consolidation",
+              "effects": { "trust": 3, "resources": 6, "motivation": 4 },
+              "setFlags": ["recovery_circle_continues"],
+              "when": { "flagsAll": ["peer_mentor_contacted"] },
+              "feedback": "Drawing out what peer contact has given her strengthens her commitment to keep it as an ongoing resource rather than a one-off.",
+              "next": "n2"
+            },
+            {
+              "text": "When you think ahead to next season, who do you want to be on the smelter floor — not just someone who doesn't lean on the brew, but someone who...?",
+              "quality": "best",
+              "score": 4,
+              "method": "Narrative identity exploration",
+              "effects": { "trust": 3, "needs": 5, "motivation": 5 },
+              "feedback": "Inviting Dagna to author a positive identity beyond 'the one with the cups' supports lasting change and self-respect.",
+              "next": "n2"
+            },
+            {
+              "text": "Recovery means never touching emberbrew again. If you have one cup at the guild feast, you'll have thrown away everything you've built.",
+              "quality": "poor",
+              "score": -2,
+              "method": "All-or-nothing framing",
+              "effects": { "trust": -4, "motivation": -5, "risk": 2 },
+              "feedback": "Threatening that one cup destroys everything raises shame and all-or-nothing thinking, which is exactly what makes people hide lapses.",
+              "next": "n2"
+            },
+            {
+              "text": "How did it feel sitting down to dinner without the brew doing the talking for you?",
+              "quality": "good",
+              "score": 4,
+              "method": "Solution-focused questions about differences",
+              "effects": { "trust": 4, "needs": 4, "motivation": 3 },
+              "feedback": "Noticing the small, concrete difference at the family table makes the change tangible and links it to what Dagna values.",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "client",
+          "text": "The thing I'm frightened of is the guild feast next moon. Everyone raises a cup. Refusing is like saying I'm not one of them any more. And I still feel the pull at the end of a hard shift.",
+          "options": [
+            {
+              "text": "Let's build a plan for those two moments — a phrase you can say at the feast, a signal to Hesk, and what you'll do if you do have a cup. No cliff edges.",
+              "quality": "best",
+              "score": 5,
+              "method": "Relapse prevention: if–then planning",
+              "effects": { "trust": 4, "needs": 6, "risk": -4, "motivation": 4 },
+              "setFlags": ["relapse_plan_made"],
+              "feedback": "Anticipating specific high-risk situations and scripting responses makes the plan usable in the moment and keeps a possible lapse in proportion.",
+              "next": "n3"
+            },
+            {
+              "text": "What would be a way to honour the shift and your guild mates that isn't about the cup — a toast with spiced tea, a hand on the forge door, walking home with the crew?",
+              "quality": "best",
+              "score": 4,
+              "method": "Solution-focused exceptions and ritual reframing",
+              "effects": { "trust": 3, "needs": 4, "motivation": 4, "resources": 3 },
+              "setFlags": ["routine_anchors_set"],
+              "feedback": "Separating guild belonging from the cup offers Dagna a way to stay part of the crew without paying the old price.",
+              "next": "n3"
+            },
+            {
+              "text": "What would help you get back to your routine within a day of a slip, rather than losing a whole season to it?",
+              "quality": "good",
+              "score": 4,
+              "method": "Solution-focused coping questions",
+              "effects": { "trust": 3, "needs": 4, "motivation": 3 },
+              "feedback": "Asking how she would recover quickly presumes Dagna has competences to return to and reduces the power of a lapse.",
+              "next": "n3"
+            },
+            {
+              "text": "I'll write to the guild steward and ask them not to serve emberbrew at the feast. That solves it for you.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Deciding for the client / imposing environmental change",
+              "effects": { "trust": -3, "needs": -1, "resources": -1 },
+              "feedback": "Well-meaning, but it exposes Dagna's private business to the guild, removes her choice and may invite the very gossip she fears. A better route is to ask first what she wants others to know and to plan with her.",
+              "next": "n3"
+            },
+            {
+              "text": "You've come too far to throw it away at a feast. Just be strong on the night — you've got this.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Encouragement with hidden pressure",
+              "effects": { "trust": 1, "needs": 1, "motivation": -1 },
+              "feedback": "It sounds supportive, but 'just be strong' hands Dagna the whole job alone and implies that struggling would be weakness, rather than offering a plan.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "speaker": "client",
+          "text": "The medic wants to see me for a few more weeks, and the peer circle keeps me honest. I think I'd like to keep both. What do I do when I don't need you any more — or when I do again?",
+          "options": [
+            {
+              "text": "Both of those are yours to keep. We can agree a step-down — fortnightly check-ins for a while, then you decide if and when you want to step back. The door stays open.",
+              "quality": "best",
+              "score": 5,
+              "method": "Step-down planning and self-determination",
+              "effects": { "trust": 6, "needs": 5, "motivation": 5, "resources": 4 },
+              "setFlags": ["step_down_plan"],
+              "feedback": "A planned step-down sustains the gains, avoids abrupt endings and keeps Dagna in charge of how much support she uses.",
+              "next": "end"
+            },
+            {
+              "text": "Keep the circle. Would you like me to help you arrange a regular ride home from the bathhouse meetings with someone from your shift?",
+              "quality": "good",
+              "score": 4,
+              "method": "Practical support for peer recovery",
+              "effects": { "trust": 3, "resources": 5, "motivation": 3 },
+              "setFlags": ["recovery_circle_continues"],
+              "feedback": "Solving the practical barrier of getting home after meetings makes peer recovery more likely to become a habit.",
+              "next": "end"
+            },
+            {
+              "text": "Shall we agree that Hesk can join one of the fortnightly check-ins — only if you want him there?",
+              "quality": "good",
+              "score": 3,
+              "method": "Family involvement with consent",
+              "effects": { "trust": 2, "resources": 4, "needs": 2 },
+              "feedback": "Offering rather than imposing family involvement respects Dagna's autonomy and can strengthen the home support she has rebuilt.",
+              "next": "end"
+            },
+            {
+              "text": "Before you go, let's make sure the clinic's number and the peer circle's contact are written on your plan for the hard nights, along with what to do if you ever feel shaky after a few cups.",
+              "quality": "good",
+              "score": 4,
+              "method": "Safety and relapse-prevention consolidation",
+              "effects": { "trust": 2, "needs": 5, "risk": -3, "resources": 3 },
+              "feedback": "A brief, practical crisis-and-relapse card keeps help reachable after the sessions thin out, and includes health advice for heavier use.",
+              "next": "end"
+            },
+            {
+              "text": "Honestly? People like you always need someone checking on them. You shouldn't stop coming.",
+              "quality": "harmful",
+              "score": -3,
+              "method": "Fostering dependency / deficit framing",
+              "effects": { "trust": -3, "needs": -3, "motivation": -4 },
+              "feedback": "This undermines Dagna's growing confidence and keeps her tied to the service. The aim is supported independence, not lifelong surveillance.",
+              "next": "end"
+            }
+          ]
+        },
+        "end": {
+          "end": true,
+          "speaker": "narrator",
+          "text": "Dagna heads out into the ember snow with a thermos of spiced tea in one hand and her plan folded in her pocket. At the gate she stops and waves — not the wave of someone who has been fixed, but of someone who knows what to do on a bad night."
+        }
+      },
+      "outcomes": {
+        "strong": "Dagna leaves with a routine she owns, a plan for the guild feast and the hard nights, and a step-down that keeps the forge clinic and the peer circle in reach. She can name what she is proud of without needing to pretend the frayed edges have vanished.",
+        "mixed": "Dagna is steadier and more hopeful, though some pieces — the feast plan, the peer circle or the step-down — are still loose. She knows where help is, but may need a reminder that a slip is a detour, not a verdict.",
+        "poor": "Dagna leaves with her progress intact but her confidence shaken. The feast and the hard nights look like ambushes rather than challenges she has prepared for, and she may quietly stop coming before she has a plan for staying well."
+      },
+      "debrief": {
+        "method": "Consolidating motivational and solution-focused work; relapse prevention, peer and family support, step-down planning",
+        "whatWentWell": "The worker kept the credit with Dagna, linked new routines to what she values (the family table, guild belonging), and planned specifically for the feast and late-shift craving rather than relying on willpower.",
+        "alternatives": "All-or-nothing warnings, 'just be strong' encouragement, or writing to the guild steward without consent would each have weakened Dagna's ownership. A planned step-down with clear re-entry points is better than abrupt discharge or fostering dependency.",
+        "theory": "Relapse prevention distinguishes a lapse from a relapse and prepares responses to high-risk situations. Solution-focused work amplifies small differences and existing exceptions. Ending work should be planned, gradual and collaborative, with health services and peer support carrying the long-term recovery."
+      },
+      "documentation": {
+        "bio": {
+          "observations": [],
+          "needs": ["bio_need_sleep_routine"],
+          "protective": ["bio_pro_reduced_substance_use", "bio_pro_sleep_routine", "bio_pro_healthcare_contact"],
+          "risks": ["bio_risk_substance_harm"],
+          "planned": ["bio_plan_sleep_hygiene"]
+        },
+        "psych": {
+          "observations": ["psy_obs_hope_insight"],
+          "needs": ["psy_need_empowerment"],
+          "protective": ["psy_pro_hope", "psy_pro_motivation"],
+          "risks": [],
+          "planned": ["psy_plan_empowerment_plan", "psy_plan_coping_strategies"]
+        },
+        "social": {
+          "observations": ["soc_obs_community_connection"],
+          "needs": ["soc_need_social_participation"],
+          "protective": ["soc_pro_family_support", "soc_pro_community"],
+          "risks": [],
+          "planned": ["soc_plan_community_referral", "soc_plan_followup"]
+        },
+        "feedback": "The third session shows reduced and controlled use, a sleep routine with clinic contact, restored family and peer connection, and hope. Ongoing risk of heavy use or lapse remains, so a relapse plan, peer circle, sleep routine and follow-up are recorded rather than declaring the work finished."
+      }
+    }
+  ]
+}

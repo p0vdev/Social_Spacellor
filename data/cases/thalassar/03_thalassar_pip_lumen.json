@@ -1,0 +1,1092 @@
+{
+  "id": "thalassar_pip_lumen",
+  "name": "Pip Lumen",
+  "planetId": "thalassar",
+  "role": "art_based",
+  "species": "Thalassari",
+  "pronouns": "they/them",
+  "ageStage": "Young adolescent (12); reef-school student",
+  "tagline": "A song about a dark current keeps singing itself — until Pip gives it a shape and a story.",
+  "summary": "Pip is a creative twelve-year-old who usually loves singing and drawing, but for four weeks a repeating inner song about a frightening 'dark current' has been waking them at night and creeping in during quiet lessons. Pip is muted and wary of being seen as babyish, yet asked to try drawing to get the song 'out of my head'. With carer Neri's involvement and child-paced art work, the fear can gain a shape, a story and a safety plan that belongs to Pip.",
+  "portrait": {
+    "body": "bean",
+    "limbs": "fin",
+    "eyes": "lantern",
+    "mouth": "tiny",
+    "pattern": "spots",
+    "primary": "#79f2ff",
+    "secondary": "#2c6e8f",
+    "accent": "#ff8fb3"
+  },
+  "situation": {
+    "developmentalStage": "Early adolescence (12): growing identity and peer world, vivid imagination and musical talent, higher sensitivity to frightening imagery and to being treated as a small child",
+    "serviceNeeds": [
+      "Art-based support to give a frightening dream-current a shape, a story and a sense of control",
+      "Sleep and bedtime routine support",
+      "A simple, child-owned safety and grounding plan for overwhelming moments",
+      "Carer involvement and consensual home–school communication",
+      "A follow-up plan that keeps the school and home environments predictable"
+    ],
+    "preventionLevel": "indicated",
+    "wishes": [
+      "For the dark-current song to stop singing itself in my head",
+      "To draw something that makes the fear look smaller",
+      "For Neri and my teacher to understand without making it a big scary thing",
+      "To sleep through the night again"
+    ],
+    "biological": "Pip sleeps lightly and wakes around the third moon bell, often humming the same tune and feeling their gills flutter and hands go cold. Appetite and energy are stable and physical health is good. Pip is sensitive to loud reef-school bells and crowded tide-pools, and there is no substance use.",
+    "psychological": "Pip describes a repeating inner song and image of a 'dark current' that sweeps in at night and during quiet lessons; the fear comes in waves, with occasional tearfulness at school. Pip can name feelings vividly through pictures and music once invited, worries about being seen as babyish, and shows no intent to harm self or others. The fear is specific and contained enough to be worked with through art and story.",
+    "social": "Pip lives with carer Neri (aunt), Neri's partner Sol, and a younger cousin in a reef dwelling. Neri has noticed night waking and extra clinginess at bedtime and wants to help, though she worries that drawing the wave might make it stronger. Pip's teacher, Mr. Odu, has noticed tearfulness and the same hummed tune during quiet reading. The family moved reef-shelves and Pip changed schools two moons ago; Pip has one steady friend, Lumi, and no known bullying.",
+    "riskFactors": [
+      "Repeating frightening dream imagery and bedtime avoidance",
+      "Recent move and change of school",
+      "Tendency to keep feelings inside in order to protect Neri",
+      "Sensory sensitivity to loud bells and crowded places",
+      "Being told not to be 'a baby' about the fear"
+    ],
+    "protectiveFactors": [
+      "Caring, involved carer Neri and a steady friendship with Lumi",
+      "Loving, observant class teacher and a safe school environment",
+      "Pip's creativity, musical skill and willingness to draw the fear",
+      "Clear ability to ask for help when supported",
+      "No evidence of harm to self or others"
+    ],
+    "strengths": [
+      "Vivid imagination and musical talent",
+      "Can use metaphor and image to communicate when words are hard",
+      "Sense of fun and strong attachment to Neri",
+      "Already finds ways to cope — humming, drawing — that can be strengthened"
+    ]
+  },
+  "hidden": {
+    "trust": 40,
+    "needs": 40,
+    "risk": 45,
+    "motivation": 55,
+    "resources": 65
+  },
+  "methods": [
+    "Expressive drawing and art-based assessment",
+    "Metaphor and card work",
+    "Music listening and making",
+    "Narrative externalisation",
+    "Creative goal-setting",
+    "Collaborative safety planning with carer and school"
+  ],
+  "political": {
+    "isLeader": false,
+    "stakes": "Pip is a child: their art and story belong to them, and any sharing with carer or school must be paced to Pip's assent and Neri's consent. How the adults respond shapes whether Pip keeps using art as a way to master fear."
+  },
+  "sessions": [
+    {
+      "id": "s1",
+      "visit": 1,
+      "title": "The Dark Current song",
+      "kind": "initial",
+      "durationMin": 60,
+      "summary": "First art-based session with Pip, who wants to draw the frightening wave that keeps singing itself in their head, and with carer Neri joining for the plan.",
+      "requestMessage": "Hello — I'm Neri, Pip's carer. Pip is twelve and has always loved singing, but for four weeks they've been humming the same heavy tune about a 'dark current' that sweeps through dreams, and they'll do anything to avoid bedtime. Their teacher has noticed too. Pip says drawing might help 'get it out of my head'. Could we try an art session, with me nearby?",
+      "requires": {
+        "session": null,
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
+      "start": "n1",
+      "startVariants": [],
+      "nodes": {
+        "n1": {
+          "speaker": "client",
+          "text": "Pip: I don't want you to think I'm a baby. It's just... there's this song that keeps singing itself. In the dream there's a dark current, and it pulls all the lantern fish away, and I wake up humming. If I draw it, maybe it'll stop being in my head all the time.",
+          "options": [
+            {
+              "text": "That sounds like a good idea, Pip. A song that sings itself is heavy to carry in your head. If we draw it or hum it here, it gets to live on paper or in this room for a bit — and you stay in charge of what we draw and what we keep private.",
+              "quality": "best",
+              "score": 4,
+              "method": "Expressive drawing invitation with age-appropriate consent and confidentiality",
+              "effects": {
+                "trust": 8,
+                "needs": 7,
+                "motivation": 5,
+                "resources": 2
+              },
+              "setFlags": [
+                "pip_fear_named"
+              ],
+              "feedback": "Takes Pip's own idea seriously and frames art as a way to carry the fear differently, not a test of bravery. Making clear that Pip controls the drawing and what is shared gives the child real agency within the limits of carer consent.",
+              "next": "n2"
+            },
+            {
+              "text": "Before we draw, can you tell me a bit about the song and when it comes? You can show me with a picture if words are hard.",
+              "quality": "good",
+              "score": 3,
+              "method": "Age-appropriate assessment through art and metaphor",
+              "effects": {
+                "trust": 6,
+                "needs": 6,
+                "motivation": 3
+              },
+              "setFlags": [
+                "pip_fear_named"
+              ],
+              "feedback": "A gentle, child-centred way to understand frequency, triggers and impact without turning the session into an interrogation. It honours Pip's own offer of drawing as a way to explain.",
+              "next": "n2"
+            },
+            {
+              "text": "I'd like to hear a little of the song, if you want — only as much as feels okay — and maybe we can give the dark current a name together.",
+              "quality": "good",
+              "score": 3,
+              "method": "Narrative externalisation invitation",
+              "effects": {
+                "trust": 5,
+                "needs": 6,
+                "motivation": 4
+              },
+              "setFlags": [
+                "pip_fear_named"
+              ],
+              "feedback": "Naming the fear as something outside Pip, like 'the Dark Current', opens space to relate to it rather than be it. Asking for only as much as feels okay keeps the pace with the child.",
+              "next": "n2"
+            },
+            {
+              "text": "You're twelve; you're too big to be scared of a dream. A dark current is just a picture your brain makes.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Dismissing the fear as childish",
+              "effects": {
+                "trust": -4,
+                "needs": -3,
+                "motivation": -2
+              },
+              "feedback": "Pip has already worried about being seen as babyish, and this confirms the fear. Shaming a child out of fear usually teaches them to hide it rather than to cope with it.",
+              "next": "n2"
+            },
+            {
+              "text": "Let's ignore the song completely and talk about fun things instead. If we don't give it attention, it will probably go away on its own.",
+              "quality": "poor",
+              "score": -3,
+              "method": "Avoidance of the presenting concern",
+              "effects": {
+                "trust": -5,
+                "needs": -5,
+                "motivation": -3,
+                "risk": 2
+              },
+              "feedback": "Ignoring the fear leaves Pip alone with a song that is already waking them at night. Avoidance also prevents the assessment that is needed to understand how often it comes and what makes it better or worse.",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "client",
+          "text": "Pip: [drawing] Sometimes it's like a huge wave with three eyes, and the eyes are really lantern fish being swept away. When it comes near, my gills feel funny and I can't move. But on paper it looks more like a scribble than a monster. Is it weird that it's less scary when I look at it on the page?",
+          "options": [
+            {
+              "text": "That's not weird at all — that's what drawing can do. It takes something huge that's inside your head and puts it outside, where you can look at it and even talk back to it. What would you draw next to the wave, if you could put something helpful nearby?",
+              "quality": "best",
+              "score": 4,
+              "method": "Narrative externalisation and expressive drawing",
+              "effects": {
+                "trust": 8,
+                "needs": 8,
+                "motivation": 5,
+                "resources": 3
+              },
+              "setFlags": [
+                "pip_song_drawn"
+              ],
+              "feedback": "Names the mechanism in child-friendly language — putting the fear outside where it can be seen — and then invites Pip to add a resource to the picture. This builds mastery without denying the fear.",
+              "next": "n3"
+            },
+            {
+              "text": "Look how carefully you drew the lantern fish. Even inside a scary wave, you noticed the small lights being carried off. What do you think the wave wants?",
+              "quality": "good",
+              "score": 3,
+              "method": "Curious metaphor exploration",
+              "effects": {
+                "trust": 6,
+                "needs": 6,
+                "motivation": 3
+              },
+              "setFlags": [
+                "pip_song_drawn"
+              ],
+              "feedback": "Shows genuine curiosity about the detail Pip chose, which helps Pip feel that the drawing is worth looking at closely. The question 'what does the wave want?' is a playful externalising question, though it stays inside the fear image for now.",
+              "next": "n3"
+            },
+            {
+              "text": "It looks like a scribble now, but it came from a big feeling. If that wave could talk, what would it say — and what would you want to sing back to it?",
+              "quality": "good",
+              "score": 3,
+              "method": "Music and metaphor dialogue",
+              "effects": {
+                "trust": 5,
+                "needs": 7,
+                "motivation": 4
+              },
+              "setFlags": [
+                "pip_song_drawn"
+              ],
+              "feedback": "Uses Pip's musical strength to give the wave a voice and Pip a voice back, continuing the externalising work. It works best if Pip is already comfortable with the song; the drawing itself is not yet named as helpful here.",
+              "next": "n3"
+            },
+            {
+              "text": "Let's not spend too long on scary pictures. Maybe draw something happy instead, so you don't get upset.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Avoiding the expressive work",
+              "effects": {
+                "trust": -2,
+                "needs": -3,
+                "motivation": -2
+              },
+              "feedback": "Protective in intention, but it pulls Pip away from the very piece of art that just made the fear feel more manageable. Children usually need to stay with the image long enough to gain a sense of control over it.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "speaker": "family",
+          "text": "Neri (carer): I'm relieved Pip is drawing it, but I worry that giving the wave so much attention might make it stronger. And I don't know what to do when Pip wakes at night humming that song. I don't want to get this wrong.",
+          "options": [
+            {
+              "text": "Neri, your worry makes sense. Pip says the wave feels bigger when it's locked inside, and drawing it puts it outside where Pip can shape it. Could we make a simple three-step night plan together, with Pip's ideas first?",
+              "quality": "best",
+              "score": 4,
+              "method": "Psychoeducation for the carer and collaborative safety planning",
+              "effects": {
+                "trust": 8,
+                "needs": 8,
+                "motivation": 4,
+                "resources": 5
+              },
+              "setFlags": [
+                "pip_carer_joined",
+                "pip_safety_plan"
+              ],
+              "feedback": "Respects Neri's concern while offering a clear rationale grounded in what Pip just showed, then turns it into a shared plan led by Pip. Carer involvement predicts better follow-through and keeps the child's voice central.",
+              "next": "end"
+            },
+            {
+              "text": "Pip, before Neri and I talk more, what would help you when the wave comes at night? Maybe a lantern, a song, or coming to find Neri? You choose the steps.",
+              "quality": "good",
+              "score": 3,
+              "method": "Child-led safety and grounding planning",
+              "effects": {
+                "trust": 7,
+                "needs": 7,
+                "motivation": 4,
+                "resources": 3
+              },
+              "setFlags": [
+                "pip_safety_plan"
+              ],
+              "feedback": "Puts Pip in charge of the plan and draws on simple grounding ideas a twelve-year-old can use at night. Neri's worries are not yet addressed, so she may still be unsure how to respond at 2 a.m.",
+              "next": "end"
+            },
+            {
+              "text": "Neri, would it help to know that drawing the wave is a way of helping Pip feel in charge of it, not making it worse? What do you already do that helps Pip settle at night?",
+              "quality": "good",
+              "score": 3,
+              "method": "Carer psychoeducation and strengths inquiry",
+              "effects": {
+                "trust": 6,
+                "needs": 6,
+                "resources": 3,
+                "motivation": 2
+              },
+              "setFlags": [
+                "pip_carer_joined"
+              ],
+              "feedback": "Reduces Neri's worry and highlights the strategies she already uses, which strengthens her confidence as a carer. A concrete night plan with Pip's own steps is still needed to make the support consistent.",
+              "next": "end"
+            },
+            {
+              "text": "Let's leave the night plan until next time. For now, maybe just keep the drawing at home and see what happens.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Deferring safety planning",
+              "effects": {
+                "trust": -1,
+                "needs": -3,
+                "motivation": -1
+              },
+              "feedback": "The session has already established a clear, low-risk opportunity for a shared plan. Deferring it leaves Neri without guidance at the hardest moment of Pip's day, and Pip without something concrete to take home.",
+              "next": "end"
+            },
+            {
+              "text": "Neri, I'd like to speak with Pip alone now, and you can wait outside. It's important that you don't ask Pip about the drawings at home.",
+              "quality": "poor",
+              "score": -3,
+              "method": "Excluding the carer and over-promising secrecy",
+              "effects": {
+                "trust": -6,
+                "needs": -4,
+                "resources": -3,
+                "motivation": -2
+              },
+              "feedback": "Excluding the carer and asking her to stop talking about the art weakens the very support Pip needs at night and models secrecy rather than shared care. With a child, carer involvement should be negotiated with Pip, and limits of confidentiality made clear from the start.",
+              "next": "end"
+            }
+          ]
+        },
+        "end": {
+          "end": true,
+          "speaker": "client",
+          "text": "Pip: So the plan is: lantern on, three slow bubbles, and if it still feels big, I go to find Neri and we hum the low note together. Can I take the drawing home? I want to show Neri the lantern fish part."
+        }
+      },
+      "outcomes": {
+        "strong": "Pip leaves with a drawing of the Dark Current that looks more like a scribble than a monster, a shared three-step night plan built from Pip's own ideas, and a carer who understands why the art helps. Neri is invited to keep the plan visible at home, and Pip chooses who sees the drawing.",
+        "mixed": "Pip has drawn the wave and has at least one grounding idea for the night, but Neri's role or the plan itself is still half-formed. The drawing is taken home, and Pip is willing to come back and add to the story.",
+        "poor": "The art work is cut short or dismissed, and Pip leaves with the fear still locked inside and no shared plan for the night. Neri is left uncertain how to respond, and Pip may not want to draw the wave again."
+      },
+      "debrief": {
+        "method": "Expressive drawing, narrative externalisation, child-led safety planning and carer psychoeducation",
+        "whatWentWell": "Pip's own idea to draw the wave was accepted and protected, and the drawing did what art often does: it moved a frightening inner experience onto the page where Pip could examine it. Naming the fear and inviting Pip to choose the night-plan steps kept the pace with the child, while Neri's concern was heard and answered so the plan had a good chance of being used at home.",
+        "alternatives": "Telling Pip to stop drawing the wave or that dreams are not real would have dismissed a clever coping attempt and taught them to hide the fear. Excluding Neri or asking her not to talk about the art would have undermined the support Pip needs at night. With children, invite the carer in, but make the plan the child's own, explain confidentiality in age-appropriate terms and never promise absolute secrecy.",
+        "theory": "Narrative externalisation separates the problem from the child — 'the Dark Current' is something Pip can draw and talk back to, not something Pip is. Expressive drawing offers a safe medium for intolerable feelings and creates distance from them, which fits trauma-informed and child-centred art therapy principles. The night plan is a simple, collaborative grounding and safety routine, and carer involvement supports consistency between sessions."
+      },
+      "documentation": {
+        "bio": {
+          "observations": [
+            "bio_obs_sleep_disturbance",
+            "bio_obs_hyperarousal"
+          ],
+          "needs": [
+            "bio_need_sleep_routine"
+          ],
+          "protective": [
+            "bio_pro_good_health"
+          ],
+          "risks": [],
+          "planned": [
+            "bio_plan_sleep_hygiene",
+            "bio_plan_sensory_plan"
+          ]
+        },
+        "psych": {
+          "observations": [
+            "psy_obs_anxiety_worry",
+            "psy_obs_low_mood"
+          ],
+          "needs": [
+            "psy_need_emotional_support",
+            "psy_need_coping_skills",
+            "psy_need_psychoeducation"
+          ],
+          "protective": [
+            "psy_pro_insight"
+          ],
+          "risks": [],
+          "planned": [
+            "psy_plan_coping_strategies"
+          ]
+        },
+        "social": {
+          "observations": [
+            "soc_obs_support_network"
+          ],
+          "needs": [],
+          "protective": [
+            "soc_pro_family_support",
+            "soc_pro_school_engagement",
+            "soc_pro_friends"
+          ],
+          "risks": [],
+          "planned": []
+        },
+        "feedback": "Pip's night waking, humming and fluttering gills are recorded as sleep disturbance and hyperarousal, while stable health is protective. Anxiety, tearfulness and worry are described as observations, not labels, alongside the need for emotional support, coping skills and psychoeducation for carer and child. Neri, Lumi and school engagement are real protective factors, and the plan records sleep and sensory routines rather than clinical risk."
+      }
+    },
+    {
+      "id": "s2",
+      "visit": 2,
+      "title": "Giving the wave a turn in the story",
+      "kind": "return",
+      "durationMin": 60,
+      "summary": "Pip returns with the wave drawing and wants to draw what happens after the scary part; Neri joins to plan how school can respond without taking the drawing out of Pip's hands.",
+      "requestMessage": "Hi, it's Pip! I brought my drawing back — I added a tiny lantern on the wave's back, and Neri put a lantern by my bed. I still wake up sometimes humming the song, though. Can we draw what happens after the wave comes? Maybe the story's not finished.",
+      "requires": {
+        "session": "s1",
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
+      "start": "n1",
+      "startVariants": [],
+      "nodes": {
+        "n1": {
+          "speaker": "client",
+          "text": "Pip: I brought the wave back. See, I added a tiny lantern riding on its back? I still wake up humming the song sometimes, though. Neri sits with me until it's quiet. I want to draw what happens after the wave comes, because right now it just stops at the scary part.",
+          "textVariants": [
+            {
+              "when": {
+                "flagsAll": [
+                  "pip_safety_plan"
+                ]
+              },
+              "text": "Pip: I used the night plan — lantern on, three slow bubbles, and I went to find Neri. It helped a bit. But the song still wakes me, so I want to draw what happens after the wave comes, because right now it just stops at the scary part."
+            },
+            {
+              "when": {
+                "flagsAll": [
+                  "pip_song_drawn"
+                ]
+              },
+              "text": "Pip: I brought my wave drawing back — I added a tiny lantern riding on its back, and Neri put a lantern by my bed. I still wake up humming the song sometimes. I want to draw what happens after the wave comes, because right now it just stops at the scary part."
+            }
+          ],
+          "options": [
+            {
+              "text": "I'd love to see what happens next. Stories that stop at the scariest part leave fear hanging in the air. What could happen on the next page that feels true, not just happy?",
+              "quality": "best",
+              "score": 4,
+              "method": "Narrative externalisation and creative continuation",
+              "effects": {
+                "trust": 8,
+                "needs": 8,
+                "motivation": 5,
+                "resources": 3
+              },
+              "setFlags": [
+                "pip_story_continues"
+              ],
+              "feedback": "Follows Pip's lead and invites a continuation that is honest rather than artificially cheerful, which respects the fear while restoring a sense of sequence and agency. It also implicitly explains why the unfinished story feels stuck.",
+              "next": "n2"
+            },
+            {
+              "text": "Let's look at the tiny lantern you added. Who put it there, and what do you think it does for the fish when the wave comes?",
+              "quality": "good",
+              "score": 3,
+              "method": "Strengths discovery through art detail",
+              "effects": {
+                "trust": 6,
+                "needs": 6,
+                "motivation": 4
+              },
+              "setFlags": [
+                "pip_story_continues"
+              ],
+              "feedback": "Notices the small sign of resourcefulness Pip added to the image, which strengthens a sense of agency. It opens rich metaphor but does not yet move the story forward.",
+              "next": "n2"
+            },
+            {
+              "text": "Before we draw the next part, let's check how the night plan has been going. What worked, and what was hard?",
+              "quality": "good",
+              "score": 3,
+              "method": "Collaborative review of the safety plan",
+              "effects": {
+                "trust": 5,
+                "needs": 6,
+                "resources": 3,
+                "motivation": 3
+              },
+              "feedback": "A useful review that keeps the plan alive and lets Pip be the expert on what helped. It answers the adult agenda slightly before Pip's creative agenda, which can be returned to.",
+              "next": "n2"
+            },
+            {
+              "text": "Maybe stop drawing the wave now. If we don't talk about it, the song will probably fade by itself.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Avoidance advice",
+              "effects": {
+                "trust": -3,
+                "needs": -3,
+                "motivation": -2
+              },
+              "feedback": "Pip has come with an active idea for mastering the fear and is told to drop it. Avoidance is unlikely to resolve a song that has already been present for weeks, and it may teach Pip that the fear is too dangerous to approach.",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "client",
+          "text": "Pip: [drawing] On the next page, the wave curls around a quiet rock pool, and the lantern fish swim out the other side. One little fish stays behind and sings a low hum, and the wave gets smaller and smaller until it's just ripples. Do you think the wave is still bad if it's part of the story?",
+          "options": [
+            {
+              "text": "What a thoughtful question. In your story the wave isn't in charge anymore — it moves through, and the fish have somewhere safe to go. What does the little fish's hum sound like to you?",
+              "quality": "best",
+              "score": 4,
+              "method": "Narrative reframing and music-based exploration",
+              "effects": {
+                "trust": 8,
+                "needs": 8,
+                "motivation": 5,
+                "resources": 3
+              },
+              "setFlags": [
+                "pip_story_continues",
+                "pip_brave_song"
+              ],
+              "feedback": "Reflects the shift in the image — the wave moving through rather than trapping — so Pip can see their own resourcefulness. Asking about the hum uses music to anchor the new sense of safety and begins shaping a calming song.",
+              "next": "n3"
+            },
+            {
+              "text": "You already have a night plan that helps your body feel safe. What if the little fish's hum becomes the brave song for that plan — something you can hum when you turn on your lantern?",
+              "quality": "best",
+              "score": 4,
+              "method": "Linking narrative resource to the safety plan and grounding song",
+              "effects": {
+                "trust": 8,
+                "needs": 8,
+                "motivation": 5,
+                "resources": 4
+              },
+              "setFlags": [
+                "pip_brave_song"
+              ],
+              "when": {
+                "flagsAll": [
+                  "pip_safety_plan"
+                ]
+              },
+              "feedback": "Connects the new story to the plan Pip already built, so the calming image becomes a portable grounding tool. This is the kind of integration that makes safety plans stick for children.",
+              "next": "n3"
+            },
+            {
+              "text": "I noticed the wave doesn't disappear; it gets smaller. Sometimes scary feelings don't vanish all at once — they just get easier to ride. What would make the ripples feel safer?",
+              "quality": "good",
+              "score": 3,
+              "method": "Psychoeducation on emotional waves and grounding",
+              "effects": {
+                "trust": 6,
+                "needs": 6,
+                "motivation": 3
+              },
+              "feedback": "Uses Pip's own image to teach a realistic message: fear can shrink and be ridden without having to vanish completely. It is gently educational but does not capture the brave song as a tool.",
+              "next": "n3"
+            },
+            {
+              "text": "Waves can't really get smaller. In real life the dark current will come back whenever it wants.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Hopeless realism",
+              "effects": {
+                "trust": -4,
+                "needs": -3,
+                "motivation": -2
+              },
+              "feedback": "Punctures the sense of mastery Pip just built and shows little faith in the story's new direction. Realistic preparation for bad nights is helpful; stripping a child's emerging resourcefulness is not.",
+              "next": "n3"
+            },
+            {
+              "text": "Now that you've drawn the happy ending, the fear should be gone. If you still feel scared, you're not trying hard enough.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Over-promising and pressuring the child",
+              "effects": {
+                "trust": -6,
+                "needs": -4,
+                "motivation": -2
+              },
+              "feedback": "Sets an impossible pass/fail test around a natural fear and blames Pip if the waking continues. This risks shame and may make Pip hide the song from adults.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "speaker": "family",
+          "text": "Neri (carer): Pip showed me the lantern-fish page and even hummed a little of the new song. That's the most relaxed I've seen Pip at bedtime in weeks. Their teacher asked how things are going at school, though — Pip has been humming the song during quiet reading and looking far away.",
+          "options": [
+            {
+              "text": "Pip, Neri, could we agree a small home–school plan that you both help shape? Pip shows the picture to the teacher only if Pip chooses, can hum the brave song quietly at their desk, and has a card to go to the calm corner when the wave feels close. Nothing is shared with school without your say-so.",
+              "quality": "best",
+              "score": 4,
+              "method": "Home–school collaboration with child participation and consent",
+              "effects": {
+                "trust": 8,
+                "needs": 8,
+                "resources": 5,
+                "motivation": 4,
+                "reputation": 1
+              },
+              "setFlags": [
+                "pip_school_plan"
+              ],
+              "feedback": "Builds a consistent plan across home and school while keeping Pip's ownership of the art and story intact. It also models good consent practice: information goes to school only with the child's assent and the carer's agreement, at the level needed.",
+              "next": "end"
+            },
+            {
+              "text": "Pip, you could keep a little card in your pocket with three steps from the night plan that also work at school — lantern, bubbles, find a grown-up. What would you draw on it?",
+              "quality": "good",
+              "score": 3,
+              "method": "Generalising grounding skills to school through art",
+              "effects": {
+                "trust": 7,
+                "needs": 7,
+                "motivation": 4,
+                "resources": 3
+              },
+              "setFlags": [
+                "pip_school_plan"
+              ],
+              "feedback": "Makes Pip's grounding steps portable and personal, which helps the wave feel manageable in class as well as at night. It leaves the teacher's role and the home–school agreement to be worked out.",
+              "next": "end"
+            },
+            {
+              "text": "Neri, you could let the teacher know that the drawing and brave song are helping, and ask them to give Pip a quiet moment to hum if needed. Pip, would that feel okay for you?",
+              "quality": "good",
+              "score": 3,
+              "method": "Carer-led school communication with child assent",
+              "effects": {
+                "trust": 6,
+                "needs": 6,
+                "resources": 4,
+                "motivation": 2
+              },
+              "setFlags": [
+                "pip_school_plan"
+              ],
+              "feedback": "Activates school support with Pip's agreement and keeps the carer in a supportive role. Asking Pip's opinion before contacting the teacher is essential; going further without it would risk exposure.",
+              "next": "end"
+            },
+            {
+              "text": "Pip is fine at school — lots of children hum. I'd rather not involve teachers in something so personal.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Minimising and closing off school support",
+              "effects": {
+                "trust": -1,
+                "needs": -3,
+                "resources": -2
+              },
+              "feedback": "It respects privacy but ignores the teacher's observation and misses a chance to make school a predictable, safe place. A consensual, minimal plan avoids over-exposing Pip while preventing misunderstanding.",
+              "next": "end"
+            },
+            {
+              "text": "I'll send the full drawing and the story about the dark current to the whole staff without telling Pip first. They need all the details.",
+              "quality": "poor",
+              "score": -3,
+              "method": "Sharing sensitive art without consent",
+              "effects": {
+                "trust": -8,
+                "needs": -4,
+                "resources": -2,
+                "reputation": -2
+              },
+              "feedback": "Sharing a child's intimate art with a whole staff without assent breaches Pip's trust and privacy and risks embarrassment. Information should be shared only with consent, on a need-to-know basis and with Pip's knowledge.",
+              "next": "end"
+            }
+          ]
+        },
+        "end": {
+          "end": true,
+          "speaker": "client",
+          "text": "Pip: I want to show the lantern-fish page to Mr. Odu myself, and then I'll keep the card on my desk so I can hum the brave song. Neri, can we practise the song together before bed tonight?"
+        }
+      },
+      "outcomes": {
+        "strong": "Pip takes home a completed story in which the wave curls into a quiet rock pool and the lantern fish swim through, plus a brave song that links the story to the night plan. Neri and Pip agree a small school plan that is shared on Pip's terms, with a calm-corner card and a quiet song at the desk.",
+        "mixed": "The story has a hopeful next page and Pip is proud of the lantern fish, but either the brave song is not yet tied to the night plan or the school plan is still only an idea. Pip leaves with something real to bring home and ready to continue.",
+        "poor": "Pip's creative move is met with avoidance, pressure or a breach of trust such as art being shared without assent. The story may be abandoned, the fear can stay fixed at the scary part, and Pip may avoid drawing or speaking about the wave."
+      },
+      "debrief": {
+        "method": "Narrative externalisation and story continuation, music-based grounding, and consensual home–school collaboration",
+        "whatWentWell": "The session followed Pip's own creative direction and let them move the wave from an overwhelming event to a part of an ongoing story. Turning the little fish's hum into a brave song gave Pip a portable grounding tool, and the plan for school was built with Pip's assent rather than about them, preserving ownership of the artwork.",
+        "alternatives": "Calling the story an avoidance, promising that the fear would now vanish, or sharing the drawing with staff without telling Pip would all have damaged trust in different ways: shaming the coping, setting Pip up to fail, and breaching privacy. For a child, always ask what can be shown to whom, keep plans small and concrete, and involve the carer in a way the child can agree to.",
+        "theory": "In narrative work with children, externalising and then 're-authoring' the story helps the child move from being overwhelmed by a problem to being an author with choices. Grounding tools such as a calming song or object work best when they are practiced and tied to a plan the child helped build. Home–school collaboration should follow a need-to-know and consent-based model; child assent and carer consent are both part of ethical practice."
+      },
+      "documentation": {
+        "bio": {
+          "observations": [
+            "bio_obs_sleep_disturbance",
+            "bio_obs_hyperarousal"
+          ],
+          "needs": [
+            "bio_need_sleep_routine",
+            "bio_need_sensory_regulation"
+          ],
+          "protective": [
+            "bio_pro_good_health",
+            "bio_pro_sensory_strategies"
+          ],
+          "risks": [],
+          "planned": [
+            "bio_plan_sensory_plan"
+          ]
+        },
+        "psych": {
+          "observations": [
+            "psy_obs_anxiety_worry",
+            "psy_obs_intrusive_memories"
+          ],
+          "needs": [
+            "psy_need_coping_skills",
+            "psy_need_emotional_support"
+          ],
+          "protective": [
+            "psy_pro_resilience",
+            "psy_pro_coping"
+          ],
+          "risks": [],
+          "planned": [
+            "psy_plan_coping_strategies"
+          ]
+        },
+        "social": {
+          "observations": [
+            "soc_obs_support_network"
+          ],
+          "needs": [
+            "soc_need_school_support"
+          ],
+          "protective": [
+            "soc_pro_family_support",
+            "soc_pro_school_engagement"
+          ],
+          "risks": [],
+          "planned": []
+        },
+        "feedback": "The continuing night waking and the wave's bodily signs still warrant sleep and sensory support, while the lantern, bubbles and brave song are now documented as existing sensory strategies. The wave song replaying and waking Pip support intrusive-memories observation, alongside emerging resilience and coping. School support is recorded as an assessed need because the teacher's concern and the agreed calm-corner plan directly call for it."
+      }
+    },
+    {
+      "id": "s3",
+      "visit": 3,
+      "title": "The brave song at home and school",
+      "kind": "return",
+      "durationMin": 60,
+      "summary": "Pip brings a new page where the wave has become a tide pool, and Neri joins to turn the gains into a simple plan for home, school and endings.",
+      "requestMessage": "Hi, it's Pip! I drew a new page — the wave is a tide pool now and there's a little me singing on the rock. Neri is coming too. I want to show you the second verse I made up, and we need to talk about what happens when sessions finish.",
+      "requires": {
+        "session": "s2",
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
+      "start": "n1",
+      "startVariants": [],
+      "nodes": {
+        "n1": {
+          "speaker": "client",
+          "text": "Pip: I drew a new page. The wave is a tide pool now, and there's a little me singing on the rock. I made up a little hum for the safe fish: 'Lanterns low, currents slow, I know where the safe fish go.' When I woke up last night, I hummed it and my gills stopped fluttering sooner than before.",
+          "textVariants": [
+            {
+              "when": {
+                "flagsAll": [
+                  "pip_school_plan"
+                ]
+              },
+              "text": "Pip: I used my calm-corner card at school on Tuesday when the wave feeling started. I drew the tide-pool page there too. And I made up a second verse for my song: 'Lanterns low, currents slow, I know where the safe fish go.' When I woke up last night, I hummed it and my gills stopped fluttering sooner than before."
+            },
+            {
+              "when": {
+                "flagsAll": [
+                  "pip_brave_song"
+                ]
+              },
+              "text": "Pip: The brave song has a second verse now: 'Lanterns low, currents slow, I know where the safe fish go.' When I woke up last night, I hummed it and my gills stopped fluttering sooner than before. I drew the wave as a tide pool with me singing on the rock."
+            }
+          ],
+          "options": [
+            {
+              "text": "Pip, you turned the wave into a tide pool and gave yourself a song to sing on the rock. What helped you most: the lantern, the song, Neri, or something inside you?",
+              "quality": "best",
+              "score": 4,
+              "method": "Strengths-based review through art and narrative",
+              "effects": {
+                "trust": 8,
+                "needs": 8,
+                "motivation": 5,
+                "resources": 3
+              },
+              "feedback": "Invites Pip to identify their own active ingredients, which builds self-efficacy and helps them own the change rather than attributing it to the therapist. It also recognises the new song as a resource.",
+              "next": "n2"
+            },
+            {
+              "text": "That second verse is wonderful — short, steady and easy to hum when you're half asleep. Would you like to sing it here once, and then decide where you'll keep it: a card by your bed, or in your pocket for school?",
+              "quality": "best",
+              "score": 4,
+              "method": "Music-based grounding skill consolidation",
+              "effects": {
+                "trust": 8,
+                "needs": 8,
+                "motivation": 4,
+                "resources": 4
+              },
+              "when": {
+                "flagsAll": [
+                  "pip_brave_song"
+                ]
+              },
+              "feedback": "Uses the brave song already created in the previous session and helps Pip make it portable and easy to access in both settings. Practising it in the session supports generalisation beyond the room.",
+              "next": "n2"
+            },
+            {
+              "text": "I notice the little Pip on the rock looks calm and curious. If that Pip could give advice to the Pip who wakes up at night, what would they say?",
+              "quality": "good",
+              "score": 3,
+              "method": "Externalising and resourceful-self question",
+              "effects": {
+                "trust": 6,
+                "needs": 6,
+                "motivation": 4
+              },
+              "feedback": "Uses Pip's own drawing to access a calmer, resourceful self and lets that part speak to the frightened part. It is creative and empowering, though it does not formalise the song or the plan for the future.",
+              "next": "n2"
+            },
+            {
+              "text": "That's a nice drawing, but you'll have to face the dark current again eventually. Don't get too comfortable.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Anxious caution",
+              "effects": {
+                "trust": -3,
+                "needs": -2,
+                "motivation": -2
+              },
+              "feedback": "A note of realistic preparation can be useful, but delivered here it undercuts a proud moment and plants doubt without offering a way to cope. Pip needs to consolidate the sense of safety before planning for difficult nights.",
+              "next": "n2"
+            },
+            {
+              "text": "If the wave is a tide pool now, you shouldn't need Neri at night anymore. Big kids handle their dreams alone.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Premature pressure to drop support",
+              "effects": {
+                "trust": -6,
+                "needs": -4,
+                "motivation": -3
+              },
+              "feedback": "Pushes Pip to give up a source of comfort to prove maturity, which risks shame and silent distress at night. Needing a carer's presence is normal at twelve and part of the safety plan, not a failure.",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "family",
+          "text": "Neri (carer): I'm so proud of Pip. I'll admit I'm nervous about stopping sessions. What if the night waking comes back when something changes — a new school term, or storm season? And Pip, you still don't like talking about the dream with anyone but us.",
+          "options": [
+            {
+              "text": "Pip, Neri, let's write a one-page 'wave plan' together: the lantern, the bubbles, the song, finding Neri, the calm-corner card, and one person Pip can tell at school if the wave feels too big. We can add what to do if the waking comes back, and how to book a check-in here.",
+              "quality": "best",
+              "score": 4,
+              "method": "Collaborative written safety and relapse plan with family and school",
+              "effects": {
+                "trust": 9,
+                "needs": 8,
+                "motivation": 5,
+                "resources": 5,
+                "risk": -4
+              },
+              "setFlags": [
+                "pip_sleep_plan"
+              ],
+              "feedback": "Turns the gains into a single concrete, child-friendly document that spans home and school and names a trusted adult. Including what to do if the waking returns and how to re-contact the service gives the family a realistic safety net without implying Pip is fragile.",
+              "next": "n3"
+            },
+            {
+              "text": "Neri, you could keep the drawing and song card somewhere visible at home, and if the waking returns for more than a week, contact us for a booster session. Pip, would a check-in drawing time at home help too?",
+              "quality": "good",
+              "score": 3,
+              "method": "Carer psychoeducation and stepped follow-up plan",
+              "effects": {
+                "trust": 7,
+                "needs": 7,
+                "resources": 4,
+                "motivation": 3,
+                "risk": -2
+              },
+              "setFlags": [
+                "pip_sleep_plan"
+              ],
+              "feedback": "Gives the family a clear threshold for seeking help and keeps the artwork visible as a reminder of mastery. It is slightly less comprehensive than a shared written plan that includes school.",
+              "next": "n3"
+            },
+            {
+              "text": "Pip, who at school feels safe enough to tell if the wave gets big — your teacher, or a friend? You don't have to tell everything, just 'I need my calm corner' or 'can I hum my song?'",
+              "quality": "good",
+              "score": 3,
+              "method": "Child-led safety network mapping",
+              "effects": {
+                "trust": 6,
+                "needs": 7,
+                "resources": 4,
+                "motivation": 3
+              },
+              "setFlags": [
+                "pip_school_plan"
+              ],
+              "feedback": "Identifies a named, trusted adult and a simple script Pip can actually use, lowering the barrier to asking for help at school. It works best alongside a shared home plan for the nights.",
+              "next": "n3"
+            },
+            {
+              "text": "Let's not write anything down; plans are for grown-ups. Just come back if things get bad again.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Vague reassurance without a plan",
+              "effects": {
+                "trust": -1,
+                "needs": -3,
+                "motivation": -1
+              },
+              "feedback": "Leaves the family without a tangible reminder of what to do and excludes Pip from the planning. A written, child-owned plan is more likely to be remembered and used at a difficult moment.",
+              "next": "n3"
+            },
+            {
+              "text": "I think it's best if we stop sessions now and don't mention the dark current again. Pip is fine, and talking about it might bring it back.",
+              "quality": "poor",
+              "score": -3,
+              "method": "Premature closure and avoidance",
+              "effects": {
+                "trust": -6,
+                "needs": -4,
+                "resources": -3,
+                "risk": 3
+              },
+              "feedback": "Abruptly closing with instructions to avoid the topic withdraws support just as the family names normal worries about relapse. It also reinforces the idea that talking about fear makes it worse, which is the opposite of what has helped.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "speaker": "client",
+          "text": "Pip: I'm a bit sad this is our last drawing time. But I'm taking the tide-pool page home, and Neri says we can put the song on a card by my bed. If the wave comes back big, I'll tell Neri and we can ring you.",
+          "options": [
+            {
+              "text": "That sounds like a real plan, Pip. You used your own ideas — art, music and the people who care about you — and you kept the important things true. Let's take a photo of the tide pool together so you can show your teacher if you choose to.",
+              "quality": "best",
+              "score": 4,
+              "method": "Creative goal-setting, empowerment and celebration of gains",
+              "effects": {
+                "trust": 9,
+                "needs": 8,
+                "motivation": 6,
+                "resources": 4,
+                "reputation": 1
+              },
+              "setFlags": [
+                "pip_aftercare_plan"
+              ],
+              "feedback": "Ends on Pip's authorship and competence, not on the fear, and makes the artwork portable on Pip's own terms. A planned goodbye is itself a protective experience of predictability for a child.",
+              "next": "end"
+            },
+            {
+              "text": "You're allowed to feel sad about endings and proud of yourself at the same time. What would you like to draw on the last page of the story — not an ending, just a 'for now'?",
+              "quality": "good",
+              "score": 3,
+              "method": "Art-based closure and normalising mixed feelings",
+              "effects": {
+                "trust": 7,
+                "needs": 7,
+                "motivation": 4
+              },
+              "setFlags": [
+                "pip_aftercare_plan"
+              ],
+              "feedback": "Normalises mixed feelings about ending and gives Pip a creative ritual for closure and continuity. It works well as a final art activity while the practical follow-up has already been planned.",
+              "next": "end"
+            },
+            {
+              "text": "If the wave ever comes back big, that doesn't mean you've failed or undone everything. It just means we look at the wave plan together again. How would you like Neri to remind you of that?",
+              "quality": "good",
+              "score": 3,
+              "method": "Relapse normalising and family follow-up planning",
+              "effects": {
+                "trust": 6,
+                "needs": 7,
+                "resources": 4,
+                "risk": -2
+              },
+              "setFlags": [
+                "pip_aftercare_plan"
+              ],
+              "feedback": "Frames a return of symptoms as a normal bump to be handled together, not a failure, and plans concretely how Neri will offer that reminder. This lowers the risk that Pip hides a future wave to avoid disappointing adults.",
+              "next": "end"
+            },
+            {
+              "text": "You're welcome. Try not to think about the wave again, and I'm sure we won't need to see each other.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Dismissive ending",
+              "effects": {
+                "trust": -2,
+                "needs": -2,
+                "motivation": -1
+              },
+              "feedback": "Dismisses Pip's mixed feelings about ending and closes the door on the follow-up the family asked about. Children benefit from a warm, planned goodbye and a clear message that returning is okay.",
+              "next": "end"
+            }
+          ]
+        },
+        "end": {
+          "end": true,
+          "speaker": "client",
+          "text": "Pip: I'm taking the tide-pool page home, and the wave plan is going on the wall by my bed. If the wave comes back big, I'll tell Neri and we can ring you. I'm still a bit sad, but I'm also a bit proud."
+        }
+      },
+      "outcomes": {
+        "strong": "Pip leaves with a one-page wave plan on the bedroom wall, a song card, a tide-pool drawing they are proud of, and adults at home and school who know how to respond on Pip's terms. Neri has a clear threshold for asking for a booster session, and Pip can say goodbye while knowing the door is open.",
+        "mixed": "Pip takes home the tide-pool page and a song or plan that is partly complete. Either home or school is not yet fully aligned, but the family has something concrete to use and is clearer about when to return.",
+        "poor": "The ending is handled in a way that dismisses Pip's sadness, pressures them to drop support, or leaves the family without a usable plan. The gains of the art work are at greater risk of fading when the next change or hard night comes."
+      },
+      "debrief": {
+        "method": "Art-based closure, strengths-based review of coping, collaborative written follow-up plan and normalising relapse",
+        "whatWentWell": "Pip's progress was anchored in their own images and music: the wave became a tide pool, the hum became a portable calming song, and the plan for home and school was written in child-friendly language with Pip's voice in it. The ending was named directly, sadness and pride were both allowed, and the family left knowing exactly how to seek a booster session.",
+        "alternatives": "Over-optimistic claims that the fear would vanish, abrupt avoidance-focused closure, or pressure to keep coming indefinitely would each undermine the child's sense of competence. Asking only what Pip should do, without involving Neri and school, would have left the environments inconsistent. In final sessions with children, plan the goodbye, make the relapse plan concrete, and let the child show you what they have gained in their own medium.",
+        "theory": "A planned, predictable ending is a developmentally attuned intervention: it offers the child a benign experience of separation and continuity, rather than an abrupt loss. Keeping the artwork in view supports mastery and acts as a tangible external reminder of what Pip did. Relapse-prevention messages framed as 'a bump we handle together' reduce shame and help-seeking barriers, and stepped follow-up respects the family's autonomy."
+      },
+      "documentation": {
+        "bio": {
+          "observations": [
+            "bio_obs_sleep_disturbance"
+          ],
+          "needs": [
+            "bio_need_sensory_regulation"
+          ],
+          "protective": [
+            "bio_pro_sensory_strategies",
+            "bio_pro_good_health"
+          ],
+          "risks": [],
+          "planned": [
+            "bio_plan_sensory_plan"
+          ]
+        },
+        "psych": {
+          "observations": [
+            "psy_obs_anxiety_worry",
+            "psy_obs_hope_insight"
+          ],
+          "needs": [
+            "psy_need_coping_skills",
+            "psy_need_empowerment"
+          ],
+          "protective": [
+            "psy_pro_hope",
+            "psy_pro_coping",
+            "psy_pro_resilience"
+          ],
+          "risks": [],
+          "planned": [
+            "psy_plan_coping_strategies"
+          ]
+        },
+        "social": {
+          "observations": [
+            "soc_obs_support_network"
+          ],
+          "needs": [
+            "soc_need_school_support"
+          ],
+          "protective": [
+            "soc_pro_family_support",
+            "soc_pro_friends"
+          ],
+          "risks": [],
+          "planned": [
+            "soc_plan_followup"
+          ]
+        },
+        "feedback": "Pip still wakes occasionally and remains sensitive to the wave feeling, so sleep disturbance and sensory regulation stay on the form, but the lantern, bubbles, song and calm-corner card are now genuine sensory strategies. Anxiety still appears alongside clear hope, coping and resilience. Family support, Lumi and the school safety plan remain protective, and follow-up is planned with the family."
+      }
+    }
+  ]
+}

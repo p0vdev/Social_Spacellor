@@ -1,0 +1,1131 @@
+{
+  "id": "thalassar_noori_veil",
+  "name": "Noori Veil",
+  "planetId": "thalassar",
+  "role": "individual_counselling",
+  "species": "Thalassari",
+  "pronouns": "she/her",
+  "ageStage": "Adult in mid-life; tide-singer and reef cook",
+  "tagline": "Her pod-mate's voice still sings in the shared tide — can her grief belong to her alone?",
+  "summary": "Noori is a warm, ritual-minded Thalassari who lost her pod-mate Tavi six weeks ago. The pod's shared dream-tide keeps carrying Tavi's voice every night, so her grief feels constantly shared yet never quite her own. She is exhausted, loves her pod deeply, and wants to find a way to mourn that honours both Tavi and herself.",
+  "portrait": {
+    "body": "pear",
+    "limbs": "fin",
+    "eyes": "lantern",
+    "mouth": "soft",
+    "pattern": "scales",
+    "primary": "#75d5c8",
+    "secondary": "#2c6e8f",
+    "accent": "#ffb3c6"
+  },
+  "situation": {
+    "developmentalStage": "Middle adulthood: bereavement while holding a central caring role in an extended pod",
+    "serviceNeeds": [
+      "Grief support and a private space to mourn",
+      "Sleep and eating routine on tide-nights",
+      "Support to set gentle, honest boundaries with the pod's remembrance tide",
+      "Remembrance rituals that fit her own pace and meaning"
+    ],
+    "preventionLevel": "selective",
+    "wishes": [
+      "To grieve Tavi in my own way without turning my back on my pod",
+      "To sleep without waking each night to the dream-tide carrying Tavi's voice",
+      "To find a way of remembering Tavi that feels warm rather than raw",
+      "To stop feeling guilty for wanting a little quiet"
+    ],
+    "biological": "Since Tavi's death six weeks ago Noori wakes several times a night when the pod's dream-tide carries Tavi's familiar singing. She forgets to eat on remembrance-tide evenings, feels heavy and tired by afternoon, and otherwise enjoys stable physical health. Sleep loss is the most visible bodily sign of her strain.",
+    "psychological": "Noori's grief comes in waves: longing and sadness, moments of guilty warmth when she hears Tavi's voice, and a fear that if the shared tide goes quiet she will lose him completely. She worries that wanting privacy makes her disloyal. She can name her feelings clearly and has not had thoughts of harming herself.",
+    "social": "Noori belongs to a pod of eleven who all loved Tavi. The pod holds a nightly remembrance tide and expects Noori, a respected tide-singer, to lead it. Her sister Seli is supportive but busy with her own family. Noori has not told the pod how heavy the shared tide feels because she fears hurting them.",
+    "riskFactors": [
+      "Recent bereavement of a long-term pod-mate",
+      "Nightly sleep disruption from the shared dream-tide",
+      "Skipping meals on remembrance-tide evenings",
+      "Pressure to lead the pod's remembrance ritual while her own grief is unprocessed",
+      "Guilt about wanting privacy from the pod's shared mourning"
+    ],
+    "protectiveFactors": [
+      "Warm, extended pod and long-standing shared rituals",
+      "Supportive sister Seli",
+      "Stable physical health and no substance use",
+      "Long-standing singing practice that can hold and express feeling"
+    ],
+    "strengths": [
+      "Can name complex feelings and ask for help",
+      "Deep knowledge of Thalassari remembrance customs",
+      "Warmth, humour and a capacity to hold space for others — which she can learn to offer herself",
+      "Clear wish to stay connected to her pod while finding her own way to mourn"
+    ]
+  },
+  "hidden": {
+    "trust": 45,
+    "needs": 40,
+    "risk": 55,
+    "motivation": 55,
+    "resources": 60
+  },
+  "methods": [
+    "Grief-focused counselling and continuing bonds",
+    "Narrative ritual work",
+    "Solution-focused brief questioning",
+    "Psychoeducation on grief, sleep and shared empathic load",
+    "Boundary rehearsal and natural support mobilisation"
+  ],
+  "political": {
+    "isLeader": false,
+    "stakes": "Noori's mourning is private, but because Thalassari share dream-tides, any change in how she takes part in the pod's remembrance ritual ripples through eleven households."
+  },
+  "sessions": [
+    {
+      "id": "s1",
+      "visit": 1,
+      "title": "The voice in the shared water",
+      "kind": "initial",
+      "durationMin": 60,
+      "summary": "First meeting with Noori, who is exhausted by a grief that the whole pod's dream-tide keeps singing back to her.",
+      "requestMessage": "Spacellor — I lost my pod-mate Tavi six weeks ago. Everyone in the pod loved him, and the dream-tide keeps bringing his voice back at night. I thought shared grief would feel lighter. Mostly I am exhausted, and I miss him in a way nobody seems to hear. Can I book an hour?",
+      "requires": {
+        "session": null,
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
+      "start": "n1",
+      "startVariants": [],
+      "nodes": {
+        "n1": {
+          "speaker": "client",
+          "text": "Tavi was my pod-mate for thirty-one years. Everyone loved him. When he died, I thought the pod's tide would carry my grief for me — but the dream-tide still sings his voice every night, and I wake up with everyone's sadness on top of my own. I feel guilty for wanting it to be quiet.",
+          "options": [
+            {
+              "text": "You loved him, and the shared tide is both a comfort and a weight. Wanting some quiet of your own isn't a betrayal of Tavi or of the pod.",
+              "quality": "best",
+              "score": 4,
+              "method": "Empathic reflection and normalising grief responses",
+              "effects": {
+                "trust": 8,
+                "needs": 8,
+                "motivation": 3
+              },
+              "setFlags": [
+                "noori_named_grief"
+              ],
+              "feedback": "This holds both sides of Noori's experience at once — love for Tavi and exhaustion from the shared tide — without shaming her guilt. Naming the wish for quiet as legitimate helps her grieve without feeling disloyal.",
+              "next": "n2"
+            },
+            {
+              "text": "Thank you for trusting me with this. Six weeks is so recent. Can I ask what the nights are like — how the tide reaches you, and how you sleep afterwards?",
+              "quality": "good",
+              "score": 3,
+              "method": "Exploratory questioning within a biopsychosocial assessment",
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "resources": 2
+              },
+              "setFlags": [
+                "noori_named_grief"
+              ],
+              "feedback": "A respectful, open invitation to describe the loss and its bodily effects. It builds trust and gathers assessment information, though it does not yet reflect the guilt Noori just voiced.",
+              "next": "n2"
+            },
+            {
+              "text": "Shared grief is beautiful. You're lucky the pod keeps him so close — many people would give anything for that.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Premature reassurance",
+              "effects": {
+                "trust": -3,
+                "needs": -4,
+                "motivation": -1
+              },
+              "feedback": "Reassurance that reframes her exhaustion as good fortune invalidates what she just disclosed. Noori may conclude she is ungrateful and stop describing the toll on her sleep.",
+              "next": "n2"
+            },
+            {
+              "text": "You should stop attending the remembrance tides. That is what is keeping you stuck in your grief.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Directive advice",
+              "effects": {
+                "trust": -6,
+                "needs": -4,
+                "motivation": -3
+              },
+              "feedback": "This decides for Noori and treats grief as something to get over by avoidance. It ignores her love for the pod, risks guilt and secret attendance, and replaces her judgement with yours.",
+              "next": "n2"
+            },
+            {
+              "text": "If you could change one small thing about the night after the tide begins — not the whole grief, just one thing — what would it be?",
+              "quality": "good",
+              "score": 3,
+              "method": "Solution-focused questioning",
+              "effects": {
+                "needs": 4,
+                "motivation": 4,
+                "resources": 2
+              },
+              "feedback": "A small, respectful question that opens a sense of possibility without asking Noori to bury her grief. It works best once her loss has first been acknowledged.",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "client",
+          "text": "Nights are the hardest. The tide starts around the second moon and everyone drifts into remembrance. I lie there knowing I will wake up crying and tired. My sister Seli says I should eat more too — I forget on tide-nights.",
+          "options": [
+            {
+              "text": "Let's agree on two small things for this week: a wind-down before the second moon, and a plate of something you like before remembrance tide. Nothing has to be perfect — just gentle and doable.",
+              "quality": "best",
+              "score": 4,
+              "method": "Collaborative behavioural planning and sleep-hygiene psychoeducation",
+              "effects": {
+                "trust": 6,
+                "needs": 8,
+                "motivation": 5,
+                "resources": 4
+              },
+              "setFlags": [
+                "noori_sleep_plan"
+              ],
+              "feedback": "Noori co-designs a small, realistic plan that links bodily care (food, wind-down) to the tide-night rhythm. Small agreed steps are more likely to survive a grief wave than a strict regimen.",
+              "next": "n3"
+            },
+            {
+              "text": "What has helped you rest even a little before, and would you be comfortable asking Seli to share an early evening meal with you on tide-nights?",
+              "quality": "good",
+              "score": 3,
+              "method": "Strengths-based questioning and natural-support mobilisation",
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "resources": 5,
+                "motivation": 2
+              },
+              "setFlags": [
+                "noori_sleep_plan"
+              ],
+              "feedback": "Draws on Noori's existing resources and her sister's offer of help instead of importing a plan from outside. It strengthens her natural support network around the most vulnerable time of day.",
+              "next": "n3"
+            },
+            {
+              "text": "When you wake, what do you think Tavi's voice is doing in the song — keeping you company, asking for something, or simply being part of him? What would you want it to mean?",
+              "quality": "good",
+              "score": 3,
+              "method": "Continuing-bonds exploration",
+              "effects": {
+                "trust": 4,
+                "needs": 6,
+                "motivation": 2
+              },
+              "feedback": "Explores the meaning of the continuing presence of Tavi's voice rather than treating it as a symptom to silence. This can help Noori move from being overwhelmed by the voice towards a relationship with his memory she chooses.",
+              "next": "n3"
+            },
+            {
+              "text": "I'll write you a strict sleep timetable: fixed lights-out, fixed waking, no exceptions. Follow it for seven nights.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Prescriptive sleep advice",
+              "effects": {
+                "needs": 1,
+                "trust": -2,
+                "motivation": -2
+              },
+              "feedback": "A rigid schedule ignores the communal tide-nights and Noori's exhaustion, setting her up to fail. It also shifts from collaboration to prescription.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "speaker": "client",
+          "text": "I could try a small private thing before I join the tide: one song in the shell-garden where Tavi used to sit, just for me. But if I step back from leading the remembrance tide, the pod will think I don't care.",
+          "options": [
+            {
+              "text": "You can keep one private place for your own goodbye and still be part of the pod. Would you like to practise how to tell them that, and what you'd like to ask for?",
+              "quality": "best",
+              "score": 4,
+              "method": "Continuing-bonds ritual design and boundary rehearsal",
+              "effects": {
+                "trust": 8,
+                "needs": 8,
+                "motivation": 4,
+                "resources": 4,
+                "reputation": 1
+              },
+              "setFlags": [
+                "noori_private_anchor",
+                "noori_pod_boundary"
+              ],
+              "feedback": "Noori keeps both her private ritual and her place in the pod. Rehearsing the conversation builds agency and reduces the fear of being seen as uncaring, which is what keeps her stuck.",
+              "next": "end"
+            },
+            {
+              "text": "The shell-garden sounds like it already knows how to hold you. Let's plan that first, and leave the conversation with the pod until you feel ready.",
+              "quality": "good",
+              "score": 3,
+              "method": "Client-paced ritual planning",
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "motivation": 3,
+                "resources": 2
+              },
+              "setFlags": [
+                "noori_private_anchor"
+              ],
+              "feedback": "Honours Noori's pace and gives her a concrete private ritual that is entirely hers. It does not yet address the boundary with the pod, so that stressor may return at the next full-moon tide.",
+              "next": "end"
+            },
+            {
+              "text": "What would you like the pod to know about how you're carrying Tavi? We could think about who might understand first — Seli, perhaps, or a pod-mate who also needs a quieter way to remember.",
+              "quality": "good",
+              "score": 3,
+              "method": "Network mapping and boundary rehearsal",
+              "effects": {
+                "trust": 4,
+                "needs": 5,
+                "resources": 4,
+                "motivation": 2
+              },
+              "setFlags": [
+                "noori_pod_boundary"
+              ],
+              "feedback": "Identifies an ally inside the pod before Noori speaks to the whole group, which fits Thalassari's communal culture. It is gentler on the private ritual side, which can be revisited.",
+              "next": "end"
+            },
+            {
+              "text": "I'll send a note to the pod's tide-keepers and tell them you need a break from the remembrance tide. You shouldn't have to say it yourself.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Acting without consent",
+              "effects": {
+                "trust": -8,
+                "needs": -3,
+                "motivation": -4,
+                "reputation": -1
+              },
+              "feedback": "Well meant, but it discloses Noori's needs to her pod without her consent and removes her voice in a matter that defines her place in the community. It risks shame and conflict she did not choose.",
+              "next": "end"
+            },
+            {
+              "text": "Grief simply takes time, and the tide knows what it is doing. Try not to think about it too much; just let the pod carry you.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Dismissive reassurance",
+              "effects": {
+                "trust": -2,
+                "needs": -2,
+                "motivation": -1
+              },
+              "feedback": "This erases the specific dilemma Noori named and leaves her alone with it. Time alone rarely resolves grief that is complicated by sleep loss and role pressure.",
+              "next": "end"
+            }
+          ]
+        },
+        "end": {
+          "end": true,
+          "speaker": "client",
+          "text": "I'll start with the shell-garden: one song, just for me. And maybe this week I'll ask to lead only the first part of the remembrance tide. It helps that you didn't make me choose between Tavi and the pod."
+        }
+      },
+      "outcomes": {
+        "strong": "Noori leaves with a name for what she is carrying and two small experiments: a private verse in the shell-garden and a gentle conversation with the pod about sharing the leading. Her sleep plan feels doable rather than punishing, and she books to come back after the next remembrance tide.",
+        "mixed": "Noori feels heard and has made one promise to herself, though the conversation with her pod is still mostly uncharted. She will try something before the next tide and return to see how it went.",
+        "poor": "Noori leaves politely but guarded. She has not been able to make the shared tide or her private grief feel more workable, and the thought of asking her pod for anything still feels like betrayal. She may or may not come back."
+      },
+      "debrief": {
+        "method": "Empathic reflection, continuing-bonds exploration, and collaborative ritual and sleep planning",
+        "whatWentWell": "Validating both the comfort and the weight of a shared dream-tide helped Noori name her grief without guilt. Building a private remembrance ritual alongside a gentle boundary with the pod respected both her autonomy and her belonging, and linking sleep and eating to tide-nights addressed the biological toll of bereavement.",
+        "alternatives": "If the guilt or the pod's expectations had been left unexplored, Noori might have agreed to plans only to abandon them. If a worker had spoken to the pod without consent, or told her to stop attending the tides, the alliance would likely have fractured. When a client is bereaved, assess sleep, appetite and hopelessness gently, and never assume shared mourning is automatically supportive.",
+        "theory": "Continuing bonds theory holds that healthy grieving often involves finding an ongoing, chosen relationship with the deceased rather than severing it. The dual-process model describes grieving as oscillating between loss-oriented and restoration-oriented activities — here, both the private verse and the practical sleep and eating steps. Shared, communal grief can offer containment, but it can also crowd out individual processing when the dream-tide makes everyone's sorrow continuously present; boundaries and differentiated rituals help restore the person's own pace."
+      },
+      "documentation": {
+        "bio": {
+          "observations": [
+            "bio_obs_sleep_disturbance",
+            "bio_obs_low_energy"
+          ],
+          "needs": [
+            "bio_need_sleep_routine"
+          ],
+          "protective": [
+            "bio_pro_good_health"
+          ],
+          "risks": [
+            "bio_risk_sleep_problems",
+            "bio_risk_self_neglect"
+          ],
+          "planned": [
+            "bio_plan_sleep_hygiene"
+          ]
+        },
+        "psych": {
+          "observations": [
+            "psy_obs_grief_loss",
+            "psy_obs_intrusive_memories"
+          ],
+          "needs": [
+            "psy_need_grief_support",
+            "psy_need_emotional_support"
+          ],
+          "protective": [
+            "psy_pro_insight",
+            "psy_pro_help_seeking"
+          ],
+          "risks": [],
+          "planned": [
+            "psy_plan_grief_work"
+          ]
+        },
+        "social": {
+          "observations": [
+            "soc_obs_community_connection",
+            "soc_obs_support_network"
+          ],
+          "needs": [],
+          "protective": [
+            "soc_pro_family_support",
+            "soc_pro_culture"
+          ],
+          "risks": [],
+          "planned": []
+        },
+        "feedback": "Noori's disrupted sleep, tiredness and skipped tide-night meals are directly observed; her grief and the recurring dream-tide voice are recorded as experiences, not labels. Her insight, willingness to seek help, stable health, sister, pod belonging and cultural rituals are protective factors, so the plan centres on grief work and sleep hygiene rather than risk-heavy language."
+      }
+    },
+    {
+      "id": "s2",
+      "visit": 2,
+      "title": "A quiet shell-garden",
+      "kind": "return",
+      "durationMin": 60,
+      "summary": "Noori returns after trying a private verse and a small night routine, and weighs how to ask her pod for room without losing her place in it.",
+      "requestMessage": "I started the wind-down and went to the shell-garden twice. Singing Tavi's favourite verse there felt strange — sad and warm at once. The pod noticed I wasn't leading the tide as I used to, though. Could we work out what I want to say to Tavi, and how to talk with the pod?",
+      "requires": {
+        "session": "s1",
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
+      "start": "n1",
+      "startVariants": [],
+      "nodes": {
+        "n1": {
+          "speaker": "client",
+          "text": "I went to the shell-garden twice this week. Singing Tavi's favourite verse there felt strange — sad and warm at once. But last night the pod's remembrance tide swelled up and I could feel everyone wondering why I was quiet. I froze.",
+          "textVariants": [
+            {
+              "when": {
+                "flagsAll": [
+                  "noori_pod_boundary"
+                ]
+              },
+              "text": "I told the pod I needed to step back from leading the whole remembrance tide, and they said they understood — mostly. I still hear Tavi in the shared tide, and when I try to sing in the shell-garden I freeze somewhere between sad and warm."
+            },
+            {
+              "when": {
+                "flagsAll": [
+                  "noori_private_anchor"
+                ]
+              },
+              "text": "The shell-garden is becoming mine. Singing Tavi's favourite verse there felt sad and warm at once. But last night the pod's remembrance tide swelled up and I felt everyone wondering why I was quiet, and I froze."
+            }
+          ],
+          "options": [
+            {
+              "text": "Both can be true: a private song can be warm and still leave you frozen in the shared tide. Let's slow down and notice what happens in your body just before you freeze.",
+              "quality": "best",
+              "score": 4,
+              "method": "Emotion-focused validation and body-awareness psychoeducation",
+              "effects": {
+                "trust": 8,
+                "needs": 8,
+                "motivation": 3,
+                "resources": 2
+              },
+              "setFlags": [
+                "noori_mourning_permission"
+              ],
+              "feedback": "Validates the mixed feeling and turns a vague 'freezing' into something observable, which gives Noori a handle on it. It also implicitly permits her to grieve at her own pace, not the pod's.",
+              "next": "n2"
+            },
+            {
+              "text": "When you say you could feel the pod wondering — what did you actually notice from them, and what did you imagine they were thinking?",
+              "quality": "good",
+              "score": 3,
+              "method": "Checking interpretations in communal empathic feeling",
+              "effects": {
+                "trust": 5,
+                "needs": 6,
+                "motivation": 2
+              },
+              "setFlags": [
+                "noori_mourning_permission"
+              ],
+              "feedback": "In a shared dream-tide it is easy to mistake one's own fear for the group's judgement. Separating what was sensed from what was imagined reduces the imagined condemnation Noori is carrying.",
+              "next": "n2"
+            },
+            {
+              "text": "What do you want Tavi's song to mean in your own story now — a goodbye, a thank-you, or something else you haven't found words for yet?",
+              "quality": "good",
+              "score": 3,
+              "method": "Narrative meaning-making question",
+              "effects": {
+                "trust": 4,
+                "needs": 6,
+                "motivation": 4
+              },
+              "setFlags": [
+                "noori_mourning_permission"
+              ],
+              "feedback": "Invites Noori to author her own relationship to Tavi's memory rather than inheriting the pod's script for mourning him. It enriches meaning but does less to address the freezing in the shared tide.",
+              "next": "n2"
+            },
+            {
+              "text": "Perhaps you should stop going to the shared remembrance tide altogether for a while, and see how you feel after a moon.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Directive advice",
+              "effects": {
+                "trust": -3,
+                "needs": -2,
+                "motivation": -2
+              },
+              "feedback": "A blanket withdrawal may protect Noori temporarily, but it feeds the idea that her grief and her pod cannot coexist. She has said she wants to stay connected; a decision imposed from outside misses that.",
+              "next": "n2"
+            },
+            {
+              "text": "Everyone in the pod is grieving too, you know. If you withdraw now, you're making it harder for all of them.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Guilt-based persuasion",
+              "effects": {
+                "trust": -7,
+                "needs": -4,
+                "motivation": -4
+              },
+              "feedback": "This adds guilt to an already guilt-laden dilemma and frames a legitimate need for space as a failure of care. Noori is likely to withdraw from you rather than from the pod.",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "client",
+          "text": "When the shared tide swells, I feel everyone's sorrow like water around me, and then my own grief has no room to breathe. What I want is to sing my own verse first, before I decide whether to join them.",
+          "textVariants": [
+            {
+              "when": {
+                "flagsAll": [
+                  "noori_sleep_plan"
+                ]
+              },
+              "text": "I have been trying the wind-down and eating before the second moon. That helps my body a little. But when the shared tide swells, everyone's sorrow surrounds me and my own grief has no room to breathe. I want to sing my own verse first, before deciding whether to join them."
+            }
+          ],
+          "options": [
+            {
+              "text": "Then let's make that the plan: a short private verse in the shell-garden before the tide, and a free choice afterwards about whether to join — even if the choice changes from night to night.",
+              "quality": "best",
+              "score": 4,
+              "method": "Boundary clarification and collaborative ritual sequencing",
+              "effects": {
+                "trust": 7,
+                "needs": 8,
+                "motivation": 4,
+                "resources": 3
+              },
+              "setFlags": [
+                "noori_mourning_permission",
+                "noori_ritual_sequence"
+              ],
+              "feedback": "Translates Noori's own insight into a clear sequence that puts her private mourning first and keeps joining the pod a genuine choice. This strengthens her sense of authorship without severing belonging.",
+              "next": "n3"
+            },
+            {
+              "text": "Would it help to write or speak a few lines for Tavi that belong only to you — a thank-you or a goodbye — and keep them next to your verse in the shell-garden?",
+              "quality": "good",
+              "score": 3,
+              "method": "Expressive writing and continuing-bonds letter",
+              "effects": {
+                "trust": 5,
+                "needs": 6,
+                "motivation": 3
+              },
+              "setFlags": [
+                "noori_ritual_sequence"
+              ],
+              "feedback": "Gives Noori a concrete, portable way to give her private feelings words before entering the communal tide. It is a useful complement to, rather than a replacement for, deciding how to re-enter the tide.",
+              "next": "n3"
+            },
+            {
+              "text": "You could ask Seli to sit outside the tide with you and simply witness your verse. You wouldn't be alone, and the song would still be yours.",
+              "quality": "good",
+              "score": 3,
+              "method": "Natural-support mobilisation",
+              "effects": {
+                "trust": 5,
+                "needs": 6,
+                "resources": 5,
+                "motivation": 2
+              },
+              "setFlags": [
+                "noori_shared_ritual"
+              ],
+              "feedback": "Offers a bridge between private and shared mourning by inviting a trusted witness rather than the whole pod. It respects Noori's need for ownership while reducing isolation.",
+              "next": "n3"
+            },
+            {
+              "text": "Why not simply join the pod fully? Shared grief is your people's way, and after a few more tides you will be used to it.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Cultural prescription",
+              "effects": {
+                "trust": -4,
+                "needs": -2,
+                "motivation": -2
+              },
+              "feedback": "Treats culture as a single script everyone must follow, ignoring Noori's own stated wish. Being told to get used to something that exhausts her is likely to make her feel misunderstood.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "speaker": "client",
+          "text": "The pod's remembrance keeper asked me to lead the full-moon tide. I want to say yes to being there, but not to leading it every time. I keep worrying that asking for that makes me selfish.",
+          "textVariants": [
+            {
+              "when": {
+                "flagsAll": [
+                  "noori_shared_ritual"
+                ]
+              },
+              "text": "Seli sat beside me outside the tide while I sang my verse — it was sad, and it was mine. Now the remembrance keeper has asked me to lead the full-moon tide. I want to say yes to being there, but not to leading it every time. I keep worrying that asking for that makes me selfish."
+            }
+          ],
+          "options": [
+            {
+              "text": "Let's rehearse what you'll say to the keeper — short, warm and clear: 'I'll be there, and I'd like to share the leading so I have room for my own goodbye.'",
+              "quality": "best",
+              "score": 4,
+              "method": "Assertiveness rehearsal and role-play",
+              "effects": {
+                "trust": 8,
+                "needs": 7,
+                "motivation": 5,
+                "resources": 4,
+                "reputation": 1
+              },
+              "setFlags": [
+                "noori_pod_script"
+              ],
+              "feedback": "Role-play turns a feared conversation into concrete words that fit Noori's warm, communal style. Practising the actual sentence reduces anxiety and makes her boundary more likely to be heard as care rather than rejection.",
+              "next": "end"
+            },
+            {
+              "text": "Which pod member feels safest to talk with first, and what do you most want them to understand about how you're carrying Tavi right now?",
+              "quality": "good",
+              "score": 3,
+              "method": "Network mapping and empowerment",
+              "effects": {
+                "trust": 5,
+                "needs": 6,
+                "resources": 4,
+                "motivation": 2
+              },
+              "setFlags": [
+                "noori_pod_script"
+              ],
+              "feedback": "Helps Noori find an ally before addressing the whole pod, which lowers the risk of feeling exposed. It works well but leaves the exact wording to her without rehearsal.",
+              "next": "end"
+            },
+            {
+              "text": "You've given yourself permission to grieve at your own pace, and now you have your own verse before the tide. You can tell the keeper: 'I'll come, and I'll share the leading — my quiet song first is how I keep loving Tavi.'",
+              "quality": "best",
+              "score": 5,
+              "method": "Strengths-based ritual framing and role rehearsal",
+              "effects": {
+                "trust": 9,
+                "needs": 8,
+                "motivation": 5,
+                "resources": 4,
+                "reputation": 1
+              },
+              "setFlags": [
+                "noori_pod_script"
+              ],
+              "when": {
+                "flagsAll": [
+                  "noori_ritual_sequence"
+                ]
+              },
+              "feedback": "This links the boundary directly to the ritual Noori has already built, so asking to share the leading sounds like an expression of her mourning rather than a withdrawal. It builds strongly on the previous session's work.",
+              "next": "end"
+            },
+            {
+              "text": "Maybe don't say anything yet. If you just stop leading, the pod will work it out eventually.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Avoidant advice",
+              "effects": {
+                "trust": -1,
+                "needs": -2,
+                "motivation": -2
+              },
+              "feedback": "Leaving a valued role without explanation invites the pod to read it as rejection and leaves Noori carrying the same guilt. Silence is not a boundary; it is an ambiguity others must guess at.",
+              "next": "end"
+            },
+            {
+              "text": "I'll speak to the remembrance keeper myself and explain that you're not up to leading any more. That will take the pressure off you.",
+              "quality": "poor",
+              "score": -3,
+              "method": "Taking over communication",
+              "effects": {
+                "trust": -9,
+                "needs": -3,
+                "motivation": -4,
+                "reputation": -1
+              },
+              "feedback": "Taking over removes Noori's voice in her own community and tells the pod something she has not chosen to say. It also misstates her wish — she wants to share the leading, not to be excused from the tide.",
+              "next": "end"
+            }
+          ]
+        },
+        "end": {
+          "end": true,
+          "speaker": "client",
+          "text": "Sharing the leading, not leaving the tide. I think I can say that. I'm still nervous about the full-moon night, but having my own verse first makes it feel less like I'm disappearing into everyone else's grief."
+        }
+      },
+      "outcomes": {
+        "strong": "Noori leaves with her private verse sequenced before the shared tide and a rehearsed sentence for the remembrance keeper. She still expects to feel the pod's sorrow, but she no longer expects to disappear into it, and she has a clearer sense that she can love Tavi in her own key.",
+        "mixed": "Noori has a stronger sense of what she wants the song to mean, and she will try to protect a private moment before the tide. The conversation with the keeper is still looming, and she is unsure whether she will ask to share the leading.",
+        "poor": "Noori leaves feeling that her need for room has been misunderstood or taken over. She may avoid the shell-garden or agree to lead the whole tide out of guilt, and her sleep and mood are likely to remain strained."
+      },
+      "debrief": {
+        "method": "Emotion-focused validation, continuing-bonds meaning-making, ritual sequencing and assertiveness rehearsal",
+        "whatWentWell": "Earlier work paid off when Noori described how the shared tide leaves no room for her own grief. The session turned her insight into a concrete sequence — private verse first, then a free choice about joining — and prepared her to speak to the remembrance keeper in her own voice.",
+        "alternatives": "A worker who prescribed withdrawal from the tide, or who took over the conversation with the keeper, would have recreated the very dynamic that exhausts Noori: others deciding how she should mourn. If she was told to shut her empathy down, she would have lost a valued part of her bond with the pod. Ask what the pod actually signalled rather than assuming she can read the group's mind through the tide.",
+        "theory": "Noori's 'freezing' in the shared tide illustrates how a strongly co-regulated empathic field can drown out an individual's own feeling. Giving the private verse a fixed place before group ritual works like a boundary marker: it protects self-authored mourning while preserving belonging. Rehearsing the boundary in the client's own warm idiom draws on the Thalassari value of care and is consistent with assertiveness training and narrative approaches to grief."
+      },
+      "documentation": {
+        "bio": {
+          "observations": [
+            "bio_obs_sleep_disturbance"
+          ],
+          "needs": [
+            "bio_need_sleep_routine"
+          ],
+          "protective": [],
+          "risks": [
+            "bio_risk_sleep_problems"
+          ],
+          "planned": [
+            "bio_plan_sleep_hygiene"
+          ]
+        },
+        "psych": {
+          "observations": [
+            "psy_obs_grief_loss",
+            "psy_obs_intrusive_memories"
+          ],
+          "needs": [
+            "psy_need_grief_support",
+            "psy_need_emotional_support",
+            "psy_need_identity_exploration"
+          ],
+          "protective": [
+            "psy_pro_insight",
+            "psy_pro_coping"
+          ],
+          "risks": [
+            "psy_risk_emotional_overwhelm"
+          ],
+          "planned": [
+            "psy_plan_grief_work",
+            "psy_plan_coping_strategies"
+          ]
+        },
+        "social": {
+          "observations": [
+            "soc_obs_community_connection",
+            "soc_obs_support_network"
+          ],
+          "needs": [],
+          "protective": [
+            "soc_pro_family_support",
+            "soc_pro_culture"
+          ],
+          "risks": [],
+          "planned": []
+        },
+        "feedback": "Sleep is still disturbed, but Noori now has a sleep and wind-down routine in progress, earning the sleep plan pick. The shell-garden verse and her new understanding of the freeze show existing coping and insight, while the feeling of being flooded by the group's sorrow supports recording emotional overwhelm as a current risk. Community, culture and sister support remain central protective factors."
+      }
+    },
+    {
+      "id": "s3",
+      "visit": 3,
+      "title": "Singing the tide differently",
+      "kind": "return",
+      "durationMin": 60,
+      "summary": "Before the full-moon tide, Noori shapes a plan for sharing the leading, keeping her private verse and resting afterwards.",
+      "requestMessage": "The full-moon tide is coming, and the remembrance keeper has asked me to lead it again. I want to say I'll come and share the leading, not carry it alone. I didn't expect to feel proud singing my own verse in the shell-garden. Can we plan the night — and what comes after?",
+      "requires": {
+        "session": "s2",
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
+      "start": "n1",
+      "startVariants": [],
+      "nodes": {
+        "n1": {
+          "speaker": "client",
+          "text": "The full-moon tide is coming, and the remembrance keeper has asked me to lead it again. I want to say I'll come and share the leading, not carry it alone. I didn't expect to feel proud singing my own verse in the shell-garden.",
+          "textVariants": [
+            {
+              "when": {
+                "flagsAll": [
+                  "noori_pod_script"
+                ]
+              },
+              "text": "I used the words we practised with the remembrance keeper, and I asked to share the leading. She was quiet for a moment, then said she had been waiting for me to ask. I didn't expect to feel so proud singing my own verse in the shell-garden."
+            },
+            {
+              "when": {
+                "flagsAll": [
+                  "noori_shared_ritual"
+                ]
+              },
+              "text": "Seli came with me to the shell-garden and I sang my verse without freezing. The full-moon tide is coming and the keeper has asked me to lead it again. I want to say I'll come and share the leading, not carry it alone."
+            }
+          ],
+          "options": [
+            {
+              "text": "You've found a way to be honest with your pod without losing your own song. What would 'sharing the leading' look like in practice on the night?",
+              "quality": "best",
+              "score": 4,
+              "method": "Solution-focused scaling and concrete planning",
+              "effects": {
+                "trust": 8,
+                "needs": 8,
+                "motivation": 5,
+                "resources": 3
+              },
+              "setFlags": [
+                "noori_full_moon_plan"
+              ],
+              "feedback": "Anchors Noori's growing agency in a concrete plan for the night itself. Asking her to define what sharing looks like keeps her in the expert role and prevents the plan from becoming vague good intentions.",
+              "next": "n2"
+            },
+            {
+              "text": "That pride matters. Could we take a moment to notice what made it possible this week — what you did, and what others did?",
+              "quality": "good",
+              "score": 3,
+              "method": "Strengths-based reflection",
+              "effects": {
+                "trust": 6,
+                "needs": 7,
+                "motivation": 4,
+                "resources": 2
+              },
+              "setFlags": [
+                "noori_full_moon_plan"
+              ],
+              "feedback": "Slowing down to savour a moment of pride strengthens Noori's sense of agency and helps her attribute change to her own actions. It builds momentum for the planning that follows.",
+              "next": "n2"
+            },
+            {
+              "text": "Before the practicalities — how does it feel to be asking something for yourself from a pod you have served for so long?",
+              "quality": "good",
+              "score": 3,
+              "method": "Emotion-focused exploration",
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "motivation": 2
+              },
+              "feedback": "Acknowledges the relational weight of the change and makes room for guilt or grief to surface before plans are made. It is valuable, though it does not yet pin down the practical steps for the night.",
+              "next": "n2"
+            },
+            {
+              "text": "Honestly, it would be simpler to step back from remembrance tides for a year. The pod will survive without you leading for a while.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Over-simplified advice",
+              "effects": {
+                "trust": -3,
+                "needs": -2,
+                "motivation": -2
+              },
+              "feedback": "Offers an all-or-nothing solution that ignores Noori's stated wish to stay connected and share the leading. It risks pushing her back into guilt-driven over-functioning.",
+              "next": "n2"
+            },
+            {
+              "text": "Leave the full-moon leading entirely to someone else. You clearly can't manage it right now.",
+              "quality": "poor",
+              "score": -3,
+              "method": "Disempowering prescription",
+              "effects": {
+                "trust": -8,
+                "needs": -5,
+                "motivation": -5,
+                "reputation": -1
+              },
+              "feedback": "Tells Noori what she cannot do rather than exploring what she can, and contradicts the progress she has just described. It is likely to confirm her fear that needing room means being incapable.",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "client",
+          "text": "What I want for the next full-moon tide: I'll sing my own verse at the shell-garden before I go, then lead only the opening song with the keeper. And I want to sleep afterwards — not lie awake replaying everything.",
+          "textVariants": [
+            {
+              "when": {
+                "flagsAll": [
+                  "noori_sleep_plan"
+                ]
+              },
+              "text": "The wind-down and the small meal before the tide are helping me rest a little. So for the next full-moon tide I want to sing my verse in the shell-garden, lead only the opening song with the keeper, and come home to that same wind-down."
+            }
+          ],
+          "options": [
+            {
+              "text": "That's a clear, doable plan. Let's write down the wind-down for after the tide too — a warm drink, the shell-garden lantern, and a moment to mark the day as finished.",
+              "quality": "best",
+              "score": 4,
+              "method": "Collaborative sleep and ritual planning",
+              "effects": {
+                "trust": 7,
+                "needs": 8,
+                "motivation": 4,
+                "resources": 4,
+                "risk": -4
+              },
+              "setFlags": [
+                "noori_full_moon_plan",
+                "noori_ritual_ongoing"
+              ],
+              "feedback": "Completes the plan by pairing the shared ritual with a concrete wind-down, so the night does not end in agitated replaying. Writing it down makes it portable and reduces the risk that exhaustion erodes the plan.",
+              "next": "n3"
+            },
+            {
+              "text": "You've already built the hardest part: a private verse that belongs to you. Let's keep it exactly as it is and add only the shared opening song — no new promises beyond the full moon.",
+              "quality": "best",
+              "score": 4,
+              "method": "Continuing-bonds consolidation and realistic goal setting",
+              "effects": {
+                "trust": 8,
+                "needs": 8,
+                "motivation": 5,
+                "resources": 3
+              },
+              "setFlags": [
+                "noori_full_moon_plan",
+                "noori_ritual_ongoing"
+              ],
+              "when": {
+                "flagsAny": [
+                  "noori_ritual_sequence",
+                  "noori_private_anchor"
+                ]
+              },
+              "feedback": "Builds directly on the private ritual Noori has already created, keeping the plan small and realistic. Keeping the verse as it is protects the change that is working rather than overloading it with fresh tasks.",
+              "next": "n3"
+            },
+            {
+              "text": "Who could you ask for the practical bits that night — Seli, or a pod-mate who also loves Tavi's songs? You don't have to carry the logistics alone.",
+              "quality": "good",
+              "score": 3,
+              "method": "Support network planning",
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "resources": 5,
+                "motivation": 2
+              },
+              "setFlags": [
+                "noori_support_ally"
+              ],
+              "feedback": "Shares the practical load and strengthens her available support, making the boundary easier to keep. It leaves the after-tide wind-down and sleep plan less developed.",
+              "next": "n3"
+            },
+            {
+              "text": "Plans are good, but let's not overdo it. Just see how the night goes and trust the tide.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Under-planning",
+              "effects": {
+                "trust": 1,
+                "needs": -2,
+                "motivation": -2
+              },
+              "feedback": "Trust in the tide can be valuable, but abandoning preparation leaves the boundary and sleep plan to chance. Noori has already learned that the shared tide can overwhelm her without a personal plan.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "speaker": "client",
+          "text": "I keep thinking about what happens after the full moon. The pod will keep singing Tavi's songs for years. I want to be able to hear them without feeling I have to disappear.",
+          "options": [
+            {
+              "text": "Grief will keep changing shape, and you now have more than one way to meet it: your verse, the shared tide, Seli, and this space. What would tell you that you're coping well a moon from now?",
+              "quality": "best",
+              "score": 4,
+              "method": "Solution-focused coping review and relapse-prevention planning",
+              "effects": {
+                "trust": 8,
+                "needs": 8,
+                "motivation": 6,
+                "resources": 5,
+                "risk": -4
+              },
+              "setFlags": [
+                "noori_ritual_ongoing",
+                "noori_aftercare_plan"
+              ],
+              "feedback": "Consolidates Noori's multiple sources of support and invites her to define her own signs of coping. This builds confidence for the years of remembrance ahead and lowers the risk of returning to isolation if a hard wave comes.",
+              "next": "end"
+            },
+            {
+              "text": "Would you like to check in with us after the full-moon tide — or sooner, if the night feels too heavy?",
+              "quality": "good",
+              "score": 3,
+              "method": "Follow-up agreement and open-door safety net",
+              "effects": {
+                "trust": 7,
+                "needs": 6,
+                "resources": 4,
+                "risk": -3
+              },
+              "setFlags": [
+                "noori_aftercare_plan"
+              ],
+              "feedback": "Offers a clear, non-pressuring safety net without treating her as fragile. Continuity of contact is valuable, though it does not on its own help her articulate what coping looks like.",
+              "next": "end"
+            },
+            {
+              "text": "If Seli is willing, let's ask her to be your friendly shore on full-moon night — someone you can visit or call after the tide, so your private goodbye ends in company.",
+              "quality": "good",
+              "score": 3,
+              "method": "Natural support mobilisation",
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "resources": 5,
+                "motivation": 3
+              },
+              "setFlags": [
+                "noori_support_ally"
+              ],
+              "feedback": "Turns the sister's goodwill into a concrete, gentle ritual of return after the most vulnerable moment. It supports belonging without undoing Noori's private space.",
+              "next": "end"
+            },
+            {
+              "text": "You'll be fine — grief just fades with time, and the pod will carry you.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Minimising reassurance",
+              "effects": {
+                "trust": -1,
+                "needs": -2,
+                "motivation": -1
+              },
+              "feedback": "Sounds kind but bypasses the very real question Noori asked about the years ahead. It also returns to the idea that the pod should carry her, which was part of the original strain.",
+              "next": "end"
+            },
+            {
+              "text": "Once the full moon is over, I'd like you to stop the private verse. It keeps Tavi too close.",
+              "quality": "poor",
+              "score": -3,
+              "method": "Undermining a helpful continuing bond",
+              "effects": {
+                "trust": -8,
+                "needs": -5,
+                "motivation": -5,
+                "risk": 3
+              },
+              "feedback": "Removes the very ritual that has given Noori room to grieve and wrongly assumes closeness to the deceased is a problem. It risks re-creating the sense that her own mourning is illegitimate.",
+              "next": "end"
+            }
+          ]
+        },
+        "end": {
+          "end": true,
+          "speaker": "client",
+          "text": "I'll sing my verse, lead the opening song, and come home to the lantern and a warm drink. I still miss him every day, but it no longer feels like the pod and I are holding my grief in a tug-of-war."
+        }
+      },
+      "outcomes": {
+        "strong": "Noori leaves with a full-moon plan she shaped herself: her private verse, a shared opening song, helpers for the practical side, a wind-down afterwards and a follow-up booked. She can imagine the years of remembrance songs ahead without fearing that she must vanish inside them.",
+        "mixed": "Noori has a workable plan for the full-moon tide and some sense of what will help afterwards, though parts of it remain unwritten. She is proud of her private verse and curious rather than frightened about how the pod will respond over time.",
+        "poor": "Noori leaves with her confidence shaken and little in place for the full-moon night beyond what she had before. Her private verse may be abandoned under pressure, and the risk of exhaustion and feeling swallowed by the shared tide remains high."
+      },
+      "debrief": {
+        "method": "Solution-focused consolidation, ritual and sleep planning, boundary reinforcement and aftercare planning",
+        "whatWentWell": "Noori's pride in her private verse was used as a foundation rather than rushed past. The session built a concrete full-moon sequence, thought about support and rest afterwards, and left her with a clear follow-up without making her dependent on the service.",
+        "alternatives": "If the worker had told her to drop the verse, or had pushed her to lead the whole tide to prove she was 'over' Tavi, the gains from earlier sessions could have been undone. A vague 'you'll be fine' would have missed the chance to plan for the years ahead. With a bereaved client, review what has worked in small steps and ask what coping will look like months from now.",
+        "theory": "This session consolidates change using solution-focused scaling and coping questions ('what would tell you that you are coping well?'). Continuing bonds and ritual theory suggest that grief does not end but changes form, so planning how Noori will meet Tavi's songs across future years helps her integrate loss into an ongoing life. Follow-up and natural-support planning reduce the risk of relapse into isolation after the formal contact ends."
+      },
+      "documentation": {
+        "bio": {
+          "observations": [
+            "bio_obs_sleep_disturbance"
+          ],
+          "needs": [
+            "bio_need_sleep_routine"
+          ],
+          "protective": [
+            "bio_pro_good_health"
+          ],
+          "risks": [],
+          "planned": [
+            "bio_plan_sleep_hygiene"
+          ]
+        },
+        "psych": {
+          "observations": [
+            "psy_obs_grief_loss",
+            "psy_obs_hope_insight"
+          ],
+          "needs": [
+            "psy_need_grief_support",
+            "psy_need_empowerment"
+          ],
+          "protective": [
+            "psy_pro_hope",
+            "psy_pro_insight",
+            "psy_pro_coping"
+          ],
+          "risks": [],
+          "planned": [
+            "psy_plan_grief_work",
+            "psy_plan_coping_strategies"
+          ]
+        },
+        "social": {
+          "observations": [
+            "soc_obs_community_connection",
+            "soc_obs_support_network"
+          ],
+          "needs": [],
+          "protective": [
+            "soc_pro_family_support",
+            "soc_pro_culture"
+          ],
+          "risks": [],
+          "planned": [
+            "soc_plan_followup"
+          ]
+        },
+        "feedback": "Noori still has some night waking but is actively using a wind-down plan, so sleep disturbance is recorded alongside the planned sleep-hygiene continuation. Grief remains present but hope, insight and coping are now visible enough to document, and the new full-moon plan, family support, cultural belonging and planned follow-up capture the shift from overwhelm towards authorship."
+      }
+    }
+  ]
+}

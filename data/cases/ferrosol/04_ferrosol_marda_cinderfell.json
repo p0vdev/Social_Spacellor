@@ -1,0 +1,730 @@
+{
+  "id": "ferrosol_marda_cinderfell",
+  "name": "Marda Cinderfell",
+  "planetId": "ferrosol",
+  "role": "service_guidance",
+  "species": "Forgari",
+  "pronouns": "she/her",
+  "ageStage": "Retired foundry mould-maker, late sixties",
+  "tagline": "Thirty-one years of paying into the guild fund — and two letters telling her she no longer counts.",
+  "summary": "Marda made moulds at the foundry for thirty-one years. Now the Emberlight Mutual-Aid Fund has tightened its rule on 'continuous recent membership', cutting her rent top-up because of her retirement and two unpaid winters spent caring for her late husband, while the Foundry Housing Trust is ending her Cinder Row lease to house apprentices. With a walking frame, a modest pension and a fierce sense of fairness, Marda needs benefits, housing and advocacy support that keeps decisions in her hands.",
+  "portrait": {
+    "body": "pear",
+    "limbs": "stubby",
+    "eyes": "lantern",
+    "mouth": "soft",
+    "pattern": "stripes",
+    "primary": "#9a5a3c",
+    "secondary": "#3b241c",
+    "accent": "#ffb347"
+  },
+  "situation": {
+    "developmentalStage": "Late adulthood: retirement, widowhood and increasing mobility needs colliding with an abrupt loss of housing and mutual-aid entitlements.",
+    "serviceNeeds": [
+      "Housing advice and referral after the non-renewal notice on Cinder Row",
+      "Benefits check covering the Emberlight Fund, guild pension, hardship grant and disability or carer entitlements",
+      "Advocacy with the Fund and Housing Trust, including written reasons and appeal",
+      "Service coordination and a warm handover to a housing adviser",
+      "Mobility and accessibility review for stairs, coal and washing",
+      "Support to stay connected to Odo, Sella and her community"
+    ],
+    "preventionLevel": "indicated",
+    "wishes": [
+      "Stay in a home that is warm, safe and hers for as long as she can manage",
+      "Have the rules applied fairly and her thirty-one years of contributions counted",
+      "Not be a burden on Odo, Sella or the guild",
+      "Remain the person who signs her own letters and makes her own choices",
+      "Keep her cat, her kettle and her place in a community"
+    ],
+    "biological": "Reduced mobility and leg weakness make the stairs at Cinder Row and carrying coal difficult; she uses a walking frame. Wakeful with worry since the letters arrived, and tired by the effort of managing on a smaller income.",
+    "psychological": "Shocked, angry and ashamed of needing help; proud of a lifetime of independence and determined not to 'beg'. Anxious about the future, grieving the possible loss of her home, but retains insight, dry wit and determination.",
+    "social": "Retired four years ago after thirty-one years at the foundry. Widowed after nursing her husband Hobb through his final two winters. Lives alone in a guild row-house on Cinder Row; neighbour Odo helps with coal; daughter Sella lives in Brackenforge and rings on Sundays. The Emberlight Mutual-Aid Fund has cut her rent top-up under new rules; the Foundry Housing Trust has served notice that her lease will not be renewed.",
+    "riskFactors": [
+      "Housing loss when the Cinder Row lease ends in spring",
+      "Income gap after the Fund's rule change, with limited savings",
+      "Mobility barriers and risk of self-neglect with stairs and coal",
+      "Shame about asking for help and mistrust of guild institutions",
+      "Worry, grief and sleeplessness; risk of isolation after a move"
+    ],
+    "protectiveFactors": [
+      "Lifetime guild membership and contribution records she has kept",
+      "Supportive neighbour Odo and daughter Sella",
+      "No cognitive or communication barriers; she can read figures and state her case",
+      "Existing social housing provider and the Fund's independent appeals panel",
+      "Strong sense of fairness, practical competence and a clear wish to stay in charge"
+    ],
+    "strengths": [
+      "Articulate, organised and able to keep her own paperwork",
+      "Lifetime of problem-solving in a foundry environment",
+      "Fierce independence and clear values that can guide decisions",
+      "Warm relationships with Odo, Sella and the old row"
+    ]
+  },
+  "hidden": { "trust": 38, "needs": 55, "risk": 64, "motivation": 55, "resources": 42 },
+  "methods": ["Service coordination", "Benefits check", "Warm handover", "Advocacy", "Rights-based information", "Solution-focused questioning", "Empowerment and network mobilisation"],
+  "political": { "isLeader": false, "stakes": "Marda's cut rent top-up and notice to quit are early casualties of the Emberlight Fund's rule change; how services respond to her case is a test of the protection and recovery provisions at the heart of the Foundry Safety Pact debate." },
+  "sessions": [
+    {
+      "id": "s1",
+      "visit": 1,
+      "title": "First meeting: The letter with the guild seal",
+      "kind": "initial",
+      "durationMin": 60,
+      "summary": "Marda brings two letters that arrived together and a lifetime of guild pride at stake.",
+      "requestMessage": "Spacellor — the guild clerk at the hall said you're the one who reads the fine print with folk instead of talking over them. Two letters came last week: one from the Housing Trust about my row-house, one from the Emberlight Fund cutting my rent top-up. I've got a walking frame and a cat and thirty-one years of paying in. I'll come on Tuesday. — Marda Cinderfell, Cinder Row",
+      "requires": { "session": null, "flagsAll": [], "flagsAny": [], "notFlags": [], "minTrust": null, "maxTrust": null },
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "client",
+          "text": "I made moulds at the foundry for thirty-one years. Sand, sweat, and a pension promised in writing. Then last week two letters came at once. The Housing Trust says my row-house on Cinder Row goes to apprentice lads in spring. The Emberlight Fund says the rules 'have been updated' and my rent top-up stops. I've paid into that fund since I was sixteen. My neighbour Odo carries my coal in, my daughter Sella rings from Brackenforge on Sundays, and the clerk tells me I'm 'not a priority'. I've got a walking frame and a cat, and I've never asked anyone for a thing in my life.",
+          "options": [
+            {
+              "text": "Thirty-one years of paying in, and you find out by letter. No wonder you're furious and frightened. Let's go through both letters together, slowly, so the rules are something we can see — not something done to you in the dark.",
+              "quality": "best",
+              "score": 5,
+              "method": "Engagement, validation and anti-oppressive practice",
+              "effects": { "trust": 7, "needs": 5, "resources": 3 },
+              "setFlags": ["fund_rules_mapped"],
+              "feedback": "Validating legitimate anger while offering a calm, shared reading of the letters respects Marda's experience and replaces powerlessness with concrete information.",
+              "next": "n2"
+            },
+            {
+              "text": "Before we look at the letters — if things could go the way you want, where would you like to be living next spring, and who with?",
+              "quality": "good",
+              "score": 4,
+              "method": "Solution-focused preferred-future questioning",
+              "effects": { "trust": 4, "needs": 4, "motivation": 4 },
+              "feedback": "A preferred-future question gives Marda a sense of direction before the paperwork threatens to overwhelm her, though it delays the practical work a little.",
+              "next": "n2"
+            },
+            {
+              "text": "Those fund clerks are bureaucrats. I'd march down there with you and give them a piece of my mind.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Venting and unhelpful alliance against services",
+              "effects": { "trust": 1, "needs": -1, "risk": 1 },
+              "feedback": "Joining a confrontation can feel supportive for a moment, but it may damage Marda's case with the very bodies she needs, and it models losing control rather than effective advocacy.",
+              "next": "n2"
+            },
+            {
+              "text": "Let's fill in every benefits form we can think of right now — income, savings, medicines, family history, all of it — before we stop.",
+              "quality": "poor",
+              "score": -1,
+              "method": "Premature information-gathering",
+              "effects": { "trust": -3, "needs": -1 },
+              "feedback": "Administratively neat, but flooding a worried 68-year-old with forms before she trusts you and before urgent needs are checked invites overwhelm and a lost case record.",
+              "next": "n2"
+            },
+            {
+              "text": "Before the letters, tell me what you need to get through the next fortnight — warmth, food, medicine, getting up the stairs. Let's make sure the next two weeks are safe first.",
+              "quality": "best",
+              "score": 4,
+              "method": "Urgent-needs and practical-help screening",
+              "effects": { "trust": 4, "needs": 5, "resources": 3 },
+              "setFlags": ["emergency_gap_plan"],
+              "feedback": "Checking immediate safety and basic needs first is sound social-work sequencing; it steadies the crisis and builds trust before longer-term advocacy.",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "client",
+          "text": "The letter says the Fund's new rule is 'continuous recent membership'. I retired four years back, and there were two winters when I paid nothing because I was nursing my Hobb at the end. Does that mean all those years count for nothing? And the Housing Trust's letter uses words like 'discretionary' and 'notwithstanding'. I can read figures. I can't read clerk-speak.",
+          "options": [
+            {
+              "text": "Let's read them side by side and highlight every rule they cite, every date they rely on, and every word that hides something. 'Discretionary' often means someone can make an exception — let's find out who.",
+              "quality": "best",
+              "score": 5,
+              "method": "Benefits check and rights-based information",
+              "effects": { "trust": 4, "needs": 6, "resources": 5 },
+              "setFlags": ["fund_rules_mapped"],
+              "feedback": "Decoding official language together turns a document that felt like a verdict into a set of contestable claims, which is the foundation of rights-based practice.",
+              "next": "n3"
+            },
+            {
+              "text": "I can't overturn these rules myself, but I know the Emberwatch housing advisers and the Fund's own independent appeals panel. With your consent, I'll set up a warm handover to a housing adviser who can examine the notice properly.",
+              "quality": "best",
+              "score": 5,
+              "method": "Warm handover with informed consent",
+              "effects": { "trust": 5, "needs": 5, "resources": 6 },
+              "setFlags": ["housing_referral_agreed"],
+              "feedback": "A warm handover is more than a phone number: it names the service, explains why it fits, gets consent and keeps the relationship open until the link is real.",
+              "next": "n3"
+            },
+            {
+              "text": "Leave it to me. I'll phone the Fund and the Trust and sort it out; you don't need to worry about the details.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Taking over / paternalism",
+              "effects": { "trust": -4, "needs": -1, "motivation": -2 },
+              "feedback": "Marda has spent her life managing her own affairs. Taking over without her consent or presence risks getting facts wrong, strips her of control and may breach data-protection rules.",
+              "next": "n3"
+            },
+            {
+              "text": "Here are the phone numbers for the housing office and the Fund. Call them on Monday and see what they say.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Cold signposting instead of referral",
+              "effects": { "trust": -3, "resources": -3, "needs": -2 },
+              "feedback": "Signposting without consent, support or follow-up is where referrals go to die. Marda has already been batted between offices; a warm handover is needed.",
+              "next": "n3"
+            },
+            {
+              "text": "You said thirty-one years of payments and two winters of caring for Hobb. Let's write down your work years and contribution records now, so we can put the whole ledger in front of the Fund instead of just the last two lines.",
+              "quality": "good",
+              "score": 3,
+              "method": "Advocacy: building a chronology and evidence",
+              "effects": { "trust": 3, "needs": 4, "resources": 4 },
+              "setFlags": ["fund_rules_mapped"],
+              "feedback": "Building a clear chronology is excellent advocacy preparation, though at this point Marda also needs to know what rights and options she has.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "speaker": "client",
+          "text": "So what do I actually do on Monday morning? I've been awake since three, practising what I'll say to the clerk, and every time I practise it turns into a quarrel in my head. And I don't want to be one of those folk who goes begging at the guild hall with their cap in their hand.",
+          "options": [
+            {
+              "text": "Let's practise it here first — what you'll ask for, what you'll say if they say no, and what you'll bring with you. And you're not begging, Marda. You're asking for what you paid in for thirty-one years.",
+              "quality": "best",
+              "score": 5,
+              "method": "Role rehearsal, preparation and empowerment",
+              "effects": { "trust": 5, "needs": 5, "motivation": 4, "resources": 3 },
+              "feedback": "Rehearsing the conversation lowers anxiety and builds a sense of competence; reframing 'begging' as claiming an earned right counters the shame that keeps older clients from claiming entitlements.",
+              "next": "end"
+            },
+            {
+              "text": "Would you like me to come with you on Monday as an advocate? You do the talking; I can take notes and ask the question the clerk hopes you won't. Nothing is sent or said about your case without your say-so.",
+              "quality": "best",
+              "score": 5,
+              "method": "Advocacy mandate and consent agreement",
+              "effects": { "trust": 6, "needs": 5, "motivation": 4, "resources": 4 },
+              "setFlags": ["advocacy_consent_signed"],
+              "feedback": "Offering advocacy alongside Marda rather than in her place, with an explicit consent agreement, preserves her voice and increases her power in the room.",
+              "next": "end"
+            },
+            {
+              "text": "Could Odo from next door or Sella come with you on Monday? Two sets of ears remember more, and a familiar face steadies the voice.",
+              "quality": "good",
+              "score": 4,
+              "method": "Natural support network mobilisation",
+              "effects": { "trust": 4, "needs": 4, "resources": 5 },
+              "feedback": "Drawing on everyday supports widens Marda's circle and reduces isolation, though the worker should still offer direct advocacy if she wants it.",
+              "next": "end"
+            },
+            {
+              "text": "I'll write the letter for you and sign it in my name. You won't need to come at all.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Replacing the client's voice",
+              "effects": { "trust": -3, "needs": -1, "motivation": -2 },
+              "feedback": "Bypassing Marda weakens her motivation and ownership, and a worker cannot lawfully or ethically run her case without her explicit mandate.",
+              "next": "end"
+            },
+            {
+              "text": "Monday will probably be fine. Clerks usually give way if you're polite.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "False reassurance and minimising bureaucracy",
+              "effects": { "trust": -1, "needs": -2, "resources": -1 },
+              "feedback": "Reassurance without preparation leaves Marda exposed to the same stonewalling and makes her feel unheard. Anxiety is better met with rehearsal and a plan.",
+              "next": "end"
+            }
+          ]
+        },
+        "end": {
+          "end": true,
+          "speaker": "client",
+          "text": "Monday morning, then. I'll put the letters in my basket by the door tonight so I don't have to think about them at three in the morning. And I'll wear my good coat. If I'm asking for what's mine, I'll ask in my good coat."
+        }
+      },
+      "outcomes": {
+        "strong": "Marda leaves with the letters decoded, her rights clearer, and a plan for Monday that puts her in charge. She has agreed to a warm handover to housing advice, and she knows the worker will either stand beside her as an advocate or help her rehearse until she can speak for herself.",
+        "mixed": "Marda leaves with one letter understood and some practical help in place, but the path through both the Fund and the Housing Trust is not yet clear. She may approach Monday with more hope, or with the same knot in her stomach.",
+        "poor": "Marda leaves feeling either overruled or exposed by her own honesty. The clerks remain a wall, the letters no clearer, and she may decide that asking for help was a mistake — or arrive on Monday alone and unprepared."
+      },
+      "debrief": {
+        "method": "Engagement, validation, rights-based information, warm handover, role rehearsal and advocacy with consent",
+        "whatWentWell": "The worker validated Marda's anger and shame without fuelling confrontation, read the letters with her rather than for her, sought consent for a warm handover, and built her power for the Monday visit through rehearsal or skilled advocacy.",
+        "alternatives": "Rushing into forms, taking over the case, handing over phone numbers, or joining a shouting campaign would each have disempowered her or damaged the work. If a client says 'I don't want to beg', the response is to distinguish claiming an earned entitlement from charity, and to ask what would make speaking for herself feel possible.",
+        "theory": "Service guidance is about making systems work for people without taking over their decisions. A warm handover introduces the client to the named person and purpose with consent; advocacy represents or supports the client's expressed wishes; rights-based practice translates rules and procedural language into enforceable claims, and role rehearsal prepares the client for a real encounter."
+      },
+      "documentation": {
+        "bio": {
+          "observations": ["bio_obs_sleep_disturbance", "bio_obs_limited_mobility"],
+          "needs": ["bio_need_mobility_access"],
+          "protective": [],
+          "risks": [],
+          "planned": []
+        },
+        "psych": {
+          "observations": ["psy_obs_anxiety_worry", "psy_obs_shame_self_blame"],
+          "needs": ["psy_need_emotional_support", "psy_need_empowerment"],
+          "protective": ["psy_pro_help_seeking"],
+          "risks": [],
+          "planned": []
+        },
+        "social": {
+          "observations": ["soc_obs_housing_instability", "soc_obs_financial_strain"],
+          "needs": ["soc_need_housing_support", "soc_need_benefits_advice", "soc_need_advocacy"],
+          "protective": ["soc_pro_family_support", "soc_pro_friends"],
+          "risks": ["soc_risk_eviction"],
+          "planned": ["soc_plan_housing_referral", "soc_plan_benefits_support"]
+        },
+        "feedback": "The first meeting documents sleeplessness and limited mobility beside housing instability and financial strain; anxiety and shame are balanced by help-seeking. Marda needs housing support, benefits advice and advocacy, with daughter and neighbour as protective factors and eviction as the clear risk. A housing referral, a benefits check and, where chosen, joint advocacy before the Fund are planned."
+      }
+    },
+    {
+      "id": "s2",
+      "visit": 2,
+      "title": "Return: Warm handovers, open doors",
+      "kind": "return",
+      "durationMin": 60,
+      "summary": "Marda debriefs the Fund office, meets her housing adviser and weighs an interim home while appeals proceed.",
+      "requestMessage": "I went to the Fund office and asked for the rule in writing, like we practised. My hand shook but my voice held. The Emberwatch housing adviser is coming out to Cinder Row this week. I want to talk about what to ask her — and there's something I'm ashamed to bring up about the stairs. — Marda",
+      "requires": { "session": "s1", "flagsAll": [], "flagsAny": [], "notFlags": [], "minTrust": null, "maxTrust": null },
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "client",
+          "text": "I went to the Fund office on Monday. The clerk was polite and said the rule is the rule. I asked him to put it in writing, and he looked at me as though I'd asked for his teeth. Then I came home and sat with the cat.",
+          "textVariants": [
+            {
+              "when": { "flagsAll": ["advocacy_consent_signed"] },
+              "text": "You came with me to the Fund office on Monday, as we agreed. I did the talking; when my voice went shaky I looked at you, and you asked the clerk which written rule he was relying on. He couldn't answer straight. That night I rang the housing office myself, and they said an adviser would come out."
+            }
+          ],
+          "options": [
+            {
+              "text": "You went in, you asked for the rule in writing, and you came back with information instead of a quarrel. That changes the ground under them.",
+              "quality": "best",
+              "score": 5,
+              "method": "Affirmation and strengths-based advocacy",
+              "effects": { "trust": 5, "needs": 5, "motivation": 5 },
+              "feedback": "Specific affirmation of what Marda actually did reinforces her sense of agency and shows that asking for written reasons is a strong, legitimate move.",
+              "next": "n2"
+            },
+            {
+              "text": "You know the words now — 'continuous recent membership', 'discretionary'. Which did the clerk lean on, and what did he leave out?",
+              "quality": "good",
+              "score": 4,
+              "method": "Rights-based clarification and case analysis",
+              "effects": { "trust": 2, "needs": 4, "resources": 4 },
+              "when": { "flagsAll": ["fund_rules_mapped"] },
+              "feedback": "Using the shared reading of the letters to analyse the clerk's response sharpens the grounds for appeal and shows Marda she already has the tools.",
+              "next": "n2"
+            },
+            {
+              "text": "The Emberwatch housing adviser should be in touch. When she rings, what do you want her to know first — the spring date, the frame and the stairs, or that you paid into this guild for thirty-one years?",
+              "quality": "best",
+              "score": 4,
+              "method": "Warm handover preparation and prioritising information",
+              "effects": { "trust": 3, "needs": 4, "resources": 5 },
+              "setFlags": ["warm_handover_done"],
+              "when": { "flagsAll": ["housing_referral_agreed"] },
+              "feedback": "Helping Marda decide what the adviser most needs to hear keeps her as the leader of the handover and makes the first contact productive.",
+              "next": "n2"
+            },
+            {
+              "text": "Before the appeal: how far did the last payment stretch? Is there food in the house and coal for the stove this fortnight?",
+              "quality": "good",
+              "score": 3,
+              "method": "Practical needs and crisis prevention",
+              "effects": { "trust": 2, "needs": 4, "resources": 3 },
+              "feedback": "Checking the basic gap in the household keeps the advocacy grounded and can catch a crisis before it becomes an emergency.",
+              "next": "n2"
+            },
+            {
+              "text": "Clerks are trained to say no, Marda. You probably got nowhere.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Discounting effort / demoralising",
+              "effects": { "trust": -3, "needs": -1, "motivation": -3 },
+              "feedback": "Dismissing her attempt crushes the fragile confidence she built and may stop her from engaging with the appeal or the housing adviser.",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "client",
+          "text": "The Emberwatch adviser, Sana, came to see me at the row-house. I rang the housing office after the Fund office, and they sent her. She's young enough to be my granddaughter, but she read both letters and said the housing notice has gaps in it — they haven't offered me a proper alternative or explained my right to challenge it. She's found me a room in interim supported housing near the bathhouse while it's sorted. I'm grateful. But Cinder Row is my home.",
+          "textVariants": [
+            {
+              "when": { "flagsAll": ["housing_referral_agreed"], "flagsAny": ["warm_handover_done"] },
+              "text": "The warm handover worked — Sana from Emberwatch came out to the row-house. She read both letters and says the housing notice has gaps in it: the Trust hasn't offered me a proper alternative or explained my right to challenge it. She's found me a room in interim supported housing near the bathhouse while it's sorted. I'm grateful. But Cinder Row is my home."
+            }
+          ],
+          "options": [
+            {
+              "text": "Cinder Row is not just a roof. It's where you hung your apron after thirty-one years, and where you know which stair creaks. Of course leaving it grieves you.",
+              "quality": "best",
+              "score": 5,
+              "method": "Loss and attachment validation in housing work",
+              "effects": { "trust": 6, "needs": 5, "motivation": 2 },
+              "feedback": "Naming the attachment to home as real loss prevents Marda's grief from being treated as mere reluctance and helps her consider change without betrayal.",
+              "next": "n3"
+            },
+            {
+              "text": "This interim room is a bridge, not a verdict. What would make it feel safe enough to say yes for now — your own things around you, a place for your cat, Odo keeping an eye on the row-house — while we keep pressing for something permanent that you choose?",
+              "quality": "best",
+              "score": 5,
+              "method": "Housing options counselling and practical planning",
+              "effects": { "trust": 4, "needs": 5, "resources": 6, "motivation": 4 },
+              "setFlags": ["interim_housing_applied"],
+              "feedback": "Framing the interim room as a choiceful bridge, with practical arrangements that protect her sense of self and her cat, makes temporary housing tolerable while rights are pursued.",
+              "next": "n3"
+            },
+            {
+              "text": "Let's do the full benefits check now, all in one sitting: guild pension, the Fund's hardship grant, heating and transport allowances, and any disability payment for your legs. I'll write down what each says, and you keep the notes.",
+              "quality": "best",
+              "score": 4,
+              "method": "Comprehensive benefits check",
+              "effects": { "trust": 3, "needs": 4, "resources": 6 },
+              "setFlags": ["benefits_full_check"],
+              "feedback": "A full, documented benefits check can close the income gap and gives Marda written evidence she owns; it works best alongside the housing choice.",
+              "next": "n3"
+            },
+            {
+              "text": "Sana says the notice has gaps and the Fund's rule may not fit your caring winters. Could we draft your appeal today — asking the Fund to look at your full contribution record and backdate any payment due, and asking the Trust to explain the notice in writing?",
+              "quality": "best",
+              "score": 5,
+              "method": "Advocacy: drafting appeals with grounds",
+              "effects": { "trust": 4, "needs": 5, "resources": 6, "motivation": 4 },
+              "setFlags": ["fund_appeal_lodged"],
+              "feedback": "Turning the gaps Sana identified into a formal, written appeal with specific grounds puts pressure on both institutions and gives Marda a concrete instrument.",
+              "next": "n3"
+            },
+            {
+              "text": "You should sign whatever they offer today, Marda. A roof is a roof.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Pressure to accept / ignoring preferences",
+              "effects": { "trust": -3, "needs": -2, "motivation": -2, "risk": 2 },
+              "feedback": "Urgency is real, but pressing her to accept without weighing the options and her rights treats her as a problem to be housed rather than a person making a life decision.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "speaker": "client",
+          "text": "There's one more thing I'm ashamed to say out loud. Some mornings I can't manage the stairs at Cinder Row, and the coal scuttle is too heavy for me. Odo takes it in for me. If I move to that supported room and it doesn't work out... I'll have burned my bridge, and I'll be a burden on Sella.",
+          "options": [
+            {
+              "text": "Asking for help with stairs and coal isn't being a burden, Marda. It's a body that worked thirty-one years for the guild. What would 'it doesn't work out' look like, and what could we build in now so it doesn't happen?",
+              "quality": "best",
+              "score": 4,
+              "method": "Strengths-based risk planning and self-compassion",
+              "effects": { "trust": 5, "needs": 5, "motivation": 3 },
+              "feedback": "Normalising her needs counters shame and opens a realistic look at what could go wrong, so contingency planning becomes care rather than a threat.",
+              "next": "end"
+            },
+            {
+              "text": "Let's ask Sana to check the interim room for level access, grab rails, a seated shower and a ground-floor room — and ask the forge clinic for a home visit to review your legs and your frame.",
+              "quality": "best",
+              "score": 5,
+              "method": "Accessibility assessment and health liaison",
+              "effects": { "trust": 4, "needs": 5, "resources": 6 },
+              "feedback": "Concrete accessibility and health follow-up turns a vague worry into specific questions a housing adviser can act on, and keeps Marda's body, not her shame, at the centre.",
+              "next": "end"
+            },
+            {
+              "text": "The emergency food and coal plan we set up carried you this far. Should we roll it into a regular weekly arrangement with Odo and the community larder until the appeal is settled?",
+              "quality": "good",
+              "score": 4,
+              "method": "Practical support consolidation",
+              "effects": { "trust": 3, "needs": 3, "resources": 5 },
+              "when": { "flagsAll": ["emergency_gap_plan"] },
+              "feedback": "Building on the earlier emergency plan makes support predictable and reduces the daily worry about coal and food while the longer appeals run.",
+              "next": "end"
+            },
+            {
+              "text": "You mapped the rules the Fund is relying on. Is there a ground for appeal that feels strongest to you — and are you happy for me to put it in writing with you?",
+              "quality": "good",
+              "score": 4,
+              "method": "Advocacy partnership",
+              "effects": { "trust": 3, "needs": 4, "resources": 4, "motivation": 4 },
+              "setFlags": ["fund_appeal_lodged"],
+              "when": { "flagsAll": ["fund_rules_mapped"] },
+              "feedback": "Asking Marda to choose the strongest ground keeps the appeal hers and reinforces the lessons of the rights-based reading.",
+              "next": "end"
+            },
+            {
+              "text": "You're overthinking it. Take the room and don't worry until something goes wrong.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Minimising legitimate worries",
+              "effects": { "trust": -3, "needs": -3, "motivation": -2 },
+              "feedback": "Brushing aside her concerns leaves Marda without a contingency plan and teaches her not to raise the practical barriers that will decide whether the move lasts.",
+              "next": "end"
+            }
+          ]
+        },
+        "end": {
+          "end": true,
+          "speaker": "client",
+          "text": "So we ask for the rails, the ground-floor room and the clinic visit. And Sana puts the Trust's feet to the fire while I try the room by the bathhouse. Bridge or not, nobody's going to find me sitting in the dark with my cap in my hand."
+        }
+      },
+      "outcomes": {
+        "strong": "Marda leaves with a housing adviser on her side, a decision about the interim room that protects her dignity, a full benefits check and an appeal taking shape. Her shame about needing help has loosened enough for her to name the practical things that will make a move survivable.",
+        "mixed": "Some things move forward — perhaps the benefits check, the appeal, or the visit from Sana — while the housing decision and Marda's fear of being a burden remain only partly addressed. She may still need several conversations before she feels able to choose.",
+        "poor": "Marda leaves with the interview notes blurred and her worries brushed aside. The interim room feels like a punishment rather than a bridge, and without a benefits check, an appeal, or a plan for the stairs she could lose both her home and her footing."
+      },
+      "debrief": {
+        "method": "Affirmation, warm handover follow-up, loss validation, interim housing options counselling, benefits check, appeal advocacy and accessibility planning",
+        "whatWentWell": "The worker credited Marda's own action at the Fund office, explored her attachment to Cinder Row rather than treating it as resistance, and reframed temporary housing as a bridge she could shape. Benefits check, appeal drafting and accessibility follow-up were offered with her consent.",
+        "alternatives": "Telling her to sign whatever was offered, saying the clerks always win, or ignoring her fear of becoming a burden would each have reduced her control. Where the worker accompanied Marda to the Fund, the dialogue acknowledges it; without that consent, it describes her going herself, so earlier choices matter.",
+        "theory": "Loss of home carries attachment and identity losses, not only a change of address. Housing options counselling lays out alternatives without pressure. A benefits check systematically matches entitlements to needs, and advocacy drafts reasoned appeals; warm handovers with consent ensure that referrals to housing advisers are actually taken up."
+      },
+      "documentation": {
+        "bio": {
+          "observations": ["bio_obs_limited_mobility"],
+          "needs": ["bio_need_mobility_access"],
+          "protective": [],
+          "risks": [],
+          "planned": ["bio_plan_mobility_access"]
+        },
+        "psych": {
+          "observations": ["psy_obs_grief_loss", "psy_obs_hope_insight"],
+          "needs": ["psy_need_emotional_support", "psy_need_empowerment"],
+          "protective": ["psy_pro_values"],
+          "risks": [],
+          "planned": []
+        },
+        "social": {
+          "observations": ["soc_obs_housing_instability"],
+          "needs": ["soc_need_housing_support", "soc_need_benefits_advice", "soc_need_advocacy"],
+          "protective": ["soc_pro_friends", "soc_pro_family_support"],
+          "risks": ["soc_risk_eviction", "soc_risk_loneliness"],
+          "planned": ["soc_plan_service_coordination", "soc_plan_benefits_support"]
+        },
+        "feedback": "The second session records grief about leaving Cinder Row alongside growing hope, with limited mobility and accessibility needs as practical barriers and shame about being a burden as a psychological thread. Housing, benefits and advocacy needs remain central; the warmer handover to the housing adviser, the interim housing application, a full benefits check, an appeal and coordination of clinic and housing services are the planned measures."
+      }
+    },
+    {
+      "id": "s3",
+      "visit": 3,
+      "title": "Return: A door of her own",
+      "kind": "return",
+      "durationMin": 60,
+      "summary": "Marda settles into the interim room, weighs two long-term housing paths and decides what she will ask for.",
+      "requestMessage": "I've moved into the interim room by the bathhouse. It's not Cinder Row, but there's a rail by the shower and Odo carried my kettle over in his cart. Sana says there are two roads for the long haul and I can't decide between them. Can we talk it through before I sign anything? — Marda",
+      "requires": { "session": "s2", "flagsAll": [], "flagsAny": [], "notFlags": [], "minTrust": null, "maxTrust": null },
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "client",
+          "text": "I moved into the interim room at the bathhouse on Sunday. It's not Cinder Row. But there's a rail by the shower, the bed's warm, and Odo carried my kettle over in his cart. I thought I'd feel like a refugee in my own city. Mostly I feel tired — and a little bit proud that I didn't just sit and wait for the worst.",
+          "textVariants": [
+            {
+              "when": { "flagsAll": ["fund_appeal_lodged"] },
+              "text": "The Fund wrote back! They've agreed to backdate my top-up while they review my full record, caring winters and all. And I moved into the interim room on Sunday — there's a rail by the shower and Odo carried my kettle over in his cart. I thought I'd feel like a refugee in my own city. Mostly I feel tired, and a little bit proud."
+            },
+            {
+              "when": { "flagsAll": ["interim_housing_applied"] },
+              "text": "I moved into the interim room at the bathhouse on Sunday, the one Sana applied for. Odo carried my kettle over in his cart, and Sella rang from Brackenforge to say she's proud of me. It's not Cinder Row. But there's a rail by the shower, the bed's warm, and I didn't just sit and wait for the worst."
+            }
+          ],
+          "options": [
+            {
+              "text": "You left the house you built your whole working life around, and you made a warm corner in a new room. That's not weakness — that's a hard thing done well.",
+              "quality": "best",
+              "score": 5,
+              "method": "Affirmation and transition support",
+              "effects": { "trust": 6, "needs": 5, "motivation": 4 },
+              "feedback": "Affirming the courage involved in leaving and adapting builds confidence for the next decision and reframes vulnerability as strength.",
+              "next": "n2"
+            },
+            {
+              "text": "The Fund has agreed to backdate while they review. What do you want to do if they accept your full record — and what will you do if they say no?",
+              "quality": "good",
+              "score": 4,
+              "method": "Solution-focused coping with outcomes and contingency planning",
+              "effects": { "trust": 4, "needs": 4, "motivation": 4 },
+              "when": { "flagsAll": ["fund_appeal_lodged"] },
+              "feedback": "Planning for both outcomes keeps hope realistic and strengthens Marda's sense of control, whichever way the panel decides.",
+              "next": "n2"
+            },
+            {
+              "text": "Sana at Emberwatch is still your housing adviser. Is she someone you can ring directly, or does that relationship need mending?",
+              "quality": "good",
+              "score": 4,
+              "method": "Key-worker and service relationship review",
+              "effects": { "trust": 3, "needs": 3, "resources": 4 },
+              "when": { "flagsAll": ["warm_handover_done"] },
+              "feedback": "Checking that the handover has become a working relationship ensures the support lasts and catches any mismatch early.",
+              "next": "n2"
+            },
+            {
+              "text": "What do you miss most about Cinder Row today — and is there one thing from it you could bring here or recreate in this room?",
+              "quality": "good",
+              "score": 4,
+              "method": "Solution-focused coping and continuity questions",
+              "effects": { "trust": 3, "needs": 4, "motivation": 3 },
+              "feedback": "Honouring what she misses while finding a thread of continuity helps Marda settle without having to pretend the loss does not hurt.",
+              "next": "n2"
+            },
+            {
+              "text": "Now that you've moved, you'll never have to worry about the Fund again.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "False reassurance",
+              "effects": { "trust": -2, "needs": -1 },
+              "feedback": "The Fund's review is not finished and the housing situation is unresolved. False reassurance sets Marda up for a fall and undermines trust when the next letter arrives.",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "client",
+          "text": "Sana says there are two roads for the long haul. One is the Trust's offer: a ground-floor flat when the row-house conversion is finished in autumn, lifetime tenancy, same street. The other is a permanent flat at the supported place, with a warden and the bathhouse next door, and Odo can visit. The flat on my old row won't be ready for months, and there's no saying the building work goes to plan. I can't decide. Every time I choose one, I think of what I lose in the other.",
+          "options": [
+            {
+              "text": "Let's not rush. What matters most in a home for you now — knowing the neighbours, having someone close if you fall, keeping your independence, or a place that is truly yours for life?",
+              "quality": "best",
+              "score": 5,
+              "method": "Values clarification and decision support",
+              "effects": { "trust": 4, "needs": 5, "motivation": 4 },
+              "feedback": "Identifying criteria before comparing options helps Marda make a decision she can live with rather than one made for her by fear or pressure.",
+              "next": "n3"
+            },
+            {
+              "text": "Could Sana and I help you list the pros and cons of each on one page — with the questions each landlord must answer in writing, like what happens if the autumn works are late?",
+              "quality": "good",
+              "score": 4,
+              "method": "Supported decision-making and comparative options analysis",
+              "effects": { "trust": 4, "needs": 4, "resources": 4 },
+              "when": { "flagsAll": ["warm_handover_done"] },
+              "feedback": "A structured comparison with written answers from both landlords converts worry into information while keeping the choice with Marda.",
+              "next": "n3"
+            },
+            {
+              "text": "Would you like to visit both before deciding — with Odo if you like — and ask whether the supported place offers a short trial stay, so the choice isn't made from a leaflet?",
+              "quality": "best",
+              "score": 4,
+              "method": "Practical exploration of options",
+              "effects": { "trust": 4, "needs": 4, "resources": 3 },
+              "feedback": "Seeing the actual places reduces the unknown and gives Marda concrete experience to base her decision on.",
+              "next": "n3"
+            },
+            {
+              "text": "Take the ground-floor flat on your old row. Same street beats everything — you'll know the neighbours.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Deciding for the client",
+              "effects": { "trust": -3, "needs": -2, "motivation": -1 },
+              "feedback": "However sensible it sounds, choosing for Marda denies her the right to weigh safety, support and timing herself, and ignores the risk that the building works are delayed.",
+              "next": "n3"
+            },
+            {
+              "text": "It doesn't really matter which one you pick, Marda. They're both roofs.",
+              "quality": "poor",
+              "score": -2,
+              "method": "False equivalence / minimising the decision",
+              "effects": { "trust": -2, "needs": -3, "motivation": -2 },
+              "feedback": "Treating two very different homes as interchangeable dismisses Marda's values and her grief, and leaves her without the support she asked for.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "speaker": "client",
+          "text": "I think... I want to see the supported flat with Odo first, and ask the Trust to keep the ground-floor offer open until the end of the month while I do. Is that allowed? Is that the sort of thing I can ask for?",
+          "options": [
+            {
+              "text": "That's exactly the sort of thing you can ask for, in writing — and you just made the decision yourself. Would you like me to help you draft both letters, the visit request and the request to hold the offer, for your signature?",
+              "quality": "best",
+              "score": 5,
+              "method": "Empowerment and written advocacy",
+              "effects": { "trust": 6, "needs": 5, "motivation": 5, "resources": 4 },
+              "setFlags": ["housing_plan_set"],
+              "feedback": "Affirming her own decision and offering advocacy for her signature builds self-efficacy and ensures any letters genuinely represent her wishes.",
+              "next": "end"
+            },
+            {
+              "text": "And shall we ask Odo to go with you to the viewing, and tell Sella how things stand so she isn't worrying at a distance?",
+              "quality": "good",
+              "score": 4,
+              "method": "Natural network mobilisation",
+              "effects": { "trust": 3, "needs": 4, "resources": 4 },
+              "setFlags": ["support_circle_engaged"],
+              "feedback": "Involving Odo and Sella in ways Marda chooses strengthens her practical and emotional support during the transition.",
+              "next": "end"
+            },
+            {
+              "text": "Before the month ends, let's finish the benefits picture: once the housing choice is made, what weekly income will you have, and does the Fund's hardship grant need another look?",
+              "quality": "good",
+              "score": 4,
+              "method": "Benefits planning and income security",
+              "effects": { "trust": 3, "needs": 3, "resources": 4 },
+              "when": { "flagsAll": ["benefits_full_check"] },
+              "feedback": "Checking income against future rent keeps the housing choice financially grounded and prevents a new gap opening after the move.",
+              "next": "end"
+            },
+            {
+              "text": "You once let me stand beside you as an advocate. For these letters and the viewing, how much would you like me to do — and what stays in your hands only?",
+              "quality": "good",
+              "score": 4,
+              "method": "Negotiating the advocacy role / self-determination",
+              "effects": { "trust": 4, "needs": 3, "motivation": 3 },
+              "when": { "flagsAll": ["advocacy_consent_signed"] },
+              "feedback": "Reviewing the mandate as circumstances change keeps the worker's involvement proportionate and Marda in charge of her own case.",
+              "next": "end"
+            },
+            {
+              "text": "Actually, I'll ring the Trust myself and tell them to hold the flat for you. Leave it with me.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Overstepping the mandate",
+              "effects": { "trust": -3, "needs": -2, "motivation": -3, "resources": -2 },
+              "feedback": "Good intentions do not justify acting without Marda's explicit instruction or identity. It would remove her signature and voice from a decision that is hers.",
+              "next": "end"
+            }
+          ]
+        },
+        "end": {
+          "end": true,
+          "speaker": "client",
+          "text": "Then let's get the kettle on and write it together. I'll sign my own name — I've still got a steady hand for that. And next time, tell me how the viewing went only after I've seen it with my own eyes."
+        }
+      },
+      "outcomes": {
+        "strong": "Marda leaves with a housing plan she chose, letters ready for her signature, a benefits picture that holds, and Odo and Sella woven into the move. She is still grieving Cinder Row, but she is no longer waiting passively for the next letter — she is asking for what she wants and signing her own name.",
+        "mixed": "Marda has a direction — usually a viewing and a request to hold the offer — but the pieces around it are loose: a benefits gap, a support circle not yet engaged, or lingering uncertainty about which home is right. A follow-up will be important.",
+        "poor": "Marda leaves with her confidence shaken and her choices blurred. Either someone decided for her or her worry was brushed aside, and the risks of a costly housing mistake, a new income gap or isolation after the move are higher."
+      },
+      "debrief": {
+        "method": "Affirmation, transition support, values clarification in decision-making, practical exploration, benefits completion, network mobilisation and written advocacy",
+        "whatWentWell": "The worker validated Marda's loss and pride together, helped her articulate what she values in a home rather than choosing for her, and turned her own decision into a concrete, signed plan with the Trust and the supported housing provider. Earlier flags shape the dialogue: the appeal outcome, interim housing, benefits check and advocacy mandate only appear if they were actually set up.",
+        "alternatives": "Picking a flat for her, saying it did not matter, false reassurance about the Fund, or telephoning the Trust without her mandate would each have undermined her self-determination. When a client is torn between two homes, the alternative to advice is structured values clarification and real-world exploration.",
+        "theory": "Supported decision-making starts from the client's own values and compares options without taking the choice away. Empowerment practice builds self-efficacy through mastery experiences such as rehearsing, choosing and signing one's own correspondence. Network mobilisation strengthens natural supports after a move, when isolation is a real risk."
+      },
+      "documentation": {
+        "bio": {
+          "observations": ["bio_obs_limited_mobility"],
+          "needs": ["bio_need_mobility_access"],
+          "protective": [],
+          "risks": [],
+          "planned": ["bio_plan_mobility_access"]
+        },
+        "psych": {
+          "observations": ["psy_obs_grief_loss", "psy_obs_hope_insight"],
+          "needs": ["psy_need_empowerment"],
+          "protective": ["psy_pro_hope", "psy_pro_resilience", "psy_pro_values"],
+          "risks": [],
+          "planned": []
+        },
+        "social": {
+          "observations": ["soc_obs_support_network", "soc_obs_community_connection"],
+          "needs": ["soc_need_housing_support", "soc_need_network_building"],
+          "protective": ["soc_pro_friends", "soc_pro_family_support", "soc_pro_services"],
+          "risks": [],
+          "planned": ["soc_plan_advocacy", "soc_plan_followup"]
+        },
+        "feedback": "Session three records ongoing limited mobility and grief for Cinder Row alongside hope, resilience and clear values. Support and community connections through Odo, Sella and Sana are protective, with housing support and network building still needed. Written advocacy for the viewing and hold request, plus follow-up after the viewing, are recorded; no acute risks remain at this point."
+      }
+    }
+  ]
+}

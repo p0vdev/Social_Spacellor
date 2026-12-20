@@ -1,0 +1,1116 @@
+{
+  "id": "thalassar_coral_tidean",
+  "name": "Coral & Tidean",
+  "planetId": "thalassar",
+  "role": "couples_counselling",
+  "species": "Thalassari",
+  "pronouns": "Coral she/her; Tidean he/him",
+  "ageStage": "Partners in mid-life, together eleven years; tide-gardeners",
+  "tagline": "Two hearts, one overfull tide — learning where each of them ends and the other begins.",
+  "summary": "Coral and Tidean have loved each other for eleven years and run a tide-garden together. Their Thalassari empathic bond has become so porous that each feels the other's anxiety as their own, and care has turned into exhausting over-responsibility: Tidean grows jealous and watchful, Coral soothes until she withdraws. Both want closeness without being swallowed, and they come in together.",
+  "portrait": {
+    "body": "bean",
+    "limbs": "long",
+    "eyes": "button",
+    "mouth": "soft",
+    "pattern": "waves",
+    "primary": "#6ff2e0",
+    "secondary": "#2c6e8f",
+    "accent": "#ff8fb3"
+  },
+  "situation": {
+    "developmentalStage": "Established partnership of eleven years: committed and affectionate, strained by empathic enmeshment and blurred boundaries between work and home",
+    "serviceNeeds": [
+      "Couples counselling to tell each partner's own feelings apart from the other's",
+      "Agreements for pausing and repairing when empathic flooding happens",
+      "Boundaries around the shared dream-tide, sleep and time apart",
+      "Support with jealousy, over-caring and the strain of running a business together"
+    ],
+    "preventionLevel": "selective",
+    "wishes": [
+      "To be close without feeling swallowed by the other's worry",
+      "To talk without one of us flooding the other",
+      "To know what is mine to carry and what is not",
+      "To keep my friendships without having to earn trust each time"
+    ],
+    "biological": "Both are in good physical health with no substance use. Under shared stress Tidean develops gill-tightness and loses sleep; Coral becomes sensorily overloaded after intense shared tides and lies awake at the second moon. Neither has told their pod how strained things have become.",
+    "psychological": "Each feels the other's anxiety as though it were their own and struggles to tell whose feeling started first. Tidean becomes watchful and jealous when Coral spends time with her friend Mira, then goes silent with shame. Coral soothes and over-shares until exhausted, then pulls away. Both care deeply and neither wants to control the other.",
+    "social": "Coral and Tidean live in a small reef dwelling near Coral's mother and run a tide-garden together, so work and home overlap. They mostly socialise as a couple; Coral's night-market evenings with Mira are one of the few separate activities. No violence, threats or coercion are present; both are safe to work with together and separately.",
+    "riskFactors": [
+      "Empathic enmeshment: difficulty separating own feelings from the partner's",
+      "Sleep loss and somatic tension during shared-tide nights",
+      "Jealousy and withdrawal cycles that erode trust",
+      "Blurred boundaries between work and home",
+      "Few separate friendships or time apart"
+    ],
+    "protectiveFactors": [
+      "Eleven years of commitment and real affection",
+      "Both partners attend together and want the relationship to work",
+      "Humour, shared craft and pride in their tide-garden",
+      "Willingness to name jealousy and exhaustion honestly",
+      "No violence, coercion or fear in the relationship"
+    ],
+    "strengths": [
+      "Both can reflect and laugh at themselves",
+      "Tidean can name jealousy as fear of loss when supported",
+      "Coral can describe exhaustion and set limits once she feels heard",
+      "Shared history of tending something together that they can apply to their bond"
+    ]
+  },
+  "hidden": {
+    "trust": 50,
+    "needs": 40,
+    "risk": 45,
+    "motivation": 60,
+    "resources": 55
+  },
+  "methods": [
+    "Emotionally focused couples work",
+    "Imago-style dialogue",
+    "Differentiation and self-delineation exercises",
+    "Communication agreements and repair rituals",
+    "Dream-tide boundary planning",
+    "Solution-focused questioning"
+  ],
+  "political": {
+    "isLeader": false,
+    "stakes": "The couple's private tide is strained, and their agreements touch their reef co-op, their extended pod and the shared dream-tide of their household."
+  },
+  "sessions": [
+    {
+      "id": "s1",
+      "visit": 1,
+      "title": "Two hearts, one tide",
+      "kind": "initial",
+      "durationMin": 60,
+      "summary": "First couples session with Coral and Tidean, whose empathic bond has become so porous that care feels like drowning.",
+      "requestMessage": "Hello Spacellor. We've been together eleven years and we love each other, but lately we can't tell whose anxiety is whose. If Tidean is worried, I can't breathe; if I'm tired, he thinks I'm leaving. We need help before one of us floods us both. Can we come together? — Coral & Tidean",
+      "requires": {
+        "session": null,
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
+      "start": "n1",
+      "startVariants": [],
+      "nodes": {
+        "n1": {
+          "speaker": "client",
+          "text": "Coral: When Tidean gets anxious, it rolls into me through the tide before he even speaks. Tidean: And when Coral pulls away, I feel it like a cold current. I start asking where she's going and who she's been with. We don't want to be like this.",
+          "options": [
+            {
+              "text": "You're describing something real about Thalassari bonds: you can feel each other's tide. The question isn't how to stop caring — it's how to tell your own wave from the one washing through.",
+              "quality": "best",
+              "score": 4,
+              "method": "Relational reframing and psychoeducation on empathic attunement",
+              "effects": {
+                "trust": 8,
+                "needs": 8,
+                "motivation": 4,
+                "resources": 2
+              },
+              "setFlags": [
+                "coral_tidean_own_vs_partner"
+              ],
+              "feedback": "Reframes the problem from 'too much love' or 'a bad partner' to a shared skill gap, which lowers blame and gives hope. It also introduces the central idea of the work: differentiation within a genuinely empathic bond.",
+              "next": "n2"
+            },
+            {
+              "text": "Let's hear each of you separately for a moment. What does the other's worry feel like in your own body, and what do you wish they knew when it reaches you?",
+              "quality": "good",
+              "score": 3,
+              "method": "Emotionally focused listening",
+              "effects": {
+                "trust": 6,
+                "needs": 7,
+                "motivation": 3
+              },
+              "setFlags": [
+                "coral_tidean_own_vs_partner"
+              ],
+              "feedback": "Gives each partner room to be heard without being interrupted or merged with the other's account. It slows the pace and begins to separate their experiences, though it does not yet offer a framework for the pattern.",
+              "next": "n2"
+            },
+            {
+              "text": "You clearly love each other, and you came here together. What would a good evening at home look like — the kind you would want more of?",
+              "quality": "good",
+              "score": 3,
+              "method": "Solution-focused questioning",
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "motivation": 4
+              },
+              "feedback": "Builds a picture of the preferred relationship and gives the couple a shared goal beyond the problem. It is useful for engagement, though it could bypass the specific empathic flooding they came to discuss.",
+              "next": "n2"
+            },
+            {
+              "text": "It sounds like you simply need to spend more time together. That will rebuild trust and calm the anxiety.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Generic advice",
+              "effects": {
+                "trust": -2,
+                "needs": -3,
+                "motivation": -1
+              },
+              "feedback": "This is the opposite of what the couple is describing: more togetherness with no boundaries is likely to make the empathic flooding worse. Generic advice also misses their actual request for help differentiating.",
+              "next": "n2"
+            },
+            {
+              "text": "Tidean, jealousy is controlling. Coral, you need to set firmer limits with him.",
+              "quality": "poor",
+              "score": -3,
+              "method": "Blame and labelling of one partner",
+              "effects": {
+                "trust": -9,
+                "needs": -5,
+                "motivation": -4
+              },
+              "feedback": "Taking sides and labelling Tidean shuts down the shared exploration and makes Coral the judge. Jealousy is named as a fear of loss, not a character verdict, and the pattern belongs to the couple's tide rather than to one bad partner.",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "partner",
+          "text": "Tidean: I know I get jealous when Coral meets Mira at the night market. I feel left out before she's even gone. And when her worry about her mother's health fills the tide, I carry it like a stone I'm sure I have to fix. I'm tired too.",
+          "options": [
+            {
+              "text": "Tidean, it took courage to say that. Your jealousy sounds like a signal that you fear losing her, not proof that you are bad. Coral, what happens inside you when you hear him say it that way?",
+              "quality": "best",
+              "score": 4,
+              "method": "Emotionally focused reframing of jealousy as attachment fear",
+              "effects": {
+                "trust": 8,
+                "needs": 7,
+                "motivation": 4,
+                "resources": 2
+              },
+              "setFlags": [
+                "coral_tidean_own_vs_partner"
+              ],
+              "feedback": "Reframes jealousy as attachment fear, which lets Tidean keep his dignity and Coral listen without bracing for an accusation. Turning to Coral for her own response starts to separate their two experiences in the room.",
+              "next": "n3"
+            },
+            {
+              "text": "Coral, when Tidean says he feels left out, what happens in your body? Can you name your own feeling and your own wish, without taking on his?",
+              "quality": "good",
+              "score": 3,
+              "method": "Differentiation and self-delineation questioning",
+              "effects": {
+                "trust": 6,
+                "needs": 7,
+                "motivation": 3
+              },
+              "setFlags": [
+                "coral_tidean_own_vs_partner"
+              ],
+              "feedback": "Directly practises separating Coral's feelings from Tidean's and gives her a voice in the room. It is valuable, though Tidean's courage in speaking still needs explicit acknowledgment.",
+              "next": "n3"
+            },
+            {
+              "text": "Let's draw a line: caring about someone's feeling is love, but believing it is your job to fix it is a strain. Tidean, what is actually yours to carry here, and what is not?",
+              "quality": "good",
+              "score": 3,
+              "method": "Psychoeducation on empathy versus over-functioning",
+              "effects": {
+                "trust": 5,
+                "needs": 6,
+                "motivation": 3
+              },
+              "feedback": "Offers a clear, non-blaming distinction between empathy and over-responsibility. It works well for Tidean's exhaustion but slightly underplays the emotional fear underneath his fixing.",
+              "next": "n3"
+            },
+            {
+              "text": "Tidean, trust is a choice. You just have to decide to trust Coral and stop being jealous.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Dismissive advice",
+              "effects": {
+                "trust": -3,
+                "needs": -3,
+                "motivation": -2
+              },
+              "feedback": "Reduces a painful attachment response to a simple act of will, leaving Tidean ashamed and no wiser about what triggers it. Shame tends to make the jealous behaviour more secretive, not less.",
+              "next": "n3"
+            },
+            {
+              "text": "Coral, seeing Mira clearly triggers him. Out of respect, perhaps you should stop seeing her and spend that time with Tidean instead.",
+              "quality": "poor",
+              "score": -3,
+              "method": "Deciding for the client and restricting a friendship",
+              "effects": {
+                "trust": -8,
+                "needs": -5,
+                "motivation": -5
+              },
+              "feedback": "This makes Coral responsible for managing Tidean's jealousy by giving up a friendship, which rewards controlling behaviour and breeds resentment. The couple's goal is to differentiate, not to remove every trigger.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "speaker": "client",
+          "text": "Coral: When the tide at home gets thick, we both start soothing each other, and then we're wide awake at the second moon, tangled up in each other's worries. Tidean: And if one of us says 'I need an hour of quiet', the other hears 'I'm leaving you'.",
+          "options": [
+            {
+              "text": "Then let's build a shared vocabulary. Something like 'this wave is mine, not yours' for ownership, and a pause word you both agree means 'I need a quarter-hour of quiet, and I am coming back'.",
+              "quality": "best",
+              "score": 4,
+              "method": "Communication agreements and self-delineation planning",
+              "effects": {
+                "trust": 7,
+                "needs": 8,
+                "motivation": 5,
+                "resources": 4
+              },
+              "setFlags": [
+                "coral_tidean_signal",
+                "coral_tidean_own_vs_partner"
+              ],
+              "feedback": "Turns an abstract goal into two concrete, jointly owned tools: a way to label whose feeling is whose, and a pause signal with a built-in promise of return. The return element directly answers Tidean's fear of abandonment.",
+              "next": "end"
+            },
+            {
+              "text": "What if each of you keeps one small evening ritual the other doesn't join — Coral her night market with Mira, Tidean his tide-garden at dawn — so the shared tide has somewhere to rest?",
+              "quality": "good",
+              "score": 3,
+              "method": "Differentiation through separate time and ritual",
+              "effects": {
+                "trust": 6,
+                "needs": 6,
+                "resources": 5,
+                "motivation": 3
+              },
+              "setFlags": [
+                "coral_tidean_separate_time"
+              ],
+              "feedback": "Normalises healthy separateness and gives each partner a legitimate island of their own. It helps with jealousy and exhaustion, though it works best alongside a signal for the moments of flooding at home.",
+              "next": "end"
+            },
+            {
+              "text": "At night, could you soften the home tide before sleep — separate corners of the room, one shared song, and no problem-solving after the second-moon bell?",
+              "quality": "good",
+              "score": 3,
+              "method": "Dream-tide and sleep boundary agreement",
+              "effects": {
+                "trust": 5,
+                "needs": 7,
+                "resources": 3,
+                "motivation": 2
+              },
+              "setFlags": [
+                "coral_tidean_tide_agreement"
+              ],
+              "feedback": "A gentle, practical agreement that protects rest and limits late-night merge-outs. It targets the sleep and flooding problem well, though it leaves the daytime jealousy and ownership language for later.",
+              "next": "end"
+            },
+            {
+              "text": "The pause word sounds fussy to me. Most couples simply ride out these waves without needing scripts.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Minimising a suggested agreement",
+              "effects": {
+                "trust": -2,
+                "needs": -2,
+                "motivation": -2
+              },
+              "feedback": "Dismisses a concrete tool the couple might have used and subtly shames them for needing structure. Shared agreements are not a sign of a failing relationship; they are how two people coordinate in a strong empathic field.",
+              "next": "end"
+            }
+          ]
+        },
+        "end": {
+          "end": true,
+          "speaker": "client",
+          "text": "Tidean: A quarter-hour of quiet, and I'm coming back. I think I could hear that without panicking. Coral: And 'this wave is mine, not yours' — yes. I'd like to try saying that without having to fix everything."
+        }
+      },
+      "outcomes": {
+        "strong": "Coral and Tidean leave with a shared language for whose feeling is whose and a pause word that carries a promise of return. They have also begun to imagine small islands of separate time and calmer tide-nights, and both say they feel less like the problem is one bad partner.",
+        "mixed": "The couple feels heard and has one tool or agreement they want to try, but the pattern of flooding and guilt is still easy to fall back into. They agree to observe what happens and return.",
+        "poor": "At least one partner leaves feeling blamed or pressured to give up something important, and the other is left carrying the shame. The flooding cycle is unaddressed, and one or both may be reluctant to return."
+      },
+      "debrief": {
+        "method": "Relational reframing, emotionally focused listening and collaborative communication agreements",
+        "whatWentWell": "The session named the real dilemma without blaming either partner: Thalassari empathic attunement is a gift, but without differentiation it becomes over-responsibility. Reframing jealousy as attachment fear and offering concrete tools — a pause signal with a return promise, separate rituals and a calmer night tide — gave the couple hope and agency.",
+        "alternatives": "Telling Tidean his jealousy was simply controlling, or advising Coral to drop Mira, would have taken sides and left the underlying fear untouched. Generic 'spend more time together' advice would have intensified the very merging the couple came to change. In couples work, listen for the fear beneath the behaviour and keep both partners' dignity intact.",
+        "theory": "Differentiation-based couples work holds that closeness and separateness are not opposites: partners need both a solid sense of their own feelings and the capacity to stay connected. Emotionally focused couples therapy similarly treats jealousy and withdrawal as attachment protests, and reframes them as longings for security. The pause signal with a guaranteed return is a structured version of a time-out that protects the bond rather than threatening it."
+      },
+      "documentation": {
+        "bio": {
+          "observations": [
+            "bio_obs_hyperarousal",
+            "bio_obs_sleep_disturbance"
+          ],
+          "needs": [
+            "bio_need_sleep_routine",
+            "bio_need_sensory_regulation"
+          ],
+          "protective": [],
+          "risks": [],
+          "planned": [
+            "bio_plan_sleep_hygiene"
+          ]
+        },
+        "psych": {
+          "observations": [
+            "psy_obs_anxiety_worry",
+            "psy_obs_emotional_dysregulation"
+          ],
+          "needs": [
+            "psy_need_coping_skills",
+            "psy_need_identity_exploration"
+          ],
+          "protective": [
+            "psy_pro_insight",
+            "psy_pro_help_seeking"
+          ],
+          "risks": [],
+          "planned": [
+            "psy_plan_coping_strategies"
+          ]
+        },
+        "social": {
+          "observations": [
+            "soc_obs_support_network"
+          ],
+          "needs": [
+            "soc_need_social_participation"
+          ],
+          "protective": [
+            "soc_pro_family_support",
+            "soc_pro_meaningful_activity"
+          ],
+          "risks": [
+            "soc_risk_caregiver_burnout"
+          ],
+          "planned": []
+        },
+        "feedback": "Waking at the second moon, tight gills and sensory overload after intense shared tides are observable body-level signs, so hyperarousal, sleep disturbance and sensory-regulation needs belong in the bio section. The anxiety, blurred emotional boundaries and search for self-delineation are recorded as needs and strengths, not labels. Socially, the couple has real support and shared work, while over-caring carries a caregiver-burnout risk and the need for separate social participation."
+      }
+    },
+    {
+      "id": "s2",
+      "visit": 2,
+      "title": "Whose wave is this?",
+      "kind": "return",
+      "durationMin": 60,
+      "summary": "Coral and Tidean return after a mixed week: a pause signal worked once, a moment of dread could not be placed, and Tidean went silent after Coral's evening with Mira.",
+      "requestMessage": "We tried the pause word twice this week. Once it worked, once we both got tense again. Coral saw Mira and Tidean didn't spiral — mostly. But Tidean still went quiet afterwards, and we'd like to keep going, especially about the jealousy and the night tides. — Coral & Tidean",
+      "requires": {
+        "session": "s1",
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
+      "start": "n1",
+      "startVariants": [],
+      "nodes": {
+        "n1": {
+          "speaker": "client",
+          "text": "Coral: We used the pause word on tide-night and it actually helped — Tidean went to the garden, I made tea, and we both came back calmer. Tidean: Then the next evening I felt a wave of dread and I couldn't tell if it was mine or Coral's, and I got snappy.",
+          "textVariants": [
+            {
+              "when": {
+                "flagsAll": [
+                  "coral_tidean_signal"
+                ]
+              },
+              "text": "Coral: We used our pause word on tide-night and it actually helped — Tidean went to the garden, I made tea, and we both came back calmer. Tidean: Then the next evening I felt a wave of dread and couldn't tell if it was mine or Coral's, and I got snappy."
+            },
+            {
+              "when": {
+                "flagsAll": [
+                  "coral_tidean_tide_agreement"
+                ]
+              },
+              "text": "Tidean: We softened the home tide before sleep like we planned, and I slept better. Coral: Then the next evening I got snappy over nothing, and neither of us could tell whose dread it was — mine or his."
+            },
+            {
+              "when": {
+                "flagsAll": [
+                  "coral_tidean_separate_time"
+                ]
+              },
+              "text": "Coral: Having the night market as my own time helped me breathe. Tidean: It helped me too, mostly. But the next evening I felt a wave of dread and couldn't tell if it was mine or Coral's, and I got snappy."
+            }
+          ],
+          "options": [
+            {
+              "text": "That moment — 'I can't tell whose dread this is' — is exactly the skill we're building. What if you ask aloud, 'Is this yours, mine, or the tide between us?' before you act on it?",
+              "quality": "best",
+              "score": 4,
+              "method": "Differentiation coaching and shared inquiry",
+              "effects": {
+                "trust": 8,
+                "needs": 8,
+                "motivation": 5,
+                "resources": 3
+              },
+              "setFlags": [
+                "coral_tidean_own_language",
+                "coral_tidean_signal_tried"
+              ],
+              "feedback": "Gives the couple a simple, usable question for ambiguous empathic moments, normalising uncertainty instead of demanding instant certainty. It also reinforces that the pause signal they already tried is worth keeping.",
+              "next": "n2"
+            },
+            {
+              "text": "Let's rewind to the snappy evening. What did each of you need in that moment — and what would have helped you say it without snapping?",
+              "quality": "good",
+              "score": 3,
+              "method": "Relational reframing of a rupture",
+              "effects": {
+                "trust": 6,
+                "needs": 6,
+                "motivation": 3
+              },
+              "setFlags": [
+                "coral_tidean_signal_tried"
+              ],
+              "feedback": "Treats the rupture as a shared event to learn from rather than a fault to assign, and surfaces the unmet needs underneath the snapping. It is useful repair work, though it does not yet give them a tool for the next ambiguous wave.",
+              "next": "n2"
+            },
+            {
+              "text": "It's encouraging that the pause worked once. What made it easier to use that time than before, and who did what to make it work?",
+              "quality": "good",
+              "score": 3,
+              "method": "Solution-focused exception exploration",
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "motivation": 4,
+                "resources": 2
+              },
+              "setFlags": [
+                "coral_tidean_signal_tried"
+              ],
+              "feedback": "Amplifies the exception — the time the agreement actually worked — so the couple can repeat the specific things that helped. It builds hope and agency but does not address the snappy evening.",
+              "next": "n2"
+            },
+            {
+              "text": "Feeling each other's dread is natural for Thalassari. You may simply have to accept that it will happen and wait for it to pass.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Normalising without offering tools",
+              "effects": {
+                "trust": -2,
+                "needs": -3,
+                "motivation": -1
+              },
+              "feedback": "Normalising can reduce shame, but stopping there leaves the couple passive in the face of a pattern that is hurting them. They came precisely because acceptance alone has not been enough.",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "partner",
+          "text": "Tidean: Coral went to the night market with Mira last week. I stayed home and tried not to think about it. When she came back smiling, I felt a hot current in my chest and I went quiet for the whole evening. I hate that I do that.",
+          "options": [
+            {
+              "text": "Tidean, going quiet protected you from a feeling you didn't want to show. What was underneath the hot current — and what would you want Coral to know if you could say it without blame?",
+              "quality": "best",
+              "score": 4,
+              "method": "Emotionally focused uncovering of attachment needs",
+              "effects": {
+                "trust": 8,
+                "needs": 8,
+                "motivation": 4,
+                "resources": 2
+              },
+              "setFlags": [
+                "coral_tidean_jealousy_plan"
+              ],
+              "feedback": "Curious rather than critical about the silence, this helps Tidean name the fear beneath the jealousy and turn it into something he can express responsibly. Naming the need is the first step of a jealousy plan.",
+              "next": "n3"
+            },
+            {
+              "text": "You already have a way to give each other room, Tidean. What would help you stay in your own tide while Coral is out — without going silent?",
+              "quality": "best",
+              "score": 4,
+              "method": "Differentiation and jealousy-trigger planning",
+              "effects": {
+                "trust": 8,
+                "needs": 8,
+                "motivation": 5,
+                "resources": 2
+              },
+              "setFlags": [
+                "coral_tidean_jealousy_plan"
+              ],
+              "when": {
+                "flagsAny": [
+                  "coral_tidean_separate_time",
+                  "coral_tidean_signal"
+                ]
+              },
+              "feedback": "Connects the calm moments to a concrete plan for staying grounded while Coral is out. It turns the earlier agreement into a practical trigger plan for Tidean's jealousy.",
+              "next": "n3"
+            },
+            {
+              "text": "Could you two agree on a repair ritual for when one of you goes quiet — a phrase like 'I'm still here, I just need to sort out a wave'?",
+              "quality": "good",
+              "score": 3,
+              "method": "Communication agreement and repair planning",
+              "effects": {
+                "trust": 6,
+                "needs": 6,
+                "motivation": 3,
+                "resources": 2
+              },
+              "setFlags": [
+                "coral_tidean_repair_ritual"
+              ],
+              "feedback": "Offers a concrete way back from silence that protects the relationship without forcing instant disclosure. It is a strong tool, though it leaves the specific jealousy trigger unexamined.",
+              "next": "n3"
+            },
+            {
+              "text": "Tidean, going quiet is punishing Coral. You should apologise and promise it won't happen again.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Shaming and extracted promise",
+              "effects": {
+                "trust": -4,
+                "needs": -3,
+                "motivation": -2
+              },
+              "feedback": "Frames a protective shutdown as a hostile act and asks for a promise he cannot keep. Shame is already present ('I hate that I do that'); adding more makes honest communication less likely.",
+              "next": "n3"
+            },
+            {
+              "text": "Coral, you can see how much this hurts him. Perhaps you should see Mira less often, or invite Tidean along every time.",
+              "quality": "poor",
+              "score": -3,
+              "method": "Accommodating jealousy by restricting a friendship",
+              "effects": {
+                "trust": -8,
+                "needs": -5,
+                "motivation": -4
+              },
+              "feedback": "Again makes Coral's friendship the price of Tidean's comfort, which rewards withdrawal and removes the pressure to build a jealousy plan. It also ignores Tidean's own wish not to be that kind of partner.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "speaker": "client",
+          "text": "Coral: I want Tidean to trust me. I also don't want to feel guilty every time I laugh with a friend. Tidean: And when we're both anxious, the tide at home gets so loud that neither of us can think. We don't want to live like this.",
+          "options": [
+            {
+              "text": "So the goal isn't 'no jealousy' or 'no fear' — it's knowing what's yours, saying it out loud, and letting the other answer without having to fix it. Shall we practise that with a small everyday scenario?",
+              "quality": "best",
+              "score": 4,
+              "method": "Differentiation and communication-agreement rehearsal",
+              "effects": {
+                "trust": 8,
+                "needs": 8,
+                "motivation": 5,
+                "resources": 4
+              },
+              "setFlags": [
+                "coral_tidean_own_language",
+                "coral_tidean_jealousy_plan"
+              ],
+              "feedback": "Summarises the couple's new skill in a memorable way and rehearses it in low-stakes territory before the next trigger. It links ownership language, tolerance of the other's feeling and non-fixing responses into one practice.",
+              "next": "end"
+            },
+            {
+              "text": "You already have a repair ritual. Let's link it to the home tide: after a quiet spell, the first one who notices uses the repair phrase, and the other names their own feeling before responding.",
+              "quality": "best",
+              "score": 4,
+              "method": "Repair-ritual integration with differentiation",
+              "effects": {
+                "trust": 8,
+                "needs": 8,
+                "motivation": 4,
+                "resources": 3
+              },
+              "setFlags": [
+                "coral_tidean_repair_ritual",
+                "coral_tidean_own_language"
+              ],
+              "when": {
+                "flagsAll": [
+                  "coral_tidean_repair_ritual"
+                ]
+              },
+              "feedback": "Takes the repair phrase they chose earlier and pairs it with ownership language, so repair does not collapse back into merging. This is a strong piece of integrative work.",
+              "next": "end"
+            },
+            {
+              "text": "What if you agree that when the home tide gets loud, either of you can call 'separate currents' and each spend twenty minutes on your own — no door-slamming, no silent treatment, just a check-back time?",
+              "quality": "good",
+              "score": 3,
+              "method": "Dream-tide boundary and time-out agreement",
+              "effects": {
+                "trust": 6,
+                "needs": 7,
+                "resources": 3,
+                "motivation": 3
+              },
+              "setFlags": [
+                "coral_tidean_repair_ritual"
+              ],
+              "feedback": "Gives the couple a clear, time-limited way to create space when the shared tide gets too loud. The check-back time protects against abandonment fears, though the ownership conversation is still left for later.",
+              "next": "end"
+            },
+            {
+              "text": "Try not to talk about jealousy for a month. What you focus on grows, so it's better to just let it go.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Avoidance advice",
+              "effects": {
+                "trust": -2,
+                "needs": -3,
+                "motivation": -2
+              },
+              "feedback": "Avoidance does not resolve jealousy; it usually drives it underground into silence and resentment. Tidean is already silencing himself, so more avoidance would reinforce exactly what hurts them.",
+              "next": "end"
+            },
+            {
+              "text": "The real problem is that you spend too much time together. Perhaps you should consider living apart for a while.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Premature escalation to separation",
+              "effects": {
+                "trust": -7,
+                "needs": -4,
+                "motivation": -4
+              },
+              "feedback": "Jumps far beyond what either partner has asked for and suggests a separation that is not on the table. The work is to differentiate within the relationship, not to decide the relationship for them.",
+              "next": "end"
+            }
+          ]
+        },
+        "end": {
+          "end": true,
+          "speaker": "client",
+          "text": "Coral: 'This wave is mine. I'm going to the garden for a quarter-hour, and I'll be back.' Tidean: And when she comes back, I ask what the evening was like instead of going quiet. We'd like to practise that."
+        }
+      },
+      "outcomes": {
+        "strong": "Coral and Tidean leave with a shared way to ask 'whose wave is this?', a plan for Tidean to stay in his own tide when jealousy rises, and a repair ritual that links words to action. They practise a small scenario in the room and both report more hope than when they arrived.",
+        "mixed": "The couple has one new tool or agreement to try, and the conversation about jealousy was honest. However, the links between ownership language, repair and the loud home tide are still loose, and they will need to return to see what holds.",
+        "poor": "The session drifts into blame or avoidance, and at least one partner feels told to give up a friendship or to swallow a feeling. The silence and jealousy cycle is untouched, and the couple's confidence in the work may be lower than at the start."
+      },
+      "debrief": {
+        "method": "Differentiation coaching, emotionally focused uncovering of attachment fear, and repair-ritual planning",
+        "whatWentWell": "The session built on what worked the previous week. Tidean's silence was greeted with curiosity, not shame, so he could name the hot current underneath; Coral's wish for both trust and freedom was held as legitimate. The couple practised separating 'mine', 'yours' and 'the tide between us' and linked repair to ownership language.",
+        "alternatives": "Warning Coral to see Mira less, or telling Tidean to simply 'not go quiet', would have deepened shame and control. Avoiding jealousy for a month would have pushed the problem underground. When couples bring a mixed outcome from a first experiment, explore the exception and the rupture separately, then link the two into a shared plan.",
+        "theory": "This session applies the principle that empathy becomes a resource when partners can stay anchored in their own experience while remaining open to the other's. Naming a feeling as 'mine' is a self-delineation move; a time-out with a check-back time protects the attachment bond. Repair rituals, such as Gottman's script for reconnecting after a rupture, work best when they include explicit ownership rather than merged apologising."
+      },
+      "documentation": {
+        "bio": {
+          "observations": [
+            "bio_obs_hyperarousal",
+            "bio_obs_sleep_disturbance"
+          ],
+          "needs": [
+            "bio_need_sleep_routine",
+            "bio_need_sensory_regulation"
+          ],
+          "protective": [
+            "bio_pro_good_health"
+          ],
+          "risks": [],
+          "planned": [
+            "bio_plan_sensory_plan"
+          ]
+        },
+        "psych": {
+          "observations": [
+            "psy_obs_anxiety_worry",
+            "psy_obs_emotional_dysregulation"
+          ],
+          "needs": [
+            "psy_need_coping_skills",
+            "psy_need_emotional_support"
+          ],
+          "protective": [
+            "psy_pro_insight",
+            "psy_pro_help_seeking"
+          ],
+          "risks": [],
+          "planned": [
+            "psy_plan_coping_strategies"
+          ]
+        },
+        "social": {
+          "observations": [
+            "soc_obs_support_network",
+            "soc_obs_family_conflict"
+          ],
+          "needs": [
+            "soc_need_social_participation"
+          ],
+          "protective": [
+            "soc_pro_family_support",
+            "soc_pro_friends"
+          ],
+          "risks": [],
+          "planned": []
+        },
+        "feedback": "The couple reports dread, snappy moments and the loud home tide, supporting hyperarousal and emotional-regulation observations, while their stable health and new pause and repair tools support a sensory-regulation plan and coping-skills work. Socially, their strain is recorded as family conflict even as their real support network, friendship and separate social participation are recognised as protective factors."
+      }
+    },
+    {
+      "id": "s3",
+      "visit": 3,
+      "title": "Separate currents, shared shore",
+      "kind": "return",
+      "durationMin": 60,
+      "summary": "A hopeful week gives Coral and Tidean a chance to consolidate their new agreements and plan how to keep them alive after sessions end.",
+      "requestMessage": "We had a good week. Tidean told me the hot current was coming and stayed in his own tide instead of going quiet. I went to the night market and came home to tea, not silence. We want to keep this going after our sessions end — how do we not slip back? — Coral & Tidean",
+      "requires": {
+        "session": "s2",
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
+      "start": "n1",
+      "startVariants": [],
+      "nodes": {
+        "n1": {
+          "speaker": "client",
+          "text": "Coral: Tidean told me the hot current was rising and used our repair phrase instead of going quiet. I went to the night market, and when I came home there was tea, not silence. Tidean: It still felt hard. But I stayed in my own tide.",
+          "textVariants": [
+            {
+              "when": {
+                "flagsAll": [
+                  "coral_tidean_own_language"
+                ]
+              },
+              "text": "Tidean: I told Coral, 'This hot current is mine, and I'm scared you'll like the market more than home.' She didn't try to fix it; she said she heard me. Coral: Then I went, and came home to tea, not silence."
+            },
+            {
+              "when": {
+                "flagsAll": [
+                  "coral_tidean_jealousy_plan"
+                ]
+              },
+              "text": "Tidean: I used our jealousy plan — I named the hot current before it swallowed me, and when Coral came home I asked for a proper hello instead of going quiet. Coral: It was awkward, and it worked. There was tea, not silence."
+            },
+            {
+              "when": {
+                "flagsAll": [
+                  "coral_tidean_repair_ritual"
+                ]
+              },
+              "text": "Coral: Tidean went quiet for a few minutes when I got back from the market, then used our repair phrase. Tidean: 'I'm still here, I just needed to sort out a wave.' Then we had tea."
+            }
+          ],
+          "options": [
+            {
+              "text": "Look at what changed: Tidean named his own current, Coral stayed in hers, and the two of you repaired afterwards. Which part of that do you most want to protect when life gets busy?",
+              "quality": "best",
+              "score": 4,
+              "method": "Solution-focused consolidation and strengths reflection",
+              "effects": {
+                "trust": 8,
+                "needs": 8,
+                "motivation": 5,
+                "resources": 4
+              },
+              "setFlags": [
+                "coral_tidean_shared_agreement"
+              ],
+              "feedback": "Helps the couple identify exactly which behaviours created the good evening so they can protect them intentionally. Framing it as something they did together reinforces shared responsibility for the change.",
+              "next": "n2"
+            },
+            {
+              "text": "You've found words that separate your wave from the one washing through — 'mine', 'yours', 'ours'. How will you notice when one of you slips back into carrying both?",
+              "quality": "best",
+              "score": 4,
+              "method": "Differentiation maintenance and relapse awareness",
+              "effects": {
+                "trust": 8,
+                "needs": 8,
+                "motivation": 5,
+                "resources": 3
+              },
+              "setFlags": [
+                "coral_tidean_shared_agreement"
+              ],
+              "when": {
+                "flagsAll": [
+                  "coral_tidean_own_language"
+                ]
+              },
+              "feedback": "Names the core skill in the couple's own vocabulary and prepares them to spot early signs of merging, which is essential for maintaining change after therapy ends.",
+              "next": "n2"
+            },
+            {
+              "text": "That is real progress. Let's slow down and check in with Coral: what was it like to come home to tea instead of silence?",
+              "quality": "good",
+              "score": 3,
+              "method": "Emotionally focused celebration of a positive cycle",
+              "effects": {
+                "trust": 6,
+                "needs": 6,
+                "motivation": 4
+              },
+              "setFlags": [
+                "coral_tidean_shared_agreement"
+              ],
+              "feedback": "Savitises the positive cycle by giving Coral space to describe how the change felt, which strengthens the emotional bond around the new behaviour. It is a little less focused on how to maintain the change.",
+              "next": "n2"
+            },
+            {
+              "text": "Don't celebrate too soon. One good week doesn't prove anything yet, and you could easily slide back.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Deflating caution",
+              "effects": {
+                "trust": -3,
+                "needs": -2,
+                "motivation": -3
+              },
+              "feedback": "A little caution about relapse is realistic, but delivered as a cold shower it deflates the couple at the moment they most need to internalise their success. It mistakes dampening hope for realism.",
+              "next": "n2"
+            },
+            {
+              "text": "To be honest, you should probably stop the night-market visits now while things are fragile. Why risk it?",
+              "quality": "poor",
+              "score": -2,
+              "method": "Risk-avoidant restriction",
+              "effects": {
+                "trust": -6,
+                "needs": -3,
+                "motivation": -3
+              },
+              "feedback": "By withdrawing a hard-won freedom as soon as it starts to work, this option would teach the couple that Tidean's jealousy is managed by Coral's self-restriction. That is the opposite of the differentiation they have built.",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "client",
+          "text": "Tidean: I want a way to check we're still on course without making every evening a therapy session. Coral: And I want to keep my evening with Mira without having to earn it each time. The home tide is still loud some nights.",
+          "options": [
+            {
+              "text": "How about a short weekly 'currents check' — three questions: what wave was yours this week, what did you carry for me that wasn't yours, and what shall we let the tide take? Twenty minutes, same evening each week.",
+              "quality": "best",
+              "score": 4,
+              "method": "Structured maintenance plan and communication agreement",
+              "effects": {
+                "trust": 8,
+                "needs": 8,
+                "motivation": 5,
+                "resources": 4
+              },
+              "setFlags": [
+                "coral_tidean_review_ritual"
+              ],
+              "feedback": "A brief, bounded, repeatable ritual keeps the work alive without turning home into a clinic. Its three questions operationalise ownership, over-carrying and letting go of what is not theirs.",
+              "next": "n3"
+            },
+            {
+              "text": "Let's make an agreement about outside friendships — not as a permission slip, but as a shared understanding: each of you has time apart, you say when you'll be back, and you greet each other warmly on return.",
+              "quality": "good",
+              "score": 3,
+              "method": "Differentiation-based relationship agreement",
+              "effects": {
+                "trust": 6,
+                "needs": 7,
+                "resources": 3,
+                "motivation": 3
+              },
+              "setFlags": [
+                "coral_tidean_separate_agreement"
+              ],
+              "feedback": "Makes separateness an explicit, mutual agreement rather than something Coral must negotiate each time. Predictability and warm reunions reduce the abandonment fear that fuels jealousy.",
+              "next": "n3"
+            },
+            {
+              "text": "What are your early warning signs that the home tide is getting too loud, and what will each of you do when you notice them?",
+              "quality": "good",
+              "score": 3,
+              "method": "Relapse-prevention and early-warning planning",
+              "effects": {
+                "trust": 5,
+                "needs": 6,
+                "motivation": 4
+              },
+              "setFlags": [
+                "coral_tidean_review_ritual"
+              ],
+              "feedback": "Builds awareness of the couple's specific early signs, such as losing track of whose dread it is, and pairs them with planned responses. It is strong relapse-prevention work, though less structured in timing than a weekly check.",
+              "next": "n3"
+            },
+            {
+              "text": "I wouldn't build too many rules into your relationship. Love should be spontaneous.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Dismissing structure",
+              "effects": {
+                "trust": -2,
+                "needs": -2,
+                "motivation": -2
+              },
+              "feedback": "Spontaneity is valuable, but this couple's difficulty is precisely an absence of reliable boundaries and agreements. Dismissing structure risks leaving them to rely on willpower and good intentions alone.",
+              "next": "n3"
+            },
+            {
+              "text": "What you really need is to merge your tides fully, the way old Thalassari couples did. That way nothing stays unsaid.",
+              "quality": "poor",
+              "score": -3,
+              "method": "Enmeshment prescription",
+              "effects": {
+                "trust": -7,
+                "needs": -4,
+                "motivation": -4
+              },
+              "feedback": "Prescribes more of the exact dynamic that brought the couple to counselling: complete merging. It also invents a traditional standard that ignores the couple's own values and lived exhaustion.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "speaker": "client",
+          "text": "Coral: It's strange to think we won't be coming here each week. I'm a little scared we'll drift back into the old thick tide. Tidean: But we have the pause word, the repair phrase, and each other's separate currents. What do we do if it gets bad again?",
+          "options": [
+            {
+              "text": "Let's agree a plan for the next two moons: the weekly check, your pause word and repair phrase, and if the thick tide returns for more than two weeks, you book a session — together or separately. I'll write it down for you both.",
+              "quality": "best",
+              "score": 4,
+              "method": "Relapse-prevention plan, follow-up agreement and written summary",
+              "effects": {
+                "trust": 9,
+                "needs": 8,
+                "motivation": 6,
+                "resources": 5
+              },
+              "setFlags": [
+                "coral_tidean_aftercare_plan"
+              ],
+              "feedback": "Gives the couple a written, time-bound maintenance plan with a clear threshold for re-contacting the service. Specifying 'together or separately' keeps the door open without forcing either partner to wait for the other.",
+              "next": "end"
+            },
+            {
+              "text": "Would it help to book one follow-up session a moon from now, so this doesn't just stop at the door?",
+              "quality": "good",
+              "score": 3,
+              "method": "Follow-up scheduling",
+              "effects": {
+                "trust": 7,
+                "needs": 6,
+                "resources": 4,
+                "motivation": 3
+              },
+              "setFlags": [
+                "coral_tidean_aftercare_plan"
+              ],
+              "feedback": "Provides continuity and a gentle external anchor, which can consolidate gains and catch slipping early. It is less specific than a written maintenance plan.",
+              "next": "end"
+            },
+            {
+              "text": "It's okay for things to be imperfect. What is one sign that you are still practising what you learned here, even in a hard week?",
+              "quality": "good",
+              "score": 3,
+              "method": "Solution-focused maintaining-change question",
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "motivation": 4
+              },
+              "setFlags": [
+                "coral_tidean_review_ritual"
+              ],
+              "feedback": "Prepares the couple for imperfect weeks and helps them define progress as continuing to practise rather than never slipping. It builds resilience but not a formal plan for re-contacting support.",
+              "next": "end"
+            },
+            {
+              "text": "You'll be fine — you're clearly past the worst of it, so you probably don't need a plan.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Over-optimistic reassurance",
+              "effects": {
+                "trust": -2,
+                "needs": -2,
+                "motivation": -1
+              },
+              "feedback": "Warm in tone but over-confident after one good week, and it leaves the couple without a safety net just when they are asking for one. It also discourages them from returning if things get hard.",
+              "next": "end"
+            }
+          ]
+        },
+        "end": {
+          "end": true,
+          "speaker": "client",
+          "text": "Tidean: A weekly currents check, our pause word and repair phrase, and a session if the thick tide hangs around. Coral: And time apart without having to earn it. I think we can do this — together, and separately."
+        }
+      },
+      "outcomes": {
+        "strong": "Coral and Tidean leave with a written maintenance plan they built themselves: a weekly currents check, clear ownership language, a pause and repair vocabulary, separate time that does not have to be earned, and a threshold for returning. Both can describe their own early warning signs and sound like a couple who own their tools.",
+        "mixed": "The couple has at least one maintenance agreement and a clearer appreciation of their progress, but the plan for hard weeks is partial. They know the door is open and will very likely manage with occasional check-ins.",
+        "poor": "A good week is overshadowed by warnings or dependency, or by yet another intrusion on Coral's separate time. The couple leaves with less confidence in their own capacity than they had at the start of the session, and the risk of slipping back into the thick tide is higher."
+      },
+      "debrief": {
+        "method": "Solution-focused consolidation, differentiation-based agreements and relapse-prevention planning",
+        "whatWentWell": "The session celebrated a concrete positive cycle — Tidean naming his own current, Coral keeping her separate time, repair afterwards — and asked the couple to name which parts they wanted to protect. The result was a practical maintenance plan with a weekly check, agreements about separate time and a clear route back to support if the thick tide returns.",
+        "alternatives": "Deflating the good week with warnings, telling Coral to stop her night-market visits, or prescribing 'full merging' would all have undermined the change. Promising endless weekly sessions instead of building the couple's own tools would have created dependency. In final sessions, ask what the client wants to protect, make the plan concrete and written, and clarify how and when they can return.",
+        "theory": "Ending couples work is itself an intervention: it should consolidate the couple's authorship of the change. The weekly 'currents check' acts as a self-monitoring and relationship-maintenance ritual, and the early-warning plan supports relapse prevention. Differentiated agreements about separate time and warm reunion protect both autonomy and attachment, so closeness no longer depends on merging."
+      },
+      "documentation": {
+        "bio": {
+          "observations": [
+            "bio_obs_hyperarousal"
+          ],
+          "needs": [
+            "bio_need_sensory_regulation"
+          ],
+          "protective": [
+            "bio_pro_good_health"
+          ],
+          "risks": [],
+          "planned": [
+            "bio_plan_sensory_plan"
+          ]
+        },
+        "psych": {
+          "observations": [
+            "psy_obs_anxiety_worry"
+          ],
+          "needs": [
+            "psy_need_coping_skills",
+            "psy_need_empowerment"
+          ],
+          "protective": [
+            "psy_pro_hope",
+            "psy_pro_insight",
+            "psy_pro_coping",
+            "psy_pro_resilience"
+          ],
+          "risks": [],
+          "planned": [
+            "psy_plan_coping_strategies"
+          ]
+        },
+        "social": {
+          "observations": [
+            "soc_obs_support_network"
+          ],
+          "needs": [
+            "soc_need_social_participation"
+          ],
+          "protective": [
+            "soc_pro_family_support",
+            "soc_pro_friends"
+          ],
+          "risks": [],
+          "planned": [
+            "soc_plan_followup"
+          ]
+        },
+        "feedback": "Residual situational anxiety and the occasional loud home tide remain, but the dominant picture is now one of hope, insight, existing coping and empowerment. The weekly check, separate social participation, supportive friends and planned follow-up are documented as maintenance and follow-up measures, not as new treatment goals."
+      }
+    }
+  ]
+}
