@@ -2,36 +2,54 @@
 
 All case content is fictional and written for learning and reflection. It is **not** clinical advice, diagnosis, or a replacement for supervised practice.
 
-## Professional accuracy checklist (every case)
+> **Status of human review: NOT YET REVIEWED.** Every planet below is still ☐ To review. Automated checks (see bottom) confirm structure, links, flags, documentation targets and playability — they cannot judge tone, cultural sensitivity, rights-based practice or professional nuance. A social work student (sosionomi) or qualified practitioner should read every case and tick the boxes before this gift is shared widely.
 
-- [ ] No illness diagnosis; observations, needs, functioning, strengths, support only.
-- [ ] Respectful, person-first language; no graphic exploitation.
-- [ ] Self-determination & participation; best response is not deciding for the client.
-- [ ] Confidentiality & clear boundaries; safety limits explained honestly.
-- [ ] Strengths & protective factors named.
-- [ ] Realistic services & methods; debrief names the method.
-- [ ] Prevention level consistent with situation.
-- [ ] Hidden variables change plausibly.
-- [ ] Crisis content safe: safety planning, crisis contacts, no methods/details.
-- [ ] All names/species/institutions invented.
+## Professional accuracy checklist (applies to every case)
 
-## Human review tracker (sosionomi student)
+- [ ] **No illness diagnosis.** No character is labelled with a diagnosis; language stays with observations, needs, functioning, strengths, protective factors and support.
+- [ ] **Respectful, person-first language.** Clients are people with situations, not problems; no graphic exploitation of violence, abuse, self-harm or substance use.
+- [ ] **Self-determination & participation.** Clients' own wishes, goals and choices are included; the best response is not "deciding for" the client.
+- [ ] **Confidentiality & boundaries.** Worker shares information only with consent/need-to-know; explains limits (safety) honestly.
+- [ ] **Strengths & protective factors.** Each case names resources, protective factors and hopes, not only risks.
+- [ ] **Realistic services & methods.** Methods named in dialogue/debriefs are recognizable social-work approaches (e.g. motivational interviewing, solution-focused work, network meetings, psychoeducation, art-based methods, service coordination, crisis support, advocacy).
+- [ ] **Prevention level.** The case's prevention level is consistent with the situation (universal / selective / indicated).
+- [ ] **Hidden variables make sense.** Trust, needs, risk, motivation and resources change plausibly with the options.
+- [ ] **Crisis content is safe.** Where self-harm or violence risk appears, the dialogue includes safety planning, crisis contacts, and no methods or graphic detail; debriefs point to real-world escalation pathways.
+- [ ] **No real-world private data.** All names, planets, species and institutions are invented.
 
-| Planet | Clients | Topics needing careful review | Status |
+## Human review tracker
+
+| Planet | Clients (files under `data/cases/<planet>/`) | Topics needing careful human review | Status |
 |---|---|---|---|
-| Väinölä | 5 | Family conflict & child welfare concern, school attendance, substance use recovery, couple caregiving strain, political budget dispute | ☐ To review |
-| Kryllos | 5 | Hive-mind autonomy & identity, youth leaving collective, school belonging, service guidance, political secession tension | ☐ To review |
-| Thalassar | 5 | Grief & loss, self-harm/suicidal ideation (indirect, safety-focused), couple crisis, psychic dream-sharing consent, political treaty | ☐ To review |
-| Ferrosol | 5 | Substance use (emberbrew), workplace injury & rehabilitation, family expectations, financial/housing strain, guild political conflict | ☐ To review |
-| Epoch | 5 | Time-displacement & disorientation, memory anomalies, school stress, family roles, political temporal policy | ☐ To review |
-| Prismara | 5 | Relationship/family diversity, media pressure & reputation, school belonging, service access, presidential political dispute & war risk | ☐ To review |
+| Väinölä | Mira Aalto (family), Elias Nord (school/kuraattori), Saara Lehto (rehabilitation), Pekka & Leena Saari (couples), Chancellor Aino Vellamo (service guidance, political) | Family strain + school avoidance + memory-steam echo confidentiality; Saara's own rejection of the label "addict" and burnout wording; carer load/respite with a grandchild and aging parent; Aino's Wellbeing Guarantee mediation (invented Finnish-style political actors — check plausibility and neutrality of "principled compromise") | ☐ To review |
+| Kryllos | Tavi (school/kuraattori), Nyx (individual), Lumen (art-based), The Vess Pod — Ondra & Kessa (family), Speaker-Mother Zhala (service guidance, political) | Tavi (12 cycles) — age-appropriate confidentiality limits, safety exception and Tavi's own voice in the pupil welfare meeting; leaving the Chorus not pathologised; `bio_obs_hyperarousal` used for sensory overload in Nyx's case; Vess pod split-family and Warden's remark; Zhala's Charter of Two Voices / collective vs individual rights | ☐ To review |
+| Thalassar | Noori Veil (individual, grief), Coral & Tidean (couples), Pip Lumen (art-based), Sable Quill (individual, crisis support), Tide Speaker Maris Ondine (service guidance, political) | **Sable Quill is the most sensitive case:** suicidal thoughts and self-harm urges handled with direct asking, safety planning, crisis contacts (112 + generic crisis line/chat), means safety, chosen support and follow-up — no methods or graphic detail; review s1–s3 closely. Pip's child assent/carer consent and age-appropriate confidentiality wording; dream-tide metaphors for communal grief and empathic enmeshment; Cullberg/Stanley & Brown/Gottman references in debriefs; Maris's treaty choices simplify real negotiation | ☐ To review |
+| Ferrosol | Dagna Emberhand (rehabilitation), Orrin Slateback (rehabilitation, 4 visits), The Coalsong Family — Halda, Wren & ancestor core (family), Marda Cinderfell (service guidance), Forge-Marshal Brenna Kol (individual, political) | Dagna's "emberbrew" use — non-graphic, taper/withdrawal routed to forge-clinic health staff, "no diagnosed condition" wording; Orrin's chronic pain, mobility aids, pacing and work adjustment — no diagnosis, check pain-review wording and benefits vocabulary; Coalsong ancestor-core "judgement" re-authored respectfully; Marda's invented benefits/housing appeal routes and warm handover; Brenna case asks an unelected counsellor to advise a sitting leader about the Safety Pact — review political-ethics framing (abstention/watered-down pact scored as mixed) | ☐ To review |
+| Epoch | Sera Voss (service guidance), Oren Thal (art-based), Nima Sol (school/kuraattori), Mirel Vere (family), Archivist-Sovereign Kaelith Orr (individual, political) | Time-displaced refugee records/housing/study entitlements; Nima's "Unmoored" teasing, confidentiality mistakes (over-promising secrecy, phoning a parent unilaterally) kept as poor options with corrective feedback; Mirel s2 includes a harmful option of locking/bolting Grandmother Ossa's door — explicit least-restrictive feedback, worth a rights/tone check; disorientation framed as support needs, never dementia/diagnosis; Kaelith's non-directive counsellor stance and the harmful "open the Unraveling" path (tension +6, reputation −5) | ☐ To review |
+| Prismara | Selene Navori & Doran Vey (couples), Nia Solari (school/kuraattori), Marlo Qen (family), Oren Lyss (art-based), President Lysandra Vex (service guidance, political) | Selene & Doran's empathic shapeshifting and people-pleasing/"anchor colour" rituals; Nia's "the Glint" fictional gossip feed (ensure it reads school-specific, not a real platform), indicated prevention level and consent-based sharing with mother/school; Marlo's blended chosen-family household (partner Ysia, child Pip's "Pebble" form, chosen auntie Bo) — confirm strengths-based framing; Oren Lyss — art is deliberately not interpreted, check bio/sleep picks carried forward in closing sessions; Lysandra Vex "magenta hue" smear tied to Prismari identity — review political-tone balance and that `prismara_tariff_truce` only fires on genuinely de-escalating paths | ☐ To review |
 
-## Review instructions
+## Reviewer quick-start
 
-1. Read `data/cases/<planet>/<client>.json` plus documentation picks.
-2. Run `node scripts/validate-data.mjs`.
-3. Ask: respectful and plausible? Avoids diagnosis and blame? Honours wishes? Risks handled safely?
-4. Record wording changes here and update JSON. Mark row reviewed when all five clients are checked.
-5. Pay special attention to crisis content (Thalassar) and child welfare / substance use content (Väinölä, Ferrosol).
+1. Run `node scripts/validate-data.mjs` and `node scripts/test-content.mjs` to confirm the data is structurally sound before reading.
+2. Read one planet at a time. Each client file contains all sessions, dialogue options, `debrief` text, `outcomes`, and `documentation` targets + feedback.
+3. For each session, compare the dialogue with its `documentation` picks: would a real worker record those observations/needs/protective factors/risks/plans from this conversation? Does `feedback` explain the reasoning clearly?
+4. Check the best-scoring options against the client's stated wishes and situation — is the "best" answer genuinely client-centred, or does it steer the client toward the worker's preference? Flag anything that feels paternalistic, diagnostic, shaming or unrealistically neat.
+5. Where a case touches crisis, child welfare, abuse, substance use or political violence, ask: is it safe, respectful, non-graphic and connected to realistic next steps/support?
+6. Record any wording fixes in this file (with the file/session), update the JSON, re-run validators, and tick the planet when all five clients are reviewed. Consider adding the reviewer's name and date.
 
-Automated checks verify structure, not tone or professional nuance.
+## Case-by-case notes from the writing agents (things to look at first)
+
+- **Väinölä:** branches mostly reconverge at a network/pupil-welfare/family meeting and are expressed through `textVariants` rather than wholly separate scenes — check the variants read naturally under different flag combinations. Saara's file quotes her rejecting the label "addict" and mentions burnout in her own words; no substance detail or diagnosis is given. Elias's s2 documentation uses `soc_obs_social_isolation`; confirm the dialogue supports observation vs risk (`soc_risk_loneliness`).
+- **Kryllos:** several negative flags (`tavi_conform_pressure`, `lumen_selfish_frame`, `vess_ondra_blamed`, `zhala_rupture_frame`, `zhala_warden_crackdown`) persist and alter later text/options; ensure their narrative consequences remain proportionate. Review Zhala s3 n4's conditional option on `kryllos_chorus_accord` (set in s2/s3).
+- **Thalassar:** Sable's s1 has four options per step after trimming, with two clearly poor options; review especially closely. Maris's political choices use tension as a simple thermometer; after removing a "hard line" option from s2 n1, check the opening exchange still feels balanced. Noori/Coral & Tidean use dream-tide metaphors as cultural context, not symptoms.
+- **Ferrosol:** Dagna's taper wording, Orrin's work-adjustment/benefits terms, Coalsong ancestor-core re-authoring, Marda's fictional appeal routes, Brenna's "guild honour" reframing of the Pact. No graphic substance or injury detail.
+- **Epoch:** Mirel's least-restrictive alternative to locking a door; Nima's confidentiality mistakes; Kaelith's harmful "open the Unraveling" path and non-directive counselling stance.
+- **Prismara:** Marlo's chosen-family framing; Nia's "Glint" and information-sharing; Oren Lyss's carried-forward biological picks; Lysandra's back-channel vs performance vs confrontation balance.
+
+## Automated checks performed (structure only — not a substitute for review)
+
+- `node scripts/validate-data.mjs`: **passed, 0 errors / 0 warnings** — 30 clients, 91 sessions, 409 nodes, 1,528 options; 156 quiz questions; 82 glossary terms; 25 cosmetics; all documentation IDs exist and match section/category; all dialogue nodes reachable and can reach a terminal; all flag references settable; political leader cases set their expected accords; endings include peaceful and war catch-alls.
+- `node scripts/test-content.mjs`: **passed** — each of the 7 roles played solo through 6 sessions to an ending; all 91 sessions across 30 clients completed with all roles enabled; 6/6 leader accord flags achievable on best paths; Accord of Accords ending reachable; borzoi caps respected on real sessions.
+- `node scripts/test-core.mjs`: **passed, 26/26** — includes safety-relevant rules: missed appointments, double-booking, penalties, hidden-variable limits and war thresholds.
+- Manual/browser smoke tests checked disclosures ("not professional advice", fictional clients), respectful labelling in UI, and that the record form never asks for a diagnosis.
+- **Still required:** human reading for tone, cultural sensitivity, professional accuracy, Finnish service-system plausibility, and political-ethics comfort. Automated checks cannot approve content.
