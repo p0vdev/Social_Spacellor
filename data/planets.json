@@ -1,0 +1,184 @@
+{
+  "planets": [
+    {
+      "id": "vainola",
+      "name": "Väinölä",
+      "tagline": "The Sauna Republic of Second Chances",
+      "description": "A steamy, birch-scented welfare republic where decisions are made slowly, collectively, and preferably in a sauna. Väinölä believes nobody should be left out in the cold — and its people quietly expect you to prove it.",
+      "look": "Amber and teal twilight, aurora ribbons, birch forests, wooden sauna towers and warm lit windows.",
+      "culture": "Sisuari share a deep culture of consensus, resilience and 'sauna diplomacy': people speak honestly once the steam rises. Shame around asking for help is slowly giving way to a Wellbeing Guarantee.",
+      "politics": "Chancellor Aino Vellamo leads a grand coalition trying to pass the Wellbeing Guarantee. The Efficiency League wants targeted services and budget cuts; the Sauna Accord is fragile.",
+      "supernatural": "Memory-steam saunas let people briefly share echoes of a feeling. The Sisuari treat this as a duty of care — and a confidentiality minefield.",
+      "species": {
+        "name": "Sisuari",
+        "description": "Broad, warm-blooded humanoids with lantern-like eyes, layered wool scarves and skin that glows faintly in the cold.",
+        "traits": ["Consensus-minded", "Weather-proof optimists", "Quietly stubborn"]
+      },
+      "palette": { "skyTop": "#0b2438", "skyBottom": "#1d5c63", "accent": "#f6b45c", "accent2": "#7cd9c4", "ground": "#12343b", "glow": "#ffd27a" },
+      "leader": {
+        "name": "Aino Vellamo",
+        "title": "Chancellor",
+        "portrait": { "body": "pear", "limbs": "stubby", "eyes": "lantern", "mouth": "soft", "pattern": "stripes", "primary": "#f2c6a0", "secondary": "#2f8f83", "accent": "#f6b45c" }
+      },
+      "dispute": {
+        "title": "The Wellbeing Guarantee",
+        "summary": "A vote on universal preventive services is days away. The Efficiency League wants cuts; the Sauna Accord needs a mediator everyone trusts.",
+        "factions": [
+          { "name": "Wellbeing Coalition", "goal": "Pass universal preventive family and school services." },
+          { "name": "Efficiency League", "goal": "Cut spending and target only 'highest-risk' cases." }
+        ]
+      },
+      "map": { "x": 19, "y": 33 }
+    },
+    {
+      "id": "kryllos",
+      "name": "Kryllos",
+      "tagline": "The Chorus That Listens",
+      "description": "A luminous hive-world where ten thousand voices think together as one Chorus. Recently, some Kryll have started saying 'I' — and the hive is not sure whether that is a sickness or a dawn.",
+      "look": "Bioluminescent amber and jade honeycomb spires, drifting pollen lights, translucent wings in the dusk.",
+      "culture": "Kryll grow up inside the Chorus, a shared pheromone-and-psychic field. Decisions are felt rather than voted on; to be heard is to belong. The Quiet Ones practise speaking as single selves.",
+      "politics": "Speaker-Mother Zhala holds the Hive Council together while the Quiet Ones demand legal personhood for solitary Kryll. Every hive-world watches whether difference can be tolerated.",
+      "supernatural": "The Chorus is a genuine shared mind: emotions ripple through it. Leaving it brings both freedom and a silence that can feel like grief.",
+      "species": {
+        "name": "Kryll",
+        "description": "Slender insectoids with translucent wings, feathery antennae and glowing pheromone markings that brighten when they speak.",
+        "traits": ["Chorus-attuned", "Communal dreamers", "Curious about solitude"]
+      },
+      "palette": { "skyTop": "#12261a", "skyBottom": "#3c6b3a", "accent": "#ffd166", "accent2": "#7bf1a8", "ground": "#1a3323", "glow": "#d8ff8f" },
+      "leader": {
+        "name": "Zhala",
+        "title": "Speaker-Mother of the Chorus",
+        "portrait": { "body": "tall", "limbs": "insect", "eyes": "cluster", "mouth": "mandibles", "pattern": "spots", "primary": "#7bc96f", "secondary": "#f4d06f", "accent": "#ff9f5a" }
+      },
+      "dispute": {
+        "title": "The Quiet Ones",
+        "summary": "A group of solitary Kryll wants to leave the Chorus without losing their legal identity. Hardliners call it a rupture; the Quiet Ones call it growing up.",
+        "factions": [
+          { "name": "Chorus Wardens", "goal": "Protect hive unity and collective care." },
+          { "name": "Quiet Ones", "goal": "Win recognition and support for individual Kryll." }
+        ]
+      },
+      "map": { "x": 38, "y": 68 }
+    },
+    {
+      "id": "thalassar",
+      "name": "Thalassar",
+      "tagline": "Where Feelings Tide",
+      "description": "An ocean world of coral cities and luminous tides, where Thalassari share dreams through the water. Its people feel deeply, together — and sometimes a tide of feeling becomes too much for one heart to hold.",
+      "look": "Deep teal and indigo ocean, coral lanterns, floating jellyfish-light, silver ripples under twin moons.",
+      "culture": "Thalassari are a psychic amphibious people who 'tide' emotions through communal dream-currents. Emotional expression is honoured; privacy is a shared responsibility, not a given.",
+      "politics": "Tide Speaker Maris Ondine negotiates between the Tide Assembly, who want a Dream-Tide Treaty protecting psychic consent, and the Deep Traders, who profit from memory currents.",
+      "supernatural": "Dream-sharing and memory currents: Thalassari can feel each other's emotions and sometimes swim into echoes of the past. Strong tides can carry both comfort and contagion.",
+      "species": {
+        "name": "Thalassari",
+        "description": "Slender amphibious beings with fin-like ears, gill frills and skin that shimmers with bioluminescent patterns.",
+        "traits": ["Empathically attuned", "Ritual-minded", "Tender-hearted"]
+      },
+      "palette": { "skyTop": "#061a3a", "skyBottom": "#0f4c75", "accent": "#6ff2e0", "accent2": "#ff8fb3", "ground": "#082f49", "glow": "#79f2ff" },
+      "leader": {
+        "name": "Maris Ondine",
+        "title": "Tide Speaker",
+        "portrait": { "body": "bean", "limbs": "fin", "eyes": "button", "mouth": "soft", "pattern": "waves", "primary": "#75d5c8", "secondary": "#2c6e8f", "accent": "#ffb3c6" }
+      },
+      "dispute": {
+        "title": "The Dream-Tide Treaty",
+        "summary": "A treaty would make psychic consent and dream-privacy law across the sea. The Deep Traders say it will ruin the memory-current economy.",
+        "factions": [
+          { "name": "Tide Assembly", "goal": "Protect psychic consent and open therapeutic dream-work." },
+          { "name": "Deep Traders", "goal": "Keep memory currents open for trade and profit." }
+        ]
+      },
+      "map": { "x": 59, "y": 25 }
+    },
+    {
+      "id": "ferrosol",
+      "name": "Ferrosol",
+      "tagline": "Forged Together",
+      "description": "A rugged forge-world of ember skies and clan foundries, where Forgari believe a person is measured by how they show up for their guild. It is a place of fierce loyalty, hard work — and cracks the furnaces cannot hide.",
+      "look": "Rust-orange foundry spires, glowing forge vents, basalt cliffs and slow ember snow.",
+      "culture": "Forgari live by guild honour and stoic mutual aid. Asking for help is respected if you are seen to keep trying; 'emberbrew' after shifts is an open secret nobody names.",
+      "politics": "Forge-Marshal Brenna Kol faces a Reform Front demanding binding safety standards and addiction support. The guilds resist outside rules; the foundries are burning out their people.",
+      "supernatural": "Ancestor cores: crystalline memory-hearts that keep the voices of dead guild masters, offering counsel — or judgement.",
+      "species": {
+        "name": "Forgari",
+        "description": "Stocky, stone-shelled beings with furnace-warm hearts, riveted horns and glowing seams along their arms.",
+        "traits": ["Loyal to the guild", "Stoic and proud", "Secretly soft-hearted"]
+      },
+      "palette": { "skyTop": "#2b1208", "skyBottom": "#8a3b14", "accent": "#ffb347", "accent2": "#8fd3ff", "ground": "#3a1c10", "glow": "#ff7b3d" },
+      "leader": {
+        "name": "Brenna Kol",
+        "title": "Forge-Marshal",
+        "portrait": { "body": "orb", "limbs": "long", "eyes": "visor", "mouth": "grin", "pattern": "scales", "primary": "#b5653d", "secondary": "#4a2c22", "accent": "#ffb347" }
+      },
+      "dispute": {
+        "title": "The Foundry Safety Pact",
+        "summary": "A proposed safety and recovery pact would protect foundry workers and fund rehabilitation. Guild hardliners call it interference; the Reform Front calls it survival.",
+        "factions": [
+          { "name": "Reform Front", "goal": "Pass binding safety standards and recovery services." },
+          { "name": "Guild Hardliners", "goal": "Keep guild autonomy and resist outside regulation." }
+        ]
+      },
+      "map": { "x": 80, "y": 64 }
+    },
+    {
+      "id": "epoch",
+      "name": "Epoch",
+      "tagline": "The Planet That Remembers Tomorrow",
+      "description": "A violet archive-world where time arrives out of order and citizens remember futures that have not happened yet. Epoch's people are patient, philosophical — and increasingly unsettled by 'time-slips' that leave neighbours stranded in the wrong year.",
+      "look": "Violet dusk, floating clock rings, brass-and-glass archive towers, rivers of light running uphill.",
+      "culture": "Chronids experience past, present and future as overlapping rooms. Their culture prizes deep listening, archival care and long patience; a promise is kept across decades.",
+      "politics": "Archivist-Sovereign Kaelith Orr confronts the Accelerationists, who want to harvest the time-anomaly 'Unraveling' for profit. Time-displaced refugees need services that barely exist.",
+      "supernatural": "Time anomalies: memory loops, overlapping days, and people displaced from their own timelines. Social workers must be anchors of sequence and consent.",
+      "species": {
+        "name": "Chronid",
+        "description": "Tall, slender beings with translucent layered robes, a third-eye hourglass mark and hair that drifts as if underwater.",
+        "traits": ["Non-linear thinkers", "Deeply patient", "Keen archival memory"]
+      },
+      "palette": { "skyTop": "#1b1035", "skyBottom": "#563b8c", "accent": "#ffd97d", "accent2": "#b58cff", "ground": "#241646", "glow": "#f9e79f" },
+      "leader": {
+        "name": "Kaelith Orr",
+        "title": "Archivist-Sovereign",
+        "portrait": { "body": "tall", "limbs": "long", "eyes": "stalk", "mouth": "tiny", "pattern": "stars", "primary": "#8f7bd8", "secondary": "#e6c46a", "accent": "#f7e6a2" }
+      },
+      "dispute": {
+        "title": "The Unraveling Accord",
+        "summary": "A proposed accord would regulate time-anomaly research and fund care for the time-displaced. Accelerationists call it a brake on progress; the displaced call it a lifeline.",
+        "factions": [
+          { "name": "Archivist Concord", "goal": "Regulate time research and fund support for the time-displaced." },
+          { "name": "Accelerationists", "goal": "Open the Unraveling for commercial and military use." }
+        ]
+      },
+      "map": { "x": 53, "y": 84 }
+    },
+    {
+      "id": "prismara",
+      "name": "Prismara",
+      "tagline": "All Colours, One Table",
+      "description": "A glittering crossroads of trade and diplomacy where shapeshifting Prismari host every species and every opinion. Behind the festival lights, a tariff standoff and a presidential scandal are pushing the galaxy toward its breaking point.",
+      "look": "Sunset magenta and cyan sky, floating lanterns, glass market towers, mirror canals reflecting a thousand colours.",
+      "culture": "Prismari shift hues with emotion and are raised to perform, negotiate and host. Image is currency; gossip travels faster than trade ships. Under the glitter, many long for a place to be plain.",
+      "politics": "President Lysandra Vex is hosting back-channel talks to prevent a tariff war between the Concord and a trade bloc. Her critics say she is all performance; her allies say she is the only one keeping everyone at the table.",
+      "supernatural": "Empathic shapeshifting: Prismari take on colours and forms that echo what others feel. Strong emotions can make them 'lose their own shape' — a real welfare concern, not a party trick.",
+      "species": {
+        "name": "Prismari",
+        "description": "Iridescent shapeshifters whose skin and hair cycle through colours with mood; they often keep a favourite hue as an anchor.",
+        "traits": ["Expressive shapeshifters", "Natural negotiators", "Colour-empathetic"]
+      },
+      "palette": { "skyTop": "#1c0b3a", "skyBottom": "#d44d8a", "accent": "#47e0ff", "accent2": "#ffe066", "ground": "#2a1150", "glow": "#ff9de2" },
+      "leader": {
+        "name": "Lysandra Vex",
+        "title": "President of the Concord Table",
+        "portrait": { "body": "bean", "limbs": "long", "eyes": "visor", "mouth": "grin", "pattern": "stars", "primary": "#ff6fb5", "secondary": "#3fd0e8", "accent": "#ffe066" }
+      },
+      "dispute": {
+        "title": "The Tariff Table",
+        "summary": "A trade bloc threatens to walk out of Prismara's talks. One wrong word could turn tariffs into blockades — and blockades into war.",
+        "factions": [
+          { "name": "Concord Table", "goal": "Negotiate a fair trade and welfare compact." },
+          { "name": "Free Trade Bloc", "goal": "Reject tariffs and welfare clauses; keep markets open." }
+        ]
+      },
+      "map": { "x": 85, "y": 31 }
+    }
+  ]
+}

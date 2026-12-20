@@ -1,0 +1,207 @@
+{
+  "categories": [
+    { "id": "observations", "label": "Observations" },
+    { "id": "needs", "label": "Assessed needs" },
+    { "id": "protective", "label": "Protective factors" },
+    { "id": "risks", "label": "Risks / concerns" },
+    { "id": "planned", "label": "Planned support measures" }
+  ],
+  "sections": {
+    "bio": {
+      "label": "Biological",
+      "hint": "Body, health, sleep, appetite, sensory needs, movement, substances, medication and routines — what you noticed, not a diagnosis.",
+      "options": {
+        "observations": [
+          { "id": "bio_obs_sleep_disturbance", "label": "Sleep disturbance" },
+          { "id": "bio_obs_appetite_change", "label": "Appetite or eating change" },
+          { "id": "bio_obs_low_energy", "label": "Low energy or fatigue" },
+          { "id": "bio_obs_pain_discomfort", "label": "Pain or physical discomfort" },
+          { "id": "bio_obs_substance_use", "label": "Substance use noticed" },
+          { "id": "bio_obs_medication_concerns", "label": "Medication or treatment concerns" },
+          { "id": "bio_obs_hyperarousal", "label": "Hyperarousal or sensory overload" },
+          { "id": "bio_obs_good_health", "label": "Generally stable physical health" },
+          { "id": "bio_obs_limited_mobility", "label": "Limited mobility or access needs" },
+          { "id": "bio_obs_growth_change", "label": "Growth, hormonal or developmental changes" }
+        ],
+        "needs": [
+          { "id": "bio_need_health_check", "label": "Health check or medical review" },
+          { "id": "bio_need_sleep_routine", "label": "Sleep routine support" },
+          { "id": "bio_need_nutrition", "label": "Nutrition support" },
+          { "id": "bio_need_pain_support", "label": "Pain management support" },
+          { "id": "bio_need_withdrawal_support", "label": "Withdrawal or harm-reduction support" },
+          { "id": "bio_need_sensory_regulation", "label": "Sensory regulation support" },
+          { "id": "bio_need_mobility_access", "label": "Mobility or accessibility support" },
+          { "id": "bio_need_substance_treatment", "label": "Substance treatment referral" },
+          { "id": "bio_need_medication_review", "label": "Medication review (with clinician)" }
+        ],
+        "protective": [
+          { "id": "bio_pro_good_health", "label": "Stable physical health" },
+          { "id": "bio_pro_sleep_routine", "label": "Existing sleep routine" },
+          { "id": "bio_pro_physical_activity", "label": "Physical activity or movement" },
+          { "id": "bio_pro_healthcare_contact", "label": "Engaged with health services" },
+          { "id": "bio_pro_sensory_strategies", "label": "Effective sensory strategies" },
+          { "id": "bio_pro_reduced_substance_use", "label": "Reduced substance use" },
+          { "id": "bio_pro_nutrition_routine", "label": "Regular nutrition" }
+        ],
+        "risks": [
+          { "id": "bio_risk_sleep_problems", "label": "Ongoing sleep problems" },
+          { "id": "bio_risk_substance_harm", "label": "Substance-related harm" },
+          { "id": "bio_risk_self_neglect", "label": "Self-neglect or exhaustion" },
+          { "id": "bio_risk_pain_untreated", "label": "Untreated pain or discomfort" },
+          { "id": "bio_risk_withdrawal", "label": "Withdrawal risk" },
+          { "id": "bio_risk_health_deterioration", "label": "Deteriorating physical health" },
+          { "id": "bio_risk_medication_mismanagement", "label": "Medication mismanagement" },
+          { "id": "bio_risk_sensory_overload", "label": "Frequent sensory overload" }
+        ],
+        "planned": [
+          { "id": "bio_plan_sleep_hygiene", "label": "Agree sleep routine changes" },
+          { "id": "bio_plan_health_check", "label": "Arrange health check" },
+          { "id": "bio_plan_nutrition_plan", "label": "Make nutrition plan" },
+          { "id": "bio_plan_withdrawal_support", "label": "Arrange withdrawal / harm-reduction support" },
+          { "id": "bio_plan_sensory_plan", "label": "Create sensory regulation plan" },
+          { "id": "bio_plan_pain_referral", "label": "Refer for pain assessment" },
+          { "id": "bio_plan_mobility_access", "label": "Arrange accessibility support" },
+          { "id": "bio_plan_substance_referral", "label": "Refer to substance treatment service" },
+          { "id": "bio_plan_movement", "label": "Agree physical activity goal" }
+        ]
+      }
+    },
+    "psych": {
+      "label": "Psychological",
+      "hint": "Feelings, thoughts, coping, motivation, trauma responses, meaning and hope — observations and support needs, never labels.",
+      "options": {
+        "observations": [
+          { "id": "psy_obs_low_mood", "label": "Low mood or sadness" },
+          { "id": "psy_obs_anxiety_worry", "label": "Anxiety or worry" },
+          { "id": "psy_obs_grief_loss", "label": "Grief or loss" },
+          { "id": "psy_obs_anger_irritability", "label": "Anger or irritability" },
+          { "id": "psy_obs_dissociation_numbness", "label": "Dissociation or numbness" },
+          { "id": "psy_obs_intrusive_memories", "label": "Intrusive memories or nightmares" },
+          { "id": "psy_obs_shame_self_blame", "label": "Shame or self-blame" },
+          { "id": "psy_obs_confusion_disorientation", "label": "Confusion or disorientation" },
+          { "id": "psy_obs_hope_insight", "label": "Hope, insight or motivation" },
+          { "id": "psy_obs_emotional_dysregulation", "label": "Difficulty regulating emotions" },
+          { "id": "psy_obs_trauma_triggers", "label": "Trauma reminders or triggers" },
+          { "id": "psy_obs_compulsive_urges", "label": "Strong urges or compulsive patterns" }
+        ],
+        "needs": [
+          { "id": "psy_need_emotional_support", "label": "Emotional support and validation" },
+          { "id": "psy_need_coping_skills", "label": "Coping skills" },
+          { "id": "psy_need_trauma_safe_support", "label": "Trauma-informed support" },
+          { "id": "psy_need_grief_support", "label": "Grief support" },
+          { "id": "psy_need_psychoeducation", "label": "Psychoeducation" },
+          { "id": "psy_need_motivation", "label": "Motivation and goal support" },
+          { "id": "psy_need_safety_planning", "label": "Safety planning" },
+          { "id": "psy_need_self_compassion", "label": "Self-compassion work" },
+          { "id": "psy_need_identity_exploration", "label": "Identity or meaning exploration" },
+          { "id": "psy_need_empowerment", "label": "Empowerment and self-efficacy" },
+          { "id": "psy_need_urge_management", "label": "Urge management support" }
+        ],
+        "protective": [
+          { "id": "psy_pro_hope", "label": "Sense of hope" },
+          { "id": "psy_pro_insight", "label": "Self-awareness and insight" },
+          { "id": "psy_pro_motivation", "label": "Motivation to change" },
+          { "id": "psy_pro_humour", "label": "Sense of humour" },
+          { "id": "psy_pro_coping", "label": "Existing coping strategies" },
+          { "id": "psy_pro_help_seeking", "label": "Willingness to seek help" },
+          { "id": "psy_pro_values", "label": "Clear values or goals" },
+          { "id": "psy_pro_resilience", "label": "Past experiences of coping" }
+        ],
+        "risks": [
+          { "id": "psy_risk_self_harm", "label": "Self-harm risk" },
+          { "id": "psy_risk_suicidal_thoughts", "label": "Suicidal thoughts or severe hopelessness" },
+          { "id": "psy_risk_severe_anxiety", "label": "Severe anxiety or panic" },
+          { "id": "psy_risk_trauma_destabilisation", "label": "Trauma destabilisation" },
+          { "id": "psy_risk_substance_cravings", "label": "Substance cravings" },
+          { "id": "psy_risk_dissociation", "label": "Dissociation risk" },
+          { "id": "psy_risk_withdrawal_isolation", "label": "Withdrawal or isolation" },
+          { "id": "psy_risk_emotional_overwhelm", "label": "Emotional overwhelm" },
+          { "id": "psy_risk_harm_to_others", "label": "Risk of harming others" }
+        ],
+        "planned": [
+          { "id": "psy_plan_safety_plan", "label": "Make a safety plan" },
+          { "id": "psy_plan_coping_strategies", "label": "Practise coping strategies" },
+          { "id": "psy_plan_psychoeducation", "label": "Provide psychoeducation" },
+          { "id": "psy_plan_motivational_work", "label": "Use motivational interviewing" },
+          { "id": "psy_plan_trauma_referral", "label": "Arrange trauma-informed referral" },
+          { "id": "psy_plan_crisis_contact", "label": "Share crisis contact plan" },
+          { "id": "psy_plan_grief_work", "label": "Continue grief work" },
+          { "id": "psy_plan_urge_plan", "label": "Agree an urge-management plan" },
+          { "id": "psy_plan_self_compassion", "label": "Use self-compassion exercise" },
+          { "id": "psy_plan_empowerment_plan", "label": "Agree strengths-based action steps" }
+        ]
+      }
+    },
+    "social": {
+      "label": "Social",
+      "hint": "Relationships, housing, study/work, money, community, culture, institutions and safety — the environment around the client.",
+      "options": {
+        "observations": [
+          { "id": "soc_obs_housing_instability", "label": "Housing instability" },
+          { "id": "soc_obs_social_isolation", "label": "Social isolation" },
+          { "id": "soc_obs_family_conflict", "label": "Family conflict or strain" },
+          { "id": "soc_obs_work_study_stress", "label": "Work or study stress" },
+          { "id": "soc_obs_financial_strain", "label": "Financial strain" },
+          { "id": "soc_obs_discrimination", "label": "Discrimination or stigma" },
+          { "id": "soc_obs_caring_burden", "label": "Caring burden" },
+          { "id": "soc_obs_community_connection", "label": "Community connection" },
+          { "id": "soc_obs_support_network", "label": "Supportive relationships" },
+          { "id": "soc_obs_school_attendance", "label": "School attendance concerns" },
+          { "id": "soc_obs_legal_pressure", "label": "Legal or institutional pressure" },
+          { "id": "soc_obs_workplace_harm", "label": "Workplace harm or unsafe conditions" }
+        ],
+        "needs": [
+          { "id": "soc_need_housing_support", "label": "Housing support" },
+          { "id": "soc_need_family_mediation", "label": "Family mediation or network meeting" },
+          { "id": "soc_need_service_coordination", "label": "Service coordination" },
+          { "id": "soc_need_benefits_advice", "label": "Benefits or financial guidance" },
+          { "id": "soc_need_social_participation", "label": "Social participation" },
+          { "id": "soc_need_school_support", "label": "School or study support" },
+          { "id": "soc_need_employment_support", "label": "Work or employment support" },
+          { "id": "soc_need_advocacy", "label": "Advocacy and rights information" },
+          { "id": "soc_need_community_belonging", "label": "Community belonging" },
+          { "id": "soc_need_carer_support", "label": "Carer support and respite" },
+          { "id": "soc_need_legal_info", "label": "Legal information and referral" },
+          { "id": "soc_need_network_building", "label": "Building a support network" }
+        ],
+        "protective": [
+          { "id": "soc_pro_family_support", "label": "Supportive family or chosen family" },
+          { "id": "soc_pro_friends", "label": "Friends or peer support" },
+          { "id": "soc_pro_community", "label": "Community ties or belonging" },
+          { "id": "soc_pro_stable_housing", "label": "Stable housing" },
+          { "id": "soc_pro_meaningful_activity", "label": "Meaningful work, study or activity" },
+          { "id": "soc_pro_school_engagement", "label": "Engaged with school or study" },
+          { "id": "soc_pro_services", "label": "Existing service contacts" },
+          { "id": "soc_pro_culture", "label": "Cultural identity or belonging" },
+          { "id": "soc_pro_finances", "label": "Basic financial stability" }
+        ],
+        "risks": [
+          { "id": "soc_risk_eviction", "label": "Eviction or housing loss" },
+          { "id": "soc_risk_loneliness", "label": "Loneliness and isolation" },
+          { "id": "soc_risk_domestic_abuse", "label": "Domestic abuse or coercion" },
+          { "id": "soc_risk_exploitation", "label": "Exploitation or financial abuse" },
+          { "id": "soc_risk_school_dropout", "label": "School dropout risk" },
+          { "id": "soc_risk_legal_trouble", "label": "Legal consequences" },
+          { "id": "soc_risk_caregiver_burnout", "label": "Caregiver burnout" },
+          { "id": "soc_risk_stigma", "label": "Stigmatisation or exclusion" },
+          { "id": "soc_risk_unsafe_work", "label": "Unsafe work or study environment" },
+          { "id": "soc_risk_family_breakdown", "label": "Family breakdown" },
+          { "id": "soc_risk_institutional_dependency", "label": "Institutional dependency" }
+        ],
+        "planned": [
+          { "id": "soc_plan_network_meeting", "label": "Arrange a network meeting" },
+          { "id": "soc_plan_service_coordination", "label": "Coordinate services" },
+          { "id": "soc_plan_advocacy", "label": "Advocate for the client" },
+          { "id": "soc_plan_family_mediation", "label": "Arrange family mediation" },
+          { "id": "soc_plan_community_referral", "label": "Refer to community activity" },
+          { "id": "soc_plan_benefits_support", "label": "Support benefits or financial planning" },
+          { "id": "soc_plan_school_meeting", "label": "Arrange a school/study meeting" },
+          { "id": "soc_plan_housing_referral", "label": "Refer to housing service" },
+          { "id": "soc_plan_safety_network", "label": "Build a safety network" },
+          { "id": "soc_plan_followup", "label": "Schedule follow-up contact" },
+          { "id": "soc_plan_employment_referral", "label": "Refer to employment service" }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "warThreshold": 78,
+  "warMinSessions": 3,
+  "finaleMinSessions": 6,
+  "finaleMinDay": 4,
+  "unlockEverySessions": 2,
+  "events": [
+    {
+      "id": "e1_tariff_letter",
+      "trigger": { "completedSessions": 3 },
+      "title": "A Letter With Six Seals",
+      "from": "Concord of Care — Priority Dispatch",
+      "tone": "politics",
+      "art": "seal",
+      "body": "The tariff standoff has stopped being a trade problem. Three border worlds have frozen welfare shipments to Prismara, and the Free Trade Bloc is calling the Concord Table's welfare clauses 'a leash'. Your name has reached the dispatch desk: a spacellor who has actually sat in rooms with these people. The Concord asks for a public signal. Whatever you say next will be repeated on every world.",
+      "options": [
+        {
+          "text": "Convene a quiet listening round with the smallest trade worlds first, before anyone makes a speech.",
+          "effects": { "tension": -7, "reputation": 3 },
+          "globalFlags": ["concord_listening_round"],
+          "outcome": "The small worlds arrive wary and leave with a draft agenda. The tension gauge ticks down; the Concord notes that you chose patience over applause."
+        },
+        {
+          "text": "Give a public statement of care: what your clients need is the same on every side of a tariff.",
+          "effects": { "tension": -4, "reputation": 2, "ziki": 8 },
+          "globalFlags": ["client_evidence_brief"],
+          "outcome": "Your plain words travel further than the spin. Not everyone likes being quoted, but the conversation turns from blockades to school meals and medicine."
+        },
+        {
+          "text": "Publicly back the Concord Table's tariff plan and demand the Free Trade Bloc sign it today.",
+          "effects": { "tension": 14, "reputation": 1 },
+          "globalFlags": ["concord_hardline"],
+          "outcome": "The Bloc's embassy doors close within the hour. Your name is praised in the Concord chambers and burned in effigy on three market moons. The standoff hardens."
+        },
+        {
+          "text": "Send a short neutral summary of your caseload and stay out of the politics.",
+          "effects": { "tension": -2, "reputation": 0 },
+          "outcome": "The dispatch desk thanks you politely. The summary is filed; the speeches go on without you. At least the facts are now in the room."
+        }
+      ]
+    },
+    {
+      "id": "e2_midnight_signal",
+      "trigger": { "completedSessions": 6 },
+      "title": "The Midnight Signal",
+      "from": "Concord of Care — Eyes Only",
+      "tone": "alert",
+      "art": "signal",
+      "body": "A coded transmission has crossed the dark between Prismara and Ferrosol. The Free Trade Bloc says the Concord Table is massing 'welfare blockades'; the Concord says the Bloc has armed its tariff cutters. One patrol has already fired across a merchant lane. The Midnight Signal is real — and everyone is waiting to see which story they believe.",
+      "options": [
+        {
+          "text": "Call in the planetary accords you helped broker and ask their signatories to guarantee the merchant lane together.",
+          "when": { "globalFlagsAny": ["vainola_wellbeing_pact", "kryllos_chorus_accord", "thalassar_dream_tide_treaty", "ferrosol_safety_pact", "epoch_unraveling_accord", "prismara_tariff_truce"] },
+          "effects": { "tension": -16, "reputation": 5 },
+          "globalFlags": ["peace_bloc"],
+          "outcome": "One by one, the leaders you stood beside step into the light. A joint escort of unarmed welfare vessels sails the lane before dawn. The Midnight Signal is answered by something older than fear: promises that held."
+        },
+        {
+          "text": "Broadcast a joint statement of restraint with the Concord observers and publish the patrol logs.",
+          "effects": { "tension": -6, "reputation": 2 },
+          "globalFlags": ["transparent_signal"],
+          "outcome": "The logs do not make anyone look good, which is why they are believed. The patrols pull back half a lane. The tension gauge eases a little; the distrust remains."
+        },
+        {
+          "text": "Leak the Bloc's patrol coordinates to the press and let the public see who the aggressor is.",
+          "effects": { "tension": 20, "reputation": -1 },
+          "globalFlags": ["signal_escalated"],
+          "outcome": "The leak lights a fire across every feed. Crowds demand reprisals; the Bloc orders its cutters forward. The Midnight Signal becomes a countdown."
+        },
+        {
+          "text": "Propose joint crisis talks on Prismara under neutral facilitation.",
+          "effects": { "tension": -4, "reputation": 1 },
+          "globalFlags": ["neutral_talks"],
+          "outcome": "Both sides agree to send someone junior to listen. It is not peace yet, but a table is set."
+        },
+        {
+          "text": "Quietly copy your clients' records to a safe archive and wait for the storm to pass.",
+          "effects": { "tension": 3, "reputation": 0 },
+          "outcome": "Your records are safe. The merchant lane is not. Overnight, two more patrols report 'warning shots'. Waiting has a cost too."
+        }
+      ]
+    }
+  ],
+  "summit": {
+    "title": "The Prismara Table",
+    "from": "Concord of Care — Final Dispatch",
+    "body": "The Concord Table has taken the extraordinary step of inviting a working spacellor to its closing session on Prismara. Presidents, speakers, marshals and archivists are in the room. The lights are bright, the cameras are brighter, and the tariff clock is minutes from midnight. You have one intervention. What do you do with it?",
+    "options": [
+      {
+        "text": "Anchor the table in your clients' stories and propose a mutual care compact: welfare corridors that no tariff can touch.",
+        "effects": { "tension": -9, "reputation": 4, "ziki": 20 },
+        "globalFlags": ["accord_signed"],
+        "outcome": "You do not talk about victory. You talk about the foundry worker who needs sleep, the pupil who needs a place, the displaced grandmother who needs a Tuesday. When the vote comes, the welfare corridors pass. The room exhales."
+      },
+      {
+        "text": "Call in every accord you helped broker and propose they become the foundation of the settlement.",
+        "when": { "globalFlagsAny": ["vainola_wellbeing_pact", "kryllos_chorus_accord", "thalassar_dream_tide_treaty", "ferrosol_safety_pact", "epoch_unraveling_accord", "prismara_tariff_truce"] },
+        "effects": { "tension": -14, "reputation": 5, "ziki": 25 },
+        "globalFlags": ["accord_of_accords"],
+        "outcome": "You lay the accords on the table like stones across a river. One by one, the leaders recognize their own handwriting. What begins as a ceasefire becomes a shared architecture: the Accord of Accords."
+      },
+      {
+        "text": "Push for the strongest tariffs and dare the Free Trade Bloc to walk out.",
+        "effects": { "tension": 16, "reputation": -2 },
+        "globalFlags": ["table_hardline"],
+        "outcome": "The Bloc's chair stands up. Half the room stands with them. Cameras catch every second of it. The table does not break — it is thrown."
+      },
+      {
+        "text": "Turn the closing session into a spectacle of unity and leave the hard numbers to a later committee.",
+        "effects": { "tension": -3, "reputation": 1 },
+        "globalFlags": ["summit_spectacle"],
+        "outcome": "The photographs are beautiful. Everyone smiles on cue. The tariff clock stops, then resumes with a later deadline and the same hard numbers."
+      },
+      {
+        "text": "Step back and let the elected leaders speak without the spacellor's shadow.",
+        "effects": { "tension": 1, "reputation": 0 },
+        "outcome": "You yield your minutes. Some leaders rise to the moment; others fill it with old grievances. The room finds its own level — unevenly."
+      }
+    ]
+  },
+  "endings": [
+    {
+      "id": "accord_of_accords",
+      "title": "The Accord of Accords",
+      "when": { "war": false, "globalFlagsAll": ["accord_of_accords"], "minReputation": 55, "maxTension": 48 },
+      "text": "The settlement is signed on the back of a spacellor's case notes, because those notes are the only place where every world recognizes itself. The welfare corridors hold. The planetary accords you brokered become the first articles of a wider charter, and your little ship is given a permanent berth on Prismara — though you keep flying. There are always more Tuesdays to deliver.",
+      "advice": "You built trust one honest conversation at a time, then let those promises do the diplomacy. That is prevention at the level of whole worlds."
+    },
+    {
+      "id": "common_thread",
+      "title": "The Common Thread",
+      "when": { "war": false, "minReputation": 62, "maxTension": 38 },
+      "text": "No single treaty saves the galaxy. What saves it is a thousand small continuities: a pupil back in class, a foundry worker sleeping through the night, a grieving pod learning to let a voice rest, a quiet Kryll finally called by name. The planets remain different, suspicious, proud — and still talking. Your logbook is full, your reputation shines, and somewhere a client tells a friend, 'My spacellor actually listened.'",
+      "advice": "The common thread was never a clever argument. It was reliability, respect and follow-up."
+    },
+    {
+      "id": "working_peace",
+      "title": "A Working Peace",
+      "when": { "war": false, "minReputation": 50, "maxTension": 58 },
+      "text": "The Prismara Table ends with a compact that is neither beautiful nor enough: a ceasefire of tariffs, a committee, a promise to meet again. Some clients are still waiting for services that should have come sooner. But the ships are flying and the schools are open, and no one has to choose which planet to mourn. You return to your caseload with a reputation for steadiness and a long list of follow-ups.",
+      "advice": "Peace, like casework, is often a work in progress. Name what worked, what remains fragile, and who will follow up."
+    },
+    {
+      "id": "fragile_orbit",
+      "title": "Fragile Orbit",
+      "when": { "war": false, "maxTension": 76 },
+      "text": "The guns stay silent, but only just. The tariff crisis is postponed, not solved; every world leaves Prismara convinced it was the one who compromised most. Your clients feel the chill in delayed benefits and nervous schools. Still, you are there — a steady voice in a galaxy holding its breath. Tomorrow, the same conversations begin again.",
+      "advice": "When tensions run high, relationships are the safety net. Keep checking in, keep the network alive, and do not mistake silence for peace."
+    },
+    {
+      "id": "quiet_mediator",
+      "title": "The Quiet Mediator",
+      "when": { "war": false },
+      "text": "The summit ends without catastrophe and without music. A ceasefire holds by exhaustion rather than trust. You did what you could in the rooms you were given, and some of it mattered more than the history books will record: a name remembered, a record written respectfully, a client who felt heard. You fly on, carrying both the work you finished and the work you could not.",
+      "advice": "Not every ending is a triumph. Reflect on what you would protect next time, and what support you need to keep caring well."
+    },
+    {
+      "id": "ashes_and_aid",
+      "title": "Ashes and Aid",
+      "when": { "war": true, "minReputation": 58 },
+      "text": "The war does not erase you. When the first refugee convoys limp into port, they ask for the spacellor whose name they trust. Your caseload doubles; your ship becomes a floating clinic, records office and listening room. In the worst timeline, you become the thing that holds: food lines, school lessons under tarps, a ceasefire negotiated by exhausted people who remember that you once listened to them. The galaxy will need care for a generation.",
+      "advice": "Even after a war, social work continues. Continuity, safety and honest presence are the first interventions; your reputation is a tool for advocacy."
+    },
+    {
+      "id": "long_night",
+      "title": "The Long Night",
+      "when": { "war": true },
+      "text": "The Midnight Signal was not a warning. It was the opening shot. Borders close; welfare ships are impounded; your clients disappear into queues and refugee holds. You keep flying, because someone must write the records and carry the messages between camps. It is not the ending you wanted. The galaxy is darker, and somewhere in the dark a child still asks whether the spacellor is coming. You are.",
+      "advice": "Worst-case outcomes are part of the story, not the end of your responsibility. In crisis, protect safety, keep records, seek supervision, and rebuild trust in small, concrete steps."
+    }
+  ]
+}

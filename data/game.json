@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "storageKey": "social_spacellor_save_v1",
+  "start": { "day": 1, "hour": 9, "ziki": 80, "reputation": 45, "tension": 30, "planetId": "vainola" },
+  "clock": { "firstHour": 9, "lastHour": 17, "meetingHours": [9, 10, 11, 12, 13, 14, 15, 16], "travelHours": 1, "sessionHours": 1 },
+  "scoring": {
+    "zikiCaseworkWeight": 0.35,
+    "zikiDocumentationWeight": 0.35,
+    "documentationWrongPenalty": 0.5,
+    "followUpBonusThreshold": 75,
+    "followUpBonusZiki": 10,
+    "followUpReputationBonus": 1,
+    "borzoiCaseworkCap": 45,
+    "borzoiDocumentationCap": 45,
+    "missingTrustPenalty": -12,
+    "missingRiskIncrease": 8,
+    "missingReputationPenalty": -2
+  },
+  "creator": {
+    "defaultRoles": ["family_counselling", "couples_counselling", "individual_counselling", "art_based", "rehabilitation", "service_guidance", "school_counselling"]
+  }
+}

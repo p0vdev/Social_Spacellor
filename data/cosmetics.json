@@ -1,0 +1,29 @@
+{
+  "items": [
+    { "id": "eyes_star", "name": "Starlight Eyes", "target": "creature", "slot": "eyes", "value": "star", "price": 110, "description": "Eyes with a tiny constellation in each pupil. They make every client feel like the only star in the room." },
+    { "id": "eyes_heart", "name": "Heart Eyes", "target": "creature", "slot": "eyes", "value": "heart", "price": 100, "description": "Warm, expressive heart-shaped eyes. Slightly goofy, endlessly kind." },
+    { "id": "eyes_galaxy", "name": "Galaxy Gaze", "target": "creature", "slot": "eyes", "value": "galaxy", "price": 160, "description": "Deep swirling galaxy eyes for the spacellor who has seen things — and still looks twice." },
+    { "id": "eyes_prism", "name": "Prism Eyes", "target": "creature", "slot": "eyes", "value": "prism", "price": 140, "description": "Faceted iridescent eyes that catch every colour of the room." },
+    { "id": "pattern_floral", "name": "Bloom Pattern", "target": "creature", "slot": "pattern", "value": "floral", "price": 90, "description": "Tiny five-petal blossoms scattered across your skin like a spring meadow." },
+    { "id": "pattern_circuit", "name": "Circuit Pattern", "target": "creature", "slot": "pattern", "value": "circuit", "price": 120, "description": "Glowing circuit traces that make you look pleasantly over-engineered." },
+    { "id": "pattern_bubbles", "name": "Bubble Drift", "target": "creature", "slot": "pattern", "value": "bubbles", "price": 80, "description": "Floating bubbles of different sizes, drifting wherever you go." },
+    { "id": "pattern_confetti", "name": "Confetti Pattern", "target": "creature", "slot": "pattern", "value": "confetti", "price": 100, "description": "A gentle scattering of bright flecks. It is always someone's birthday somewhere." },
+    { "id": "clothes_hoodie", "name": "Cosy Hoodie", "target": "creature", "slot": "clothes", "value": "cosy_hoodie", "price": 110, "description": "Soft, oversized and pocketed. Perfect for home visits and long waits." },
+    { "id": "clothes_star_jacket", "name": "Starlight Jacket", "target": "creature", "slot": "clothes", "value": "star_jacket", "price": 160, "description": "A midnight-blue jacket with a collar of tiny stars." },
+    { "id": "clothes_diplomat", "name": "Diplomat Coat", "target": "creature", "slot": "clothes", "value": "diplomat_coat", "price": 180, "description": "A long teal coat with brass buttons. Makes you look like you have read the treaty. (You have.)" },
+    { "id": "clothes_overalls", "name": "Starlit Overalls", "target": "creature", "slot": "clothes", "value": "starlit_overalls", "price": 120, "description": "Practical dungarees with patch pockets and a small star stitched on the bib." },
+    { "id": "accessory_headphones", "name": "Translation Headphones", "target": "creature", "slot": "accessory", "value": "headphones", "price": 110, "description": "Big round headphones that whisper approximate translations of every sigh and silence." },
+    { "id": "accessory_crown", "name": "Little Crown", "target": "creature", "slot": "accessory", "value": "tiny_crown", "price": 150, "description": "A small, slightly crooked golden crown. For the royalty of active listening." },
+    { "id": "accessory_camera", "name": "Memory Camera", "target": "creature", "slot": "accessory", "value": "camera", "price": 130, "description": "A tiny camera on a neck strap. It photographs feelings, mostly." },
+    { "id": "accessory_moth", "name": "Companion Moth", "target": "creature", "slot": "accessory", "value": "moth", "price": 170, "description": "A fluffy lantern-moth who perches on your shoulder and glows when someone tells the truth." },
+    { "id": "accessory_round_glasses_gold", "name": "Gold Round Glasses", "target": "creature", "slot": "accessory", "value": "round_glasses_gold", "price": 70, "description": "A second, gold-rimmed pair of round glasses. For reading small print in large treaties." },
+    { "id": "ship_rose", "name": "Midnight Rose Paint", "target": "ship", "slot": "paint", "value": "rose", "price": 150, "description": "Deep plum with rose-gold trim. The ship looks like it writes poetry." },
+    { "id": "ship_cloud", "name": "Cloud Nine Paint", "target": "ship", "slot": "paint", "value": "cloud", "price": 140, "description": "Soft cream and sky blue, with a hull that always looks freshly washed." },
+    { "id": "ship_lava", "name": "Foundry Glow Paint", "target": "ship", "slot": "paint", "value": "lava", "price": 150, "description": "Charcoal and molten orange, inspired by Ferrosol's forges." },
+    { "id": "ship_sakura", "name": "Sakura Drift Paint", "target": "ship", "slot": "paint", "value": "sakura", "price": 160, "description": "Petal pink fading into lavender. Door handles still smell faintly of tea." },
+    { "id": "ship_part_library", "name": "Little Library Pod", "target": "ship", "slot": "part", "value": "library", "price": 200, "description": "A glass pod of well-loved books and blank notebooks, bolted to the hull." },
+    { "id": "ship_part_flag", "name": "Concord Pennant", "target": "ship", "slot": "part", "value": "flag", "price": 120, "description": "A long fluttering pennant in Concord blue and gold." },
+    { "id": "ship_part_kite", "name": "Solar Kite", "target": "ship", "slot": "part", "value": "kite", "price": 140, "description": "A bright diamond kite tethered to the antenna, dancing in the solar wind." },
+    { "id": "ship_part_cactus", "name": "Desk Cactus", "target": "ship", "slot": "part", "value": "cactus", "price": 70, "description": "A small potted cactus in the cockpit window. It has survived three planetary crises and one missed appointment." }
+  ]
+}
