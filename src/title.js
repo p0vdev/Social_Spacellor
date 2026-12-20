@@ -73,8 +73,8 @@ export function renderTitle(root, ctx) {
         </div>
 
         <div class="title-feature-strip">
-          <div><span class="feature-dot" style="background:#ffd166"></span><strong>30 clients</strong><span>across 6 worlds</span></div>
-          <div><span class="feature-dot" style="background:#6ff2e0"></span><strong>7 roles</strong><span>mix them your way</span></div>
+          <div><span class="feature-dot" style="background:#ffd166"></span><strong>${data.clients.length} clients</strong><span>across ${data.planets.length} worlds</span></div>
+          <div><span class="feature-dot" style="background:#6ff2e0"></span><strong>${data.roles.length} roles</strong><span>mix them your way</span></div>
           <div><span class="feature-dot" style="background:#ff9ec4"></span><strong>Biopsychosocial records</strong><span>no diagnoses, just good notes</span></div>
         </div>
       </main>

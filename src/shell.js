@@ -278,6 +278,7 @@ function renderMapPanel(ctx, viewEl) {
       travelBtn.innerHTML = 'Travelling…';
       const missed = res.missed || [];
       setTimeout(() => {
+        if (ctx.screen !== 'game' || ctx.state.currentPlanetId !== dest.id) return;
         ctx.view = 'planet';
         ctx.refresh();
         if (missed.length) {
