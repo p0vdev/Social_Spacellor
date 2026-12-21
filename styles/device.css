@@ -74,7 +74,7 @@
 .request-title { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
 .request-main h4 { font-size: 1.13rem; margin: 1px 0 0; }
 .request-session { font-weight: 700; font-size: 0.94rem; color: #eff0ff; display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
-.kind-chip { display: inline-flex; padding: 2px 8px; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid var(--border); font-size: 0.7rem; color: var(--muted); font-weight: 700; text-transform: capitalize; letter-spacing: 0.02em; }
+.kind-chip { display: inline-flex; padding: 2px 8px; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid var(--border); font-size: 0.7rem; color: var(--muted); font-weight: 700; letter-spacing: 0.02em; }
 .request-summary { font-size: 0.87rem; color: var(--muted); margin: 1px 0 0; line-height: 1.48; }
 .slot-buttons { display: flex; flex-wrap: wrap; gap: 8px; }
 .slot-btn {
@@ -339,3 +339,28 @@
 .study-tabs { display: flex; gap: 5px; }
 .study-tabs .device-tab { min-width: 104px; flex: none; }
 .study-body { flex: 1; overflow-y: auto; padding: 18px 20px 26px; }
+
+/* v2: 30/60-minute requests, none-of-these-times, rebooking, waiting for new times */
+.request-quote { margin: 4px 0 3px; padding: 7px 10px; border-left: 3px solid var(--accent2); background: rgba(111, 242, 224, 0.07); border-radius: 0 10px 10px 0; font-size: 0.86rem; color: #e8e4fb; font-style: italic; line-height: 1.45; }
+.duration-row { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+.duration-label { font-size: 0.72rem; color: var(--faint); font-weight: 800; text-transform: uppercase; letter-spacing: 0.07em; }
+.duration-chip { padding: 6px 11px; border-radius: 999px; border: 1px solid var(--border); background: rgba(255,255,255,0.05); color: var(--muted); font-size: 0.79rem; font-weight: 700; cursor: pointer; font-family: var(--font-body); transition: all 0.15s; }
+.duration-chip:hover { background: rgba(255,255,255,0.1); color: var(--ink); }
+.duration-chip.active { background: linear-gradient(135deg, rgba(111, 242, 224, 0.95), rgba(111, 175, 255, 0.95)); color: #10213c; border-color: #d6fffa; box-shadow: 0 5px 12px rgba(111, 242, 224, 0.2); }
+.request-actions-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.none-fit-btn { border-color: rgba(255, 179, 71, 0.42); color: #ffe8c4; }
+.none-fit-btn:hover { background: rgba(255, 179, 71, 0.16); }
+.awaiting-times { display: flex; gap: 8px; align-items: flex-start; padding: 9px 11px; border-radius: 12px; background: rgba(255, 179, 71, 0.12); border: 1px solid rgba(255, 179, 71, 0.36); color: #ffedcf; font-size: 0.85rem; line-height: 1.48; }
+.awaiting-times .icon { flex: none; margin-top: 2px; }
+.slot-empty { font-size: 0.82rem; color: #ffe0b0; }
+.request-card.awaiting { border-style: dashed; border-color: rgba(255, 179, 71, 0.45); }
+.rebook-row { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; }
+.rebook-box { width: 100%; padding: 9px 11px; border-radius: 12px; background: rgba(255,255,255,0.045); border: 1px dashed var(--border-strong); display: flex; flex-direction: column; gap: 7px; }
+.rebook-box > small { color: var(--muted); font-size: 0.8rem; }
+.slot-btn-alt { border-color: rgba(255, 209, 102, 0.42); background: rgba(255, 209, 102, 0.07); }
+.calendar-tab .calendar-grid { min-width: 1100px; }
+.calendar-tab .cal-cell { min-height: 50px; }
+.calendar-tab .calendar-chip small { white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.proposal-modal .field select { width: 100%; }
+.modal-card { width: min(600px, 100%); }
+.modal-card.report-modal { width: min(900px, 100%); }

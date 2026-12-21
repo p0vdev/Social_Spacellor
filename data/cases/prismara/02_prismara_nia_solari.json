@@ -21,7 +21,7 @@
   "situation": {
     "developmentalStage": "Adolescence; identity formation, peer belonging and school attendance",
     "serviceNeeds": [
-      "School counselling (kuraattori) conversations",
+      "School counselling (school counsellor) conversations",
       "Pupil welfare planning with home and school",
       "Media literacy and belonging support"
     ],
@@ -79,7 +79,7 @@
       "visit": 1,
       "title": "First meeting: Plain Nia",
       "kind": "initial",
-      "durationMin": 45,
+      "durationMin": 30,
       "summary": "A tired pupil who eats lunch by the lanterns and skips afternoon classes. We make the room safe, separate the 'mirror reflex' from Nia, and agree a small first plan.",
       "requestMessage": "Hi. Ms. Orla said I could talk to you without it becoming a big thing. I keep missing afternoon classes and at lunch I just sit in the lantern conservatory. I'm not trying to be a problem. Please don't make this huge. - Nia",
       "requires": {
@@ -160,7 +160,7 @@
               "setFlags": [
                 "confidentiality_overpromised"
               ],
-              "feedback": "Absolute secrecy is a promise a kuraattori cannot keep: if Nia's safety or attendance escalates, adults with a duty of care must act. Overpromising invites betrayal later; explaining the real limits honestly protects trust.",
+              "feedback": "Absolute secrecy is a promise a school counsellor cannot keep: if Nia's safety or attendance escalates, adults with a duty of care must act. Overpromising invites betrayal later; explaining the real limits honestly protects trust.",
               "next": "n2"
             }
           ]
@@ -364,7 +364,7 @@
         "method": "Empathic reflection, contracting, externalising the 'mirror reflex' and co-planning",
         "whatWentWell": "Warmth and clear boundaries lowered defensiveness, and naming the mirror reflex separated Nia from the problem. Her exception and her own voice in the small plan were treated as the foundation for the work.",
         "alternatives": "If Nia had been reluctant to talk, art-based card or drawing work could have been offered first. If a safety issue had emerged, the limits of confidentiality would have been explained and the pupil welfare team informed with Nia told what would be shared and why.",
-        "theory": "School social work (kuraattori) combines a trusting one-to-one relationship with attention to the school community. Narrative externalisation reduces shame, solution-focused exception questions build agency, and informed consent about confidentiality is an ethical minimum, not a formality."
+        "theory": "School social work (school counsellor) combines a trusting one-to-one relationship with attention to the school community. Narrative externalisation reduces shame, solution-focused exception questions build agency, and informed consent about confidentiality is an ethical minimum, not a formality."
       },
       "documentation": {
         "bio": {
@@ -426,7 +426,7 @@
       "visit": 2,
       "title": "Second meeting: The Glint and the golden hours",
       "kind": "return",
-      "durationMin": 45,
+      "durationMin": 30,
       "summary": "A post on the school gossip feed keeps Nia hiding in the conservatory. We explore what skipping protects her from, map her energy costs and prepare her voice for her mother.",
       "requestMessage": "Hi again. The Glint thing got worse - Vessa posted another picture and the comments are still going up. I sat in the conservatory again instead of afternoon classes. Can we meet before I have to talk to Mum? - Nia",
       "requires": {
@@ -811,7 +811,7 @@
       "visit": 3,
       "title": "Third meeting: A colour of her own",
       "kind": "return",
-      "durationMin": 60,
+      "durationMin": 30,
       "summary": "Mother and pupil welfare team come together with Nia in the chair. A lunch plan, a class media-literacy session and a two-week review are agreed with Nia's voice at the centre.",
       "requestMessage": "Mum wants to meet you and Ms. Orla. I'm nervous - I don't want them planning my life over my head. Can we do it your way, with me in the room? - Nia",
       "requires": {
@@ -889,7 +889,7 @@
                 "trust": -4,
                 "needs": -2
               },
-              "feedback": "Telling Nia she is being dramatic dismisses a real and common worry among pupils who meet the kuraattori. It risks silencing her just as she is about to meet the adults.",
+              "feedback": "Telling Nia she is being dramatic dismisses a real and common worry among pupils who meet the school counsellor. It risks silencing her just as she is about to meet the adults.",
               "next": "n2"
             },
             {

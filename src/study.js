@@ -5,6 +5,17 @@ import { sfx } from './audio.js';
 import { renderQuizApp } from './quiz.js';
 import { renderGlossaryApp } from './glossary.js';
 import { svgIcon } from './ui.js';
+import { t } from './i18n.js';
+
+let activeStudyClose = null;
+
+export function closeStudyOverlay() {
+  if (activeStudyClose) {
+    const fn = activeStudyClose;
+    activeStudyClose = null;
+    fn();
+  }
+}
 
 export function openStudyOverlay(ctx, { tab = 'quiz', onClose = null } = {}) {
   const guestState = defaultState(ctx.data.config);
@@ -28,12 +39,12 @@ export function openStudyOverlay(ctx, { tab = 'quiz', onClose = null } = {}) {
   overlay.innerHTML = `
     <div class="study-shell">
       <header class="study-head">
-        <div class="study-brand"><span class="brand-mark">✶</span><div><span class="eyebrow">Practice mode · not saved</span><h2>Spacellor Academy</h2></div></div>
+        <div class="study-brand"><span class="brand-mark">✶</span><div><span class="eyebrow">${t('Practice mode · not saved')}</span><h2>${t('Spacellor Academy')}</h2></div></div>
         <div class="study-tabs" role="tablist">
-          <button class="device-tab ${tab === 'quiz' ? 'active' : ''}" data-study-tab="quiz">${svgIcon('quiz')}<span>Quiz</span></button>
-          <button class="device-tab ${tab === 'glossary' ? 'active' : ''}" data-study-tab="glossary">${svgIcon('book')}<span>Glossary</span></button>
+          <button class="device-tab ${tab === 'quiz' ? 'active' : ''}" data-study-tab="quiz">${svgIcon('quiz')}<span>${t('Quiz')}</span></button>
+          <button class="device-tab ${tab === 'glossary' ? 'active' : ''}" data-study-tab="glossary">${svgIcon('book')}<span>${t('Glossary')}</span></button>
         </div>
-        <button class="icon-btn study-close" id="study-close" aria-label="Close academy">${svgIcon('close')}</button>
+        <button class="icon-btn study-close" id="study-close" aria-label="${t('Close academy')}">${svgIcon('close')}</button>
       </header>
       <div class="study-body" id="study-body"></div>
     </div>`;
@@ -51,11 +62,13 @@ export function openStudyOverlay(ctx, { tab = 'quiz', onClose = null } = {}) {
   }
 
   function close() {
+    if (activeStudyClose === close) activeStudyClose = null;
     document.removeEventListener('keydown', onKey);
     sfx('back');
     overlay.remove();
     if (onClose) onClose();
   }
+  activeStudyClose = close;
   const onKey = (e) => {
     if (e.key === 'Escape') close();
   };

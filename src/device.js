@@ -2,11 +2,17 @@
 
 import {
   bookRequest,
+  rebookRequest,
+  proposeCustomTimes,
+  askForMoreTimes,
   canStartSession,
   isSummitAvailable,
   formatHour,
   formatDay,
   formatSlot,
+  formatDuration,
+  normalizeSessionDuration,
+  slotFitsDuration,
   scoreDocumentation,
   DEFAULT_SCORING,
   requestKey
@@ -17,7 +23,8 @@ import { runBorzoi } from './borzoi.js';
 import { renderShopTab } from './shop.js';
 import { renderQuizApp } from './quiz.js';
 import { renderGlossaryApp } from './glossary.js';
-import { svgIcon, zikiIcon, toast, roleLabel, humanList, meterClass } from './ui.js';
+import { svgIcon, zikiIcon, toast, roleLabel, humanList, meterClass, openModal } from './ui.js';
+import { t, docFeedbackLines, sessionKindLabel } from './i18n.js';
 
 const TABS = [
   { id: 'home', label: 'Home', icon: 'device' },
@@ -52,17 +59,17 @@ export function openDevice(ctx, initialTab = 'home') {
   layer.className = 'device-layer';
   layer.innerHTML = `
     <div class="device-backdrop" data-device-close></div>
-    <div class="device-shell" role="dialog" aria-modal="true" aria-label="Spacellor smart device">
+    <div class="device-shell" role="dialog" aria-modal="true" aria-label="${t('Spacellor smart device')}">
       <header class="device-head">
-        <div class="device-brand"><span class="device-brand-icon">${svgIcon('device')}</span><div><span class="eyebrow">Spacellor Device</span><strong id="dev-location"></strong></div></div>
+        <div class="device-brand"><span class="device-brand-icon">${svgIcon('device')}</span><div><span class="eyebrow">${t('Spacellor Device')}</span><strong id="dev-location"></strong></div></div>
         <div class="device-status">
           <span id="dev-clock" class="dev-chip"></span>
           <span id="dev-ziki" class="dev-chip dev-ziki-chip"></span>
-          <button class="icon-btn" id="device-close" aria-label="Put device away">${svgIcon('close')}</button>
+          <button class="icon-btn" id="device-close" aria-label="${t('Put device away')}">${svgIcon('close')}</button>
         </div>
       </header>
-      <nav class="device-tabs" aria-label="Device sections">
-        ${TABS.map((t) => `<button class="device-tab" data-tab="${t.id}">${svgIcon(t.icon)}<span>${t.label}</span><i class="tab-badge" id="badge-${t.id}" hidden></i></button>`).join('')}
+      <nav class="device-tabs" aria-label="${t('Device sections')}">
+        ${TABS.map((tab) => `<button class="device-tab" data-tab="${tab.id}">${svgIcon(tab.icon)}<span>${t(tab.label)}</span><i class="tab-badge" id="badge-${tab.id}" hidden></i></button>`).join('')}
       </nav>
       <div class="device-body" id="device-body"></div>
     </div>`;
@@ -75,7 +82,9 @@ export function openDevice(ctx, initialTab = 'home') {
     expandedMsgs: new Set(),
     inboxFilter: 'all',
     academyTab: 'quiz',
-    lastScroll: 0
+    lastScroll: 0,
+    durations: {},
+    rebooking: {}
   };
 
   const body = layer.querySelector('#device-body');
@@ -93,7 +102,7 @@ export function openDevice(ctx, initialTab = 'home') {
     const loc = layer.querySelector('#dev-location');
     if (loc) loc.textContent = `${esc(p.name)}`;
     const clockEl = layer.querySelector('#dev-clock');
-    if (clockEl) clockEl.textContent = `Day ${state.clock.day} · ${formatHour(state.clock.hour)}`;
+    if (clockEl) clockEl.textContent = t('Day {day} · {hour}', { day: state.clock.day, hour: formatHour(state.clock.hour) });
     const z = layer.querySelector('#dev-ziki');
     if (z) z.innerHTML = `${zikiIcon()} <strong>${state.ziki}</strong> ziki`;
     const pending = pendingList().length;
@@ -136,8 +145,21 @@ export function openDevice(ctx, initialTab = 'home') {
       .sort((a, b) => a.req.booked.day * 100 + a.req.booked.hour - (b.req.booked.day * 100 + b.req.booked.hour));
   }
 
+  function defaultDurationFor(session) {
+    return normalizeSessionDuration(session, data.config);
+  }
+
+  function getDurationFor(e) {
+    const key = e.key;
+    const cached = ui.durations[key];
+    if (cached === 30 || cached === 60) return cached;
+    const dur = defaultDurationFor(e.session);
+    ui.durations[key] = dur;
+    return dur;
+  }
+
   function bookedAt(day, hour) {
-    return requestEntries().filter((e) => e.req.status === 'booked' && e.req.booked && e.req.booked.day === day && e.req.booked.hour === hour);
+    return requestEntries().filter((e) => e.req.status === 'booked' && e.req.booked && e.req.booked.day === day && Math.round(e.req.booked.hour * 2) === Math.round(hour * 2));
   }
 
   function lastRecordFor(clientId) {
@@ -159,11 +181,13 @@ export function openDevice(ctx, initialTab = 'home') {
 
   function reportError(res) {
     sfx('error');
-    toast(res.message || 'That did not work.', { type: 'warn' });
+    toast(res.message || t('That did not work.'), { type: 'warn' });
   }
 
-  function tryBook(key, slot) {
-    const res = bookRequest(state, key, slot);
+  function tryBook(key, slot, durationMin) {
+    const entry = requestEntries().find((e) => e.key === key);
+    const dur = durationMin || (entry ? getDurationFor(entry) : null);
+    const res = bookRequest(state, key, slot, dur, data.config);
     if (!res.ok) {
       reportError(res);
       if (res.reason === 'slot_in_past') {
@@ -173,18 +197,156 @@ export function openDevice(ctx, initialTab = 'home') {
       }
       return;
     }
-    const entry = requestEntries().find((e) => e.key === key);
     ctx.save();
     sfx('select');
     if (res.conflicts.length) {
-      const names = res.conflicts.map((k) => data.clientById.get(state.requests[k]?.clientId)?.name || 'another client');
-      toast(`Booked for ${formatSlot(slot)}. Heads up: this double-books you with ${esc(humanList(names))}. Starting one will mark the other as missed.`, { type: 'warn', duration: 5600 });
+      const names = res.conflicts.map((k) => data.clientById.get(state.requests[k]?.clientId)?.name || t('another client'));
+      toast(t('Booked for {slot}. Heads up: this double-books you with {names}. Starting one will mark the other as missed.', { slot: formatSlot(slot), names: esc(humanList(names)) }), { type: 'warn', duration: 5600 });
     } else {
-      toast(`Booked with ${entry?.client?.name || 'client'} for ${formatSlot(slot)} on ${entry?.planet?.name || 'their planet'}.`, { type: 'success' });
+      toast(t('Booked with {name} for {slot} ({duration}) on {planet}.', {
+        name: esc(entry?.client?.name || t('client')),
+        slot: formatSlot(slot),
+        duration: formatDuration(dur),
+        planet: esc(entry?.planet?.name || t('their planet'))
+      }), { type: 'success' });
     }
     ui.lastScroll = 0;
     updateHeader();
     renderTab();
+  }
+
+  function tryRebook(key, slot) {
+    const res = rebookRequest(state, key, slot, null, data.config);
+    if (!res.ok) {
+      reportError(res);
+      return;
+    }
+    ui.rebooking[key] = false;
+    ctx.save();
+    sfx('select');
+    const entry = requestEntries().find((e) => e.key === key);
+    if (res.conflicts.length) {
+      const names = res.conflicts.map((k) => data.clientById.get(state.requests[k]?.clientId)?.name || t('another client'));
+      toast(t('Rebooked for {slot}. Heads up: this now overlaps with {names}.', { slot: formatSlot(res.slot), names: esc(humanList(names)) }), { type: 'warn', duration: 5600 });
+    } else {
+      toast(t('Rebooked with {name} for {slot} ({duration}).', {
+        name: esc(entry?.client?.name || t('client')), slot: formatSlot(res.slot), duration: formatDuration(res.request.durationMin || 30)
+      }), { type: 'success' });
+    }
+    ui.lastScroll = 0;
+    updateHeader();
+    renderTab();
+  }
+
+  function doAskMoreTimes(key) {
+    const entry = requestEntries().find((e) => e.key === key);
+    const res = askForMoreTimes(state, key, data.config, data.clients);
+    if (!res.ok) {
+      reportError(res);
+      return;
+    }
+    ctx.save();
+    sfx('message');
+    ui.lastScroll = 0;
+    updateHeader();
+    renderTab();
+    toast(t('Asked {name} for more times. New suggestions should arrive around {when}.', {
+      name: esc(entry?.client?.name || t('the client')),
+      when: formatSlot(res.reofferAt)
+    }), { type: 'success', duration: 5200 });
+  }
+
+  function doPropose(key, slots, durationMin) {
+    const entry = requestEntries().find((e) => e.key === key);
+    const res = proposeCustomTimes(state, key, slots, durationMin, data.config, data.clients);
+    if (!res.ok) {
+      reportError(res);
+      return false;
+    }
+    ctx.save();
+    sfx('select');
+    ui.lastScroll = 0;
+    updateHeader();
+    renderTab();
+    if (res.conflicts.length) {
+      const names = res.conflicts.map((k) => data.clientById.get(state.requests[k]?.clientId)?.name || t('another client'));
+      toast(t('{name} accepted {slot}! Heads up: it overlaps with {names}.', {
+        name: esc(entry?.client?.name || t('The client')),
+        slot: formatSlot(res.slot),
+        names: esc(humanList(names))
+      }), { type: 'warn', duration: 5600 });
+    } else {
+      toast(t('{name} accepted your proposed time: {slot} ({duration}).', {
+        name: esc(entry?.client?.name || t('The client')),
+        slot: formatSlot(res.slot),
+        duration: formatDuration(durationMin)
+      }), { type: 'success', duration: 4800 });
+    }
+    return true;
+  }
+
+  function openNoneFitDialog(key) {
+    const entry = requestEntries().find((e) => e.key === key);
+    if (!entry) return;
+    const { client, session } = entry;
+    const dur = getDurationFor(entry);
+    openModal({
+      title: t('None of these times work?'),
+      icon: 'calendar',
+      html: `<p>${t('You can either ask <strong>{name}</strong> to send a few more times a little later, or suggest times that suit you and let the client accept one. You are currently planning a <strong>{duration}</strong> meeting.', { name: esc(client.name), duration: esc(formatDuration(dur)) })}</p>`,
+      buttons: [
+        { text: t('Cancel'), kind: 'btn-ghost' },
+        { text: t('Ask {name} for more times later', { name: esc(client.name) }), kind: 'btn-secondary', onClick: () => { doAskMoreTimes(key); } },
+        { text: t('Suggest my own times'), kind: 'btn-primary', onClick: () => { openCustomProposalDialog(key); } }
+      ]
+    });
+  }
+
+  function openCustomProposalDialog(key) {
+    const entry = requestEntries().find((e) => e.key === key);
+    if (!entry) return;
+    const { client, session } = entry;
+    const dur = getDurationFor(entry);
+    const hours = ((data.config.clock && data.config.clock.meetingHours) || [9, 9.5, 10, 10.5, 11, 11.5, 12, 12.5, 13, 13.5, 14, 14.5, 15, 15.5, 16])
+      .map((h) => Math.round(h * 2) / 2)
+      .filter((h) => slotFitsDuration({ hour: h }, dur, data.config));
+    const days = Array.from({ length: 7 }, (_, i) => state.clock.day + 1 + i);
+    const dayOptions = (selected) => days.map((d) => `<option value="${d}" ${d === selected ? 'selected' : ''}>${formatDay(d)}</option>`).join('');
+    const hourOptions = (selected) => hours.map((h) => `<option value="${h}" ${h === selected ? 'selected' : ''}>${formatHour(h)}</option>`).join('');
+    const firstHour = hours[Math.min(hours.length - 1, 2)] ?? hours[0];
+    const secondHour = hours[Math.min(hours.length - 1, 5)] ?? hours[0];
+    const firstDay = days[0];
+    const secondDay = days[Math.min(days.length - 1, 1)];
+    openModal({
+      title: t('Suggest times to {name}', { name: esc(client.name) }),
+      icon: 'calendar',
+      className: 'proposal-modal',
+      html: `<p>${t('Propose one or two times that suit you for a <strong>{duration}</strong> meeting. {name} will accept the first workable proposal and it becomes a booked appointment (you can still rebook later).', { duration: esc(formatDuration(dur)), name: esc(client.name) })}</p>
+        <div class="proposal-grid">
+          <label class="field"><span>${t('Proposal 1 — Day')}</span><select id="prop1-day">${dayOptions(firstDay)}</select></label>
+          <label class="field"><span>${t('Proposal 1 — Time')}</span><select id="prop1-hour">${hourOptions(firstHour)}</select></label>
+          <label class="field"><span>${t('Proposal 2 — Day (optional)')}</span><select id="prop2-day"><option value="">—</option>${dayOptions(secondDay)}</select></label>
+          <label class="field"><span>${t('Proposal 2 — Time (optional)')}</span><select id="prop2-hour"><option value="">—</option>${hourOptions(secondHour)}</select></label>
+        </div>
+        <small class="proposal-note">${t('Times are within the working day (09:00–17:00). A 60-minute meeting is not offered at 16:30.')}</small>`,
+      buttons: [
+        { text: t('Cancel'), kind: 'btn-ghost' },
+        {
+          text: t('Send proposal'),
+          kind: 'btn-primary',
+          onClick: (close, modal) => {
+            const d1 = Number(modal.querySelector('#prop1-day').value);
+            const h1 = Number(modal.querySelector('#prop1-hour').value);
+            const d2raw = modal.querySelector('#prop2-day').value;
+            const h2raw = modal.querySelector('#prop2-hour').value;
+            const slots = [{ day: d1, hour: h1 }];
+            if (d2raw !== '' && h2raw !== '') slots.push({ day: Number(d2raw), hour: Number(h2raw) });
+            const ok = doPropose(key, slots, dur);
+            return !ok; // keep the modal open when validation fails
+          }
+        }
+      ]
+    });
   }
 
   function borzoiAutoBook() {
@@ -193,16 +355,18 @@ export function openDevice(ctx, initialTab = 'home') {
     runBorzoi(() => {
       let booked = 0;
       let conflicts = 0;
-      const taken = new Set(bookedList().map((e) => `${e.req.booked.day}:${e.req.booked.hour}`));
+      const taken = new Set(bookedList().map((e) => `${e.req.booked.day}:${Math.round(e.req.booked.hour * 2)}`));
       for (const e of pending) {
-        const slots = [...(e.req.offered || [])].sort((a, b) => a.day * 100 + a.hour - (b.day * 100 + b.hour));
+        if (e.req.awaitingNewTimes) continue;
+        const dur = getDurationFor(e);
+        const slots = [...(e.req.offered || [])].filter((s) => slotFitsDuration(s, dur, data.config)).sort((a, b) => a.day * 100 + a.hour - (b.day * 100 + b.hour));
         if (!slots.length) continue;
-        const free = slots.find((s) => !taken.has(`${s.day}:${s.hour}`));
+        const free = slots.find((s) => !taken.has(`${s.day}:${Math.round(s.hour * 2)}`));
         const pick = free || slots[0];
-        const res = bookRequest(state, e.key, pick);
+        const res = bookRequest(state, e.key, pick, dur, data.config);
         if (res.ok) {
           booked += 1;
-          taken.add(`${pick.day}:${pick.hour}`);
+          taken.add(`${pick.day}:${Math.round(pick.hour * 2)}`);
           if (res.conflicts.length || !free) conflicts += 1;
         }
       }
@@ -210,11 +374,19 @@ export function openDevice(ctx, initialTab = 'home') {
       if (booked) {
         sfx(conflicts ? 'message' : 'success');
         toast(conflicts
-          ? `The borzoi booked ${booked} appointment${booked === 1 ? '' : 's'}. ${conflicts} overlap${conflicts === 1 ? 's' : ''} with another booking — check the calendar and don't spread yourself too thin.`
-          : `The borzoi booked ${booked} appointment${booked === 1 ? '' : 's'} at sensible times. Good boy.`, { type: conflicts ? 'warn' : 'success', duration: 5000 });
+          ? t('The borzoi booked {count} {appointments} (30 or 60 min). {overlaps} {overlapNoun} with another booking — check the calendar and don\'t spread yourself too thin.', {
+            count: booked,
+            appointments: booked === 1 ? t('appointment') : t('appointments'),
+            overlaps: conflicts,
+            overlapNoun: conflicts === 1 ? t('overlap') : t('overlaps')
+          })
+          : t('The borzoi booked {count} {appointments} at sensible times. Good boy.', {
+            count: booked,
+            appointments: booked === 1 ? t('appointment') : t('appointments')
+          }), { type: conflicts ? 'warn' : 'success', duration: 5000 });
       } else {
         sfx('error');
-        toast('The borzoi could not book anything right now.', { type: 'warn' });
+        toast(t('The borzoi could not book anything right now.'), { type: 'warn' });
       }
       ui.lastScroll = 0;
       updateHeader();
@@ -234,7 +406,7 @@ export function openDevice(ctx, initialTab = 'home') {
     const summit = isSummitAvailable(state, data.campaign);
     const war = Boolean(state.war && state.war.active);
     const hour = state.clock.hour;
-    const greeting = hour < 12 ? 'Good morning' : hour < 17 ? 'Good afternoon' : 'Good evening';
+    const greeting = hour < 12 ? t('Good morning') : hour < 17 ? t('Good afternoon') : t('Good evening');
     const ended = state.events && state.events.ended;
     const ending = ended ? (data.campaign.endings || []).find((e) => e.id === state.events.endingId) : null;
 
@@ -243,40 +415,40 @@ export function openDevice(ctx, initialTab = 'home') {
         <section class="home-hero">
           <div class="home-hello">
             <span class="eyebrow">${greeting}, ${esc(player.name)}</span>
-            <h2>${war ? 'The galaxy is at war. The care continues.' : 'Who needs a spacellor today?'}</h2>
-            <p>You are on <strong>${esc(planet.name)}</strong>. Day ${state.clock.day}, ${formatHour(state.clock.hour)}. Book a time you can keep, be on the client's planet at that hour, and remember to re-read their last record before you meet.</p>
+            <h2>${war ? t('The galaxy is at war. The care continues.') : t('Who needs a spacellor today?')}</h2>
+            <p>${t('You are on <strong>{planet}</strong>. Day {day}, {hour}. Book a time you can keep, be on the client\'s planet at that exact time, and remember to re-read their last record before you meet.', { planet: esc(planet.name), day: state.clock.day, hour: formatHour(state.clock.hour) })}</p>
           </div>
           <div class="home-stats">
             <div class="home-ziki"><span>Ziki</span><strong>${zikiIcon()} ${state.ziki}</strong></div>
             <div class="home-mini-meters">
-              <div class="hud-meter ${meterClass(state.reputation)}"><span>Reputation</span><div class="meter"><span style="width:${state.reputation}%"></span></div><strong>${Math.round(state.reputation)}</strong></div>
-              <div class="hud-meter ${state.tension >= 70 ? 'meter-danger' : meterClass(state.tension)}"><span>Tension</span><div class="meter"><span style="width:${state.tension}%"></span></div><strong>${Math.round(state.tension)}</strong></div>
+              <div class="hud-meter ${meterClass(state.reputation)}"><span>${t('Reputation')}</span><div class="meter"><span style="width:${state.reputation}%"></span></div><strong>${Math.round(state.reputation)}</strong></div>
+              <div class="hud-meter ${state.tension >= 70 ? 'meter-danger' : meterClass(state.tension)}"><span>${t('Tension')}</span><div class="meter"><span style="width:${state.tension}%"></span></div><strong>${Math.round(state.tension)}</strong></div>
             </div>
           </div>
         </section>
 
         ${summit ? `<section class="summit-banner">
-          <div><span class="eyebrow">${war ? 'Ceasefire table · Final dispatch' : 'Prismara Summit · Final dispatch'}</span><h3>${esc(data.campaign.summit.title)}</h3><p>${war ? 'The fighting has not stopped the talking. The Concord has opened a ceasefire table — and your name is on the guest list.' : 'The closing session is waiting. One intervention from you could tip the room toward a care compact — or over the edge.'}</p></div>
-          <button class="btn btn-summit btn-big" id="home-summit">${svgIcon('star')} Attend the ${war ? 'ceasefire table' : 'summit'} →</button>
+          <div><span class="eyebrow">${war ? t('Ceasefire table · Final dispatch') : t('Prismara Summit · Final dispatch')}</span><h3>${esc(data.campaign.summit.title)}</h3><p>${war ? t('The fighting has not stopped the talking. The Concord has opened a ceasefire table — and your name is on the guest list.') : t('The closing session is waiting. One intervention from you could tip the room toward a care compact — or over the edge.')}</p></div>
+          <button class="btn btn-summit btn-big" id="home-summit">${svgIcon('star')} ${t('Attend the {event} →', { event: war ? t('ceasefire table') : t('summit') })}</button>
         </section>` : ''}
-        ${ended && ending ? `<section class="summit-banner ending-banner"><div><span class="eyebrow">Commission complete</span><h3>${esc(ending.title)}</h3><p>Your ending is recorded. You can keep flying, keep appointments and keep caring — the save is still yours.</p></div></section>` : ''}
+        ${ended && ending ? `<section class="summit-banner ending-banner"><div><span class="eyebrow">${t('Commission complete')}</span><h3>${esc(ending.title)}</h3><p>${t('Your ending is recorded. You can keep flying, keep appointments and keep caring — the save is still yours.')}</p></div></section>` : ''}
 
         <section class="request-section">
           <div class="device-section-head">
-            <div><h3>Appointment requests <span class="count-pill">${pending.length}</span></h3><small>Pick one of the times a client offered. Times are in Galactic Standard hours (09:00–16:00).</small></div>
-            ${pending.length ? `<button class="btn btn-borzoi btn-small" id="home-borzoi-book"><span class="borzoi-mini">🐕</span> Let me do this for you</button>` : ''}
+            <div><h3>${t('Appointment requests')} <span class="count-pill">${pending.length}</span></h3><small>${t('Pick a time a client offered. Meeting slots run in 30-minute steps from 09:00; 60-minute meetings start by 16:00. Each request can be 30 min (5 exchanges) or 60 min (10 exchanges).')}</small></div>
+            ${pending.length ? `<button class="btn btn-borzoi btn-small" id="home-borzoi-book"><span class="borzoi-mini">🐕</span> ${t('Let me do this for you')}</button>` : ''}
           </div>
           <div class="request-list">
-            ${pending.length ? pending.map((e) => requestCard(e, { pending: true })).join('') : `<div class="empty-state"><strong>No new requests waiting.</strong><span>Finish a meeting, enable more roles in Options, or open the inbox — clients will reach out as your caseload grows.</span></div>`}
+            ${pending.length ? pending.map((e) => requestCard(e, { pending: true })).join('') : `<div class="empty-state"><strong>${t('No new requests waiting.')}</strong><span>${t('Finish a meeting, enable more roles in Options, or open the inbox — clients will reach out as your caseload grows.')}</span></div>`}
           </div>
         </section>
 
         <section class="request-section">
           <div class="device-section-head">
-            <div><h3>Booked appointments <span class="count-pill">${booked.length}</span></h3><small>Start a meeting at the exact booked hour, on the client's planet.</small></div>
+            <div><h3>${t('Booked appointments')} <span class="count-pill">${booked.length}</span></h3><small>${t('Start a meeting at the exact booked time, on the client\'s planet. You can rebook a different offered time before it starts.')}</small></div>
           </div>
           <div class="request-list">
-            ${booked.length ? booked.map((e) => requestCard(e, { pending: false })).join('') : `<div class="empty-state"><strong>Nothing booked yet.</strong><span>Choose a time from the requests above and it will appear on your calendar.</span></div>`}
+            ${booked.length ? booked.map((e) => requestCard(e, { pending: false })).join('') : `<div class="empty-state"><strong>${t('Nothing booked yet.')}</strong><span>${t('Choose a time from the requests above and it will appear on your calendar.')}</span></div>`}
           </div>
         </section>
       </div>`;
@@ -296,7 +468,43 @@ export function openDevice(ctx, initialTab = 'home') {
         const req = state.requests[key];
         if (!req) return;
         const slot = req.offered[Number(btn.dataset.slotIdx)];
-        if (slot) tryBook(key, slot);
+        if (slot) tryBook(key, slot, ui.durations[key]);
+      });
+    });
+    container.querySelectorAll('[data-duration-key]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const key = btn.dataset.durationKey;
+        const val = Number(btn.dataset.durationVal);
+        if (val !== 30 && val !== 60) return;
+        ui.durations[key] = val;
+        sfx('click');
+        ui.lastScroll = 0;
+        updateHeader();
+        renderTab();
+      });
+    });
+    container.querySelectorAll('[data-none-fit-key]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        sfx('click');
+        openNoneFitDialog(btn.dataset.noneFitKey);
+      });
+    });
+    container.querySelectorAll('[data-rebook-toggle]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const key = btn.dataset.rebookToggle;
+        ui.rebooking[key] = !ui.rebooking[key];
+        sfx('click');
+        updateHeader();
+        renderTab();
+      });
+    });
+    container.querySelectorAll('[data-rebook-key]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const key = btn.dataset.rebookKey;
+        const req = state.requests[key];
+        if (!req) return;
+        const slot = req.offered[Number(btn.dataset.slotIdx)];
+        if (slot) tryRebook(key, slot);
       });
     });
     container.querySelectorAll('[data-start-meeting]').forEach((btn) => {
@@ -307,12 +515,6 @@ export function openDevice(ctx, initialTab = 'home') {
         sfx('select');
         closeDevice({ refresh: false });
         if (ctx.startSessionFromClient) ctx.startSessionFromClient(e.client);
-      });
-    });
-    container.querySelectorAll('[data-travel-hint]').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        ui.tab = 'home';
-        closeDevice({ refresh: true });
       });
     });
     container.querySelectorAll('[data-record-jump]').forEach((btn) => {
@@ -332,43 +534,81 @@ export function openDevice(ctx, initialTab = 'home') {
     const conflicts = pending ? [] : bookedAt(req.booked.day, req.booked.hour).filter((x) => x.key !== key);
     const ready = pending ? null : canStartSession(state, client, session, data.config);
     const sessionPlanet = planet || data.planets[0];
+    const dur = pending ? getDurationFor(e) : (req.durationMin === 30 || req.durationMin === 60 ? req.durationMin : defaultDurationFor(session));
+    const awaiting = Boolean(req.awaitingNewTimes);
     let actionHtml = '';
     if (pending) {
-      actionHtml = `
-        <div class="slot-buttons">
-          ${(req.offered || []).map((s, idx) => `<button class="slot-btn" data-book-key="${esc(key)}" data-slot-idx="${idx}"><span class="slot-day">${formatDay(s.day)}</span><strong>${formatHour(s.hour)}</strong><small>Book</small></button>`).join('')}
-        </div>
-        <small class="slot-hint">Offered by ${esc(client.name)} · booked appointments can be missed if you are late, elsewhere, or double-booked.</small>`;
+      const durationToggle = `<div class="duration-row" role="group" aria-label="${t('Meeting length')}">
+        <span class="duration-label">${t('Meeting length:')}</span>
+        <button type="button" class="duration-chip ${dur === 30 ? 'active' : ''}" data-duration-key="${esc(key)}" data-duration-val="30">${t('30 min · 5 exchanges')}</button>
+        <button type="button" class="duration-chip ${dur === 60 ? 'active' : ''}" data-duration-key="${esc(key)}" data-duration-val="60">${t('60 min · 10 exchanges')}</button>
+      </div>`;
+      if (awaiting) {
+        actionHtml = `${durationToggle}
+          <div class="awaiting-times">${svgIcon('clock')} <span>${t('You asked {name} for more times. New suggestions should arrive around <strong>{when}</strong> — you can keep working, wait or end the day while you wait.', { name: esc(client.name), when: formatSlot(req.reofferAt || { day: state.clock.day, hour: state.clock.hour }) })}</span></div>`;
+      } else {
+        const validSlots = (req.offered || []).map((s, idx) => ({ s, idx })).filter(({ s }) => slotFitsDuration(s, dur, data.config) && !(s.day < state.clock.day || (s.day === state.clock.day && Math.round(s.hour * 2) <= Math.round(state.clock.hour * 2))));
+        actionHtml = `${durationToggle}
+          <div class="slot-buttons">
+            ${validSlots.map(({ s, idx }) => `<button class="slot-btn" data-book-key="${esc(key)}" data-slot-idx="${idx}"><span class="slot-day">${formatDay(s.day)}</span><strong>${formatHour(s.hour)}</strong><small>${t('Book')}</small></button>`).join('')}
+            ${validSlots.length ? '' : `<span class="slot-empty">${t('No offered slot fits this meeting length right now — ask for new times.')}</span>`}
+          </div>
+          <div class="request-actions-row">
+            <button type="button" class="btn btn-ghost btn-small none-fit-btn" data-none-fit-key="${esc(key)}">${t('None of these times work')}</button>
+            <small class="slot-hint">${t('Offered by {name}. A 60-minute meeting cannot start at 16:30. Missing or overlapping a booking has consequences.', { name: esc(client.name) })}</small>
+          </div>`;
+      }
     } else {
       let hint = '';
       let btn = '';
       if (ready.ok) {
-        btn = `<button class="btn btn-primary btn-big" data-start-meeting="${esc(key)}">${svgIcon('arrow')} Start session now</button>`;
+        btn = `<button class="btn btn-primary btn-big" data-start-meeting="${esc(key)}">${svgIcon('arrow')} ${t('Start session now')}</button>`;
       } else if (ready.reason === 'wrong_planet') {
-        hint = `<span class="hint-warn">${svgIcon('planet')} You are on ${esc(data.planetById.get(state.currentPlanetId)?.name || 'another planet')} — travel to ${esc(sessionPlanet.name)} before ${formatHour(req.booked.hour)}.</span>`;
+        hint = `<span class="hint-warn">${svgIcon('planet')} ${t('You are on {here} — travel to {planet} before {hour}.', {
+          here: esc(data.planetById.get(state.currentPlanetId)?.name || t('another planet')),
+          planet: esc(sessionPlanet.name),
+          hour: formatHour(req.booked.hour)
+        })}</span>`;
       } else if (ready.reason === 'wrong_time') {
         const future = req.booked.day > state.clock.day || (req.booked.day === state.clock.day && req.booked.hour > state.clock.hour);
-        hint = `<span class="hint-info">${svgIcon('clock')} Booked for ${formatSlot(req.booked)}. Now it is Day ${state.clock.day} · ${formatHour(state.clock.hour)}. ${future ? 'You can wait hour by hour on the planet view or map.' : 'This time has passed.'}</span>`;
+        hint = `<span class="hint-info">${svgIcon('clock')} ${t('Booked for {slot}. Now it is Day {day} · {hour}. {next}', {
+          slot: formatSlot(req.booked),
+          day: state.clock.day,
+          hour: formatHour(state.clock.hour),
+          next: future ? t('You can wait in 30-minute steps on the planet view or map.') : t('This time has passed.')
+        })}</span>`;
       } else {
-        hint = `<span class="hint-warn">${esc(ready.message || 'Not ready yet.')}</span>`;
+        hint = `<span class="hint-warn">${esc(ready.message || t('Not ready yet.'))}</span>`;
       }
+      const futureBooked = req.booked.day > state.clock.day || (req.booked.day === state.clock.day && Math.round(req.booked.hour * 2) > Math.round(state.clock.hour * 2));
+      const alternatives = (req.offered || []).map((s, idx) => ({ s, idx })).filter(({ s }) => slotFitsDuration(s, dur, data.config) && !(s.day === req.booked.day && Math.round(s.hour * 2) === Math.round(req.booked.hour * 2)) && !(s.day < state.clock.day || (s.day === state.clock.day && Math.round(s.hour * 2) <= Math.round(state.clock.hour * 2))));
+      const canRebook = futureBooked && alternatives.length > 0;
+      const conflictNames = esc(humanList(conflicts.map((c) => c.client.name)));
       actionHtml = `
-        ${conflicts.length ? `<div class="conflict-note">${svgIcon('warn')} Double-booked! ${esc(humanList(conflicts.map((c) => c.client.name)))} ${conflicts.length === 1 ? 'is' : 'are'} also booked for this exact hour. Starting one marks the other as missed.</div>` : ''}
-        <div class="booked-action">${btn}${hint}</div>`;
+        ${conflicts.length ? `<div class="conflict-note">${svgIcon('warn')} ${conflicts.length === 1
+          ? t('Double-booked! {names} is also booked for this exact time. Starting one marks the other as missed.', { names: conflictNames })
+          : t('Double-booked! {names} are also booked for this exact time. Starting one marks the other as missed.', { names: conflictNames })}</div>` : ''}
+        <div class="booked-action">${btn}${hint}</div>
+        ${canRebook ? `<div class="rebook-row">
+          <button type="button" class="link-btn" data-rebook-toggle="${esc(key)}">${svgIcon('calendar')} ${ui.rebooking[key] ? t('Hide alternative times') : t('Rebook a different time')}</button>
+          ${ui.rebooking[key] ? `<div class="rebook-box"><small>${t('Pick another time offered by {name} (keeps {duration}; no penalty for moving before the appointment):', { name: esc(client.name), duration: esc(formatDuration(dur)) })}</small><div class="slot-buttons">${alternatives.map(({ s, idx }) => `<button class="slot-btn slot-btn-alt" data-rebook-key="${esc(key)}" data-slot-idx="${idx}"><span class="slot-day">${formatDay(s.day)}</span><strong>${formatHour(s.hour)}</strong><small>${t('Rebook')}</small></button>`).join('')}</div></div>` : ''}
+        </div>` : ''}`;
     }
-    const missedBadge = req.missedCount ? `<span class="pill pill-danger">Missed ${req.missedCount}× — trust is fragile</span>` : '';
-    return `<article class="request-card ${pending ? 'pending' : 'booked'} ${!pending && ready.ok ? 'ready' : ''}">
+    const missedBadge = req.missedCount ? `<span class="pill pill-danger">${t('Missed {count}× — trust is fragile', { count: req.missedCount })}</span>` : '';
+    const awaitingBadge = awaiting ? `<span class="pill pill-warn">${t('Waiting for new times')}</span>` : '';
+    return `<article class="request-card ${pending ? 'pending' : 'booked'} ${!pending && ready.ok ? 'ready' : ''} ${awaiting ? 'awaiting' : ''}">
       <div class="request-portrait">${renderCreature(client.portrait, { size: 96 })}</div>
       <div class="request-main">
         <div class="request-top">
-          <div class="request-title"><span class="pill pill-soft">${esc(roleLabel(data, client.role))}</span><span class="pill" style="border-color:${sessionPlanet.palette?.accent || '#ffd166'}">${esc(sessionPlanet.name)}</span>${missedBadge}</div>
+          <div class="request-title"><span class="pill pill-soft">${esc(roleLabel(data, client.role))}</span><span class="pill" style="border-color:${sessionPlanet.palette?.accent || '#ffd166'}">${esc(sessionPlanet.name)}</span>${missedBadge}${awaitingBadge}</div>
           <h4>${esc(client.name)}</h4>
-          <div class="request-session">${esc(session.title)} <span class="kind-chip">${esc(session.kind || 'meeting')} · ${session.durationMin || 60} min</span></div>
+          <div class="request-session">${esc(session.title)} <span class="kind-chip">${esc(sessionKindLabel(session.kind))} · ${esc(formatDuration(dur))}</span></div>
+          <blockquote class="request-quote">“${esc(session.requestMessage || '')}”</blockquote>
           <p class="request-summary">${esc(session.summary || '')}</p>
         </div>
-        ${!pending ? `<div class="booked-slot"><span class="booked-chip">${svgIcon('calendar')} ${formatSlot(req.booked)}</span>${conflicts.length ? '<span class="pill pill-danger">Overlap</span>' : ''}</div>` : ''}
+        ${!pending ? `<div class="booked-slot"><span class="booked-chip">${svgIcon('calendar')} ${formatSlot(req.booked)}</span><span class="pill pill-soft">${esc(formatDuration(req.durationMin || dur))}</span>${req.custom ? `<span class="pill">${t('Your proposed time')}</span>` : ''}${conflicts.length ? `<span class="pill pill-danger">${t('Overlap')}</span>` : ''}</div>` : ''}
         ${actionHtml}
-        ${lastRec ? `<button class="link-btn" data-record-jump="${esc(lastRec)}">${svgIcon('records')} Re-read the last record before you meet</button>` : ''}
+        ${lastRec ? `<button class="link-btn" data-record-jump="${esc(lastRec)}">${svgIcon('records')} ${t('Re-read the last record before you meet')}</button>` : ''}
       </div>
     </article>`;
   }
@@ -378,56 +618,150 @@ export function openDevice(ctx, initialTab = 'home') {
   // -------------------------------------------------------------------------
 
   function renderCalendarTab(container) {
-    const hours = (data.config.clock && data.config.clock.meetingHours) || [9, 10, 11, 12, 13, 14, 15, 16];
+    const hours = (data.config.clock && data.config.clock.meetingHours) || [9, 9.5, 10, 10.5, 11, 11.5, 12, 12.5, 13, 13.5, 14, 14.5, 15, 15.5, 16];
     const today = state.clock.day;
     const days = Array.from({ length: 7 }, (_, i) => today + i);
+    const hKey = (h) => Math.round(Number(h) * 2);
     let hasConflict = false;
     const cells = {};
     for (const d of days) {
       for (const h of hours) {
         const entries = bookedAt(d, h);
         if (entries.length > 1) hasConflict = true;
-        cells[`${d}:${h}`] = entries;
+        cells[`${d}:${hKey(h)}`] = entries;
       }
     }
     container.innerHTML = `
       <div class="calendar-tab">
         <div class="device-section-head">
-          <div><h3>Calendar · next 7 days</h3><small>Today is Day ${today}, ${formatHour(state.clock.hour)}. Shaded hours are in the past. Pending requests appear only after you book them.</small></div>
-          <div class="calendar-legend"><span><i class="legend-dot booked"></i>Booked</span><span><i class="legend-dot conflict"></i>Double-booked</span><span><i class="legend-dot now"></i>Now</span></div>
+          <div><h3>${t('Calendar · next 7 days')}</h3><small>${t('Today is Day {day}, {hour}. Rows are 30-minute slots; shaded slots are in the past. Booked meetings show their length. Pending requests appear only after you book them.', { day: today, hour: formatHour(state.clock.hour) })}</small></div>
+          <div class="calendar-legend"><span><i class="legend-dot booked"></i>${t('Booked')}</span><span><i class="legend-dot conflict"></i>${t('Double-booked')}</span><span><i class="legend-dot now"></i>${t('Now')}</span></div>
         </div>
-        ${hasConflict ? `<div class="conflict-banner">${svgIcon('warn')} You have overlapping bookings. Keep both and one client will be left waiting — double-booking is marked as missed.</div>` : ''}
+        ${hasConflict ? `<div class="conflict-banner">${svgIcon('warn')} ${t('You have overlapping bookings. Keep both and one client will be left waiting — double-booking is marked as missed.')}</div>` : ''}
         <div class="calendar-scroll">
-          <div class="calendar-grid" style="grid-template-columns: 72px repeat(${days.length}, minmax(138px, 1fr));">
-            <div class="cal-corner">Time</div>
-            ${days.map((d) => `<div class="cal-day ${d === today ? 'today' : ''}"><strong>${formatDay(d)}</strong><small>${d === today ? 'Today' : d === today + 1 ? 'Tomorrow' : 'Upcoming'}</small></div>`).join('')}
+          <div class="calendar-grid" style="grid-template-columns: 72px repeat(${days.length}, minmax(142px, 1fr));">
+            <div class="cal-corner">${t('Time')}</div>
+            ${days.map((d) => `<div class="cal-day ${d === today ? 'today' : ''}"><strong>${formatDay(d)}</strong><small>${d === today ? t('Today') : d === today + 1 ? t('Tomorrow') : t('Upcoming')}</small></div>`).join('')}
             ${hours.map((h) => `
               <div class="cal-hour">${formatHour(h)}</div>
               ${days.map((d) => {
-                const entries = cells[`${d}:${h}`];
-                const isPast = d === today && h < state.clock.hour;
-                const isNow = d === today && h === state.clock.hour;
+                const entries = cells[`${d}:${hKey(h)}`] || [];
+                const isPast = d === today && hKey(h) < hKey(state.clock.hour);
+                const isNow = d === today && hKey(h) === hKey(state.clock.hour);
                 return `<div class="cal-cell ${isPast ? 'past' : ''} ${isNow ? 'now' : ''} ${entries.length > 1 ? 'has-conflict' : ''}">
                   ${entries.map((e) => {
                     const pc = e.planet?.palette?.accent || '#ffd166';
-                    return `<div class="calendar-chip ${entries.length > 1 ? 'conflict' : ''}" style="--chip-accent:${pc}" title="${esc(e.client.name)} · ${esc(e.session.title)} · ${esc(e.planet?.name || '')}">
+                    const dur = e.req.durationMin === 30 || e.req.durationMin === 60 ? e.req.durationMin : defaultDurationFor(e.session);
+                    return `<div class="calendar-chip ${entries.length > 1 ? 'conflict' : ''}" style="--chip-accent:${pc}" title="${esc(e.client.name)} · ${esc(e.session.title)} · ${esc(e.planet?.name || '')} · ${esc(formatDuration(dur))}">
                       <span class="chip-dot"></span>
-                      <div><strong>${esc(e.client.name)}</strong><small>${esc(e.planet?.name || '')} · ${esc(e.session.title)}</small></div>
+                      <div><strong>${esc(e.client.name)}</strong><small>${esc(e.planet?.name || '')} · ${esc(e.session.title)} · ${esc(formatDuration(dur))}</small></div>
                     </div>`;
                   }).join('')}
-                  ${isNow && !entries.length ? '<span class="now-empty">now</span>' : ''}
+                  ${isNow && !entries.length ? `<span class="now-empty">${t('now')}</span>` : ''}
                 </div>`;
               }).join('')}
             `).join('')}
           </div>
         </div>
-        <p class="calendar-note">A meeting takes the booked hour, plus one hour of documentation time (the clock advances when you submit the record). To start a session, you must be on the client's planet at the exact booked hour.</p>
+        <p class="calendar-note">${t('A 30-minute meeting advances the clock by 30 minutes when you submit the record; a 60-minute meeting advances it by 1 hour. To start a session, be on the client\'s planet at the exact booked time. 60-minute meetings cannot start at 16:30.')}</p>
       </div>`;
   }
 
   // -------------------------------------------------------------------------
   // INBOX
   // -------------------------------------------------------------------------
+
+  /** Render an inbox message in the active language. Falls back to stored English text for legacy saves. */
+  function localizedInboxMessage(m) {
+    const p = m.params || {};
+    let from = m.from;
+    let subject = m.subject;
+    let body = m.body;
+    const client = data.clientById.get(p.clientId || m.clientId);
+    const session = client && (client.sessions || []).find((s) => s.id === (p.sessionId || m.sessionId));
+    const req = m.requestKey ? state.requests[m.requestKey] : null;
+    const fmtSlots = (arr) => (arr || []).map(formatSlot).join('; ');
+    switch (m.template) {
+      case 'inbox.request': {
+        if (client) from = client.name;
+        subject = t('Appointment request: {title}', { title: session?.title || p.title || '' });
+        body = t('{message} I would like to meet. Times that suit me: {slots}. — {name}', {
+          message: session?.requestMessage || p.message || '',
+          slots: fmtSlots(p.slots || (req && req.offered)) || t('(new times to follow)'),
+          name: client?.name || ''
+        });
+        break;
+      }
+      case 'inbox.moreTimesAck': {
+        if (client) from = client.name;
+        subject = t('More times later: {title}', { title: session?.title || p.title || '' });
+        body = t('Of course — I will check my schedule and send you a few more times a little later. (Expected around {when}.) — {name}', {
+          when: formatSlot(p.when || { day: m.day, hour: m.hour }),
+          name: client?.name || ''
+        });
+        break;
+      }
+      case 'inbox.moreTimes': {
+        if (client) from = client.name;
+        subject = t('More appointment times: {title}', { title: session?.title || p.title || '' });
+        body = t('Here are some more times that work for me: {slots}. Let me know which one suits you. — {name}', {
+          slots: fmtSlots(p.slots || (req && req.offered)),
+          name: client?.name || ''
+        });
+        break;
+      }
+      case 'inbox.customAccepted': {
+        if (client) from = client.name;
+        subject = t('Confirmed: {title}', { title: session?.title || p.title || '' });
+        body = t('That time works for me! See you on {slot}. — {name}', { slot: formatSlot(p.slot || (req && req.booked) || { day: m.day, hour: m.hour }), name: client?.name || '' });
+        break;
+      }
+      case 'inbox.missed.body':
+      case 'inbox.missed.bodyDouble': {
+        if (client) from = client.name;
+        subject = t('Missed appointment: {title}', { title: session?.title || p.title || '' });
+        const doubleBooked = m.template === 'inbox.missed.bodyDouble' || Boolean(p.doubleBooked);
+        body = doubleBooked
+          ? t('I waited for you on {slot}, but you were with someone else. I felt let down. I still want to talk — could we try one of the new times I sent?', { slot: formatSlot(p.slot || { day: m.day, hour: m.hour }) })
+          : t('I waited for you on {slot}, but you did not come. I felt let down. I still want to try — could we meet at one of the new times I sent?', { slot: formatSlot(p.slot || { day: m.day, hour: m.hour }) });
+        break;
+      }
+      case 'inbox.welcome': {
+        from = t('Concord of Care');
+        subject = t('Welcome aboard, {name}', { name: p.playerName || 'Spacellor' });
+        body = t("Your commission as an interstellar social worker is active. Your first clients have sent appointment requests to this device. Book a time you can keep, travel to the client's planet before the hour, and remember: miss an appointment and someone is left waiting.");
+        break;
+      }
+      case 'inbox.war': {
+        from = t('Concord of Care — Emergency Channel');
+        subject = t('WAR DECLARED — the Midnight Signal answered');
+        body = t("The tariff standoff has crossed the line. Shots have been fired across the merchant lane and the Concord Table has broken off talks. Your caseload is now a frontline. The game continues: keep appointments, keep records, keep people safe where you can. A ceasefire table is still possible at the Prismara Summit.");
+        break;
+      }
+      case 'inbox.dispatch': {
+        const ev = (data.campaign.events || []).find((e) => e.id === p.eventId);
+        const opt = ev && ev.options && ev.options[p.optionIndex];
+        if (ev) {
+          from = ev.from || from;
+          subject = t('Dispatch resolved: {title}', { title: ev.title });
+          body = opt?.outcome || body;
+        }
+        break;
+      }
+      default:
+        // Legacy save messages without template metadata: localise the common client request kind when possible.
+        if (m.kind === 'request' && client && session) {
+          from = client.name;
+          subject = t('Appointment request: {title}', { title: session.title });
+          body = t('{message} I would like to meet. Times that suit me: {slots}. — {name}', {
+            message: session.requestMessage || '',
+            slots: fmtSlots(req?.offered) || t('(new times to follow)'),
+            name: client.name
+          });
+        }
+    }
+    return { from, subject, body };
+  }
 
   function renderInboxTab(container) {
     const all = state.inbox || [];
@@ -440,27 +774,28 @@ export function openDevice(ctx, initialTab = 'home') {
     container.innerHTML = `
       <div class="inbox-tab">
         <div class="device-section-head">
-          <div><h3>Inbox ${unread ? `<span class="count-pill">${unread} unread</span>` : ''}</h3><small>Messages from clients, leaders and the Concord of Care.</small></div>
+          <div><h3>${t('Inbox')} ${unread ? `<span class="count-pill">${t('{count} unread', { count: unread })}</span>` : ''}</h3><small>${t('Messages from clients who would like to meet, leaders and the Concord of Care. Open a request message and book or rebook on Home.')}</small></div>
           <div class="inbox-actions">
             <div class="segmented">
-              <button class="${filter === 'all' ? 'active' : ''}" data-inbox-filter="all">All (${all.length})</button>
-              <button class="${filter === 'unread' ? 'active' : ''}" data-inbox-filter="unread">Unread (${unread})</button>
+              <button class="${filter === 'all' ? 'active' : ''}" data-inbox-filter="all">${t('All ({count})', { count: all.length })}</button>
+              <button class="${filter === 'unread' ? 'active' : ''}" data-inbox-filter="unread">${t('Unread ({count})', { count: unread })}</button>
             </div>
-            ${unread ? '<button class="btn btn-ghost btn-small" id="inbox-read-all">Mark all read</button>' : ''}
+            ${unread ? `<button class="btn btn-ghost btn-small" id="inbox-read-all">${t('Mark all read')}</button>` : ''}
           </div>
         </div>
         <div class="inbox-list">
           ${shown.length ? shown.map((m) => {
             const open = ui.expandedMsgs.has(m.id);
+            const view = localizedInboxMessage(m);
             return `<article class="message-card ${m.read ? '' : 'unread'} ${KIND_CLASS[m.kind] || ''}" data-msg="${esc(m.id)}">
               <div class="message-head">
-                <div class="message-from"><span class="unread-dot"></span><strong>${esc(m.from)}</strong><span class="pill pill-soft">${esc(KIND_LABEL[m.kind] || 'Message')}</span></div>
-                <span class="message-time">Day ${m.day} · ${formatHour(m.hour)}</span>
+                <div class="message-from"><span class="unread-dot"></span><strong>${esc(view.from)}</strong><span class="pill pill-soft">${esc(t(KIND_LABEL[m.kind] || 'Message'))}</span></div>
+                <span class="message-time">${t('Day {day} · {hour}', { day: m.day, hour: formatHour(m.hour) })}</span>
               </div>
-              <h4>${esc(m.subject)}</h4>
-              ${open ? `<p class="message-body">${esc(m.body).replace(/\n/g, '<br>')}</p>${m.requestKey && state.requests[m.requestKey]?.status === 'pending' ? `<button class="btn btn-primary btn-small" data-goto-home="1">Book a time on Home →</button>` : ''}` : `<p class="message-preview">${esc((m.body || '').slice(0, 120))}${(m.body || '').length > 120 ? '…' : ''} <span class="read-more">Read message</span></p>`}
+              <h4>${esc(view.subject)}</h4>
+              ${open ? `<p class="message-body">${esc(view.body).replace(/\n/g, '<br>')}</p>${m.requestKey && state.requests[m.requestKey]?.status === 'pending' ? `<button class="btn btn-primary btn-small" data-goto-home="1">${t('Book or rebook a time on Home →')}</button>` : ''}` : `<p class="message-preview">${esc((view.body || '').slice(0, 120))}${(view.body || '').length > 120 ? '…' : ''} <span class="read-more">${t('Read message')}</span></p>`}
             </article>`;
-          }).join('') : `<div class="empty-state"><strong>No messages here.</strong><span>${filter === 'unread' ? 'You are all caught up.' : 'New appointment requests and dispatches will arrive as your commission unfolds.'}</span></div>`}
+          }).join('') : `<div class="empty-state"><strong>${t('No messages here.')}</strong><span>${filter === 'unread' ? t('You are all caught up.') : t('New appointment requests and dispatches will arrive as your commission unfolds.')}</span></div>`}
         </div>
       </div>`;
 
@@ -538,23 +873,23 @@ export function openDevice(ctx, initialTab = 'home') {
     container.innerHTML = `
       <div class="records-tab">
         <div class="device-section-head">
-          <div><h3>Case records <span class="count-pill">${records.length}</span></h3><small>Your biopsychosocial paper records. Re-read them before the next meeting — continuity is part of care.</small></div>
+          <div><h3>${t('Case records')} <span class="count-pill">${records.length}</span></h3><small>${t('Your biopsychosocial paper records. Re-read them before the next meeting — continuity is part of care.')}</small></div>
         </div>
         <div class="records-list">
           ${records.length ? records.map((r) => `
             <article class="record-card">
               <div class="record-portrait">${renderCreature(r.client.portrait, { size: 72 })}</div>
               <div class="record-main">
-                <div class="record-head"><span class="pill pill-soft">${esc(roleLabel(data, r.client.role))}</span><span class="notice-small">Day ${r.rec.day} · ${formatHour(r.rec.hour)}</span>${r.rec.skipped ? '<span class="pill pill-warn">Borzoi-assisted</span>' : ''}</div>
+                <div class="record-head"><span class="pill pill-soft">${esc(roleLabel(data, r.client.role))}</span><span class="notice-small">${t('Day {day} · {hour}', { day: r.rec.day, hour: formatHour(r.rec.hour) })}</span>${r.rec.skipped ? `<span class="pill pill-warn">${t('Borzoi-assisted')}</span>` : ''}</div>
                 <h4>${esc(r.client.name)} <span>— ${esc(r.session.title)}</span></h4>
                 <div class="record-scores">
-                  <span class="score-pill">Conversation <strong>${r.rec.caseworkPct}%</strong></span>
-                  <span class="score-pill">Record <strong>${r.rec.documentationPct}%</strong></span>
+                  <span class="score-pill">${t('Conversation')} <strong>${r.rec.caseworkPct}%</strong></span>
+                  <span class="score-pill">${t('Record')} <strong>${r.rec.documentationPct}%</strong></span>
                   <span class="ziki-pill">+${r.rec.zikiEarned} ziki</span>
                 </div>
               </div>
-              <button class="btn btn-primary btn-small record-open" data-open-record="${esc(r.key)}">Read record ${svgIcon('arrow')}</button>
-            </article>`).join('') : `<div class="empty-state"><strong>No records yet.</strong><span>After each meeting, you will write a Biological / Psychological / Social record with free-text Ideas. It is saved here for the next visit.</span></div>`}
+              <button class="btn btn-primary btn-small record-open" data-open-record="${esc(r.key)}">${t('Read record')} ${svgIcon('arrow')}</button>
+            </article>`).join('') : `<div class="empty-state"><strong>${t('No records yet.')}</strong><span>${t('After each meeting, you will write a Biological / Psychological / Social record with free-text Ideas. It is saved here for the next visit.')}</span></div>`}
         </div>
       </div>`;
     container.querySelectorAll('[data-open-record]').forEach((btn) => {
@@ -582,36 +917,37 @@ export function openDevice(ctx, initialTab = 'home') {
         if (!ids.length) return '';
         return `<div class="paper-cat"><span class="paper-cat-label">${esc(cat.label)}</span><div class="paper-chips">${ids.map((id) => `<span class="paper-chip">${esc(meta[id]?.label || id)}</span>`).join('')}</div></div>`;
       }).join('');
-      return `<section class="paper-section"><h4>${esc(section.label)}</h4>${blocks || '<p class="paper-empty">No entries recorded in this section.</p>'}</section>`;
+      return `<section class="paper-section"><h4>${esc(section.label)}</h4>${blocks || `<p class="paper-empty">${t('No entries recorded in this section.')}</p>`}</section>`;
     }).join('');
     container.innerHTML = `
       <div class="record-detail">
         <div class="record-detail-top">
-          <button class="btn btn-ghost btn-small" id="record-back">← All records</button>
-          <span class="notice-small">Saved record · re-read before the next meeting</span>
+          <button class="btn btn-ghost btn-small" id="record-back">← ${t('All records')}</button>
+          <span class="notice-small">${t('Saved record · re-read before the next meeting')}</span>
         </div>
         <div class="paper-sheet record-paper">
           <header class="paper-head">
-            <div><span class="paper-kicker">Concord of Care · Interstellar Social Services</span><h2>Biopsychosocial record</h2></div>
-            <div class="paper-score-box"><span>Conversation</span><strong>${rec.caseworkPct}%</strong><span>Record</span><strong>${rec.documentationPct}%</strong></div>
+            <div><span class="paper-kicker">${t('Concord of Care · Interstellar Social Services')}</span><h2>${t('Biopsychosocial record')}</h2></div>
+            <div class="paper-score-box"><span>${t('Conversation')}</span><strong>${rec.caseworkPct}%</strong><span>${t('Record')}</span><strong>${rec.documentationPct}%</strong></div>
           </header>
           <div class="paper-meta-grid">
-            <div><span>Client</span><strong>${esc(client.name)}</strong></div>
-            <div><span>Pronouns / stage</span><strong>${esc(client.pronouns)} · ${esc(client.ageStage)}</strong></div>
-            <div><span>Planet</span><strong>${esc(planet ? planet.name : client.planetId)}</strong></div>
-            <div><span>Role</span><strong>${esc(roleLabel(data, client.role))}</strong></div>
-            <div><span>Session</span><strong>${esc(session.title)} (visit ${session.visit})</strong></div>
-            <div><span>Date &amp; time</span><strong>Day ${rec.day} · ${formatHour(rec.hour)}</strong></div>
+            <div><span>${t('Client')}</span><strong>${esc(client.name)}</strong></div>
+            <div><span>${t('Pronouns / stage')}</span><strong>${esc(client.pronouns)} · ${esc(client.ageStage)}</strong></div>
+            <div><span>${t('Planet')}</span><strong>${esc(planet ? planet.name : client.planetId)}</strong></div>
+            <div><span>${t('Role')}</span><strong>${esc(roleLabel(data, client.role))}</strong></div>
+            <div><span>${t('Session')}</span><strong>${esc(session.title)} (${t('visit {n}', { n: session.visit })})</strong></div>
+            <div><span>${t('Date & time')}</span><strong>${t('Day {day} · {hour}', { day: rec.day, hour: formatHour(rec.hour) })}</strong></div>
           </div>
-          ${rec.skipped ? `<div class="paper-stamp">Borzoi-assisted — scores capped at ${sc.borzoiCaseworkCap}% conversation / ${sc.borzoiDocumentationCap}% record</div>` : ''}
+          ${rec.skipped ? `<div class="paper-stamp">${t('Borzoi-assisted — scores capped at {casework}% conversation / {documentation}% record', { casework: sc.borzoiCaseworkCap, documentation: sc.borzoiDocumentationCap })}</div>` : ''}
           ${sectionHtml}
-          <section class="paper-section paper-ideas"><h4>Ideas <small>(free text, not scored)</small></h4><p class="paper-ideas-text">${esc(rec.ideas || '').replace(/\n/g, '<br>') || '<em>No ideas written.</em>'}</p></section>
+          <section class="paper-section paper-ideas"><h4>${t('Ideas')} <small>(${t('free text, not scored')})</small></h4><p class="paper-ideas-text">${esc(rec.ideas || '').replace(/\n/g, '<br>') || `<em>${t('No ideas written.')}</em>`}</p></section>
+          ${rec.borzoiSummary && rec.borzoiSummary.quote ? `<section class="paper-section"><h4>${t('Client’s voice')} <small>(${t('borzoi handover')})</small></h4><p class="paper-ideas-text">${esc(rec.borzoiSummary.quote)}</p></section>` : ''}
           <div class="paper-debrief-grid">
-            <div><h5>Narrative outcome</h5><p>${esc(rec.outcomeText || '')}</p></div>
-            <div><h5>Record feedback</h5><p>${esc(docResult.feedback || rec.documentationFeedback || '')}</p><ul class="paper-feedback-list">${docResult.lines.map((l) => `<li>${esc(l)}</li>`).join('')}</ul></div>
+            <div><h5>${t('Narrative outcome')}</h5><p>${esc(rec.outcomeText || '')}</p></div>
+            <div><h5>${t('Record feedback')}</h5><p>${esc(docResult.feedback || rec.documentationFeedback || '')}</p><ul class="paper-feedback-list">${docFeedbackLines(docResult).map((l) => `<li>${esc(l)}</li>`).join('')}</ul></div>
           </div>
-          ${methods.length ? `<div class="paper-methods"><span>Methods noticed in the conversation:</span>${methods.map((m) => `<span class="pill pill-soft">${esc(m)}</span>`).join('')}</div>` : ''}
-          <div class="paper-foot"><span>Observations and support needs only — no diagnoses.</span><span>Recorded by ${esc(state.player?.name || 'Spacellor')}</span></div>
+          ${methods.length ? `<div class="paper-methods"><span>${t('Methods noticed in the conversation:')}</span>${methods.map((m) => `<span class="pill pill-soft">${esc(m)}</span>`).join('')}</div>` : ''}
+          <div class="paper-foot"><span>${t('Observations and support needs only — no diagnoses.')}</span><span>${t('Recorded by {name}', { name: esc(state.player?.name || 'Spacellor') })}</span></div>
         </div>
       </div>`;
     container.querySelector('#record-back').addEventListener('click', () => {
@@ -630,8 +966,8 @@ export function openDevice(ctx, initialTab = 'home') {
     container.innerHTML = `
       <div class="academy-app">
         <div class="academy-subtabs">
-          <button class="${ui.academyTab === 'quiz' ? 'active' : ''}" data-academy-tab="quiz">${svgIcon('quiz')} Theory quiz</button>
-          <button class="${ui.academyTab === 'glossary' ? 'active' : ''}" data-academy-tab="glossary">${svgIcon('book')} Glossary</button>
+          <button class="${ui.academyTab === 'quiz' ? 'active' : ''}" data-academy-tab="quiz">${svgIcon('quiz')} ${t('Theory quiz')}</button>
+          <button class="${ui.academyTab === 'glossary' ? 'active' : ''}" data-academy-tab="glossary">${svgIcon('book')} ${t('Glossary')}</button>
         </div>
         <div id="academy-content"></div>
       </div>`;
@@ -709,7 +1045,14 @@ export function openDevice(ctx, initialTab = 'home') {
   });
   body.addEventListener('scroll', () => { ui.lastScroll = body.scrollTop; }, { passive: true });
 
-  current = { layer, onKey, ctx, ui, options: { onClose: null } };
+  current = { layer, onKey, ctx, ui, options: { onClose: null }, refresh: () => { updateHeader(); renderTab(); } };
   renderTab();
   return current;
+}
+
+/** Re-render the open device in the active language (called by main after switching language). */
+export function refreshDeviceLanguage() {
+  if (!current) return;
+  const { ctx, ui } = current;
+  openDevice(ctx, (ui && ui.tab) || 'home');
 }

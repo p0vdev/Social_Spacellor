@@ -165,3 +165,7 @@
 .client-status.pending { background: rgba(255, 209, 102, 0.1); border-color: rgba(255, 209, 102, 0.3); color: #ffeec3; }
 .surface-client-copy .btn { margin-top: 2px; }
 .planet-controls { align-self: flex-start; padding: 8px 10px; border-radius: 16px; }
+.meeting-top-actions { flex-wrap: wrap; justify-content: flex-end; }
+.meeting-top-actions .exchange-pill { background: rgba(111, 242, 224, 0.13); border-color: rgba(111, 242, 224, 0.36); color: #d5fffa; }
+.meeting-topbar { padding-right: 110px; }
+.doc-topbar { padding-right: 110px; }

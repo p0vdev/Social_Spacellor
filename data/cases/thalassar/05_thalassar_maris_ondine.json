@@ -84,7 +84,7 @@
       "visit": 1,
       "title": "The Tide Speaker's burden",
       "kind": "initial",
-      "durationMin": 60,
+      "durationMin": 30,
       "summary": "Confidential first meeting with Tide Speaker Maris Ondine, on the eve of the Dream-Tide Treaty debate and a guildmaster's veiled threat to use her old dream-leak against her.",
       "requestMessage": "To the Spacellor service: I am Maris Ondine, Tide Speaker. Tomorrow the Assembly debates the Dream-Tide Treaty, and Guildmaster Ossian Vane has told the reef-presses that the treaty is a 'tax on feeling' written by 'someone who has never had a private dream taken from her.' He is also hinting, very politely, that he knows how my own dream was once spilled across this chamber. I need a confidential hour to think clearly before I speak to the sea.",
       "requires": {
@@ -420,7 +420,7 @@
       "visit": 2,
       "title": "A table with no safe seats",
       "kind": "political",
-      "durationMin": 60,
+      "durationMin": 30,
       "summary": "Before the roundtable, Maris faces a guildmaster's refusal, nervous moderates, a bribe offered to an ally and a planned traders' tide-march.",
       "requestMessage": "Maris: The roundtable is set for two days from now, and Vane has already sent word that no Trader will sit at a table that treats him as a suspect. My moderates are wobbling. Someone is also telling the reef-presses that the treaty will 'put a warden inside every dream'. I need to prepare for the table — and decide whether to keep the door open to him.",
       "requires": {
@@ -801,7 +801,7 @@
       "visit": 3,
       "title": "The Dream-Tide Treaty",
       "kind": "political",
-      "durationMin": 60,
+      "durationMin": 30,
       "summary": "The day of the vote: Maris must decide what she puts before the Assembly while the traders' tide-march watches the chamber doors.",
       "requestMessage": "Maris: The chamber is filling. The traders' tide-march is on the harbour steps, my moderates are watching me, and Vane is in the front row with his arms folded. Whatever I say in the next hour will decide whether psychic consent becomes law — or whether the sea learns that dreams are still for sale. I am ready.",
       "requires": {

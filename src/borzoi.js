@@ -1,10 +1,11 @@
 // "Let me do this for you" — the long-nosed borzoi overlay.
 // Draws an original SVG sighthound, plays the WebAudio borzoi melody, then runs onDone().
 
-import { playBorzoiMelody, unlockAudio } from './audio.js';
+import { playBorzoiTrack, stopBorzoiTrack, unlockAudio } from './audio.js';
+import { t } from './i18n.js';
 
-const BORZOI_SVG = `
-<svg viewBox="0 0 480 310" class="borzoi-svg" role="img" aria-label="A long-nosed borzoi dog in a little scarf, running in to help">
+const BORZOI_SVG = () => `
+<svg viewBox="0 0 620 310" class="borzoi-svg" role="img" aria-label="${t('A long-nosed borzoi dog in a little scarf, running in to help')}">
   <defs>
     <linearGradient id="borzoiCoat" x1="0" y1="0" x2="0.4" y2="1">
       <stop offset="0%" stop-color="#fffaf2"/><stop offset="60%" stop-color="#f6ead9"/><stop offset="100%" stop-color="#e7d2bc"/>
@@ -60,16 +61,17 @@ const BORZOI_SVG = `
 
   <!-- neck + head (the magnificent long nose) -->
   <g class="borzoi-head">
-    <path d="M 278 140 C 286 112 306 88 334 82 C 352 78 368 88 372 102 C 392 102 420 108 448 119 C 458 123 460 132 452 138 C 438 146 394 144 364 138 C 348 146 326 148 306 146 Z" fill="url(#borzoiCoat)" stroke="#bda892" stroke-width="3.4" stroke-linejoin="round"/>
-    <!-- long snout shading + top patch -->
-    <path d="M 372 100 C 392 102 420 109 446 119 C 426 122 396 120 366 114 Z" fill="url(#borzoiPatch)" opacity="0.75"/>
+    <path d="M 278 140 C 286 112 306 88 334 82 C 352 78 368 88 372 102 C 402 100 470 105 540 120 C 574 127 592 136 592 145 C 580 157 506 151 440 143 C 412 139 384 140 364 138 C 348 146 326 148 306 146 Z" fill="url(#borzoiCoat)" stroke="#bda892" stroke-width="3.4" stroke-linejoin="round"/>
+    <!-- the magnificently long snout: shading + top patch -->
+    <path d="M 372 100 C 416 100 496 109 552 124 C 512 128 430 122 366 114 Z" fill="url(#borzoiPatch)" opacity="0.75"/>
     <path d="M 330 84 C 344 82 356 88 360 98 C 346 100 334 98 324 108 Z" fill="url(#borzoiPatch)" opacity="0.6"/>
-    <!-- nose -->
-    <ellipse cx="454" cy="124" rx="11" ry="9" fill="#2c2530"/>
-    <ellipse cx="451" cy="121" rx="3.5" ry="2.3" fill="#8a7d8f" transform="rotate(-20 451 121)"/>
+    <path d="M 416 114 Q 470 118 536 132" fill="none" stroke="#d8c3ad" stroke-width="2.6" stroke-linecap="round" opacity="0.7"/>
+    <!-- extra-long nose at the very tip -->
+    <ellipse cx="588" cy="139" rx="14" ry="11" fill="#2c2530"/>
+    <ellipse cx="584" cy="135" rx="4.4" ry="2.8" fill="#8a7d8f" transform="rotate(-20 584 135)"/>
     <!-- goofy mouth + tongue -->
-    <path d="M 446 138 C 430 148 408 146 392 138" fill="none" stroke="#5a4757" stroke-width="3.6" stroke-linecap="round"/>
-    <path d="M 398 139 C 394 154 406 162 414 152 C 420 146 418 140 414 137 Z" fill="#ff8fa3" stroke="#c95b79" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M 584 151 C 554 162 514 159 486 148" fill="none" stroke="#5a4757" stroke-width="3.8" stroke-linecap="round"/>
+    <path d="M 498 150 C 492 168 508 178 518 165 C 525 157 522 149 517 146 Z" fill="#ff8fa3" stroke="#c95b79" stroke-width="2.5" stroke-linejoin="round"/>
     <!-- big wonky eye -->
     <circle cx="364" cy="108" r="12.5" fill="#fff" stroke="#3d3142" stroke-width="3"/>
     <circle cx="369" cy="108" r="5.8" fill="#3d3142"/>
@@ -111,25 +113,25 @@ export function runBorzoi(onDone = () => {}) {
   const layer = document.createElement('div');
   layer.className = 'borzoi-layer';
   layer.setAttribute('role', 'dialog');
-  layer.setAttribute('aria-label', 'Let me do this for you');
+  layer.setAttribute('aria-label', t('Let me do this for you'));
   layer.innerHTML = `
     <div class="borzoi-sky">
       <div class="borzoi-stars"></div>
       <div class="borzoi-caption">
-        <span class="borzoi-kicker">A long-nosed borzoi has arrived</span>
-        <h2 class="borzoi-title">“Let me do this for you!”</h2>
-        <p class="borzoi-sub">He is already doing it. He is trying his best.</p>
+        <span class="borzoi-kicker">${t('A long-nosed borzoi has arrived')}</span>
+        <h2 class="borzoi-title">“${t('Let me do this for you!')}”</h2>
+        <p class="borzoi-sub">${t('He is already doing it. He is trying his best.')}</p>
       </div>
       <div class="borzoi-track">
         <div class="borzoi-ground"></div>
         <div class="borzoi-runner">
-          <div class="borzoi-bob">${BORZOI_SVG}</div>
+          <div class="borzoi-bob">${BORZOI_SVG()}</div>
         </div>
         <div class="borzoi-dust"><span></span><span></span><span></span><span></span><span></span></div>
       </div>
       <div class="borzoi-foot">
-        <span class="borzoi-badge">Professional good boy · task in progress</span>
-        <button type="button" class="btn btn-ghost btn-small borzoi-fast">Let him finish</button>
+        <span class="borzoi-badge">${t('Professional good boy · task in progress')}</span>
+        <button type="button" class="btn btn-ghost btn-small borzoi-fast">${t('Let him finish')}</button>
       </div>
     </div>`;
   document.body.appendChild(layer);
@@ -140,6 +142,7 @@ export function runBorzoi(onDone = () => {}) {
     finished = true;
     if (timer) clearTimeout(timer);
     activeFinish = null;
+    stopBorzoiTrack();
     layer.classList.add('borzoi-leaving');
     setTimeout(() => {
       layer.remove();
@@ -156,12 +159,13 @@ export function runBorzoi(onDone = () => {}) {
     if (performance.now() - start > 450) finish();
   });
   const start = performance.now();
-  let ms = 4300;
+  // The user-supplied meme track plays from its start; the overlay stays for a fun-sized ~6.6 s snippet and fades out.
+  let ms = 6900;
   try {
-    const dur = playBorzoiMelody();
-    ms = Math.max(4100, Math.min(6500, Math.round(dur * 1000) + 350));
+    const audio = playBorzoiTrack();
+    if (audio && Number.isFinite(audio.duration) && audio.duration > 0 && audio.duration < 7) ms = Math.max(3000, Math.round(audio.duration * 1000) + 800);
   } catch (_e) {
-    /* audio unavailable: animation still runs */
+    ms = 5000;
   }
   timer = setTimeout(finish, ms);
 }

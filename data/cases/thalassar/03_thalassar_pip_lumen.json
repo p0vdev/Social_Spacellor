@@ -83,7 +83,7 @@
       "visit": 1,
       "title": "The Dark Current song",
       "kind": "initial",
-      "durationMin": 60,
+      "durationMin": 30,
       "summary": "First art-based session with Pip, who wants to draw the frightening wave that keeps singing itself in their head, and with carer Neri joining for the plan.",
       "requestMessage": "Hello — I'm Neri, Pip's carer. Pip is twelve and has always loved singing, but for four weeks they've been humming the same heavy tune about a 'dark current' that sweeps through dreams, and they'll do anything to avoid bedtime. Their teacher has noticed too. Pip says drawing might help 'get it out of my head'. Could we try an art session, with me nearby?",
       "requires": {
@@ -406,7 +406,7 @@
       "visit": 2,
       "title": "Giving the wave a turn in the story",
       "kind": "return",
-      "durationMin": 60,
+      "durationMin": 30,
       "summary": "Pip returns with the wave drawing and wants to draw what happens after the scary part; Neri joins to plan how school can respond without taking the drawing out of Pip's hands.",
       "requestMessage": "Hi, it's Pip! I brought my drawing back — I added a tiny lantern on the wave's back, and Neri put a lantern by my bed. I still wake up sometimes humming the song, though. Can we draw what happens after the wave comes? Maybe the story's not finished.",
       "requires": {
@@ -750,7 +750,7 @@
       "visit": 3,
       "title": "The brave song at home and school",
       "kind": "return",
-      "durationMin": 60,
+      "durationMin": 30,
       "summary": "Pip brings a new page where the wave has become a tide pool, and Neri joins to turn the gains into a simple plan for home, school and endings.",
       "requestMessage": "Hi, it's Pip! I drew a new page — the wave is a tide pool now and there's a little me singing on the rock. Neri is coming too. I want to show you the second verse I made up, and we need to talk about what happens when sessions finish.",
       "requires": {

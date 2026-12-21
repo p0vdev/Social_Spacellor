@@ -5,49 +5,91 @@
       "label": "Family counselling",
       "short": "Family",
       "description": "Meeting children, parents and chosen family together. You work with daily life, parenting, conflict, transitions and support networks — always keeping the child's voice and the whole family's wishes in view.",
-      "typicalMethods": ["Network meeting", "Solution-focused questions", "Family mediation", "Psychoeducation", "Home–school collaboration"]
+      "typicalMethods": [
+        "Network meeting",
+        "Solution-focused questions",
+        "Family mediation",
+        "Psychoeducation",
+        "Home–school collaboration"
+      ]
     },
     {
       "id": "couples_counselling",
       "label": "Couples counselling",
       "short": "Couples",
       "description": "Supporting two (or more) partners to hear each other, make decisions about the relationship, and handle conflict, caregiving, jealousy or separation with respect.",
-      "typicalMethods": ["Imago dialogue", "Emotionally focused listening", "Negotiation of needs", "Separation coaching", "Relational reframing"]
+      "typicalMethods": [
+        "Imago dialogue",
+        "Emotionally focused listening",
+        "Negotiation of needs",
+        "Separation coaching",
+        "Relational reframing"
+      ]
     },
     {
       "id": "individual_counselling",
       "label": "Individual counselling",
       "short": "Individual",
       "description": "One-to-one conversations that start from the client's own goals: identity, grief, anxiety, motivation, life transitions and rebuilding trust in oneself.",
-      "typicalMethods": ["Motivational interviewing", "Solution-focused brief work", "Psychoeducation", "Strengths-based planning", "Trauma-informed stabilisation"]
+      "typicalMethods": [
+        "Motivational interviewing",
+        "Solution-focused brief work",
+        "Psychoeducation",
+        "Strengths-based planning",
+        "Trauma-informed stabilisation"
+      ]
     },
     {
       "id": "art_based",
       "label": "Art-based help",
       "short": "Art-based",
       "description": "Using drawing, music, making, story and metaphor when words are not enough. The process matters more than the product; the client decides what their creation means.",
-      "typicalMethods": ["Expressive drawing", "Metaphor and card work", "Music listening and making", "Narrative externalisation", "Creative goal-setting"]
+      "typicalMethods": [
+        "Expressive drawing",
+        "Metaphor and card work",
+        "Music listening and making",
+        "Narrative externalisation",
+        "Creative goal-setting"
+      ]
     },
     {
       "id": "rehabilitation",
       "label": "Rehabilitation",
       "short": "Rehabilitation",
       "description": "Everyday functioning, recovery and meaningful activity. You support routines, substance-use recovery, rest, work/study re-entry and social participation at the client's pace.",
-      "typicalMethods": ["Motivational interviewing", "Harm reduction", "Functional assessment", "Goal laddering", "Relapse prevention planning"]
+      "typicalMethods": [
+        "Motivational interviewing",
+        "Harm reduction",
+        "Functional assessment",
+        "Goal laddering",
+        "Relapse prevention planning"
+      ]
     },
     {
       "id": "service_guidance",
       "label": "Service guidance",
       "short": "Service guidance",
       "description": "Making the service system work for people: benefits, housing, health, education and employment. You coordinate, advocate and explain rights without taking over the client's decisions.",
-      "typicalMethods": ["Service coordination", "Advocacy", "Benefits check", "Network mapping", "Warm handovers"]
+      "typicalMethods": [
+        "Service coordination",
+        "Advocacy",
+        "Benefits check",
+        "Network mapping",
+        "Warm handovers"
+      ]
     },
     {
       "id": "school_counselling",
-      "label": "School counselling (kuraattori)",
-      "short": "School / kuraattori",
-      "description": "Pupil welfare work in schools and study communities: belonging, attendance, safety, study stress, friendships and cooperation with teachers and families.",
-      "typicalMethods": ["Pupil welfare meeting", "Solution-focused conversations", "Belonging-building", "Safety planning", "Home–school coordination"]
+      "label": "School counselling",
+      "short": "School counsellor",
+      "description": "Pupil welfare work in schools and study communities as a school counsellor: belonging, attendance, safety, study stress, friendships and cooperation with teachers, families and other services.",
+      "typicalMethods": [
+        "Pupil welfare meeting",
+        "Solution-focused conversations",
+        "Belonging-building",
+        "Safety planning",
+        "Home–school coordination"
+      ]
     }
   ]
 }

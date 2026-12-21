@@ -56,19 +56,42 @@
       "A family pattern of talking things through at the table when it is safe enough"
     ]
   },
-  "hidden": { "trust": 32, "needs": 50, "risk": 58, "motivation": 46, "resources": 55 },
-  "methods": ["Family mediation", "Network meeting", "Solution-focused questioning", "Narrative therapy / externalisation", "Psychoeducation", "Home–school collaboration"],
-  "political": { "isLeader": false, "stakes": "The Coalsongs are an ordinary guild family living the Foundry Safety Pact question in miniature: whether the guild keeps its young people by opening or by closing its walls." },
+  "hidden": {
+    "trust": 32,
+    "needs": 50,
+    "risk": 58,
+    "motivation": 46,
+    "resources": 55
+  },
+  "methods": [
+    "Family mediation",
+    "Network meeting",
+    "Solution-focused questioning",
+    "Narrative therapy / externalisation",
+    "Psychoeducation",
+    "Home–school collaboration"
+  ],
+  "political": {
+    "isLeader": false,
+    "stakes": "The Coalsongs are an ordinary guild family living the Foundry Safety Pact question in miniature: whether the guild keeps its young people by opening or by closing its walls."
+  },
   "sessions": [
     {
       "id": "s1",
       "visit": 1,
       "title": "First meeting: The voice on the hearth",
       "kind": "initial",
-      "durationMin": 60,
+      "durationMin": 30,
       "summary": "Halda and Wren tell their sides; the ancestor core's judgement enters the room.",
       "requestMessage": "I'm Halda Coalsong. I've booked this about my child, though Wren says I'm the one who needs it. Wren has a good place at the Foundry Guild School and now wants to leave for the Lantern Hall to study lamps like some artisan. I won't have the guild thinking a Coalsong walks away from what family built. — Halda",
-      "requires": { "session": null, "flagsAll": [], "flagsAny": [], "notFlags": [], "minTrust": null, "maxTrust": null },
+      "requires": {
+        "session": null,
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
       "start": "n1",
       "nodes": {
         "n1": {
@@ -80,8 +103,13 @@
               "quality": "best",
               "score": 4,
               "method": "Joining and reframing conflict as care",
-              "effects": { "trust": 5, "needs": 4 },
-              "setFlags": ["heard_halda_fear"],
+              "effects": {
+                "trust": 5,
+                "needs": 4
+              },
+              "setFlags": [
+                "heard_halda_fear"
+              ],
               "feedback": "Joining the parent's concern while committing to include the young person keeps the worker multipartial and models that both can be heard.",
               "next": "n2"
             },
@@ -90,7 +118,11 @@
               "quality": "good",
               "score": 4,
               "method": "Curious questioning / multipartiality",
-              "effects": { "trust": 3, "needs": 4, "motivation": 3 },
+              "effects": {
+                "trust": 3,
+                "needs": 4,
+                "motivation": 3
+              },
               "feedback": "Asking for Wren's own words signals that the worker will not simply become Halda's ally, which is essential for later mediation.",
               "next": "n2"
             },
@@ -99,7 +131,10 @@
               "quality": "good",
               "score": 3,
               "method": "Family-of-origin exploration",
-              "effects": { "trust": 4, "needs": 3 },
+              "effects": {
+                "trust": 4,
+                "needs": 3
+              },
               "feedback": "Exploring Halda's own history begins to reveal where the intensity comes from, though it does not yet bring Wren's perspective into the room.",
               "next": "n2"
             },
@@ -108,7 +143,11 @@
               "quality": "mixed",
               "score": 1,
               "method": "Premature alliance with the young person",
-              "effects": { "trust": -2, "needs": -1, "risk": 1 },
+              "effects": {
+                "trust": -2,
+                "needs": -1,
+                "risk": 1
+              },
               "feedback": "Sympathising with Wren sounds supportive, but it is not multipartial: Halda will feel judged and may leave the process, which serves nobody.",
               "next": "n2"
             },
@@ -117,7 +156,11 @@
               "quality": "harmful",
               "score": -3,
               "method": "Aligning with parental authority against the young person",
-              "effects": { "needs": -4, "risk": 3, "trust": 1 },
+              "effects": {
+                "needs": -4,
+                "risk": 3,
+                "trust": 1
+              },
               "feedback": "Endorsing 'putting your foot down' entrenches the conflict, silences Wren and risks escalating a family breakdown. The worker must stay multipartial and keep the teen's voice in the room.",
               "next": "n2"
             }
@@ -132,8 +175,14 @@
               "quality": "best",
               "score": 5,
               "method": "Affirmation, validation and curiosity",
-              "effects": { "trust": 5, "needs": 5, "motivation": 4 },
-              "setFlags": ["heard_wren_dream"],
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "motivation": 4
+              },
+              "setFlags": [
+                "heard_wren_dream"
+              ],
               "feedback": "Taking Wren's craft seriously validates the young person and gathers concrete details that can later help Halda see the dream as effort, not impulse.",
               "next": "n3"
             },
@@ -142,7 +191,10 @@
               "quality": "good",
               "score": 4,
               "method": "Perspective-taking / mediation preparation",
-              "effects": { "trust": 4, "needs": 5 },
+              "effects": {
+                "trust": 4,
+                "needs": 5
+              },
               "feedback": "Asking both about being understood and about listening prepares Wren for a two-way dialogue rather than a one-sided plea.",
               "next": "n3"
             },
@@ -151,7 +203,11 @@
               "quality": "good",
               "score": 3,
               "method": "Solution-focused wonder questions",
-              "effects": { "trust": 4, "needs": 3, "motivation": 3 },
+              "effects": {
+                "trust": 4,
+                "needs": 3,
+                "motivation": 3
+              },
               "feedback": "Curiosity about the process enriches the picture of Wren's resources and keeps the conversation concrete, though it delays the mediation work slightly.",
               "next": "n3"
             },
@@ -160,7 +216,11 @@
               "quality": "mixed",
               "score": 1,
               "method": "Parentification / silencing the young person",
-              "effects": { "trust": -3, "needs": -1, "risk": 1 },
+              "effects": {
+                "trust": -3,
+                "needs": -1,
+                "risk": 1
+              },
               "feedback": "Asking Wren to shrink their ambition to avoid adult discomfort teaches the teenager that their voice is the price of peace, and it ignores the real conflict at school.",
               "next": "n3"
             },
@@ -169,7 +229,11 @@
               "quality": "harmful",
               "score": -4,
               "method": "Guilt induction / siding with the parent",
-              "effects": { "trust": -7, "needs": -4, "risk": 4 },
+              "effects": {
+                "trust": -7,
+                "needs": -4,
+                "risk": 4
+              },
               "feedback": "Using obligation and guilt silences Wren and repeats the family pattern that the young person must choose between being loved and being heard. It also misreads Wren's position, which is 'both'.",
               "next": "n3"
             }
@@ -184,8 +248,14 @@
               "quality": "best",
               "score": 5,
               "method": "Narrative externalisation / separating voice from self",
-              "effects": { "trust": 5, "needs": 5, "motivation": 4 },
-              "setFlags": ["core_voice_acknowledged"],
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "motivation": 4
+              },
+              "setFlags": [
+                "core_voice_acknowledged"
+              ],
               "feedback": "Externalising the core's voice as one influence among others creates space for Halda to examine whose words she is using, without disrespecting her father or her culture.",
               "next": "end"
             },
@@ -194,7 +264,11 @@
               "quality": "good",
               "score": 4,
               "method": "Normalising grief and loyalty",
-              "effects": { "trust": 4, "needs": 4, "motivation": 2 },
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "motivation": 2
+              },
               "feedback": "Normalising the core's presence as grief and loyalty reduces shame, though it does not yet offer Halda a way to separate the voice from her own decision.",
               "next": "end"
             },
@@ -203,7 +277,11 @@
               "quality": "mixed",
               "score": 1,
               "method": "Premature dismissal of culture and grief",
-              "effects": { "trust": -4, "needs": -2, "risk": 1 },
+              "effects": {
+                "trust": -4,
+                "needs": -2,
+                "risk": 1
+              },
               "feedback": "Dismissing the ancestor core as 'only a crystal' disrespects the family's culture and Halda's grief, and it cuts off the very conversation about values the family needs.",
               "next": "end"
             },
@@ -212,7 +290,11 @@
               "quality": "good",
               "score": 3,
               "method": "Narrative family therapy: exploring the dominant story",
-              "effects": { "trust": 4, "needs": 4, "motivation": 3 },
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "motivation": 3
+              },
               "feedback": "Asking Wren how the core's story lands for them gives the young person's experience of the family story a voice in the room.",
               "next": "end"
             },
@@ -221,8 +303,14 @@
               "quality": "best",
               "score": 4,
               "method": "Network meeting preparation and consent",
-              "effects": { "trust": 3, "needs": 4, "resources": 4 },
-              "setFlags": ["agreements_for_talking"],
+              "effects": {
+                "trust": 3,
+                "needs": 4,
+                "resources": 4
+              },
+              "setFlags": [
+                "agreements_for_talking"
+              ],
               "feedback": "Moving towards a structured network meeting, with clear ground rules, consent to include Doran and no pressure to decide yet, sets up safe direct dialogue.",
               "next": "end"
             }
@@ -247,25 +335,54 @@
       },
       "documentation": {
         "bio": {
-          "observations": ["bio_obs_growth_change"],
+          "observations": [
+            "bio_obs_growth_change"
+          ],
           "needs": [],
           "protective": [],
           "risks": [],
           "planned": []
         },
         "psych": {
-          "observations": ["psy_obs_anxiety_worry", "psy_obs_shame_self_blame"],
-          "needs": ["psy_need_emotional_support", "psy_need_identity_exploration", "psy_need_psychoeducation"],
-          "protective": ["psy_pro_hope", "psy_pro_values", "psy_pro_insight"],
-          "risks": ["psy_risk_emotional_overwhelm"],
-          "planned": ["psy_plan_psychoeducation"]
+          "observations": [
+            "psy_obs_anxiety_worry",
+            "psy_obs_shame_self_blame"
+          ],
+          "needs": [
+            "psy_need_emotional_support",
+            "psy_need_identity_exploration",
+            "psy_need_psychoeducation"
+          ],
+          "protective": [
+            "psy_pro_hope",
+            "psy_pro_values",
+            "psy_pro_insight"
+          ],
+          "risks": [
+            "psy_risk_emotional_overwhelm"
+          ],
+          "planned": [
+            "psy_plan_psychoeducation"
+          ]
         },
         "social": {
-          "observations": ["soc_obs_family_conflict"],
-          "needs": ["soc_need_family_mediation"],
-          "protective": ["soc_pro_family_support", "soc_pro_school_engagement", "soc_pro_culture"],
-          "risks": ["soc_risk_family_breakdown"],
-          "planned": ["soc_plan_network_meeting"]
+          "observations": [
+            "soc_obs_family_conflict"
+          ],
+          "needs": [
+            "soc_need_family_mediation"
+          ],
+          "protective": [
+            "soc_pro_family_support",
+            "soc_pro_school_engagement",
+            "soc_pro_culture"
+          ],
+          "risks": [
+            "soc_risk_family_breakdown"
+          ],
+          "planned": [
+            "soc_plan_network_meeting"
+          ]
         },
         "feedback": "The first session records ordinary adolescent developmental change, family conflict and strain around the future path, with anxiety and shame (especially Halda's fear of her father's core's judgement) alongside hope, insight and strong family and cultural ties. Needs are emotional support, identity exploration and psychoeducation; family mediation and a network meeting are planned, with family breakdown as the main relational risk."
       }
@@ -275,10 +392,17 @@
       "visit": 2,
       "title": "Return: A table with three chairs",
       "kind": "return",
-      "durationMin": 75,
+      "durationMin": 60,
       "summary": "A mediated family conversation in which Wren speaks directly and Halda begins to hear 'both'.",
       "requestMessage": "Wren has agreed to come back. Wren wants my brother Doran in the room — I'm not sure it's his business, but I'm willing to try if it means we talk instead of slamming doors. I want to understand what I've been hearing, and what I've been refusing to hear. — Halda",
-      "requires": { "session": "s1", "flagsAll": [], "flagsAny": [], "notFlags": [], "minTrust": null, "maxTrust": null },
+      "requires": {
+        "session": "s1",
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
       "start": "n1",
       "nodes": {
         "n1": {
@@ -286,7 +410,11 @@
           "text": "Halda and Wren come in together and sit at opposite ends of the table. Wren has asked that their uncle Doran, a guild joiner, sit beside them. Halda isn't sure her brother belongs in family business; Doran waits by the door with his cap in his hands, ready to leave if he is not welcome.",
           "textVariants": [
             {
-              "when": { "flagsAll": ["agreements_for_talking"] },
+              "when": {
+                "flagsAll": [
+                  "agreements_for_talking"
+                ]
+              },
               "text": "The table is laid for four, as agreed last time: Halda, Wren, and Uncle Doran beside Wren. Halda keeps glancing at the chair she had imagined for Doran by the door, but she came, and she stayed. Nobody has raised their voice yet."
             }
           ],
@@ -296,8 +424,13 @@
               "quality": "best",
               "score": 4,
               "method": "Mediation contracting and ground rules",
-              "effects": { "trust": 5, "needs": 4 },
-              "setFlags": ["family_talk_rules"],
+              "effects": {
+                "trust": 5,
+                "needs": 4
+              },
+              "setFlags": [
+                "family_talk_rules"
+              ],
               "feedback": "Clear, negotiated ground rules create psychological safety for direct dialogue, especially when the topic has been a source of conflict.",
               "next": "n2"
             },
@@ -306,9 +439,20 @@
               "quality": "best",
               "score": 5,
               "method": "Network meeting opening and joining",
-              "effects": { "trust": 5, "needs": 4, "motivation": 4, "resources": 3 },
-              "setFlags": ["family_talk_rules"],
-              "when": { "flagsAll": ["agreements_for_talking"] },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 4,
+                "resources": 3
+              },
+              "setFlags": [
+                "family_talk_rules"
+              ],
+              "when": {
+                "flagsAll": [
+                  "agreements_for_talking"
+                ]
+              },
               "feedback": "Recognising the agreed invitation and asking each person for a purpose gives everyone ownership of the meeting and reinforces the contracting done last time.",
               "next": "n2"
             },
@@ -317,7 +461,11 @@
               "quality": "good",
               "score": 3,
               "method": "Network member role clarification",
-              "effects": { "trust": 2, "needs": 2, "resources": 4 },
+              "effects": {
+                "trust": 2,
+                "needs": 2,
+                "resources": 4
+              },
               "feedback": "Clarifying a network member's role prevents him from becoming a second advocate or judge and helps Halda feel safer with his presence.",
               "next": "n2"
             },
@@ -326,7 +474,11 @@
               "quality": "mixed",
               "score": 1,
               "method": "Positions-first debate format",
-              "effects": { "trust": -2, "needs": -1, "risk": 1 },
+              "effects": {
+                "trust": -2,
+                "needs": -1,
+                "risk": 1
+              },
               "feedback": "Structured debate invites each side to perform its position and dig in. Mediation works from interests and needs behind positions, not from competing lists.",
               "next": "n2"
             },
@@ -335,7 +487,11 @@
               "quality": "mixed",
               "score": 1,
               "method": "Formalising grievance / escalating conflict",
-              "effects": { "trust": -3, "needs": -1, "risk": 2 },
+              "effects": {
+                "trust": -3,
+                "needs": -1,
+                "risk": 2
+              },
               "feedback": "Grievance lists formalise blame and make the conversation about winning. A network meeting needs rules that protect listening, not courtroom speeches.",
               "next": "n2"
             }
@@ -346,7 +502,11 @@
           "text": "I'm not dropping out, Mum. I'll finish this year's guild exams — I got top marks in materials. Then I'd like to study lamps and sound as well. Both. I'm not throwing you away.",
           "textVariants": [
             {
-              "when": { "flagsAll": ["heard_wren_dream"] },
+              "when": {
+                "flagsAll": [
+                  "heard_wren_dream"
+                ]
+              },
               "text": "Wren sets a little glass lamp on the table and lights it. A clear, low note rings out. 'I'm not dropping out, Mum,' Wren says. 'I'll finish this year's guild exams — I got top marks in materials. Then I want to study lamps and sound as well. Both.'"
             }
           ],
@@ -356,8 +516,14 @@
               "quality": "best",
               "score": 5,
               "method": "Mediation: reflecting and reframing positions into interests",
-              "effects": { "trust": 5, "needs": 5, "motivation": 4 },
-              "setFlags": ["wren_spoke_directly"],
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "motivation": 4
+              },
+              "setFlags": [
+                "wren_spoke_directly"
+              ],
               "feedback": "Reframing 'both' as a bridge makes the young person's position visible to the parent and moves the conflict away from an either/or fight.",
               "next": "n3"
             },
@@ -366,7 +532,10 @@
               "quality": "good",
               "score": 4,
               "method": "Mediation: looping and checking understanding",
-              "effects": { "trust": 4, "needs": 4 },
+              "effects": {
+                "trust": 4,
+                "needs": 4
+              },
               "feedback": "Looping slows the exchange and asks the parent to reflect back what she heard, which catches misperceptions before they harden.",
               "next": "n3"
             },
@@ -375,9 +544,19 @@
               "quality": "best",
               "score": 5,
               "method": "Empathic attunement and direct dialogue",
-              "effects": { "trust": 5, "needs": 5, "motivation": 4 },
-              "setFlags": ["wren_spoke_directly"],
-              "when": { "flagsAll": ["heard_wren_dream"] },
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "motivation": 4
+              },
+              "setFlags": [
+                "wren_spoke_directly"
+              ],
+              "when": {
+                "flagsAll": [
+                  "heard_wren_dream"
+                ]
+              },
               "feedback": "Because you know what the lamp means to Wren from the first session, inviting them to tell Halda directly puts the young person's own voice, not the worker's summary, at the centre.",
               "next": "n3"
             },
@@ -386,7 +565,11 @@
               "quality": "mixed",
               "score": 1,
               "method": "Speaking for the young person / distorting their position",
-              "effects": { "trust": -3, "needs": -2, "risk": 1 },
+              "effects": {
+                "trust": -3,
+                "needs": -2,
+                "risk": 1
+              },
               "feedback": "Wren said 'both', not 'guild school doesn't suit me'. Speaking for them distorts their voice, robs them of agency and confirms Halda's fear that outsiders will take Wren away.",
               "next": "n3"
             },
@@ -395,7 +578,11 @@
               "quality": "harmful",
               "score": -3,
               "method": "Minimising the young person's commitment",
-              "effects": { "trust": -5, "needs": -3, "risk": 3 },
+              "effects": {
+                "trust": -5,
+                "needs": -3,
+                "risk": 3
+              },
               "feedback": "Calling Wren's craft 'a phase' dismisses their serious engagement and tells both family members that the worker does not take the young person's hopes seriously.",
               "next": "n3"
             }
@@ -406,7 +593,11 @@
           "text": "Both? Nobody said both. I thought — the studio teacher sent a note saying you'd missed three lamp-craft lessons, and I assumed you wanted to leave us entirely. If you finish your exams... I'd have to ask the guild what that looks like. And my father's voice would still be in my ear, saying I've let you slip out of the wall.",
           "textVariants": [
             {
-              "when": { "flagsAll": ["core_voice_acknowledged"] },
+              "when": {
+                "flagsAll": [
+                  "core_voice_acknowledged"
+                ]
+              },
               "text": "Both? Nobody said both. I thought you meant leaving, Wren. And I've been listening to my father's voice on the mantel more than to you. If you finish your exams... I'd still be afraid of what the guild says. But perhaps I've been more worried about what the core would say than about what you need."
             }
           ],
@@ -416,8 +607,14 @@
               "quality": "best",
               "score": 5,
               "method": "Narrative externalisation and preference questioning",
-              "effects": { "trust": 6, "needs": 5, "motivation": 4 },
-              "setFlags": ["halda_loosened_grip"],
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "motivation": 4
+              },
+              "setFlags": [
+                "halda_loosened_grip"
+              ],
               "feedback": "Separating the internalised judgement from Halda's own care lets her speak from her preferred values as a mother, without denying her father.",
               "next": "end"
             },
@@ -426,9 +623,20 @@
               "quality": "best",
               "score": 4,
               "method": "Mediation: partial agreement and suspended decision",
-              "effects": { "trust": 4, "needs": 5, "motivation": 4 },
-              "setFlags": ["halda_loosened_grip", "compromise_tested"],
-              "when": { "flagsAll": ["family_talk_rules"] },
+              "effects": {
+                "trust": 4,
+                "needs": 5,
+                "motivation": 4
+              },
+              "setFlags": [
+                "halda_loosened_grip",
+                "compromise_tested"
+              ],
+              "when": {
+                "flagsAll": [
+                  "family_talk_rules"
+                ]
+              },
               "feedback": "Using the agreed ground rules and proposing a small, time-limited experiment lowers the stakes and gives both people a face-saving way forward.",
               "next": "end"
             },
@@ -437,8 +645,14 @@
               "quality": "good",
               "score": 4,
               "method": "Direct dialogue facilitation",
-              "effects": { "trust": 4, "needs": 4, "motivation": 3 },
-              "setFlags": ["wren_spoke_directly"],
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "motivation": 3
+              },
+              "setFlags": [
+                "wren_spoke_directly"
+              ],
               "feedback": "Keeping the dialogue between family members rather than through the worker strengthens their capacity to talk without a referee.",
               "next": "end"
             },
@@ -447,7 +661,11 @@
               "quality": "good",
               "score": 3,
               "method": "Network resource mobilisation",
-              "effects": { "trust": 3, "needs": 3, "resources": 4 },
+              "effects": {
+                "trust": 3,
+                "needs": 3,
+                "resources": 4
+              },
               "feedback": "Inviting Doran's practical perspective draws on a trusted network member, though it must not let him replace Halda or Wren as the decision-makers.",
               "next": "end"
             },
@@ -456,7 +674,11 @@
               "quality": "harmful",
               "score": -3,
               "method": "Ultimatum / forcing a decision",
-              "effects": { "trust": -5, "needs": -3, "risk": 3 },
+              "effects": {
+                "trust": -5,
+                "needs": -3,
+                "risk": 3
+              },
               "feedback": "Ultimatums and forced decisions destroy the mediation alliance. Halda needs room to move from fear to flexibility, and Wren needs her genuine consent, not a cornered yes.",
               "next": "end"
             }
@@ -481,25 +703,53 @@
       },
       "documentation": {
         "bio": {
-          "observations": ["bio_obs_growth_change"],
+          "observations": [
+            "bio_obs_growth_change"
+          ],
           "needs": [],
           "protective": [],
           "risks": [],
           "planned": []
         },
         "psych": {
-          "observations": ["psy_obs_anxiety_worry", "psy_obs_hope_insight"],
-          "needs": ["psy_need_emotional_support", "psy_need_empowerment"],
-          "protective": ["psy_pro_values", "psy_pro_insight", "psy_pro_hope"],
+          "observations": [
+            "psy_obs_anxiety_worry",
+            "psy_obs_hope_insight"
+          ],
+          "needs": [
+            "psy_need_emotional_support",
+            "psy_need_empowerment"
+          ],
+          "protective": [
+            "psy_pro_values",
+            "psy_pro_insight",
+            "psy_pro_hope"
+          ],
           "risks": [],
-          "planned": ["psy_plan_psychoeducation"]
+          "planned": [
+            "psy_plan_psychoeducation"
+          ]
         },
         "social": {
-          "observations": ["soc_obs_family_conflict", "soc_obs_school_attendance"],
-          "needs": ["soc_need_family_mediation", "soc_need_network_building"],
-          "protective": ["soc_pro_family_support", "soc_pro_school_engagement", "soc_pro_friends"],
-          "risks": ["soc_risk_family_breakdown"],
-          "planned": ["soc_plan_family_mediation"]
+          "observations": [
+            "soc_obs_family_conflict",
+            "soc_obs_school_attendance"
+          ],
+          "needs": [
+            "soc_need_family_mediation",
+            "soc_need_network_building"
+          ],
+          "protective": [
+            "soc_pro_family_support",
+            "soc_pro_school_engagement",
+            "soc_pro_friends"
+          ],
+          "risks": [
+            "soc_risk_family_breakdown"
+          ],
+          "planned": [
+            "soc_plan_family_mediation"
+          ]
         },
         "feedback": "The mediated conversation shows family conflict and a school-attendance concern (missed lamp-craft studio lessons) alongside hope, insight and values on both sides. Needs are family mediation, emotional support, empowerment and network building including Doran; protective factors are family support and school engagement. The plan is to continue family mediation, with psychoeducation where helpful, and move towards a written agreement."
       }
@@ -509,10 +759,17 @@
       "visit": 3,
       "title": "Return: One term, two worlds",
       "kind": "return",
-      "durationMin": 60,
+      "durationMin": 30,
       "summary": "The family drafts a one-term trial agreement, reframes the ancestor core's role and books a review.",
       "requestMessage": "Wren has drawn up a timetable on foundry paper. I've rung the guild registrar — she was less stiff than I feared. I want to bring the plan and talk about what to do about my father's core before we sign anything. — Halda",
-      "requires": { "session": "s2", "flagsAll": [], "flagsAny": [], "notFlags": [], "minTrust": null, "maxTrust": null },
+      "requires": {
+        "session": "s2",
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
       "start": "n1",
       "nodes": {
         "n1": {
@@ -520,11 +777,19 @@
           "text": "Wren arrives with a plan sketched on foundry paper: finish the guild exams first, then ask the Lantern Hall about shared lessons for one term. Halda hasn't rung the registrar yet. 'The core says a Coalsong doesn't leave,' she says. 'I still don't know if that voice is my father or me.'",
           "textVariants": [
             {
-              "when": { "flagsAll": ["halda_loosened_grip"] },
+              "when": {
+                "flagsAll": [
+                  "halda_loosened_grip"
+                ]
+              },
               "text": "Wren has sketched a timetable on foundry paper: finish guild exams, one term of shared lessons with the Lantern Hall, and one guild studio each week. Halda has actually rung the guild registrar, who was surprisingly open. She says the core on the mantel went very quiet when she hung up the receiver."
             },
             {
-              "when": { "flagsAll": ["compromise_tested"] },
+              "when": {
+                "flagsAll": [
+                  "compromise_tested"
+                ]
+              },
               "text": "Wren has written a plan on foundry paper: guild exams first, a one-term shared timetable with the Lantern Hall, one guild studio each week. Halda has told the registrar the outline and is waiting for a reply. It is more than she could say a month ago."
             }
           ],
@@ -534,7 +799,11 @@
               "quality": "best",
               "score": 5,
               "method": "Solution-focused consensus building and affirmation",
-              "effects": { "trust": 6, "needs": 5, "motivation": 5 },
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "motivation": 5
+              },
               "feedback": "Crediting the family for the plan reinforces their agency and keeps the worker from becoming the author of their solution.",
               "next": "n2"
             },
@@ -543,8 +812,14 @@
               "quality": "best",
               "score": 4,
               "method": "Task-centred family contracting",
-              "effects": { "trust": 4, "needs": 5, "resources": 4 },
-              "setFlags": ["family_agreement_drafted"],
+              "effects": {
+                "trust": 4,
+                "needs": 5,
+                "resources": 4
+              },
+              "setFlags": [
+                "family_agreement_drafted"
+              ],
               "feedback": "Writing a clear contract with mutual expectations and a review date turns a hopeful conversation into a shared task with accountability on both sides.",
               "next": "n2"
             },
@@ -553,9 +828,18 @@
               "quality": "good",
               "score": 4,
               "method": "Mediation: reality-testing the agreement",
-              "effects": { "trust": 4, "needs": 4 },
-              "setFlags": ["family_agreement_drafted"],
-              "when": { "flagsAll": ["compromise_tested"] },
+              "effects": {
+                "trust": 4,
+                "needs": 4
+              },
+              "setFlags": [
+                "family_agreement_drafted"
+              ],
+              "when": {
+                "flagsAll": [
+                  "compromise_tested"
+                ]
+              },
               "feedback": "Checking that both still own the compromise guards against a superficial yes and confirms consent before the agreement is written.",
               "next": "n2"
             },
@@ -564,8 +848,16 @@
               "quality": "good",
               "score": 4,
               "method": "Direct dialogue and self-determination",
-              "effects": { "trust": 4, "needs": 4, "motivation": 3 },
-              "when": { "flagsAll": ["wren_spoke_directly"] },
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "motivation": 3
+              },
+              "when": {
+                "flagsAll": [
+                  "wren_spoke_directly"
+                ]
+              },
               "feedback": "Returning the floor to Wren before signing ensures the young person's consent is informed and their voice is not lost in the adults' planning.",
               "next": "n2"
             },
@@ -574,7 +866,11 @@
               "quality": "poor",
               "score": -2,
               "method": "Deciding for the family",
-              "effects": { "trust": -4, "needs": -3, "motivation": -3 },
+              "effects": {
+                "trust": -4,
+                "needs": -3,
+                "motivation": -3
+              },
               "feedback": "Prescribing the solution and assigning an apology takes the decision away from the family. It also discards the 'both' plan they have built themselves.",
               "next": "n2"
             }
@@ -589,8 +885,15 @@
               "quality": "best",
               "score": 5,
               "method": "Narrative therapy: re-authoring the ancestor core's role",
-              "effects": { "trust": 5, "needs": 6, "motivation": 4 },
-              "setFlags": ["core_voice_acknowledged", "mantel_ritual_planned"],
+              "effects": {
+                "trust": 5,
+                "needs": 6,
+                "motivation": 4
+              },
+              "setFlags": [
+                "core_voice_acknowledged",
+                "mantel_ritual_planned"
+              ],
               "feedback": "Re-authoring keeps the ancestor core and its counsel present while changing its role from judge to witness, an approach that fits the family's culture rather than rejecting it.",
               "next": "n3"
             },
@@ -599,8 +902,14 @@
               "quality": "good",
               "score": 4,
               "method": "Psychoeducation: putting inherited judgement in context",
-              "effects": { "trust": 4, "needs": 5, "motivation": 3 },
-              "setFlags": ["core_voice_acknowledged"],
+              "effects": {
+                "trust": 4,
+                "needs": 5,
+                "motivation": 3
+              },
+              "setFlags": [
+                "core_voice_acknowledged"
+              ],
               "feedback": "This normalises the strength of inherited voices under stress and offers a thoughtful relationship to the core without dismissing it.",
               "next": "n3"
             },
@@ -609,8 +918,14 @@
               "quality": "best",
               "score": 4,
               "method": "Family ritual and reframing the ancestor's blessing",
-              "effects": { "trust": 4, "needs": 5, "motivation": 4 },
-              "setFlags": ["mantel_ritual_planned"],
+              "effects": {
+                "trust": 4,
+                "needs": 5,
+                "motivation": 4
+              },
+              "setFlags": [
+                "mantel_ritual_planned"
+              ],
               "feedback": "A small shared ritual joins the old and new worlds symbolically and gives the family a concrete way to talk with, not only under, their ancestor's voice.",
               "next": "n3"
             },
@@ -619,9 +934,19 @@
               "quality": "good",
               "score": 4,
               "method": "Externalising conversations: sorting the voices",
-              "effects": { "trust": 4, "needs": 5, "motivation": 3 },
-              "setFlags": ["mantel_ritual_planned"],
-              "when": { "flagsAll": ["core_voice_acknowledged"] },
+              "effects": {
+                "trust": 4,
+                "needs": 5,
+                "motivation": 3
+              },
+              "setFlags": [
+                "mantel_ritual_planned"
+              ],
+              "when": {
+                "flagsAll": [
+                  "core_voice_acknowledged"
+                ]
+              },
               "feedback": "Building on the earlier externalising work, this question helps the family keep the heritage they value while refusing fear disguised as tradition.",
               "next": "n3"
             },
@@ -630,7 +955,10 @@
               "quality": "mixed",
               "score": 1,
               "method": "Dismissive solution",
-              "effects": { "trust": -3, "needs": -2 },
+              "effects": {
+                "trust": -3,
+                "needs": -2
+              },
               "feedback": "Covering the core ignores a real cultural and emotional presence in the family and teaches nobody how to relate to it differently.",
               "next": "n3"
             }
@@ -645,9 +973,19 @@
               "quality": "good",
               "score": 4,
               "method": "Task-centred contract review and contingency planning",
-              "effects": { "trust": 4, "needs": 5, "resources": 4 },
-              "setFlags": ["review_booked"],
-              "when": { "flagsAll": ["family_agreement_drafted"] },
+              "effects": {
+                "trust": 4,
+                "needs": 5,
+                "resources": 4
+              },
+              "setFlags": [
+                "review_booked"
+              ],
+              "when": {
+                "flagsAll": [
+                  "family_agreement_drafted"
+                ]
+              },
               "feedback": "Building review logistics and contingency plans into the written contract makes it durable and fair to both parties.",
               "next": "end"
             },
@@ -656,8 +994,15 @@
               "quality": "best",
               "score": 5,
               "method": "Empowerment and step-down planning",
-              "effects": { "trust": 6, "needs": 5, "motivation": 4, "resources": 4 },
-              "setFlags": ["review_booked"],
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "motivation": 4,
+                "resources": 4
+              },
+              "setFlags": [
+                "review_booked"
+              ],
               "feedback": "Booking the review and planning the worker's step-back transfers ownership to the family and keeps the school network accountable.",
               "next": "end"
             },
@@ -666,8 +1011,15 @@
               "quality": "good",
               "score": 4,
               "method": "Ritual follow-through",
-              "effects": { "trust": 4, "needs": 4 },
-              "when": { "flagsAll": ["mantel_ritual_planned"] },
+              "effects": {
+                "trust": 4,
+                "needs": 4
+              },
+              "when": {
+                "flagsAll": [
+                  "mantel_ritual_planned"
+                ]
+              },
               "feedback": "Deciding who will lead the new ritual makes it more likely to happen and keeps the family's re-authored relationship with the core alive.",
               "next": "end"
             },
@@ -676,7 +1028,11 @@
               "quality": "good",
               "score": 4,
               "method": "Relapse prevention for family conflict",
-              "effects": { "trust": 3, "needs": 4, "risk": -2 },
+              "effects": {
+                "trust": 3,
+                "needs": 4,
+                "risk": -2
+              },
               "feedback": "Anticipating setbacks and scripting alternative responses reduces the chance that a normal conflict turns into a family breakdown.",
               "next": "end"
             },
@@ -685,7 +1041,11 @@
               "quality": "poor",
               "score": -2,
               "method": "Self-aggrandising and overclaiming",
-              "effects": { "trust": -3, "needs": -2, "reputation": -1 },
+              "effects": {
+                "trust": -3,
+                "needs": -2,
+                "reputation": -1
+              },
               "feedback": "Overstating the worker's role and using fear undermines the family's own agency and the gains they have made themselves.",
               "next": "end"
             }
@@ -710,25 +1070,52 @@
       },
       "documentation": {
         "bio": {
-          "observations": ["bio_obs_growth_change"],
+          "observations": [
+            "bio_obs_growth_change"
+          ],
           "needs": [],
           "protective": [],
           "risks": [],
           "planned": []
         },
         "psych": {
-          "observations": ["psy_obs_hope_insight"],
-          "needs": ["psy_need_identity_exploration", "psy_need_empowerment"],
-          "protective": ["psy_pro_hope", "psy_pro_values", "psy_pro_insight", "psy_pro_resilience"],
+          "observations": [
+            "psy_obs_hope_insight"
+          ],
+          "needs": [
+            "psy_need_identity_exploration",
+            "psy_need_empowerment"
+          ],
+          "protective": [
+            "psy_pro_hope",
+            "psy_pro_values",
+            "psy_pro_insight",
+            "psy_pro_resilience"
+          ],
           "risks": [],
-          "planned": ["psy_plan_empowerment_plan", "psy_plan_grief_work"]
+          "planned": [
+            "psy_plan_empowerment_plan",
+            "psy_plan_grief_work"
+          ]
         },
         "social": {
-          "observations": ["soc_obs_support_network"],
-          "needs": ["soc_need_school_support", "soc_need_network_building"],
-          "protective": ["soc_pro_family_support", "soc_pro_school_engagement", "soc_pro_culture"],
+          "observations": [
+            "soc_obs_support_network"
+          ],
+          "needs": [
+            "soc_need_school_support",
+            "soc_need_network_building"
+          ],
+          "protective": [
+            "soc_pro_family_support",
+            "soc_pro_school_engagement",
+            "soc_pro_culture"
+          ],
           "risks": [],
-          "planned": ["soc_plan_school_meeting", "soc_plan_followup"]
+          "planned": [
+            "soc_plan_school_meeting",
+            "soc_plan_followup"
+          ]
         },
         "feedback": "The final session records growth and developmental transition, with hope, insight, values and resilience as protective. The family agreement, the re-authored role of the ancestor core and the school-network links require support from the guild school and the Lantern Hall at the term review; ongoing grief work for Halda and follow-up are planned, with no acute risks recorded."
       }

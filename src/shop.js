@@ -3,6 +3,7 @@
 import { renderCreature, renderShip, esc } from './art.js';
 import { sfx } from './audio.js';
 import { zikiIcon, toast } from './ui.js';
+import { t } from './i18n.js';
 
 const SLOT_LABELS = {
   eyes: 'Eyes',
@@ -40,16 +41,16 @@ export function renderShopTab(container, ctx, notifyChange = null) {
       <div class="shop-app">
         <header class="shop-head">
           <div>
-            <span class="eyebrow">Prismara Bazaar · Mail-order catalogue</span>
-            <h2>Cosmetics shop</h2>
-            <p>Spend the ziki you earn from careful casework and good records. Every purchase is yours to wear or bolt onto the <em>Good Listener</em>.</p>
+            <span class="eyebrow">${t('Prismara Bazaar · Mail-order catalogue')}</span>
+            <h2>${t('Cosmetics shop')}</h2>
+            <p>${t('Spend the ziki you earn from careful casework and good records. Every purchase is yours to wear or bolt onto the <em>Good Listener</em>.')}</p>
           </div>
-          <div class="shop-wallet"><span>Your ziki</span><strong>${zikiIcon()} ${ziki}</strong><small>${ownedCount} / ${items.length} owned</small></div>
+          <div class="shop-wallet"><span>${t('Your ziki')}</span><strong>${zikiIcon()} ${ziki}</strong><small>${t('{owned} / {total} owned', { owned: ownedCount, total: items.length })}</small></div>
         </header>
         <div class="shop-filters">
-          <button class="filter-chip ${filter === 'all' ? 'active' : ''}" data-filter="all">All items</button>
-          <button class="filter-chip ${filter === 'creature' ? 'active' : ''}" data-filter="creature">Creature</button>
-          <button class="filter-chip ${filter === 'ship' ? 'active' : ''}" data-filter="ship">Ship</button>
+          <button class="filter-chip ${filter === 'all' ? 'active' : ''}" data-filter="all">${t('All items')}</button>
+          <button class="filter-chip ${filter === 'creature' ? 'active' : ''}" data-filter="creature">${t('Creature')}</button>
+          <button class="filter-chip ${filter === 'ship' ? 'active' : ''}" data-filter="ship">${t('Ship')}</button>
         </div>
         <div class="shop-grid">
           ${filtered.map((item) => {
@@ -59,17 +60,17 @@ export function renderShopTab(container, ctx, notifyChange = null) {
             let action = '';
             if (owned) {
               if (equipped) {
-                action = `<span class="shop-equipped">${item.target === 'ship' && item.slot === 'paint' ? 'Currently painted' : item.target === 'ship' ? 'Installed' : 'Wearing'}</span>${(item.slot === 'clothes' || item.slot === 'accessory') ? `<button class="btn btn-ghost btn-small shop-btn" data-unequip="${item.id}">Take off</button>` : ''}`;
+                action = `<span class="shop-equipped">${item.target === 'ship' && item.slot === 'paint' ? t('Currently painted') : item.target === 'ship' ? t('Installed') : t('Wearing')}</span>${(item.slot === 'clothes' || item.slot === 'accessory') ? `<button class="btn btn-ghost btn-small shop-btn" data-unequip="${item.id}">${t('Take off')}</button>` : ''}`;
               } else {
-                action = `<button class="btn btn-primary btn-small shop-btn" data-equip="${item.id}">${item.target === 'ship' ? 'Apply' : 'Wear'}</button>`;
+                action = `<button class="btn btn-primary btn-small shop-btn" data-equip="${item.id}">${item.target === 'ship' ? t('Apply') : t('Wear')}</button>`;
               }
             } else {
-              action = `<button class="btn btn-primary btn-small shop-btn" data-buy="${item.id}" ${canAfford ? '' : 'disabled'}>Buy · ${zikiIcon()} ${item.price}</button>${canAfford ? '' : '<small class="shop-short">Not enough ziki yet — try a few more sessions or quiz rounds.</small>'}`;
+              action = `<button class="btn btn-primary btn-small shop-btn" data-buy="${item.id}" ${canAfford ? '' : 'disabled'}>${t('Buy · {price}', { price: `${zikiIcon()} ${item.price}` })}</button>${canAfford ? '' : `<small class="shop-short">${t('Not enough ziki yet — try a few more sessions or quiz rounds.')}</small>`}`;
             }
             return `<article class="shop-card ${owned ? 'owned' : ''} ${equipped ? 'equipped' : ''}" data-target="${item.target}">
               <div class="shop-preview">${previewFor(item)}</div>
               <div class="shop-card-body">
-                <div class="shop-card-meta"><span class="pill pill-soft">${item.target === 'ship' ? 'Ship' : 'Creature'} · ${SLOT_LABELS[item.slot] || item.slot}</span>${owned ? '<span class="pill pill-ok">Owned</span>' : ''}</div>
+                <div class="shop-card-meta"><span class="pill pill-soft">${item.target === 'ship' ? t('Ship') : t('Creature')} · ${t(SLOT_LABELS[item.slot] || item.slot)}</span>${owned ? `<span class="pill pill-ok">${t('Owned')}</span>` : ''}</div>
                 <h3>${esc(item.name)}</h3>
                 <p>${esc(item.description)}</p>
                 <div class="shop-card-foot">${action}</div>
@@ -112,14 +113,14 @@ export function renderShopTab(container, ctx, notifyChange = null) {
     if (!item || state.ownedCosmetics.includes(id)) return;
     if ((state.ziki || 0) < item.price) {
       sfx('error');
-      toast('Not enough ziki for that yet.', { type: 'warn' });
+      toast(t('Not enough ziki for that yet.'), { type: 'warn' });
       return;
     }
     state.ziki -= item.price;
     state.ownedCosmetics.push(item.id);
     equipItem(item);
     sfx('buy');
-    toast(`${item.name} purchased and equipped!`, { type: 'success' });
+    toast(t('{name} purchased and equipped!', { name: esc(item.name) }), { type: 'success' });
     afterChange();
     render();
   }
@@ -129,7 +130,7 @@ export function renderShopTab(container, ctx, notifyChange = null) {
     if (!item || !state.ownedCosmetics.includes(id)) return;
     equipItem(item);
     sfx('select');
-    toast(`${item.name} equipped.`, { type: 'success' });
+    toast(t('{name} equipped.', { name: esc(item.name) }), { type: 'success' });
     afterChange();
     render();
   }

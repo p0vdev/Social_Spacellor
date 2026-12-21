@@ -58,8 +58,24 @@
       "Willingness to be challenged and to examine her own part"
     ]
   },
-  "hidden": { "trust": 30, "needs": 50, "risk": 62, "motivation": 48, "resources": 66 },
-  "methods": ["Confidential contracting", "Motivational interviewing and values clarification", "Psychoeducation on leadership exhaustion", "Narrative externalisation", "Self-compassion", "Solution-focused reframing", "Stakeholder mapping", "Mediation design", "Negotiation support"],
+  "hidden": {
+    "trust": 30,
+    "needs": 50,
+    "risk": 62,
+    "motivation": 48,
+    "resources": 66
+  },
+  "methods": [
+    "Confidential contracting",
+    "Motivational interviewing and values clarification",
+    "Psychoeducation on leadership exhaustion",
+    "Narrative externalisation",
+    "Self-compassion",
+    "Solution-focused reframing",
+    "Stakeholder mapping",
+    "Mediation design",
+    "Negotiation support"
+  ],
   "political": {
     "isLeader": true,
     "stakes": "Whether Ferrosol adopts the Foundry Safety Pact — binding safety standards, independent inspection, and guild-funded recovery support for emberbrew — or whether guild hardliners carry the day and the wall around the foundries stays closed. Brenna Kol's stance can calm or inflame the guild–Reform Front conflict across the planet."
@@ -70,10 +86,17 @@
       "visit": 1,
       "title": "First meeting: The Marshal's private hour",
       "kind": "initial",
-      "durationMin": 60,
+      "durationMin": 30,
       "summary": "Brenna comes privately, exhausted and ambivalent, to say aloud what she cannot say in the Guild Hall.",
       "requestMessage": "Spacellor — I'm told you keep counsel without reporting it to anyone's hall. Good. I have held Ferrosol's forges together for nineteen years and I have never asked anyone how to carry them. The Foundry Safety Pact goes before the Guild Assembly in three days. Half my guild masters call it treason. Some nights I think it's the only thing that will keep us standing. I need an hour where I can say both sentences aloud. — Brenna Kol, Forge-Marshal",
-      "requires": { "session": null, "flagsAll": [], "flagsAny": [], "notFlags": [], "minTrust": null, "maxTrust": null },
+      "requires": {
+        "session": null,
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
       "start": "n1",
       "nodes": {
         "n1": {
@@ -85,8 +108,15 @@
               "quality": "best",
               "score": 5,
               "method": "Reflecting ambivalence and transparent confidentiality contracting",
-              "effects": { "trust": 8, "needs": 5, "motivation": 3, "tension": -2 },
-              "setFlags": ["confidential_space_trusted"],
+              "effects": {
+                "trust": 8,
+                "needs": 5,
+                "motivation": 3,
+                "tension": -2
+              },
+              "setFlags": [
+                "confidential_space_trusted"
+              ],
               "feedback": "Naming both sides of her dilemma and clearly stating the limits of confidentiality creates a trustworthy container. For a leader who cannot be seen to waver, the transparency is itself a relief.",
               "next": "n2"
             },
@@ -95,8 +125,14 @@
               "quality": "best",
               "score": 4,
               "method": "Open questions and life-history exploration",
-              "effects": { "trust": 6, "needs": 4, "motivation": 3 },
-              "setFlags": ["guild_loyalty_owned"],
+              "effects": {
+                "trust": 6,
+                "needs": 4,
+                "motivation": 3
+              },
+              "setFlags": [
+                "guild_loyalty_owned"
+              ],
               "feedback": "Exploring the meaning and cost of her loyalty helps Brenna hear her own story rather than defend a position; it is a sound opening when she is not yet ready to name the dilemma directly.",
               "next": "n2"
             },
@@ -105,7 +141,11 @@
               "quality": "good",
               "score": 4,
               "method": "Empathic exploration of grief and fear",
-              "effects": { "trust": 5, "needs": 5, "motivation": 2 },
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "motivation": 2
+              },
               "feedback": "This gently touches the grief beneath her political dilemma. It can deepen quickly, so it calls for care and pacing in a first meeting.",
               "next": "n2"
             },
@@ -114,7 +154,10 @@
               "quality": "mixed",
               "score": 1,
               "method": "Flattery that reinforces self-sacrifice",
-              "effects": { "trust": 1, "needs": -1 },
+              "effects": {
+                "trust": 1,
+                "needs": -1
+              },
               "feedback": "Idealising her sacrifice feels affirming, but it reinforces the identity of endless giving that keeps her exhausted and silent about her own needs.",
               "next": "n2"
             },
@@ -123,7 +166,12 @@
               "quality": "mixed",
               "score": 1,
               "method": "Premature problem-solving and campaign tactics",
-              "effects": { "trust": -2, "needs": -1, "motivation": -1, "tension": 1 },
+              "effects": {
+                "trust": -2,
+                "needs": -1,
+                "motivation": -1,
+                "tension": 1
+              },
               "feedback": "Brenna has not said what she wants, only that she is torn. Jumping to tactics treats her as a tool of a policy outcome, skips her exhaustion and pushes a side before she owns it.",
               "next": "n2"
             }
@@ -138,8 +186,14 @@
               "quality": "best",
               "score": 4,
               "method": "Reflecting feeling and summarising",
-              "effects": { "trust": 6, "needs": 5, "tension": -2 },
-              "setFlags": ["guild_loyalty_owned"],
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "tension": -2
+              },
+              "setFlags": [
+                "guild_loyalty_owned"
+              ],
               "feedback": "Summarising the loss and the double edge of the wall helps Brenna feel deeply understood and names the isolation without blaming her.",
               "next": "n3"
             },
@@ -148,8 +202,15 @@
               "quality": "best",
               "score": 4,
               "method": "Psychoeducation and normalising leadership exhaustion",
-              "effects": { "trust": 4, "needs": 6, "motivation": 3, "tension": -1 },
-              "setFlags": ["named_exhaustion"],
+              "effects": {
+                "trust": 4,
+                "needs": 6,
+                "motivation": 3,
+                "tension": -1
+              },
+              "setFlags": [
+                "named_exhaustion"
+              ],
               "feedback": "Normalising exhaustion as an occupational and moral strain, not a personal failing, reduces shame and opens a conversation about rest and support without diagnosing her.",
               "next": "n3"
             },
@@ -158,8 +219,15 @@
               "quality": "best",
               "score": 5,
               "method": "MI: values elicitation and perspective-taking",
-              "effects": { "trust": 6, "needs": 5, "motivation": 5, "tension": -1 },
-              "setFlags": ["guild_loyalty_owned"],
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "motivation": 5,
+                "tension": -1
+              },
+              "setFlags": [
+                "guild_loyalty_owned"
+              ],
               "feedback": "Asking what she would want for a single forge-hand connects the policy question to the guild loyalty she already holds, eliciting change talk from her own values rather than yours.",
               "next": "n3"
             },
@@ -168,7 +236,12 @@
               "quality": "harmful",
               "score": -4,
               "method": "Blame and confrontation",
-              "effects": { "trust": -8, "needs": -3, "motivation": -3, "tension": 3 },
+              "effects": {
+                "trust": -8,
+                "needs": -3,
+                "motivation": -3,
+                "tension": 3
+              },
               "feedback": "Shaming a leader who came voluntarily closes the door and confirms her fear that speaking honestly means being condemned. Confrontation is not the same as challenge, and here it would escalate rather than deepen the work.",
               "next": "n3"
             },
@@ -177,7 +250,12 @@
               "quality": "mixed",
               "score": 1,
               "method": "Partisan us-and-them confrontation",
-              "effects": { "trust": -5, "needs": -2, "tension": 3, "motivation": -2 },
+              "effects": {
+                "trust": -5,
+                "needs": -2,
+                "tension": 3,
+                "motivation": -2
+              },
               "feedback": "Even where it contains truth, a sweeping attack on her guild identity triggers defensiveness, alienates a proud Forge-Marshal and escalates the conflict she came to think through.",
               "next": "n3"
             }
@@ -192,7 +270,12 @@
               "quality": "best",
               "score": 5,
               "method": "Narrative externalisation of inherited loyalty",
-              "effects": { "trust": 7, "needs": 6, "motivation": 5, "tension": -2 },
+              "effects": {
+                "trust": 7,
+                "needs": 6,
+                "motivation": 5,
+                "tension": -2
+              },
               "feedback": "Separating the father's inherited voice from the present leadership decision frees Brenna from a false either/or between loyalty and safety, without dismissing her heritage.",
               "next": "end"
             },
@@ -201,7 +284,11 @@
               "quality": "good",
               "score": 4,
               "method": "Self-compassion and perspective shift",
-              "effects": { "trust": 4, "needs": 6, "tension": -1 },
+              "effects": {
+                "trust": 4,
+                "needs": 6,
+                "tension": -1
+              },
               "feedback": "The self-compassion question interrupts harsh self-judgement and accesses the fairness Brenna readily gives others, preparing her to extend it to herself.",
               "next": "end"
             },
@@ -210,8 +297,15 @@
               "quality": "best",
               "score": 4,
               "method": "Solution-focused reframing and political strategy",
-              "effects": { "trust": 4, "needs": 4, "motivation": 5, "tension": -2 },
-              "setFlags": ["political_agency_reframed"],
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "motivation": 5,
+                "tension": -2
+              },
+              "setFlags": [
+                "political_agency_reframed"
+              ],
               "feedback": "Reframing the Pact as something she can shape rather than only submit to restores agency and offers a constructive third position between surrender and resistance.",
               "next": "end"
             },
@@ -220,7 +314,10 @@
               "quality": "mixed",
               "score": -1,
               "method": "Dismissing fear with reassurance",
-              "effects": { "trust": -1, "needs": -2 },
+              "effects": {
+                "trust": -1,
+                "needs": -2
+              },
               "feedback": "Well-meant reassurance does not take her fear seriously. Brenna knows her guild masters and her own history; wishes will not change what the hardliners do, and she may trust you less for brushing her fear aside.",
               "next": "end"
             },
@@ -229,7 +326,12 @@
               "quality": "harmful",
               "score": -4,
               "method": "Confrontation and shaming",
-              "effects": { "trust": -8, "needs": -3, "tension": 3, "motivation": -3 },
+              "effects": {
+                "trust": -8,
+                "needs": -3,
+                "tension": 3,
+                "motivation": -3
+              },
               "feedback": "Accusing her of using her father as an excuse ignores her grief, her culture and the real political danger she faces. It invites defiance, not reflection.",
               "next": "end"
             }
@@ -254,24 +356,55 @@
       },
       "documentation": {
         "bio": {
-          "observations": ["bio_obs_sleep_disturbance", "bio_obs_low_energy"],
-          "needs": ["bio_need_sleep_routine"],
+          "observations": [
+            "bio_obs_sleep_disturbance",
+            "bio_obs_low_energy"
+          ],
+          "needs": [
+            "bio_need_sleep_routine"
+          ],
           "protective": [],
-          "risks": ["bio_risk_self_neglect"],
-          "planned": ["bio_plan_sleep_hygiene"]
+          "risks": [
+            "bio_risk_self_neglect"
+          ],
+          "planned": [
+            "bio_plan_sleep_hygiene"
+          ]
         },
         "psych": {
-          "observations": ["psy_obs_anxiety_worry", "psy_obs_grief_loss", "psy_obs_shame_self_blame"],
-          "needs": ["psy_need_emotional_support", "psy_need_identity_exploration"],
-          "protective": ["psy_pro_values"],
-          "risks": ["psy_risk_emotional_overwhelm"],
-          "planned": ["psy_plan_psychoeducation"]
+          "observations": [
+            "psy_obs_anxiety_worry",
+            "psy_obs_grief_loss",
+            "psy_obs_shame_self_blame"
+          ],
+          "needs": [
+            "psy_need_emotional_support",
+            "psy_need_identity_exploration"
+          ],
+          "protective": [
+            "psy_pro_values"
+          ],
+          "risks": [
+            "psy_risk_emotional_overwhelm"
+          ],
+          "planned": [
+            "psy_plan_psychoeducation"
+          ]
         },
         "social": {
-          "observations": ["soc_obs_work_study_stress", "soc_obs_legal_pressure"],
-          "needs": ["soc_need_network_building"],
-          "protective": ["soc_pro_culture"],
-          "risks": ["soc_risk_stigma"],
+          "observations": [
+            "soc_obs_work_study_stress",
+            "soc_obs_legal_pressure"
+          ],
+          "needs": [
+            "soc_need_network_building"
+          ],
+          "protective": [
+            "soc_pro_culture"
+          ],
+          "risks": [
+            "soc_risk_stigma"
+          ],
           "planned": []
         },
         "feedback": "The first meeting documents sleep disturbance, low energy and exhaustion alongside worry, grief for lost foundry hands and fear of being seen as a traitor. It records institutional pressure, work stress and stigma risk in the guild, with values as a protective factor. Confidential emotional support, identity exploration and psychoeducation on exhaustion are planned; no diagnosis is made."
@@ -282,10 +415,17 @@
       "visit": 2,
       "title": "Second meeting: The draft and the hardliners",
       "kind": "political",
-      "durationMin": 60,
+      "durationMin": 30,
       "summary": "Two days before the Assembly, Brenna brings the Pact and the hardliners' alternative, and weighs whom to meet.",
       "requestMessage": "The Pact is on my desk in full now, and the hardliners have put their own version beside it — guild wardens, voluntary fund, no outsiders — and want my signature before the Assembly sits. The clinic matron has written to me privately. Ysolde Marr has offered to meet without cameras. I need to decide whom I see, and what I say. — B.K.",
-      "requires": { "session": "s1", "flagsAll": [], "flagsAny": [], "notFlags": [], "minTrust": null, "maxTrust": null },
+      "requires": {
+        "session": "s1",
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
       "start": "n1",
       "nodes": {
         "n1": {
@@ -293,11 +433,19 @@
           "text": "Two days later, Brenna returns with a rolled copy of the draft under her arm and a stack of letters from guild masters. 'Here it is,' she says. 'The Foundry Safety Pact. Binding standards, independent inspectors, a guild-funded recovery fund for emberbrew with protected clinic leave. The hardliners have their own version — guild wardens, a voluntary fund, no outsiders. They want me to sign theirs before the Assembly sits. I haven't slept properly since we last spoke.'",
           "textVariants": [
             {
-              "when": { "flagsAll": ["guild_loyalty_owned"] },
+              "when": {
+                "flagsAll": [
+                  "guild_loyalty_owned"
+                ]
+              },
               "text": "'I keep thinking about what you asked,' Brenna says, unrolling the draft on the table. 'What Ferrosol asked of me, and what it cost. Well, here is what it is asking now. Binding standards, independent inspectors, a guild-funded recovery fund with protected clinic leave. The hardliners want me to sign their version instead — guild wardens, voluntary fund, no outsiders — before the Assembly sits.'"
             },
             {
-              "when": { "flagsAll": ["named_exhaustion"] },
+              "when": {
+                "flagsAll": [
+                  "named_exhaustion"
+                ]
+              },
               "text": "Brenna arrives with the draft under one arm and shadows under her visor. 'You asked me to name the exhaustion,' she says. 'I named it. To my aide. She nearly dropped the tea tray. Then I sat up all night with this.' She unrolls the Foundry Safety Pact: binding standards, independent inspectors, a recovery fund with protected clinic leave. 'The hardliners want me to sign their version — guild wardens, voluntary fund, no outsiders — before the Assembly sits.'"
             }
           ],
@@ -307,8 +455,15 @@
               "quality": "best",
               "score": 5,
               "method": "Task-centred analysis and cognitive reframing of threat",
-              "effects": { "trust": 5, "needs": 5, "motivation": 4, "tension": -2 },
-              "setFlags": ["pact_read_line_by_line"],
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "motivation": 4,
+                "tension": -2
+              },
+              "setFlags": [
+                "pact_read_line_by_line"
+              ],
               "feedback": "Breaking an abstract threat into specific clauses reduces polarised thinking and lets Brenna discover which parts of the Pact align with her guild values and which need amending.",
               "next": "n2"
             },
@@ -317,8 +472,17 @@
               "quality": "best",
               "score": 4,
               "method": "Exhaustion prevention and practical rest planning",
-              "effects": { "trust": 4, "needs": 6, "motivation": 3, "tension": -1 },
-              "when": { "flagsAll": ["named_exhaustion"] },
+              "effects": {
+                "trust": 4,
+                "needs": 6,
+                "motivation": 3,
+                "tension": -1
+              },
+              "when": {
+                "flagsAll": [
+                  "named_exhaustion"
+                ]
+              },
               "feedback": "Turning named exhaustion into a concrete plan for rest and shared responsibility protects her judgement before a decision of this weight; a leader's sustainability is a political resource.",
               "next": "n2"
             },
@@ -327,7 +491,12 @@
               "quality": "good",
               "score": 4,
               "method": "Stakeholder and power mapping",
-              "effects": { "trust": 3, "needs": 4, "resources": 5, "tension": -1 },
+              "effects": {
+                "trust": 3,
+                "needs": 4,
+                "resources": 5,
+                "tension": -1
+              },
               "feedback": "Mapping the stakeholders turns a vague sense of threat into a readable political landscape and helps her see where room for movement exists.",
               "next": "n2"
             },
@@ -336,7 +505,12 @@
               "quality": "good",
               "score": 4,
               "method": "Values clarification and consequence exploration",
-              "effects": { "trust": 4, "needs": 5, "motivation": 4, "tension": -1 },
+              "effects": {
+                "trust": 4,
+                "needs": 5,
+                "motivation": 4,
+                "tension": -1
+              },
               "feedback": "Exploring the cost of the alternative sharpens her own reasons rather than relying on yours; the question about the wall keeps her values in view without shaming her.",
               "next": "n2"
             },
@@ -345,7 +519,12 @@
               "quality": "mixed",
               "score": 1,
               "method": "Dismissing a stakeholder bloc",
-              "effects": { "trust": -3, "needs": -1, "motivation": -2, "tension": 2 },
+              "effects": {
+                "trust": -3,
+                "needs": -1,
+                "motivation": -2,
+                "tension": 2
+              },
               "feedback": "Wishful thinking about a bloc that holds real power leaves Brenna exposed and unprepared. Dismissing the hardliners escalates the conflict instead of helping her strategise.",
               "next": "n2"
             }
@@ -360,9 +539,21 @@
               "quality": "best",
               "score": 5,
               "method": "Mediation design and bridge-building",
-              "effects": { "trust": 5, "needs": 4, "motivation": 5, "resources": 5, "tension": -3 },
-              "setFlags": ["reform_talk_accepted"],
-              "when": { "flagsAll": ["confidential_space_trusted"] },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 5,
+                "resources": 5,
+                "tension": -3
+              },
+              "setFlags": [
+                "reform_talk_accepted"
+              ],
+              "when": {
+                "flagsAll": [
+                  "confidential_space_trusted"
+                ]
+              },
               "feedback": "Drawing on the confidentiality she has already experienced, the worker designs conditions that make a risky cross-bloc meeting safe and productive, lowering tension without forcing agreement.",
               "next": "n3"
             },
@@ -371,8 +562,16 @@
               "quality": "best",
               "score": 4,
               "method": "Participatory consultation and network meeting",
-              "effects": { "trust": 4, "needs": 4, "motivation": 4, "resources": 5, "tension": -3 },
-              "setFlags": ["workers_at_table_agreed"],
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "motivation": 4,
+                "resources": 5,
+                "tension": -3
+              },
+              "setFlags": [
+                "workers_at_table_agreed"
+              ],
               "feedback": "A hearing gives the hardliners a guild-owned forum to hear evidence from workers and the clinic directly, which can build legitimacy and soften the either/or conflict.",
               "next": "n3"
             },
@@ -381,8 +580,15 @@
               "quality": "good",
               "score": 4,
               "method": "Constructive conflict engagement",
-              "effects": { "trust": 3, "needs": 3, "resources": 4, "tension": -1 },
-              "setFlags": ["hardliners_engaged"],
+              "effects": {
+                "trust": 3,
+                "needs": 3,
+                "resources": 4,
+                "tension": -1
+              },
+              "setFlags": [
+                "hardliners_engaged"
+              ],
               "feedback": "Direct engagement with the hardliners keeps her in touch with their concerns and can identify moderates, though it risks entrenching her position if she goes in defensive.",
               "next": "n3"
             },
@@ -391,7 +597,11 @@
               "quality": "good",
               "score": 3,
               "method": "Ancestor-core reflection and narrative resource",
-              "effects": { "trust": 3, "needs": 4, "motivation": 3 },
+              "effects": {
+                "trust": 3,
+                "needs": 4,
+                "motivation": 3
+              },
               "feedback": "Reframing the core as a source of counsel rather than a verdict can ease the inner conflict; it is a supportive move but does not resolve the practical question of whom to meet.",
               "next": "n3"
             },
@@ -400,7 +610,12 @@
               "quality": "poor",
               "score": -2,
               "method": "Avoidance and isolating secrecy",
-              "effects": { "trust": -2, "needs": -2, "motivation": -3, "tension": 2 },
+              "effects": {
+                "trust": -2,
+                "needs": -2,
+                "motivation": -3,
+                "tension": 2
+              },
               "feedback": "Secrecy in a small hall breeds suspicion, and isolation deprives Brenna of information and allies at the moment she needs them most.",
               "next": "n3"
             }
@@ -415,7 +630,12 @@
               "quality": "best",
               "score": 5,
               "method": "MI: eliciting change talk and values clarification",
-              "effects": { "trust": 4, "needs": 5, "motivation": 6, "tension": -2 },
+              "effects": {
+                "trust": 4,
+                "needs": 5,
+                "motivation": 6,
+                "tension": -2
+              },
               "feedback": "The contrast sharpens her own values without prescribing an answer, and reflecting that the second voice keeps her awake is a gentle interpretation grounded in her words.",
               "next": "end"
             },
@@ -424,7 +644,12 @@
               "quality": "good",
               "score": 4,
               "method": "Decisional balance and consequence questioning",
-              "effects": { "trust": 3, "needs": 4, "motivation": 4, "tension": -1 },
+              "effects": {
+                "trust": 3,
+                "needs": 4,
+                "motivation": 4,
+                "tension": -1
+              },
               "feedback": "A decisional balance makes the costs of inaction explicit on her own terms, helping her weigh abstention against the risks of silence.",
               "next": "end"
             },
@@ -433,7 +658,12 @@
               "quality": "good",
               "score": 4,
               "method": "Collaborative rest and support planning",
-              "effects": { "trust": 4, "needs": 5, "motivation": 3, "tension": -1 },
+              "effects": {
+                "trust": 4,
+                "needs": 5,
+                "motivation": 3,
+                "tension": -1
+              },
               "feedback": "Practical rest and support planning protects the quality of a high-stakes decision and treats her wellbeing as relevant to the political task, not a distraction from it.",
               "next": "end"
             },
@@ -442,8 +672,17 @@
               "quality": "good",
               "score": 4,
               "method": "Solution-focused reframing and agency recall",
-              "effects": { "trust": 3, "needs": 3, "motivation": 5, "tension": -1 },
-              "when": { "flagsAll": ["political_agency_reframed"] },
+              "effects": {
+                "trust": 3,
+                "needs": 3,
+                "motivation": 5,
+                "tension": -1
+              },
+              "when": {
+                "flagsAll": [
+                  "political_agency_reframed"
+                ]
+              },
               "feedback": "Recalling the reframe she found useful in the first session connects her to her own sense of political agency at the moment she feels most torn.",
               "next": "end"
             },
@@ -452,7 +691,12 @@
               "quality": "poor",
               "score": -2,
               "method": "Premature pressure to commit",
-              "effects": { "trust": -3, "needs": -2, "motivation": -2, "tension": 2 },
+              "effects": {
+                "trust": -3,
+                "needs": -2,
+                "motivation": -2,
+                "tension": 2
+              },
               "feedback": "Push to commit before Brenna owns the choice invites reversal under pressure or quiet withdrawal from the conversation. Her autonomy to decide is the whole point of the work.",
               "next": "end"
             }
@@ -477,25 +721,56 @@
       },
       "documentation": {
         "bio": {
-          "observations": ["bio_obs_sleep_disturbance", "bio_obs_low_energy"],
-          "needs": ["bio_need_sleep_routine", "bio_need_health_check"],
+          "observations": [
+            "bio_obs_sleep_disturbance",
+            "bio_obs_low_energy"
+          ],
+          "needs": [
+            "bio_need_sleep_routine",
+            "bio_need_health_check"
+          ],
           "protective": [],
-          "risks": ["bio_risk_self_neglect"],
-          "planned": ["bio_plan_health_check"]
+          "risks": [
+            "bio_risk_self_neglect"
+          ],
+          "planned": [
+            "bio_plan_health_check"
+          ]
         },
         "psych": {
-          "observations": ["psy_obs_anxiety_worry", "psy_obs_hope_insight"],
-          "needs": ["psy_need_empowerment", "psy_need_psychoeducation"],
-          "protective": ["psy_pro_values", "psy_pro_motivation"],
+          "observations": [
+            "psy_obs_anxiety_worry",
+            "psy_obs_hope_insight"
+          ],
+          "needs": [
+            "psy_need_empowerment",
+            "psy_need_psychoeducation"
+          ],
+          "protective": [
+            "psy_pro_values",
+            "psy_pro_motivation"
+          ],
           "risks": [],
-          "planned": ["psy_plan_empowerment_plan"]
+          "planned": [
+            "psy_plan_empowerment_plan"
+          ]
         },
         "social": {
-          "observations": ["soc_obs_work_study_stress"],
-          "needs": ["soc_need_network_building"],
-          "protective": ["soc_pro_culture"],
-          "risks": ["soc_risk_stigma"],
-          "planned": ["soc_plan_network_meeting"]
+          "observations": [
+            "soc_obs_work_study_stress"
+          ],
+          "needs": [
+            "soc_need_network_building"
+          ],
+          "protective": [
+            "soc_pro_culture"
+          ],
+          "risks": [
+            "soc_risk_stigma"
+          ],
+          "planned": [
+            "soc_plan_network_meeting"
+          ]
         },
         "feedback": "Session two records continuing sleep problems and low energy, with worry alongside growing hope and insight. Psychologically she needs empowerment, psychoeducation on exhaustion, and support to build a trusted network of allies; her values and motivation are protective. Socially, the work of the Assembly is stressing her and carrying the traitor label risks stigmatisation; a network meeting (with workers, hardliners, the Reform Front or the clinic) is the planned measure, and a health check is suggested for her exhaustion."
       }
@@ -505,10 +780,17 @@
       "visit": 3,
       "title": "Third meeting: The Marshal's voice",
       "kind": "political",
-      "durationMin": 60,
+      "durationMin": 30,
       "summary": "An hour before the Assembly vote, Brenna decides what to put on the floor and which Marshal she will be.",
       "requestMessage": "The Assembly bells are being oiled for the vote. I've listened to the hardliners, the Reform Front, the crews and the clinic. I know what I think. I still don't know what I'll say in the chamber. I need one last hour before I walk in — and I'd rather it were with you than with three speeches that all sound like somebody else. — B.K.",
-      "requires": { "session": "s2", "flagsAll": [], "flagsAny": [], "notFlags": [], "minTrust": null, "maxTrust": null },
+      "requires": {
+        "session": "s2",
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
       "start": "n1",
       "nodes": {
         "n1": {
@@ -516,11 +798,19 @@
           "text": "Brenna arrives with the draft under her arm as the Assembly bells begin to ring. 'I've listened to everyone,' she says. 'The hardliners, the Reform Front, my own tired bones. Voting starts in an hour. I know what I think. I don't know what I'll say.'",
           "textVariants": [
             {
-              "when": { "flagsAll": ["workers_at_table_agreed"] },
+              "when": {
+                "flagsAll": [
+                  "workers_at_table_agreed"
+                ]
+              },
               "text": "Brenna comes in with the draft marked all over in three hands. 'We held the safety hearing,' she says. 'A crew steward, two apprentices, and a woman four winters off emberbrew told the forge-masters what the wall feels like from inside. The hardliners called it theatre. Three of them haven't spoken to me since. But the hall is still ringing with it, and the bells for the vote are ringing too.'"
             },
             {
-              "when": { "flagsAll": ["reform_talk_accepted"] },
+              "when": {
+                "flagsAll": [
+                  "reform_talk_accepted"
+                ]
+              },
               "text": "Brenna comes in with a copy of the Pact annotated in two colours of ink. 'I met Ysolde Marr in a side room at the bathhouse,' she says. 'No aides, no notes. She isn't the monster my masters painted — she's frightened of the same wall I am. We marked a version we could both sign: guild wardens written in, binding standards kept, recovery fund protected. Some hardliners say I've already sold them. I haven't signed anything yet.'"
             }
           ],
@@ -530,7 +820,11 @@
               "quality": "best",
               "score": 4,
               "method": "Autonomy support and reflecting the decision",
-              "effects": { "trust": 6, "needs": 4, "motivation": 4 },
+              "effects": {
+                "trust": 6,
+                "needs": 4,
+                "motivation": 4
+              },
               "feedback": "Explicit autonomy support frees Brenna to choose without needing to please the worker, which is the ethical core of counselling a leader who holds public power.",
               "next": "n2"
             },
@@ -539,8 +833,17 @@
               "quality": "best",
               "score": 5,
               "method": "Solution-focused reflection on turning points",
-              "effects": { "trust": 5, "needs": 4, "motivation": 6, "tension": -2 },
-              "when": { "flagsAll": ["workers_at_table_agreed"] },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 6,
+                "tension": -2
+              },
+              "when": {
+                "flagsAll": [
+                  "workers_at_table_agreed"
+                ]
+              },
               "feedback": "Reflecting the turning point she herself created reminds Brenna of her own agency and connects her decision to the people whose voices are usually excluded.",
               "next": "n2"
             },
@@ -549,8 +852,17 @@
               "quality": "best",
               "score": 5,
               "method": "MI: exploring the cost of inaction",
-              "effects": { "trust": 4, "needs": 4, "motivation": 6, "tension": -2 },
-              "when": { "flagsAll": ["reform_talk_accepted"] },
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "motivation": 6,
+                "tension": -2
+              },
+              "when": {
+                "flagsAll": [
+                  "reform_talk_accepted"
+                ]
+              },
               "feedback": "Highlighting the lost opportunity sharpens her motivation to act on the bridge she has already built, without telling her what to do.",
               "next": "n2"
             },
@@ -559,7 +871,12 @@
               "quality": "harmful",
               "score": -4,
               "method": "Coercive guilt-tripping",
-              "effects": { "trust": -8, "needs": -4, "motivation": -4, "tension": 4 },
+              "effects": {
+                "trust": -8,
+                "needs": -4,
+                "motivation": -4,
+                "tension": 4
+              },
               "feedback": "Weaponising the dead to force a vote is coercive and escalates the moral pressure she is already buckling under. It treats her as a means to an outcome and would rupture the trust built so far.",
               "next": "n2"
             },
@@ -568,7 +885,12 @@
               "quality": "good",
               "score": 3,
               "method": "Wellbeing check-in and practical support",
-              "effects": { "trust": 3, "needs": 5, "motivation": 2, "tension": -1 },
+              "effects": {
+                "trust": 3,
+                "needs": 5,
+                "motivation": 2,
+                "tension": -1
+              },
               "feedback": "A brief, practical check on her basic needs acknowledges that she is a person, not only a vote. It is supportive, though it does not by itself address the substance of her decision.",
               "next": "n2"
             }
@@ -583,8 +905,16 @@
               "quality": "best",
               "score": 5,
               "method": "Integrative negotiation and joint problem-solving",
-              "effects": { "trust": 5, "needs": 4, "motivation": 6, "resources": 4, "tension": -4 },
-              "setFlags": ["joint_amendment_agreed"],
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 6,
+                "resources": 4,
+                "tension": -4
+              },
+              "setFlags": [
+                "joint_amendment_agreed"
+              ],
               "feedback": "Integrative negotiation looks for a solution that meets both sides' core interests: guild ownership of wardens and binding inspection with recovery protected. Bringing it jointly to the floor transforms a concession into a shared achievement.",
               "next": "n3"
             },
@@ -593,9 +923,21 @@
               "quality": "best",
               "score": 5,
               "method": "Political empathy and face-saving negotiation",
-              "effects": { "trust": 4, "needs": 4, "motivation": 5, "resources": 6, "tension": -3 },
-              "setFlags": ["joint_amendment_agreed"],
-              "when": { "flagsAll": ["hardliners_engaged"] },
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "motivation": 5,
+                "resources": 6,
+                "tension": -3
+              },
+              "setFlags": [
+                "joint_amendment_agreed"
+              ],
+              "when": {
+                "flagsAll": [
+                  "hardliners_engaged"
+                ]
+              },
               "feedback": "Because she has already met the hardliners face to face, she can identify the moderate who needs a face-saving route. Building a coalition around that person is how divided assemblies are actually moved.",
               "next": "n3"
             },
@@ -604,9 +946,20 @@
               "quality": "best",
               "score": 4,
               "method": "Values anchoring and negotiating mandate",
-              "effects": { "trust": 4, "needs": 4, "motivation": 5, "tension": -1 },
-              "setFlags": ["negotiating_lines_named"],
-              "when": { "flagsAll": ["pact_read_line_by_line"] },
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "motivation": 5,
+                "tension": -1
+              },
+              "setFlags": [
+                "negotiating_lines_named"
+              ],
+              "when": {
+                "flagsAll": [
+                  "pact_read_line_by_line"
+                ]
+              },
               "feedback": "Naming her non-negotiables before the heat of the chamber protects the core of the Pact and gives her a clear mandate for any amendment.",
               "next": "n3"
             },
@@ -615,7 +968,12 @@
               "quality": "mixed",
               "score": 1,
               "method": "Secretive brinkmanship",
-              "effects": { "trust": -1, "needs": -1, "motivation": -2, "tension": 2 },
+              "effects": {
+                "trust": -1,
+                "needs": -1,
+                "motivation": -2,
+                "tension": 2
+              },
               "feedback": "Surprising a divided floor produces chaos, not admiration. Allies and the Reform Front cannot support a proposal they have not seen, and the hardliners will frame it as a trick.",
               "next": "n3"
             },
@@ -624,7 +982,10 @@
               "quality": "mixed",
               "score": 1,
               "method": "Naive reassurance and wishful thinking",
-              "effects": { "trust": -1, "needs": -2 },
+              "effects": {
+                "trust": -1,
+                "needs": -2
+              },
               "feedback": "This overstates the Reform Front's goodwill. Ysolde leads a movement with red lines of its own, and an offer must be checked with her before it is relied upon.",
               "next": "n3"
             }
@@ -639,9 +1000,20 @@
               "quality": "best",
               "score": 5,
               "method": "Values-based empowerment and affirmation of courageous leadership",
-              "effects": { "trust": 6, "needs": 5, "motivation": 5, "reputation": 4, "tension": -8, "ziki": 10 },
-              "globalFlags": ["ferrosol_safety_pact"],
-              "setFlags": ["walked_in_with_pact"],
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "motivation": 5,
+                "reputation": 4,
+                "tension": -8,
+                "ziki": 10
+              },
+              "globalFlags": [
+                "ferrosol_safety_pact"
+              ],
+              "setFlags": [
+                "walked_in_with_pact"
+              ],
               "feedback": "This affirmation connects the Pact to the core of guild honour, gives her a guild-owned amendment that makes backing it an act of loyalty, and calms the planet's conflict. It does not deny the political risk — it redefines what courage means.",
               "next": "end"
             },
@@ -650,10 +1022,25 @@
               "quality": "best",
               "score": 5,
               "method": "Anchoring to a jointly built agreement",
-              "effects": { "trust": 6, "needs": 4, "motivation": 5, "reputation": 3, "tension": -7, "ziki": 7 },
-              "globalFlags": ["ferrosol_safety_pact"],
-              "setFlags": ["walked_in_with_pact"],
-              "when": { "flagsAll": ["joint_amendment_agreed"] },
+              "effects": {
+                "trust": 6,
+                "needs": 4,
+                "motivation": 5,
+                "reputation": 3,
+                "tension": -7,
+                "ziki": 7
+              },
+              "globalFlags": [
+                "ferrosol_safety_pact"
+              ],
+              "setFlags": [
+                "walked_in_with_pact"
+              ],
+              "when": {
+                "flagsAll": [
+                  "joint_amendment_agreed"
+                ]
+              },
               "feedback": "Reminding her of the shared agreement makes the choice concrete and already legitimate on two sides. Stepping onto the floor with the Reform Front beside her would be the Pact's best chance of passing and of lowering the temperature.",
               "next": "end"
             },
@@ -662,7 +1049,14 @@
               "quality": "mixed",
               "score": 2,
               "method": "Transactional compromise at the expense of the core",
-              "effects": { "trust": 1, "needs": -1, "motivation": -2, "resources": 2, "reputation": 1, "tension": -3 },
+              "effects": {
+                "trust": 1,
+                "needs": -1,
+                "motivation": -2,
+                "resources": 2,
+                "reputation": 1,
+                "tension": -3
+              },
               "feedback": "It may calm the hall and pass a partial measure, and it is her choice to make. But trading away binding inspection guts the safety core she said might keep the foundries standing, and the people she named would still be unprotected.",
               "next": "end"
             },
@@ -671,7 +1065,13 @@
               "quality": "poor",
               "score": -3,
               "method": "Appeasement and loyalty over conscience",
-              "effects": { "trust": -5, "needs": -3, "motivation": -3, "reputation": -2, "tension": 5 },
+              "effects": {
+                "trust": -5,
+                "needs": -3,
+                "motivation": -3,
+                "reputation": -2,
+                "tension": 5
+              },
               "feedback": "This buys peace with the old guard for a season, but she told you she could not look at the wall again while choosing silence. Advising her to reject the Pact rejects the people she serves and leaves the guild–Reform Front conflict to harden.",
               "next": "end"
             },
@@ -680,7 +1080,12 @@
               "quality": "mixed",
               "score": 1,
               "method": "Neutrality and avoidance of responsibility",
-              "effects": { "trust": -3, "needs": -1, "motivation": -2, "tension": 3 },
+              "effects": {
+                "trust": -3,
+                "needs": -1,
+                "motivation": -2,
+                "tension": 3
+              },
               "feedback": "There is no neutral place for the Forge-Marshal. Abstention hands the hardliners a default win, forfeits the influence she has spent nineteen years building, and does not keep her hands clean.",
               "next": "end"
             }
@@ -705,25 +1110,56 @@
       },
       "documentation": {
         "bio": {
-          "observations": ["bio_obs_low_energy", "bio_obs_sleep_disturbance"],
-          "needs": ["bio_need_sleep_routine"],
+          "observations": [
+            "bio_obs_low_energy",
+            "bio_obs_sleep_disturbance"
+          ],
+          "needs": [
+            "bio_need_sleep_routine"
+          ],
           "protective": [],
-          "risks": ["bio_risk_self_neglect"],
-          "planned": ["bio_plan_health_check"]
+          "risks": [
+            "bio_risk_self_neglect"
+          ],
+          "planned": [
+            "bio_plan_health_check"
+          ]
         },
         "psych": {
-          "observations": ["psy_obs_hope_insight", "psy_obs_anxiety_worry"],
-          "needs": ["psy_need_empowerment"],
-          "protective": ["psy_pro_hope", "psy_pro_values", "psy_pro_resilience"],
+          "observations": [
+            "psy_obs_hope_insight",
+            "psy_obs_anxiety_worry"
+          ],
+          "needs": [
+            "psy_need_empowerment"
+          ],
+          "protective": [
+            "psy_pro_hope",
+            "psy_pro_values",
+            "psy_pro_resilience"
+          ],
           "risks": [],
-          "planned": ["psy_plan_empowerment_plan"]
+          "planned": [
+            "psy_plan_empowerment_plan"
+          ]
         },
         "social": {
-          "observations": ["soc_obs_work_study_stress"],
-          "needs": ["soc_need_network_building"],
-          "protective": ["soc_pro_culture", "soc_pro_community"],
-          "risks": ["soc_risk_stigma"],
-          "planned": ["soc_plan_network_meeting"]
+          "observations": [
+            "soc_obs_work_study_stress"
+          ],
+          "needs": [
+            "soc_need_network_building"
+          ],
+          "protective": [
+            "soc_pro_culture",
+            "soc_pro_community"
+          ],
+          "risks": [
+            "soc_risk_stigma"
+          ],
+          "planned": [
+            "soc_plan_network_meeting"
+          ]
         },
         "feedback": "Before the vote, Brenna still shows tiredness and disrupted sleep, with self-neglect as the main biological concern, while hope, insight, values and resilience are strong psychological protective factors and empowerment is the key need. Socially, the Assembly stress, the risk of stigmatisation as a 'traitor' and the need for a trusted network remain; a network meeting to build alliances and a health check for her exhaustion are the recorded plans."
       }

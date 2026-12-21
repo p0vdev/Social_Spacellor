@@ -1,86 +1,740 @@
 {
   "terms": [
-    { "term": "Biopsychosocial model", "category": "Theory", "definition": "A holistic way of understanding a person's situation through biological, psychological and social dimensions and how they interact. In social work it supports a broad assessment without reducing the person to a diagnosis.", "related": ["Holistic assessment", "Formulation"] },
-    { "term": "Biopsychosocial record", "category": "Recording", "definition": "A structured record with Biological, Psychological and Social sections plus a free-text Ideas section. In this game the first three are written from pick-lists of observations, needs, protective factors, risks and planned measures; Ideas is for reflection and is not scored.", "related": ["Documentation", "Client record"] },
-    { "term": "Formulation", "category": "Theory", "definition": "An ongoing, shared explanation of what is happening in a person's life, what maintains it and what could help — built from observations and the person's own account rather than diagnostic labels.", "related": ["Biopsychosocial model", "Assessment"] },
-    { "term": "Client-centred work", "category": "Values & ethics", "definition": "Practice that starts from the client's own experience, goals and pace. The worker offers warmth, accurate empathy and genuineness, and treats the client as the expert on their own life.", "related": ["Empathy", "Unconditional positive regard", "Self-determination"] },
-    { "term": "Empathy", "category": "Theory", "definition": "The ability to sense another person's feelings and communicate that understanding without losing one's own perspective. It is both a relational skill and a core ethical value.", "related": ["Client-centred work", "Reflecting feeling"] },
-    { "term": "Unconditional positive regard", "category": "Values & ethics", "definition": "Accepting and valuing the client as a person without approving of every behaviour. It creates safety for honest disclosure.", "related": ["Client-centred work", "Working alliance"] },
-    { "term": "Congruence (genuineness)", "category": "Values & ethics", "definition": "The worker's honesty and consistency between inner experience and what they show, within appropriate professional boundaries. Congruence helps trust grow.", "related": ["Working alliance", "Boundaries"] },
-    { "term": "Working alliance", "category": "Theory", "definition": "The collaborative bond between worker and client: agreement on goals and tasks, plus an emotional connection. It is one of the strongest predictors of helping outcomes.", "related": ["Client-centred work", "Trust"] },
-    { "term": "Self-determination", "category": "Values & ethics", "definition": "The right of people to make their own decisions about their lives, as far as they are able, and to be supported to understand options and consequences. It is limited when someone faces serious danger.", "related": ["Autonomy", "Informed consent"] },
-    { "term": "Empowerment", "category": "Theory", "definition": "A process of increasing a person's or group's power, control and confidence so they can act on what matters to them. It includes personal, relational and political dimensions.", "related": ["Strengths perspective", "Advocacy", "Self-efficacy"] },
-    { "term": "Strengths perspective", "category": "Theory", "definition": "An approach that starts with the resources, abilities, relationships and hopes people already have, rather than only deficits and risks.", "related": ["Empowerment", "Protective factors"] },
-    { "term": "Resilience", "category": "Theory", "definition": "The capacity to keep functioning or recover and adapt in the face of stress and adversity. Resilience comes from both individual coping and supportive environments.", "related": ["Protective factors", "Coping"] },
-    { "term": "Protective factors", "category": "Theory", "definition": "Conditions that reduce the likelihood or impact of difficulties, such as supportive relationships, stable routines, skills and accessible services.", "related": ["Risk factors", "Resilience"] },
-    { "term": "Risk factors", "category": "Theory", "definition": "Conditions or events that increase the likelihood of harm or of difficulties worsening. Good social work names risks clearly without reducing the person to them.", "related": ["Protective factors", "Safety planning"] },
-    { "term": "Prevention — universal", "category": "Theory", "definition": "Approaches offered to everyone, such as school wellbeing lessons, family centres or accessible online information, aiming to stop problems before they arise.", "related": ["Prevention — selective", "Prevention — indicated"] },
-    { "term": "Prevention — selective", "category": "Theory", "definition": "Support aimed at groups or people at higher risk, for example pupils with school absence, young carers or newly arrived families. It targets risk conditions before a crisis.", "related": ["Prevention — universal", "Prevention — indicated"] },
-    { "term": "Prevention — indicated", "category": "Theory", "definition": "Focused support for people who already show early signs of a problem or a first episode, aiming to stop escalation and reduce harm.", "related": ["Prevention — selective", "Early intervention"] },
-    { "term": "Early intervention", "category": "Theory", "definition": "Help offered as soon as a difficulty is noticed, in low-threshold accessible forms, before the situation becomes prolonged or severe.", "related": ["Prevention — indicated", "Low-threshold service"] },
-    { "term": "Psychoeducation", "category": "Methods", "definition": "Sharing understandable information and skills so people can understand their situation and make informed choices. It is done collaboratively, not as a lecture.", "related": ["Motivational interviewing", "Empowerment"] },
-    { "term": "Motivational interviewing (MI)", "category": "Methods", "definition": "A collaborative conversation style for strengthening a person's own motivation and commitment to change. It uses open questions, affirmations, reflections and summaries, and rolls with resistance rather than arguing.", "related": ["OARS", "Change talk"] },
-    { "term": "OARS", "category": "Methods", "definition": "The core skills of motivational interviewing: Open questions, Affirmations, Reflections and Summaries.", "related": ["Motivational interviewing"] },
-    { "term": "Change talk", "category": "Methods", "definition": "Statements in which a person voices their own desire, ability, reasons or need to change. The worker notices and explores change talk without pressuring.", "related": ["Motivational interviewing", "Sustain talk"] },
-    { "term": "Sustain talk", "category": "Methods", "definition": "Statements that support keeping things as they are. In MI, sustain talk is a normal part of ambivalence and is reflected rather than confronted.", "related": ["Motivational interviewing", "Ambivalence"] },
-    { "term": "Solution-focused brief work", "category": "Methods", "definition": "A strengths-based approach that focuses on desired futures, existing exceptions to the problem and small next steps. Typical tools include the miracle question, scaling and coping questions.", "related": ["Scaling question", "Miracle question", "Strengths perspective"] },
-    { "term": "Miracle question", "category": "Methods", "definition": "A solution-focused question inviting the client to describe how everyday life would be different if the problem were no longer in the way: 'Suppose tonight a miracle happened...'", "related": ["Solution-focused brief work"] },
-    { "term": "Scaling question", "category": "Methods", "definition": "A question that asks the client to place their situation, confidence or hope on a scale (for example 0–10) and describe what would move it one step higher. It makes progress visible and concrete.", "related": ["Solution-focused brief work"] },
-    { "term": "Exception question", "category": "Methods", "definition": "A question that explores times when the problem could have happened but did not, or was less severe, so the client can identify what already works.", "related": ["Solution-focused brief work"] },
-    { "term": "Narrative therapy", "category": "Methods", "definition": "An approach that sees people as separate from their problems and uses stories, externalisation and re-authoring to help them build preferred identities and meanings.", "related": ["Externalisation", "Art-based methods"] },
-    { "term": "Externalisation", "category": "Methods", "definition": "A narrative practice of naming a problem as something outside the person (for example 'the fog of worry') so the person can take a position towards it rather than being defined by it.", "related": ["Narrative therapy"] },
-    { "term": "Cognitive-behavioural approach", "category": "Methods", "definition": "A family of methods that explores how thoughts, feelings and actions influence each other, and practises more helpful patterns. In social work it is often used in brief, collaborative and practical forms.", "related": ["Behavioural activation", "Psychoeducation"] },
-    { "term": "Behavioural activation", "category": "Methods", "definition": "A practical approach for low mood that helps a person reconnect with meaningful and rewarding activities in small, planned steps, alongside exploring what gets in the way.", "related": ["Cognitive-behavioural approach", "Goal ladder"] },
-    { "term": "Systemic approach", "category": "Methods", "definition": "Understanding and working with people as part of relationships and systems — family, school, workplace, community — rather than as isolated individuals.", "related": ["Network meeting", "Family mediation"] },
-    { "term": "Network meeting", "category": "Methods", "definition": "A facilitated meeting of the client and the people and services around them, to share information with consent, clarify roles and agree a joint plan. The client's voice and wishes stay central.", "related": ["Systemic approach", "Multi-professional collaboration"] },
-    { "term": "Family mediation", "category": "Methods", "definition": "A structured, impartial process that helps family members hear each other's concerns and reach workable agreements, especially in conflict or separation.", "related": ["Network meeting", "Restorative questions"] },
-    { "term": "Case management / service coordination", "category": "Methods", "definition": "Planning, linking and monitoring services so that a person receives a coherent package of support rather than disconnected fragments. It is done with the client, not over their head.", "related": ["Service guidance", "Referral"] },
-    { "term": "Advocacy", "category": "Methods", "definition": "Acting with or on behalf of a person or group to ensure their rights, voices and access to services are respected, while keeping the client's own goals central.", "related": ["Empowerment", "Service guidance"] },
-    { "term": "Art-based methods", "category": "Methods", "definition": "Using drawing, painting, music, story, metaphor and making as ways to express, explore and communicate when words are not enough. The client gives the work its meaning; no artistic skill is required.", "related": ["Narrative therapy", "Expressive drawing"] },
-    { "term": "Harm reduction", "category": "Methods", "definition": "A pragmatic approach that aims to reduce the harms of risky behaviour (such as substance use) without demanding immediate abstinence. It meets people where they are and respects their agency.", "related": ["Motivational interviewing", "Relapse prevention"] },
-    { "term": "Relapse prevention", "category": "Methods", "definition": "Planning how to recognise early warning signs, high-risk situations and how to respond, so that a setback does not become a collapse. It treats lapses as learning opportunities.", "related": ["Harm reduction", "Safety planning"] },
-    { "term": "Strengths-based planning", "category": "Methods", "definition": "A collaborative plan built around the client's strengths, wishes and network, with concrete steps and a review point.", "related": ["Strengths perspective", "Goal ladder"] },
-    { "term": "Goal ladder", "category": "Methods", "definition": "Breaking a larger goal into a series of small, achievable steps so progress can be noticed and celebrated.", "related": ["Strengths-based planning", "Scaling question"] },
-    { "term": "Crisis intervention", "category": "Crisis & safety", "definition": "Short-term, active help when a person's usual coping is overwhelmed. It aims to restore safety, reduce acute distress, connect support and plan the next steps.", "related": ["Psychological first aid", "Safety planning"] },
-    { "term": "Psychological first aid", "category": "Crisis & safety", "definition": "A humane, evidence-informed approach after a severe event: look, listen and link. It offers safety, calm, connection, information and hope without forcing people to recount details.", "related": ["Crisis intervention", "Grounding"] },
-    { "term": "Safety planning", "category": "Crisis & safety", "definition": "A collaborative, written plan made with a person at risk. It names warning signs, coping steps, people and places that help, ways to make the environment safer, and crisis contacts.", "related": ["Crisis intervention", "Risk assessment"] },
-    { "term": "Risk assessment", "category": "Crisis & safety", "definition": "Gathering information about the likelihood and imminence of harm, the person's own protective factors and what support is available. It leads to a shared plan, not a label.", "related": ["Safety planning", "Protective factors"] },
-    { "term": "De-escalation", "category": "Crisis & safety", "definition": "Communication and environmental adjustments that lower the intensity of a conflict or crisis: calm tone, short sentences, giving space and choices, and reducing triggers.", "related": ["Crisis intervention", "Grounding"] },
-    { "term": "Grounding", "category": "Crisis & safety", "definition": "Simple sensory or cognitive techniques that help a person reconnect to the present moment when overwhelmed or dissociating, such as naming things they can see, hear and touch.", "related": ["Psychological first aid", "Trauma-informed practice"] },
-    { "term": "Trauma-informed practice", "category": "Crisis & safety", "definition": "An approach that assumes trauma may be present and organises support around safety, trustworthiness, choice, collaboration and empowerment. It avoids shaming and re-traumatising practices.", "related": ["Safety planning", "Self-determination"] },
-    { "term": "Confidentiality", "category": "Values & ethics", "definition": "The duty to protect information shared in a helping relationship. It builds trust and is limited by the client's consent and, in clearly explained circumstances, by legal duties to protect someone from serious harm.", "related": ["Informed consent", "Boundaries"] },
-    { "term": "Duty to confidentiality and its limits", "category": "Values & ethics", "definition": "Workers explain at the start what can be kept private and when information may need to be shared, for example with consent, in an emergency, or when a child or another person is at serious risk. Limits are named honestly rather than discovered later.", "related": ["Confidentiality", "Informed consent"] },
-    { "term": "Informed consent", "category": "Values & ethics", "definition": "A person's voluntary agreement to a service, conversation or information-sharing, based on clear, age-appropriate information about what will happen, why, and what alternatives exist.", "related": ["Self-determination", "Confidentiality"] },
-    { "term": "Boundaries", "category": "Values & ethics", "definition": "The agreed limits of a professional relationship — time, place, roles, touch, self-disclosure and contact outside work — that keep the relationship safe and focused on the client.", "related": ["Dual relationship", "Professional reflection"] },
-    { "term": "Dual relationship", "category": "Values & ethics", "definition": "When a professional has another significant relationship with a client (for example friend, relative or business partner). It can create conflicting loyalties and should be managed openly, usually by referral or supervision.", "related": ["Boundaries", "Professional reflection"] },
-    { "term": "Professional reflection", "category": "Values & ethics", "definition": "Thinking carefully about one's own part in the work: assumptions, feelings, power, ethical tensions and what to do differently. It can happen alone, in a team or in supervision.", "related": ["Supervision", "Burnout"] },
-    { "term": "Supervision", "category": "Values & ethics", "definition": "Regular, structured support for workers to reflect on cases and their own reactions, develop skills and manage ethical and emotional demands. It is not the same as performance monitoring.", "related": ["Professional reflection", "Burnout"] },
-    { "term": "Burnout", "category": "Values & ethics", "definition": "A state of exhaustion, cynicism and reduced sense of effectiveness caused by prolonged work stress without enough recovery. It is a signal for support and change in workload, not a personal failure.", "related": ["Secondary traumatic stress", "Supervision"] },
-    { "term": "Secondary traumatic stress", "category": "Values & ethics", "definition": "Stress reactions that can develop from hearing about others' trauma and suffering as part of helping work. Good supervision, boundaries and self-care reduce the risk.", "related": ["Burnout", "Supervision"] },
-    { "term": "Stigma", "category": "Theory", "definition": "Negative labelling and social exclusion of people because of a characteristic or experience. Stigma can make people hide their needs and avoid services.", "related": ["Social inclusion", "Discrimination"] },
-    { "term": "Social exclusion", "category": "Theory", "definition": "Being pushed away from the relationships, activities, services and resources that make full participation in society possible.", "related": ["Social inclusion", "Participation"] },
-    { "term": "Social inclusion", "category": "Theory", "definition": "Having access to relationships, services, activities and a voice in decisions that affect one's life. It is both a goal and a principle of practice.", "related": ["Participation", "Empowerment"] },
-    { "term": "Participation", "category": "Values & ethics", "definition": "The client's active involvement in decisions about their own life and support, including the right to be heard, to disagree and to shape the plan.", "related": ["Self-determination", "Osallisuus"] },
-    { "term": "Agency", "category": "Theory", "definition": "A person's capacity to act and make choices within the opportunities and constraints of their situation. Practice supports agency rather than taking it away.", "related": ["Empowerment", "Self-determination"] },
-    { "term": "Recovery orientation", "category": "Methods", "definition": "A way of working that centres the person's own definition of a meaningful life, hope, strengths and community participation, rather than only symptom reduction.", "related": ["Strengths perspective", "Empowerment"] },
-    { "term": "Multi-professional collaboration", "category": "Services & systems", "definition": "Working together across professions and organisations (social work, health, education, employment, NGOs) around a shared plan, with the client's consent and involvement.", "related": ["Network meeting", "Service coordination"] },
-    { "term": "Warm handover", "category": "Services & systems", "definition": "A transfer to another service where someone helps make a personal connection, shares only needed information with consent, and confirms the person has actually been received.", "related": ["Referral", "Service guidance"] },
-    { "term": "Referral", "category": "Services & systems", "definition": "Directing or supporting a client to another service that can meet a need. A good referral includes the client's involvement, clear information and follow-up.", "related": ["Warm handover", "Service coordination"] },
-    { "term": "Low-threshold service", "category": "Services & systems", "definition": "A service that is easy to reach and use, without long assessments or appointments, such as drop-in centres, chat services or school wellbeing rooms.", "related": ["Early intervention", "Prevention — universal"] },
-    { "term": "Case record / documentation", "category": "Recording", "definition": "The written account of contacts, observations, plans, decisions and their reasons. It supports continuity, the client's participation, multi-professional work and legal accountability.", "related": ["Biopsychosocial record", "Consent to share"] },
-    { "term": "Consent to share information", "category": "Recording", "definition": "The client's permission, based on clear information, for a worker to pass specific information to named people or services. It should be documented and can be withdrawn.", "related": ["Confidentiality", "Informed consent"] },
-    { "term": "Objective observation vs interpretation", "category": "Recording", "definition": "Writing what was seen or heard ('arrived 20 minutes late, said she had not slept') instead of inferring motives or labels ('was clearly attention-seeking'). Observations leave room for the client's own meaning.", "related": ["Biopsychosocial record", "Formulation"] },
-    { "term": "SMART goal", "category": "Recording", "definition": "A goal that is Specific, Measurable, Achievable, Relevant and Time-bound. In social work, SMART goals are agreed with the client and reviewed together.", "related": ["Strengths-based planning", "Goal ladder"] },
-    { "term": "Sosiaalityö", "category": "Finnish terms", "definition": "Finnish for social work as a professional and academic field: assessing complex situations, safeguarding rights, planning support and working with networks and structures.", "related": ["Sosionomi", "Palveluohjaus"] },
-    { "term": "Sosionomi", "category": "Finnish terms", "definition": "A Finnish bachelor-level social services professional (Bachelor of Social Services) who works in counselling, casework, rehabilitation, school welfare, family services, early childhood and community settings. This game is a gift for someone studying to become one.", "related": ["Kuraattori", "Sosiaalityö"] },
-    { "term": "Kuraattori", "category": "Finnish terms", "definition": "A school social worker / school counsellor in the Finnish pupil and student welfare system. A kuraattori supports pupils' wellbeing, belonging, attendance and social relationships and cooperates with families, teachers and other services.", "related": ["Sosionomi", "Multi-professional collaboration"] },
-    { "term": "Palveluohjaus", "category": "Finnish terms", "definition": "Service guidance: helping a person understand their situation and rights and navigate public, private and NGO services so that they receive the support they need. It includes planning, coordination, advocacy and follow-up.", "related": ["Case management / service coordination", "Advocacy"] },
-    { "term": "Osallisuus", "category": "Finnish terms", "definition": "Inclusion and participation: having the opportunity to belong, influence and take part in decisions and community life. It is a central principle in Finnish welfare and youth policy.", "related": ["Participation", "Social inclusion"] },
-    { "term": "Itsemääräämisoikeus", "category": "Finnish terms", "definition": "The right to self-determination: a person's right to decide about their own life and care, and to have their will respected. It must be balanced carefully with duties to protect when someone is at serious risk.", "related": ["Self-determination", "Informed consent"] },
-    { "term": "Hyvinvointialue", "category": "Finnish terms", "definition": "A Finnish wellbeing services county responsible for organising public social services, health care, rescue services and, largely, school and student welfare. There are 21 wellbeing services counties plus Helsinki.", "related": ["Service systems", "Kuraattori"] },
-    { "term": "Lastensuojelu", "category": "Finnish terms", "definition": "Finnish child welfare and child protection: support for a child's wellbeing when their development or safety is at risk. It ranges from open-care support and family services to emergency placement, always aiming at the child's best interests and the least intrusive sufficient support.", "related": ["Ennaltaehkäisy", "Safety planning"] },
-    { "term": "Ennaltaehkäisy", "category": "Finnish terms", "definition": "Prevention: actions that stop problems before they start or become worse. Finnish child and family policy increasingly emphasises universal and early support alongside corrective services.", "related": ["Prevention — universal", "Early intervention"] },
-    { "term": "Kela", "category": "Finnish terms", "definition": "The Social Insurance Institution of Finland (Kansaneläkelaitos), which grants and pays many social security benefits such as study grants, parental allowances, sickness allowances, housing allowance and basic social assistance components.", "related": ["Toimeentulotuki", "Service guidance"] },
-    { "term": "Toimeentulotuki", "category": "Finnish terms", "definition": "Financial social assistance in Finland, a last-resort income support intended to cover necessary daily living costs. Basic social assistance is applied for from Kela; supplementary and preventive social assistance from the wellbeing services county.", "related": ["Kela", "Palveluohjaus"] }
+    {
+      "term": "Biopsychosocial model",
+      "category": "Theory",
+      "definition": "A holistic way of understanding a person's situation through biological, psychological and social dimensions and how they interact. In social work it supports a broad assessment without reducing the person to a diagnosis.",
+      "related": [
+        "Holistic assessment",
+        "Formulation"
+      ]
+    },
+    {
+      "term": "Biopsychosocial record",
+      "category": "Recording",
+      "definition": "A structured record with Biological, Psychological and Social sections plus a free-text Ideas section. In this game the first three are written from pick-lists of observations, needs, protective factors, risks and planned measures; Ideas is for reflection and is not scored.",
+      "related": [
+        "Documentation",
+        "Client record"
+      ]
+    },
+    {
+      "term": "Formulation",
+      "category": "Theory",
+      "definition": "An ongoing, shared explanation of what is happening in a person's life, what maintains it and what could help — built from observations and the person's own account rather than diagnostic labels.",
+      "related": [
+        "Biopsychosocial model",
+        "Assessment"
+      ]
+    },
+    {
+      "term": "Client-centred work",
+      "category": "Values & ethics",
+      "definition": "Practice that starts from the client's own experience, goals and pace. The worker offers warmth, accurate empathy and genuineness, and treats the client as the expert on their own life.",
+      "related": [
+        "Empathy",
+        "Unconditional positive regard",
+        "Self-determination"
+      ]
+    },
+    {
+      "term": "Empathy",
+      "category": "Theory",
+      "definition": "The ability to sense another person's feelings and communicate that understanding without losing one's own perspective. It is both a relational skill and a core ethical value.",
+      "related": [
+        "Client-centred work",
+        "Reflecting feeling"
+      ]
+    },
+    {
+      "term": "Unconditional positive regard",
+      "category": "Values & ethics",
+      "definition": "Accepting and valuing the client as a person without approving of every behaviour. It creates safety for honest disclosure.",
+      "related": [
+        "Client-centred work",
+        "Working alliance"
+      ]
+    },
+    {
+      "term": "Congruence (genuineness)",
+      "category": "Values & ethics",
+      "definition": "The worker's honesty and consistency between inner experience and what they show, within appropriate professional boundaries. Congruence helps trust grow.",
+      "related": [
+        "Working alliance",
+        "Boundaries"
+      ]
+    },
+    {
+      "term": "Working alliance",
+      "category": "Theory",
+      "definition": "The collaborative bond between worker and client: agreement on goals and tasks, plus an emotional connection. It is one of the strongest predictors of helping outcomes.",
+      "related": [
+        "Client-centred work",
+        "Trust"
+      ]
+    },
+    {
+      "term": "Self-determination",
+      "category": "Values & ethics",
+      "definition": "The right of people to make their own decisions about their lives, as far as they are able, and to be supported to understand options and consequences. It is limited when someone faces serious danger.",
+      "related": [
+        "Autonomy",
+        "Informed consent"
+      ]
+    },
+    {
+      "term": "Empowerment",
+      "category": "Theory",
+      "definition": "A process of increasing a person's or group's power, control and confidence so they can act on what matters to them. It includes personal, relational and political dimensions.",
+      "related": [
+        "Strengths perspective",
+        "Advocacy",
+        "Self-efficacy"
+      ]
+    },
+    {
+      "term": "Strengths perspective",
+      "category": "Theory",
+      "definition": "An approach that starts with the resources, abilities, relationships and hopes people already have, rather than only deficits and risks.",
+      "related": [
+        "Empowerment",
+        "Protective factors"
+      ]
+    },
+    {
+      "term": "Resilience",
+      "category": "Theory",
+      "definition": "The capacity to keep functioning or recover and adapt in the face of stress and adversity. Resilience comes from both individual coping and supportive environments.",
+      "related": [
+        "Protective factors",
+        "Coping"
+      ]
+    },
+    {
+      "term": "Protective factors",
+      "category": "Theory",
+      "definition": "Conditions that reduce the likelihood or impact of difficulties, such as supportive relationships, stable routines, skills and accessible services.",
+      "related": [
+        "Risk factors",
+        "Resilience"
+      ]
+    },
+    {
+      "term": "Risk factors",
+      "category": "Theory",
+      "definition": "Conditions or events that increase the likelihood of harm or of difficulties worsening. Good social work names risks clearly without reducing the person to them.",
+      "related": [
+        "Protective factors",
+        "Safety planning"
+      ]
+    },
+    {
+      "term": "Prevention — universal",
+      "category": "Theory",
+      "definition": "Approaches offered to everyone, such as school wellbeing lessons, family centres or accessible online information, aiming to stop problems before they arise.",
+      "related": [
+        "Prevention — selective",
+        "Prevention — indicated"
+      ]
+    },
+    {
+      "term": "Prevention — selective",
+      "category": "Theory",
+      "definition": "Support aimed at groups or people at higher risk, for example pupils with school absence, young carers or newly arrived families. It targets risk conditions before a crisis.",
+      "related": [
+        "Prevention — universal",
+        "Prevention — indicated"
+      ]
+    },
+    {
+      "term": "Prevention — indicated",
+      "category": "Theory",
+      "definition": "Focused support for people who already show early signs of a problem or a first episode, aiming to stop escalation and reduce harm.",
+      "related": [
+        "Prevention — selective",
+        "Early intervention"
+      ]
+    },
+    {
+      "term": "Early intervention",
+      "category": "Theory",
+      "definition": "Help offered as soon as a difficulty is noticed, in low-threshold accessible forms, before the situation becomes prolonged or severe.",
+      "related": [
+        "Prevention — indicated",
+        "Low-threshold service"
+      ]
+    },
+    {
+      "term": "Psychoeducation",
+      "category": "Methods",
+      "definition": "Sharing understandable information and skills so people can understand their situation and make informed choices. It is done collaboratively, not as a lecture.",
+      "related": [
+        "Motivational interviewing",
+        "Empowerment"
+      ]
+    },
+    {
+      "term": "Motivational interviewing (MI)",
+      "category": "Methods",
+      "definition": "A collaborative conversation style for strengthening a person's own motivation and commitment to change. It uses open questions, affirmations, reflections and summaries, and rolls with resistance rather than arguing.",
+      "related": [
+        "OARS",
+        "Change talk"
+      ]
+    },
+    {
+      "term": "OARS",
+      "category": "Methods",
+      "definition": "The core skills of motivational interviewing: Open questions, Affirmations, Reflections and Summaries.",
+      "related": [
+        "Motivational interviewing"
+      ]
+    },
+    {
+      "term": "Change talk",
+      "category": "Methods",
+      "definition": "Statements in which a person voices their own desire, ability, reasons or need to change. The worker notices and explores change talk without pressuring.",
+      "related": [
+        "Motivational interviewing",
+        "Sustain talk"
+      ]
+    },
+    {
+      "term": "Sustain talk",
+      "category": "Methods",
+      "definition": "Statements that support keeping things as they are. In MI, sustain talk is a normal part of ambivalence and is reflected rather than confronted.",
+      "related": [
+        "Motivational interviewing",
+        "Ambivalence"
+      ]
+    },
+    {
+      "term": "Solution-focused brief work",
+      "category": "Methods",
+      "definition": "A strengths-based approach that focuses on desired futures, existing exceptions to the problem and small next steps. Typical tools include the miracle question, scaling and coping questions.",
+      "related": [
+        "Scaling question",
+        "Miracle question",
+        "Strengths perspective"
+      ]
+    },
+    {
+      "term": "Miracle question",
+      "category": "Methods",
+      "definition": "A solution-focused question inviting the client to describe how everyday life would be different if the problem were no longer in the way: 'Suppose tonight a miracle happened...'",
+      "related": [
+        "Solution-focused brief work"
+      ]
+    },
+    {
+      "term": "Scaling question",
+      "category": "Methods",
+      "definition": "A question that asks the client to place their situation, confidence or hope on a scale (for example 0–10) and describe what would move it one step higher. It makes progress visible and concrete.",
+      "related": [
+        "Solution-focused brief work"
+      ]
+    },
+    {
+      "term": "Exception question",
+      "category": "Methods",
+      "definition": "A question that explores times when the problem could have happened but did not, or was less severe, so the client can identify what already works.",
+      "related": [
+        "Solution-focused brief work"
+      ]
+    },
+    {
+      "term": "Narrative therapy",
+      "category": "Methods",
+      "definition": "An approach that sees people as separate from their problems and uses stories, externalisation and re-authoring to help them build preferred identities and meanings.",
+      "related": [
+        "Externalisation",
+        "Art-based methods"
+      ]
+    },
+    {
+      "term": "Externalisation",
+      "category": "Methods",
+      "definition": "A narrative practice of naming a problem as something outside the person (for example 'the fog of worry') so the person can take a position towards it rather than being defined by it.",
+      "related": [
+        "Narrative therapy"
+      ]
+    },
+    {
+      "term": "Cognitive-behavioural approach",
+      "category": "Methods",
+      "definition": "A family of methods that explores how thoughts, feelings and actions influence each other, and practises more helpful patterns. In social work it is often used in brief, collaborative and practical forms.",
+      "related": [
+        "Behavioural activation",
+        "Psychoeducation"
+      ]
+    },
+    {
+      "term": "Behavioural activation",
+      "category": "Methods",
+      "definition": "A practical approach for low mood that helps a person reconnect with meaningful and rewarding activities in small, planned steps, alongside exploring what gets in the way.",
+      "related": [
+        "Cognitive-behavioural approach",
+        "Goal ladder"
+      ]
+    },
+    {
+      "term": "Systemic approach",
+      "category": "Methods",
+      "definition": "Understanding and working with people as part of relationships and systems — family, school, workplace, community — rather than as isolated individuals.",
+      "related": [
+        "Network meeting",
+        "Family mediation"
+      ]
+    },
+    {
+      "term": "Network meeting",
+      "category": "Methods",
+      "definition": "A facilitated meeting of the client and the people and services around them, to share information with consent, clarify roles and agree a joint plan. The client's voice and wishes stay central.",
+      "related": [
+        "Systemic approach",
+        "Multi-professional collaboration"
+      ]
+    },
+    {
+      "term": "Family mediation",
+      "category": "Methods",
+      "definition": "A structured, impartial process that helps family members hear each other's concerns and reach workable agreements, especially in conflict or separation.",
+      "related": [
+        "Network meeting",
+        "Restorative questions"
+      ]
+    },
+    {
+      "term": "Case management / service coordination",
+      "category": "Methods",
+      "definition": "Planning, linking and monitoring services so that a person receives a coherent package of support rather than disconnected fragments. It is done with the client, not over their head.",
+      "related": [
+        "Service guidance",
+        "Referral"
+      ]
+    },
+    {
+      "term": "Advocacy",
+      "category": "Methods",
+      "definition": "Acting with or on behalf of a person or group to ensure their rights, voices and access to services are respected, while keeping the client's own goals central.",
+      "related": [
+        "Empowerment",
+        "Service guidance"
+      ]
+    },
+    {
+      "term": "Art-based methods",
+      "category": "Methods",
+      "definition": "Using drawing, painting, music, story, metaphor and making as ways to express, explore and communicate when words are not enough. The client gives the work its meaning; no artistic skill is required.",
+      "related": [
+        "Narrative therapy",
+        "Expressive drawing"
+      ]
+    },
+    {
+      "term": "Harm reduction",
+      "category": "Methods",
+      "definition": "A pragmatic approach that aims to reduce the harms of risky behaviour (such as substance use) without demanding immediate abstinence. It meets people where they are and respects their agency.",
+      "related": [
+        "Motivational interviewing",
+        "Relapse prevention"
+      ]
+    },
+    {
+      "term": "Relapse prevention",
+      "category": "Methods",
+      "definition": "Planning how to recognise early warning signs, high-risk situations and how to respond, so that a setback does not become a collapse. It treats lapses as learning opportunities.",
+      "related": [
+        "Harm reduction",
+        "Safety planning"
+      ]
+    },
+    {
+      "term": "Strengths-based planning",
+      "category": "Methods",
+      "definition": "A collaborative plan built around the client's strengths, wishes and network, with concrete steps and a review point.",
+      "related": [
+        "Strengths perspective",
+        "Goal ladder"
+      ]
+    },
+    {
+      "term": "Goal ladder",
+      "category": "Methods",
+      "definition": "Breaking a larger goal into a series of small, achievable steps so progress can be noticed and celebrated.",
+      "related": [
+        "Strengths-based planning",
+        "Scaling question"
+      ]
+    },
+    {
+      "term": "Crisis intervention",
+      "category": "Crisis & safety",
+      "definition": "Short-term, active help when a person's usual coping is overwhelmed. It aims to restore safety, reduce acute distress, connect support and plan the next steps.",
+      "related": [
+        "Psychological first aid",
+        "Safety planning"
+      ]
+    },
+    {
+      "term": "Psychological first aid",
+      "category": "Crisis & safety",
+      "definition": "A humane, evidence-informed approach after a severe event: look, listen and link. It offers safety, calm, connection, information and hope without forcing people to recount details.",
+      "related": [
+        "Crisis intervention",
+        "Grounding"
+      ]
+    },
+    {
+      "term": "Safety planning",
+      "category": "Crisis & safety",
+      "definition": "A collaborative, written plan made with a person at risk. It names warning signs, coping steps, people and places that help, ways to make the environment safer, and crisis contacts.",
+      "related": [
+        "Crisis intervention",
+        "Risk assessment"
+      ]
+    },
+    {
+      "term": "Risk assessment",
+      "category": "Crisis & safety",
+      "definition": "Gathering information about the likelihood and imminence of harm, the person's own protective factors and what support is available. It leads to a shared plan, not a label.",
+      "related": [
+        "Safety planning",
+        "Protective factors"
+      ]
+    },
+    {
+      "term": "De-escalation",
+      "category": "Crisis & safety",
+      "definition": "Communication and environmental adjustments that lower the intensity of a conflict or crisis: calm tone, short sentences, giving space and choices, and reducing triggers.",
+      "related": [
+        "Crisis intervention",
+        "Grounding"
+      ]
+    },
+    {
+      "term": "Grounding",
+      "category": "Crisis & safety",
+      "definition": "Simple sensory or cognitive techniques that help a person reconnect to the present moment when overwhelmed or dissociating, such as naming things they can see, hear and touch.",
+      "related": [
+        "Psychological first aid",
+        "Trauma-informed practice"
+      ]
+    },
+    {
+      "term": "Trauma-informed practice",
+      "category": "Crisis & safety",
+      "definition": "An approach that assumes trauma may be present and organises support around safety, trustworthiness, choice, collaboration and empowerment. It avoids shaming and re-traumatising practices.",
+      "related": [
+        "Safety planning",
+        "Self-determination"
+      ]
+    },
+    {
+      "term": "Confidentiality",
+      "category": "Values & ethics",
+      "definition": "The duty to protect information shared in a helping relationship. It builds trust and is limited by the client's consent and, in clearly explained circumstances, by legal duties to protect someone from serious harm.",
+      "related": [
+        "Informed consent",
+        "Boundaries"
+      ]
+    },
+    {
+      "term": "Duty to confidentiality and its limits",
+      "category": "Values & ethics",
+      "definition": "Workers explain at the start what can be kept private and when information may need to be shared, for example with consent, in an emergency, or when a child or another person is at serious risk. Limits are named honestly rather than discovered later.",
+      "related": [
+        "Confidentiality",
+        "Informed consent"
+      ]
+    },
+    {
+      "term": "Informed consent",
+      "category": "Values & ethics",
+      "definition": "A person's voluntary agreement to a service, conversation or information-sharing, based on clear, age-appropriate information about what will happen, why, and what alternatives exist.",
+      "related": [
+        "Self-determination",
+        "Confidentiality"
+      ]
+    },
+    {
+      "term": "Boundaries",
+      "category": "Values & ethics",
+      "definition": "The agreed limits of a professional relationship — time, place, roles, touch, self-disclosure and contact outside work — that keep the relationship safe and focused on the client.",
+      "related": [
+        "Dual relationship",
+        "Professional reflection"
+      ]
+    },
+    {
+      "term": "Dual relationship",
+      "category": "Values & ethics",
+      "definition": "When a professional has another significant relationship with a client (for example friend, relative or business partner). It can create conflicting loyalties and should be managed openly, usually by referral or supervision.",
+      "related": [
+        "Boundaries",
+        "Professional reflection"
+      ]
+    },
+    {
+      "term": "Professional reflection",
+      "category": "Values & ethics",
+      "definition": "Thinking carefully about one's own part in the work: assumptions, feelings, power, ethical tensions and what to do differently. It can happen alone, in a team or in supervision.",
+      "related": [
+        "Supervision",
+        "Burnout"
+      ]
+    },
+    {
+      "term": "Supervision",
+      "category": "Values & ethics",
+      "definition": "Regular, structured support for workers to reflect on cases and their own reactions, develop skills and manage ethical and emotional demands. It is not the same as performance monitoring.",
+      "related": [
+        "Professional reflection",
+        "Burnout"
+      ]
+    },
+    {
+      "term": "Burnout",
+      "category": "Values & ethics",
+      "definition": "A state of exhaustion, cynicism and reduced sense of effectiveness caused by prolonged work stress without enough recovery. It is a signal for support and change in workload, not a personal failure.",
+      "related": [
+        "Secondary traumatic stress",
+        "Supervision"
+      ]
+    },
+    {
+      "term": "Secondary traumatic stress",
+      "category": "Values & ethics",
+      "definition": "Stress reactions that can develop from hearing about others' trauma and suffering as part of helping work. Good supervision, boundaries and self-care reduce the risk.",
+      "related": [
+        "Burnout",
+        "Supervision"
+      ]
+    },
+    {
+      "term": "Stigma",
+      "category": "Theory",
+      "definition": "Negative labelling and social exclusion of people because of a characteristic or experience. Stigma can make people hide their needs and avoid services.",
+      "related": [
+        "Social inclusion",
+        "Discrimination"
+      ]
+    },
+    {
+      "term": "Social exclusion",
+      "category": "Theory",
+      "definition": "Being pushed away from the relationships, activities, services and resources that make full participation in society possible.",
+      "related": [
+        "Social inclusion",
+        "Participation"
+      ]
+    },
+    {
+      "term": "Social inclusion",
+      "category": "Theory",
+      "definition": "Having access to relationships, services, activities and a voice in decisions that affect one's life. It is both a goal and a principle of practice.",
+      "related": [
+        "Participation",
+        "Empowerment"
+      ]
+    },
+    {
+      "term": "Participation",
+      "category": "Values & ethics",
+      "definition": "The client's active involvement in decisions about their own life and support, including the right to be heard, to disagree and to shape the plan.",
+      "related": [
+        "Self-determination",
+        "Osallisuus"
+      ]
+    },
+    {
+      "term": "Agency",
+      "category": "Theory",
+      "definition": "A person's capacity to act and make choices within the opportunities and constraints of their situation. Practice supports agency rather than taking it away.",
+      "related": [
+        "Empowerment",
+        "Self-determination"
+      ]
+    },
+    {
+      "term": "Recovery orientation",
+      "category": "Methods",
+      "definition": "A way of working that centres the person's own definition of a meaningful life, hope, strengths and community participation, rather than only symptom reduction.",
+      "related": [
+        "Strengths perspective",
+        "Empowerment"
+      ]
+    },
+    {
+      "term": "Multi-professional collaboration",
+      "category": "Services & systems",
+      "definition": "Working together across professions and organisations (social work, health, education, employment, NGOs) around a shared plan, with the client's consent and involvement.",
+      "related": [
+        "Network meeting",
+        "Service coordination"
+      ]
+    },
+    {
+      "term": "Warm handover",
+      "category": "Services & systems",
+      "definition": "A transfer to another service where someone helps make a personal connection, shares only needed information with consent, and confirms the person has actually been received.",
+      "related": [
+        "Referral",
+        "Service guidance"
+      ]
+    },
+    {
+      "term": "Referral",
+      "category": "Services & systems",
+      "definition": "Directing or supporting a client to another service that can meet a need. A good referral includes the client's involvement, clear information and follow-up.",
+      "related": [
+        "Warm handover",
+        "Service coordination"
+      ]
+    },
+    {
+      "term": "Low-threshold service",
+      "category": "Services & systems",
+      "definition": "A service that is easy to reach and use, without long assessments or appointments, such as drop-in centres, chat services or school wellbeing rooms.",
+      "related": [
+        "Early intervention",
+        "Prevention — universal"
+      ]
+    },
+    {
+      "term": "Case record / documentation",
+      "category": "Recording",
+      "definition": "The written account of contacts, observations, plans, decisions and their reasons. It supports continuity, the client's participation, multi-professional work and legal accountability.",
+      "related": [
+        "Biopsychosocial record",
+        "Consent to share"
+      ]
+    },
+    {
+      "term": "Consent to share information",
+      "category": "Recording",
+      "definition": "The client's permission, based on clear information, for a worker to pass specific information to named people or services. It should be documented and can be withdrawn.",
+      "related": [
+        "Confidentiality",
+        "Informed consent"
+      ]
+    },
+    {
+      "term": "Objective observation vs interpretation",
+      "category": "Recording",
+      "definition": "Writing what was seen or heard ('arrived 20 minutes late, said she had not slept') instead of inferring motives or labels ('was clearly attention-seeking'). Observations leave room for the client's own meaning.",
+      "related": [
+        "Biopsychosocial record",
+        "Formulation"
+      ]
+    },
+    {
+      "term": "SMART goal",
+      "category": "Recording",
+      "definition": "A goal that is Specific, Measurable, Achievable, Relevant and Time-bound. In social work, SMART goals are agreed with the client and reviewed together.",
+      "related": [
+        "Strengths-based planning",
+        "Goal ladder"
+      ]
+    },
+    {
+      "term": "Sosiaalityö",
+      "category": "Finnish terms",
+      "definition": "Finnish for social work as a professional and academic field: assessing complex situations, safeguarding rights, planning support and working with networks and structures.",
+      "related": [
+        "Sosionomi",
+        "Palveluohjaus"
+      ]
+    },
+    {
+      "term": "Sosionomi",
+      "category": "Finnish terms",
+      "definition": "A Finnish bachelor-level social services professional (Bachelor of Social Services) who works in counselling, casework, rehabilitation, school welfare, family services, early childhood and community settings. This game is a gift for someone studying to become one.",
+      "related": [
+        "School counsellor",
+        "Sosiaalityö"
+      ]
+    },
+    {
+      "term": "School counsellor",
+      "category": "Finnish terms",
+      "definition": "The school's social welfare professional in the Finnish pupil and student welfare system. A school counsellor supports pupils' wellbeing, belonging, attendance and social relationships and cooperates with families, teachers and other services.",
+      "related": [
+        "Sosionomi",
+        "Multi-professional collaboration"
+      ]
+    },
+    {
+      "term": "Palveluohjaus",
+      "category": "Finnish terms",
+      "definition": "Service guidance: helping a person understand their situation and rights and navigate public, private and NGO services so that they receive the support they need. It includes planning, coordination, advocacy and follow-up.",
+      "related": [
+        "Case management / service coordination",
+        "Advocacy"
+      ]
+    },
+    {
+      "term": "Osallisuus",
+      "category": "Finnish terms",
+      "definition": "Inclusion and participation: having the opportunity to belong, influence and take part in decisions and community life. It is a central principle in Finnish welfare and youth policy.",
+      "related": [
+        "Participation",
+        "Social inclusion"
+      ]
+    },
+    {
+      "term": "Itsemääräämisoikeus",
+      "category": "Finnish terms",
+      "definition": "The right to self-determination: a person's right to decide about their own life and care, and to have their will respected. It must be balanced carefully with duties to protect when someone is at serious risk.",
+      "related": [
+        "Self-determination",
+        "Informed consent"
+      ]
+    },
+    {
+      "term": "Hyvinvointialue",
+      "category": "Finnish terms",
+      "definition": "A Finnish wellbeing services county responsible for organising public social services, health care, rescue services and, largely, school and student welfare. There are 21 wellbeing services counties plus Helsinki.",
+      "related": [
+        "Service systems",
+        "School counsellor"
+      ]
+    },
+    {
+      "term": "Lastensuojelu",
+      "category": "Finnish terms",
+      "definition": "Finnish child welfare and child protection: support for a child's wellbeing when their development or safety is at risk. It ranges from open-care support and family services to emergency placement, always aiming at the child's best interests and the least intrusive sufficient support.",
+      "related": [
+        "Ennaltaehkäisy",
+        "Safety planning"
+      ]
+    },
+    {
+      "term": "Ennaltaehkäisy",
+      "category": "Finnish terms",
+      "definition": "Prevention: actions that stop problems before they start or become worse. Finnish child and family policy increasingly emphasises universal and early support alongside corrective services.",
+      "related": [
+        "Prevention — universal",
+        "Early intervention"
+      ]
+    },
+    {
+      "term": "Kela",
+      "category": "Finnish terms",
+      "definition": "The Social Insurance Institution of Finland (Kansaneläkelaitos), which grants and pays many social security benefits such as study grants, parental allowances, sickness allowances, housing allowance and basic social assistance components.",
+      "related": [
+        "Toimeentulotuki",
+        "Service guidance"
+      ]
+    },
+    {
+      "term": "Toimeentulotuki",
+      "category": "Finnish terms",
+      "definition": "Financial social assistance in Finland, a last-resort income support intended to cover necessary daily living costs. Basic social assistance is applied for from Kela; supplementary and preventive social assistance from the wellbeing services county.",
+      "related": [
+        "Kela",
+        "Palveluohjaus"
+      ]
+    }
   ]
 }

@@ -60,8 +60,21 @@
       "Clear sense of what she wants"
     ]
   },
-  "hidden": { "trust": 30, "needs": 25, "risk": 62, "motivation": 72, "resources": 22 },
-  "methods": ["service coordination", "advocacy", "benefits check", "network mapping", "warm handover", "anchor-based planning"],
+  "hidden": {
+    "trust": 30,
+    "needs": 25,
+    "risk": 62,
+    "motivation": 72,
+    "resources": 22
+  },
+  "methods": [
+    "service coordination",
+    "advocacy",
+    "benefits check",
+    "network mapping",
+    "warm handover",
+    "anchor-based planning"
+  ],
   "political": {
     "isLeader": false,
     "stakes": "Sera's personal survival and right to study depend on services for the time-displaced that barely exist while Epoch argues over the Unraveling Accord."
@@ -72,10 +85,17 @@
       "visit": 1,
       "title": "First meeting: A Tuesday that arrived twice",
       "kind": "initial",
-      "durationMin": 60,
+      "durationMin": 30,
       "summary": "Sera arrives with a library card from a timeline that no longer exists and a Tuesday that has already happened twice.",
       "requestMessage": "Hello — I was told the service guidance desk helps people whose records 'don't resolve'. I have a library card from a place that isn't here anymore and a Tuesday I've now lived twice. I don't know if I legally exist on Epoch. Please, can someone see me? — Sera Voss",
-      "requires": { "session": null, "flagsAll": [], "flagsAny": [], "notFlags": [], "minTrust": null, "maxTrust": null },
+      "requires": {
+        "session": null,
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
       "start": "n1",
       "nodes": {
         "n1": {
@@ -87,7 +107,12 @@
               "quality": "best",
               "score": 4,
               "method": "Reflecting feeling and collaborative agenda-setting",
-              "effects": { "trust": 8, "needs": 5, "motivation": 3, "risk": -2 },
+              "effects": {
+                "trust": 8,
+                "needs": 5,
+                "motivation": 3,
+                "risk": -2
+              },
               "feedback": "This names the weight of her experience and lets Sera choose the first priority, protecting her self-determination instead of taking over.",
               "next": "n2"
             },
@@ -96,7 +121,11 @@
               "quality": "good",
               "score": 3,
               "method": "Open invitation and pacing",
-              "effects": { "trust": 6, "needs": 3, "motivation": 2 },
+              "effects": {
+                "trust": 6,
+                "needs": 3,
+                "motivation": 2
+              },
               "feedback": "An unhurried, open invitation shows she will be heard and keeps her in charge of how much she tells.",
               "next": "n2"
             },
@@ -105,7 +134,12 @@
               "quality": "good",
               "score": 2,
               "method": "Role clarification and informed consent to service",
-              "effects": { "trust": 4, "needs": 3, "motivation": 2, "resources": 1 },
+              "effects": {
+                "trust": 4,
+                "needs": 3,
+                "motivation": 2,
+                "resources": 1
+              },
               "feedback": "Transparent information about the worker's mandate builds realistic expectations and supports informed participation.",
               "next": "n2"
             },
@@ -114,7 +148,11 @@
               "quality": "mixed",
               "score": 1,
               "method": "Structured task focus",
-              "effects": { "trust": 1, "needs": 1, "resources": 1 },
+              "effects": {
+                "trust": 1,
+                "needs": 1,
+                "resources": 1
+              },
               "feedback": "A practical focus can feel grounding, but steering straight to forms risks skipping her story and the priority she would have chosen.",
               "next": "n2"
             },
@@ -123,7 +161,12 @@
               "quality": "poor",
               "score": -2,
               "method": "Eligibility gatekeeping (non-recommended)",
-              "effects": { "trust": -6, "needs": -4, "motivation": -3, "risk": 3 },
+              "effects": {
+                "trust": -6,
+                "needs": -4,
+                "motivation": -3,
+                "risk": 3
+              },
               "feedback": "Closing the door before assessing her situation leaves Sera without help and confirms her fear of being a ghost in the ledger. Service guidance starts by mapping what exists, not by listing what is missing.",
               "next": "n2"
             }
@@ -138,8 +181,17 @@
               "quality": "best",
               "score": 5,
               "method": "Anchored biographical mapping (strengths-based assessment)",
-              "effects": { "trust": 8, "needs": 7, "risk": -3, "motivation": 4, "resources": 4, "ziki": 3 },
-              "setFlags": ["sera_anchors_mapped"],
+              "effects": {
+                "trust": 8,
+                "needs": 7,
+                "risk": -3,
+                "motivation": 4,
+                "resources": 4,
+                "ziki": 3
+              },
+              "setFlags": [
+                "sera_anchors_mapped"
+              ],
               "feedback": "Objects, relationships and skills become evidence that she exists and can cope. Mapping them with her, with her consent, turns a vague grief into something usable for records, benefits and orientation.",
               "next": "n3"
             },
@@ -148,7 +200,12 @@
               "quality": "good",
               "score": 3,
               "method": "Strengths and resources exploration",
-              "effects": { "trust": 4, "needs": 3, "motivation": 3, "resources": 2 },
+              "effects": {
+                "trust": 4,
+                "needs": 3,
+                "motivation": 3,
+                "resources": 2
+              },
               "feedback": "Recognises her own objects as meaningful resources and asks permission before anything is shared with another office.",
               "next": "n3"
             },
@@ -157,7 +214,12 @@
               "quality": "good",
               "score": 3,
               "method": "Transferable-skills exploration",
-              "effects": { "trust": 5, "needs": 4, "motivation": 3, "resources": 3 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 3,
+                "resources": 3
+              },
               "feedback": "Naming her skills supports hope and opens practical next steps such as guest studies or repair work.",
               "next": "n3"
             },
@@ -166,8 +228,14 @@
               "quality": "mixed",
               "score": 0,
               "method": "Overpromising and bypassing process",
-              "effects": { "trust": 2, "needs": -2, "risk": 2 },
-              "setFlags": ["sera_overpromised"],
+              "effects": {
+                "trust": 2,
+                "needs": -2,
+                "risk": 2
+              },
+              "setFlags": [
+                "sera_overpromised"
+              ],
               "feedback": "This sounds helpful but promises an outcome the worker cannot guarantee and sidesteps Sera's own decision about her belongings. Later disappointment can cost trust.",
               "next": "n3"
             },
@@ -176,8 +244,15 @@
               "quality": "poor",
               "score": -2,
               "method": "Premature 'start over' advice (non-recommended)",
-              "effects": { "trust": -6, "needs": -5, "motivation": -3, "risk": 2 },
-              "setFlags": ["sera_told_start_over"],
+              "effects": {
+                "trust": -6,
+                "needs": -5,
+                "motivation": -3,
+                "risk": 2
+              },
+              "setFlags": [
+                "sera_told_start_over"
+              ],
               "feedback": "Being told her history is not real teaches Sera to hide her past and rejects the grief that shapes her present. Grounding happens through anchors, not erasure.",
               "next": "n3"
             }
@@ -192,8 +267,17 @@
               "quality": "best",
               "score": 5,
               "method": "Consent-based warm handover and advocacy planning",
-              "effects": { "trust": 8, "needs": 6, "risk": -3, "motivation": 4, "resources": 4, "ziki": 4 },
-              "setFlags": ["sera_handover_agreed"],
+              "effects": {
+                "trust": 8,
+                "needs": 6,
+                "risk": -3,
+                "motivation": 4,
+                "resources": 4,
+                "ziki": 4
+              },
+              "setFlags": [
+                "sera_handover_agreed"
+              ],
               "feedback": "Collaboration with the caseworker works because Sera stays the author of her case: she sets the agenda and decides what is shared.",
               "next": "n4"
             },
@@ -202,7 +286,12 @@
               "quality": "good",
               "score": 3,
               "method": "Advocacy coaching and empowerment",
-              "effects": { "trust": 5, "needs": 4, "motivation": 3, "resources": 2 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 3,
+                "resources": 2
+              },
               "feedback": "Builds her capacity to speak for herself and treats her as the expert on her own life.",
               "next": "n4"
             },
@@ -211,7 +300,11 @@
               "quality": "good",
               "score": 3,
               "method": "Inter-agency enquiry and information seeking",
-              "effects": { "trust": 5, "needs": 4, "resources": 3 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "resources": 3
+              },
               "feedback": "A concrete, consent-transparent enquiry can open a pathway without making promises on the caseworker's behalf.",
               "next": "n4"
             },
@@ -220,7 +313,12 @@
               "quality": "mixed",
               "score": 1,
               "method": "Taking over (over-protective helping)",
-              "effects": { "trust": 2, "needs": 0, "motivation": -2, "risk": 1 },
+              "effects": {
+                "trust": 2,
+                "needs": 0,
+                "motivation": -2,
+                "risk": 1
+              },
               "feedback": "Meant kindly, but taking over can leave Sera passive and unaware of her own rights. Partnership would keep her involved.",
               "next": "n4"
             },
@@ -229,7 +327,12 @@
               "quality": "mixed",
               "score": 0,
               "method": "Avoiding inter-agency contact",
-              "effects": { "trust": 1, "needs": -2, "motivation": -1, "resources": -1 },
+              "effects": {
+                "trust": 1,
+                "needs": -2,
+                "motivation": -1,
+                "resources": -1
+              },
               "feedback": "Protecting her from bureaucracy also keeps her cut off from the very service that can resolve her records. Coordination should be offered, not avoided.",
               "next": "n4"
             }
@@ -244,7 +347,14 @@
               "quality": "best",
               "score": 4,
               "method": "Collaborative anchoring and safety-net planning",
-              "effects": { "trust": 6, "needs": 6, "risk": -4, "motivation": 4, "resources": 5, "ziki": 3 },
+              "effects": {
+                "trust": 6,
+                "needs": 6,
+                "risk": -4,
+                "motivation": 4,
+                "resources": 5,
+                "ziki": 3
+              },
               "feedback": "The plan is concrete, written with her, and covers shelter, evidence and orientation at once; it reduces risk while keeping her authorship.",
               "next": "end"
             },
@@ -253,7 +363,12 @@
               "quality": "good",
               "score": 3,
               "method": "Sequenced practical planning",
-              "effects": { "trust": 4, "needs": 4, "risk": -3, "resources": 3 },
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "risk": -3,
+                "resources": 3
+              },
               "feedback": "Breaks an overwhelming week into steps and introduces witnessed testimony as possible evidence, without pushing.",
               "next": "end"
             },
@@ -262,7 +377,12 @@
               "quality": "good",
               "score": 2,
               "method": "Routine and grounding support",
-              "effects": { "trust": 3, "needs": 3, "risk": -2, "resources": 2 },
+              "effects": {
+                "trust": 3,
+                "needs": 3,
+                "risk": -2,
+                "resources": 2
+              },
               "feedback": "Predictable daily anchors support orientation and are offered as a choice rather than imposed.",
               "next": "end"
             },
@@ -271,7 +391,12 @@
               "quality": "good",
               "score": 2,
               "method": "Peer-network brokerage",
-              "effects": { "trust": 3, "needs": 2, "motivation": 2, "resources": 2 },
+              "effects": {
+                "trust": 3,
+                "needs": 2,
+                "motivation": 2,
+                "resources": 2
+              },
               "feedback": "Offers connection to people with shared experience while leaving the decision to Sera.",
               "next": "end"
             },
@@ -280,13 +405,22 @@
               "quality": "mixed",
               "score": 1,
               "method": "Information giving only",
-              "effects": { "trust": 1, "needs": -1, "motivation": -1, "resources": 1 },
+              "effects": {
+                "trust": 1,
+                "needs": -1,
+                "motivation": -1,
+                "resources": 1
+              },
               "feedback": "Information can be useful, but handing over leaflets without a warm plan or follow-up leaves Sera to navigate unfamiliar systems alone.",
               "next": "end"
             }
           ]
         },
-        "end": { "end": true, "speaker": "narrator", "text": "Sera folds her anchor-map carefully and tucks it beside the brass gear. She will come back on Thursday — if the week lets her." }
+        "end": {
+          "end": true,
+          "speaker": "narrator",
+          "text": "Sera folds her anchor-map carefully and tucks it beside the brass gear. She will come back on Thursday — if the week lets her."
+        }
       },
       "outcomes": {
         "strong": "Sera leaves with a handwritten anchor-map folded in her coat, a hostel bed for three nights, and the name of a caseworker she is willing to meet on her own terms. She says the room feels a little more like it has a date on it. The first thread back into the present is hers to hold.",
@@ -301,25 +435,54 @@
       },
       "documentation": {
         "bio": {
-          "observations": ["bio_obs_sleep_disturbance", "bio_obs_low_energy"],
-          "needs": ["bio_need_sleep_routine"],
-          "protective": ["bio_pro_good_health"],
+          "observations": [
+            "bio_obs_sleep_disturbance",
+            "bio_obs_low_energy"
+          ],
+          "needs": [
+            "bio_need_sleep_routine"
+          ],
+          "protective": [
+            "bio_pro_good_health"
+          ],
           "risks": [],
           "planned": []
         },
         "psych": {
-          "observations": ["psy_obs_grief_loss", "psy_obs_confusion_disorientation"],
-          "needs": ["psy_need_empowerment", "psy_need_identity_exploration"],
-          "protective": ["psy_pro_humour"],
+          "observations": [
+            "psy_obs_grief_loss",
+            "psy_obs_confusion_disorientation"
+          ],
+          "needs": [
+            "psy_need_empowerment",
+            "psy_need_identity_exploration"
+          ],
+          "protective": [
+            "psy_pro_humour"
+          ],
           "risks": [],
           "planned": []
         },
         "social": {
-          "observations": ["soc_obs_housing_instability", "soc_obs_financial_strain", "soc_obs_legal_pressure"],
-          "needs": ["soc_need_advocacy", "soc_need_service_coordination"],
-          "protective": ["soc_pro_friends"],
-          "risks": ["soc_risk_eviction"],
-          "planned": ["soc_plan_housing_referral", "soc_plan_advocacy"]
+          "observations": [
+            "soc_obs_housing_instability",
+            "soc_obs_financial_strain",
+            "soc_obs_legal_pressure"
+          ],
+          "needs": [
+            "soc_need_advocacy",
+            "soc_need_service_coordination"
+          ],
+          "protective": [
+            "soc_pro_friends"
+          ],
+          "risks": [
+            "soc_risk_eviction"
+          ],
+          "planned": [
+            "soc_plan_housing_referral",
+            "soc_plan_advocacy"
+          ]
         },
         "feedback": "The session documents light sleep and fatigue, grief and disorientation after time-displacement, and the social realities of a woman with no resolvable records: unstable lodging, no income, institutional pressure and the threat of housing loss. It also records her strengths (humour, good health, a hosting friend) and the concrete advocacy and housing steps agreed."
       }
@@ -329,10 +492,17 @@
       "visit": 2,
       "title": "Second meeting: The records that do not exist",
       "kind": "return",
-      "durationMin": 60,
+      "durationMin": 30,
       "summary": "The Common Purse refuses Sera's application for insufficient records; together you plan alternative evidence, an entitlements check and an appeal she leads.",
       "requestMessage": "The letter from the Common Purse came. One line: 'insufficient records'. I have an appointment with Ilse Marrow this week and I want to walk in knowing what I'm asking for. Can I see you before then? — Sera",
-      "requires": { "session": "s1", "flagsAll": [], "flagsAny": [], "notFlags": [], "minTrust": null, "maxTrust": null },
+      "requires": {
+        "session": "s1",
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
       "start": "n1",
       "nodes": {
         "n1": {
@@ -340,15 +510,27 @@
           "text": "Sera puts a thin grey letter on the table. 'The Common Purse refused my application: insufficient records. I exist enough to be refused, apparently. I felt like a ghost all morning.'",
           "textVariants": [
             {
-              "when": { "flagsAll": ["sera_handover_agreed"] },
+              "when": {
+                "flagsAll": [
+                  "sera_handover_agreed"
+                ]
+              },
               "text": "Sera puts the grey letter on the table. 'I called Ilse Marrow, like we planned. She says the refusal is a checklist decision, not a verdict, and she can sit with me at the appeal desk. Insufficient records — I felt like a ghost all morning anyway.'"
             },
             {
-              "when": { "flagsAll": ["sera_overpromised"] },
+              "when": {
+                "flagsAll": [
+                  "sera_overpromised"
+                ]
+              },
               "text": "Sera slides a thin grey letter across the table. 'You said the ledger would have to take me,' she says quietly. 'It didn't. Insufficient records.' She is not angry so much as careful, as if she has been proved right about something she hoped she was wrong about."
             },
             {
-              "when": { "flagsAll": ["sera_told_start_over"] },
+              "when": {
+                "flagsAll": [
+                  "sera_told_start_over"
+                ]
+              },
               "text": "Sera puts the grey letter on the table and keeps her coat buttoned. 'Insufficient records. I know you thought I should stop living in the old timeline. But the old timeline is the only place my papers exist.'"
             }
           ],
@@ -358,7 +540,13 @@
               "quality": "best",
               "score": 4,
               "method": "Reframing and practical information giving",
-              "effects": { "trust": 7, "needs": 6, "risk": -2, "motivation": 4, "resources": 3 },
+              "effects": {
+                "trust": 7,
+                "needs": 6,
+                "risk": -2,
+                "motivation": 4,
+                "resources": 3
+              },
               "feedback": "Validation plus accurate information: the letter is a bureaucratic decision that can be appealed, and knowing this restores a sense of agency.",
               "next": "n2"
             },
@@ -367,7 +555,11 @@
               "quality": "good",
               "score": 3,
               "method": "Reflecting feeling and exploring wishes",
-              "effects": { "trust": 5, "needs": 4, "motivation": 3 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 3
+              },
               "feedback": "Acknowledges the emotional impact before problem-solving and invites Sera to name her own goal.",
               "next": "n2"
             },
@@ -376,7 +568,11 @@
               "quality": "good",
               "score": 2,
               "method": "Pathways navigation",
-              "effects": { "trust": 4, "needs": 4, "resources": 2 },
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "resources": 2
+              },
               "feedback": "Normalises the situation and points toward alternative routes without overpromising.",
               "next": "n2"
             },
@@ -385,7 +581,12 @@
               "quality": "good",
               "score": 3,
               "method": "Basic-needs check",
-              "effects": { "trust": 4, "needs": 4, "risk": -2, "resources": 2 },
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "risk": -2,
+                "resources": 2
+              },
               "feedback": "Checking housing and food first is sound: an appeal is hard to fight from a precarious base.",
               "next": "n2"
             },
@@ -394,7 +595,12 @@
               "quality": "mixed",
               "score": 1,
               "method": "Reapplication without analysis",
-              "effects": { "trust": 1, "needs": 0, "motivation": -1, "resources": 1 },
+              "effects": {
+                "trust": 1,
+                "needs": 0,
+                "motivation": -1,
+                "resources": 1
+              },
               "feedback": "Repeating the same application rarely changes an eligibility decision; it spends Sera's energy without addressing why the records were judged insufficient.",
               "next": "n2"
             }
@@ -409,9 +615,22 @@
               "quality": "best",
               "score": 5,
               "method": "Biographical evidence building (anchored testimony)",
-              "effects": { "trust": 7, "needs": 7, "risk": -2, "motivation": 5, "resources": 5, "ziki": 4 },
-              "setFlags": ["sera_testimony_given"],
-              "when": { "flagsAll": ["sera_anchors_mapped"] },
+              "effects": {
+                "trust": 7,
+                "needs": 7,
+                "risk": -2,
+                "motivation": 5,
+                "resources": 5,
+                "ziki": 4
+              },
+              "setFlags": [
+                "sera_testimony_given"
+              ],
+              "when": {
+                "flagsAll": [
+                  "sera_anchors_mapped"
+                ]
+              },
               "feedback": "This builds directly on the anchor-map Sera made in the first meeting, turning her own work into a statement and a witnessed account that fit the appeal.",
               "next": "n3"
             },
@@ -420,8 +639,16 @@
               "quality": "best",
               "score": 4,
               "method": "Plain-language explanation of alternative evidence",
-              "effects": { "trust": 6, "needs": 6, "motivation": 4, "resources": 4, "ziki": 3 },
-              "setFlags": ["sera_testimony_given"],
+              "effects": {
+                "trust": 6,
+                "needs": 6,
+                "motivation": 4,
+                "resources": 4,
+                "ziki": 3
+              },
+              "setFlags": [
+                "sera_testimony_given"
+              ],
               "feedback": "Explains the process in plain words, treats a missing record as something that can be substituted, and respects her decision about involving Tavi.",
               "next": "n3"
             },
@@ -430,7 +657,12 @@
               "quality": "good",
               "score": 3,
               "method": "Structured evidence guidance",
-              "effects": { "trust": 4, "needs": 4, "resources": 3, "motivation": 2 },
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "resources": 3,
+                "motivation": 2
+              },
               "feedback": "A clear structure helps the witness statement carry weight while keeping Sera and Tavi as the authors.",
               "next": "n3"
             },
@@ -439,7 +671,12 @@
               "quality": "good",
               "score": 2,
               "method": "Portfolio of evidence planning",
-              "effects": { "trust": 4, "needs": 3, "resources": 3, "motivation": 2 },
+              "effects": {
+                "trust": 4,
+                "needs": 3,
+                "resources": 3,
+                "motivation": 2
+              },
               "feedback": "Collecting concrete anchors enriches the application and strengthens her sense of continuity.",
               "next": "n3"
             },
@@ -448,7 +685,12 @@
               "quality": "mixed",
               "score": 1,
               "method": "Taking over the statement",
-              "effects": { "trust": 0, "needs": 1, "motivation": -2, "resources": 1 },
+              "effects": {
+                "trust": 0,
+                "needs": 1,
+                "motivation": -2,
+                "resources": 1
+              },
               "feedback": "A worker's letter may help, but writing her testimony for her removes her voice, and a witness who was there may carry more weight than a professional's summary.",
               "next": "n3"
             }
@@ -463,8 +705,17 @@
               "quality": "best",
               "score": 4,
               "method": "Entitlements check and benefits guidance",
-              "effects": { "trust": 6, "needs": 7, "risk": -4, "motivation": 4, "resources": 6, "ziki": 5 },
-              "setFlags": ["sera_benefits_mapped"],
+              "effects": {
+                "trust": 6,
+                "needs": 7,
+                "risk": -4,
+                "motivation": 4,
+                "resources": 6,
+                "ziki": 5
+              },
+              "setFlags": [
+                "sera_benefits_mapped"
+              ],
               "feedback": "Maps immediate, real entitlements that do not depend on the appeal, reducing risk while building a bridge to study and stability.",
               "next": "n4"
             },
@@ -473,8 +724,15 @@
               "quality": "good",
               "score": 3,
               "method": "Rights-based benefits information",
-              "effects": { "trust": 4, "needs": 5, "risk": -3, "resources": 4 },
-              "setFlags": ["sera_benefits_mapped"],
+              "effects": {
+                "trust": 4,
+                "needs": 5,
+                "risk": -3,
+                "resources": 4
+              },
+              "setFlags": [
+                "sera_benefits_mapped"
+              ],
               "feedback": "Names concrete, rights-based options that can stabilise her week while the appeal runs.",
               "next": "n4"
             },
@@ -483,7 +741,12 @@
               "quality": "good",
               "score": 2,
               "method": "Study pathway navigation",
-              "effects": { "trust": 4, "needs": 3, "motivation": 4, "resources": 2 },
+              "effects": {
+                "trust": 4,
+                "needs": 3,
+                "motivation": 4,
+                "resources": 2
+              },
               "feedback": "Reconnects her with her professional identity and gives a meaningful daily anchor, though it does not solve income.",
               "next": "n4"
             },
@@ -492,7 +755,11 @@
               "quality": "good",
               "score": 3,
               "method": "Third-sector resource mapping",
-              "effects": { "trust": 3, "needs": 3, "resources": 3 },
+              "effects": {
+                "trust": 3,
+                "needs": 3,
+                "resources": 3
+              },
               "feedback": "Community organisations can provide practical proof of presence and are a legitimate part of her support network.",
               "next": "n4"
             },
@@ -501,7 +768,11 @@
               "quality": "mixed",
               "score": 1,
               "method": "Information giving without follow-up",
-              "effects": { "trust": 1, "needs": -1, "resources": 1 },
+              "effects": {
+                "trust": 1,
+                "needs": -1,
+                "resources": 1
+              },
               "feedback": "Handing over a leaflet without checking what she is eligible for leaves her to decode the system alone.",
               "next": "n4"
             }
@@ -516,8 +787,18 @@
               "quality": "best",
               "score": 5,
               "method": "Self-advocacy preparation and structured case advocacy",
-              "effects": { "trust": 7, "needs": 6, "risk": -2, "motivation": 5, "resources": 4, "reputation": 2, "ziki": 4 },
-              "setFlags": ["sera_leads_appeal"],
+              "effects": {
+                "trust": 7,
+                "needs": 6,
+                "risk": -2,
+                "motivation": 5,
+                "resources": 4,
+                "reputation": 2,
+                "ziki": 4
+              },
+              "setFlags": [
+                "sera_leads_appeal"
+              ],
               "feedback": "She leads and you support: preparing the agenda builds her confidence and keeps the appeal in her voice, which is also what the panel needs to hear.",
               "next": "end"
             },
@@ -526,7 +807,12 @@
               "quality": "good",
               "score": 3,
               "method": "Role rehearsal",
-              "effects": { "trust": 5, "needs": 4, "motivation": 3, "resources": 2 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 3,
+                "resources": 2
+              },
               "feedback": "Rehearsal lowers anxiety and builds a sense of control ahead of a formal meeting.",
               "next": "end"
             },
@@ -535,7 +821,12 @@
               "quality": "good",
               "score": 2,
               "method": "Anxiety coping and preparation",
-              "effects": { "trust": 3, "needs": 3, "motivation": 2, "resources": 2 },
+              "effects": {
+                "trust": 3,
+                "needs": 3,
+                "motivation": 2,
+                "resources": 2
+              },
               "feedback": "A small written script is a portable anchor that helps her stay in the room and in her own story.",
               "next": "end"
             },
@@ -544,7 +835,11 @@
               "quality": "good",
               "score": 2,
               "method": "Supportive attendance and note-taking with consent",
-              "effects": { "trust": 4, "needs": 3, "resources": 2 },
+              "effects": {
+                "trust": 4,
+                "needs": 3,
+                "resources": 2
+              },
               "feedback": "Practical support without taking over, as long as Sera decides what is written down and shared.",
               "next": "end"
             },
@@ -553,14 +848,25 @@
               "quality": "poor",
               "score": -2,
               "method": "Paternalistic case-taking (non-recommended)",
-              "effects": { "trust": -3, "needs": -2, "motivation": -3, "resources": -1 },
-              "setFlags": ["sera_benched"],
+              "effects": {
+                "trust": -3,
+                "needs": -2,
+                "motivation": -3,
+                "resources": -1
+              },
+              "setFlags": [
+                "sera_benched"
+              ],
               "feedback": "Going alone removes her voice from a decision about her life and leaves her dependent on second-hand summaries. Advocacy means standing beside her, not in her place.",
               "next": "end"
             }
           ]
         },
-        "end": { "end": true, "speaker": "narrator", "text": "Thursday is written in Sera's own handwriting on the top of the grey letter. She folds it into her pocket with the anchor-map." }
+        "end": {
+          "end": true,
+          "speaker": "narrator",
+          "text": "Thursday is written in Sera's own handwriting on the top of the grey letter. She folds it into her pocket with the anchor-map."
+        }
       },
       "outcomes": {
         "strong": "On Thursday Sera opens the meeting herself. The anchor-map, Tavi's witnessed statement and the entitlements list sit on the table like a spine, and Ilse asks for copies. It is not yet a residence anchor, but for the first time the ledger has a page with her name on it — and she was the one holding the pen.",
@@ -575,25 +881,53 @@
       },
       "documentation": {
         "bio": {
-          "observations": ["bio_obs_low_energy"],
+          "observations": [
+            "bio_obs_low_energy"
+          ],
           "needs": [],
           "protective": [],
-          "risks": ["bio_risk_self_neglect"],
-          "planned": ["bio_plan_health_check"]
+          "risks": [
+            "bio_risk_self_neglect"
+          ],
+          "planned": [
+            "bio_plan_health_check"
+          ]
         },
         "psych": {
-          "observations": ["psy_obs_low_mood", "psy_obs_anxiety_worry"],
-          "needs": ["psy_need_emotional_support", "psy_need_empowerment"],
-          "protective": ["psy_pro_insight"],
+          "observations": [
+            "psy_obs_low_mood",
+            "psy_obs_anxiety_worry"
+          ],
+          "needs": [
+            "psy_need_emotional_support",
+            "psy_need_empowerment"
+          ],
+          "protective": [
+            "psy_pro_insight"
+          ],
           "risks": [],
-          "planned": ["psy_plan_empowerment_plan"]
+          "planned": [
+            "psy_plan_empowerment_plan"
+          ]
         },
         "social": {
-          "observations": ["soc_obs_financial_strain"],
-          "needs": ["soc_need_benefits_advice", "soc_need_advocacy"],
-          "protective": ["soc_pro_friends"],
-          "risks": ["soc_risk_eviction"],
-          "planned": ["soc_plan_benefits_support", "soc_plan_advocacy"]
+          "observations": [
+            "soc_obs_financial_strain"
+          ],
+          "needs": [
+            "soc_need_benefits_advice",
+            "soc_need_advocacy"
+          ],
+          "protective": [
+            "soc_pro_friends"
+          ],
+          "risks": [
+            "soc_risk_eviction"
+          ],
+          "planned": [
+            "soc_plan_benefits_support",
+            "soc_plan_advocacy"
+          ]
         },
         "feedback": "The record captures the emotional blow of the refusal (low mood, worry), her underlying insight and low energy, and the concrete social-work response: an entitlements check, a health check, benefits guidance and preparing Sera to lead her own appeal with a witness statement from her friend."
       }
@@ -603,10 +937,17 @@
       "visit": 3,
       "title": "Third meeting: A present tense",
       "kind": "return",
-      "durationMin": 65,
+      "durationMin": 30,
       "summary": "With an appeal under way and a temporary anchor card in hand, Sera weighs a shared flat, a peer circle and a return to study — and chooses what her new Tuesdays will hold.",
       "requestMessage": "Good news, mostly: Ilse says the appeal panel wants to interview me, and I've been offered a room in a shared flat in the Violet Quarter. It's real. That's the frightening part. Can we meet before I decide? — Sera",
-      "requires": { "session": "s2", "flagsAll": [], "flagsAny": [], "notFlags": [], "minTrust": null, "maxTrust": null },
+      "requires": {
+        "session": "s2",
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
       "start": "n1",
       "nodes": {
         "n1": {
@@ -614,11 +955,19 @@
           "text": "Sera has a temporary anchor card in her name — a thin violet slip valid for ninety days — and a key to a room she has been offered in a shared flat. 'It's in the Violet Quarter. There's a window, a shelf, and a housemate who works nights. I keep waiting for the Tuesday to repeat and take it back.'",
           "textVariants": [
             {
-              "when": { "flagsAll": ["sera_testimony_given"] },
+              "when": {
+                "flagsAll": [
+                  "sera_testimony_given"
+                ]
+              },
               "text": "'The panel accepted Tavi's witnessed statement,' Sera says, almost laughing. 'They asked about the library card. They called it a corroborating anchor, not a fake. And now there's a room — a real one — and I'm terrified I'll lose it by waking up.'"
             },
             {
-              "when": { "flagsAll": ["sera_benched"] },
+              "when": {
+                "flagsAll": [
+                  "sera_benched"
+                ]
+              },
               "text": "'Ilse told me what happened at the desk after I stayed home,' Sera says. 'It sounded like a good meeting. I wasn't in it. Now there's a room on offer, and I want to be the one who decides yes or no.'"
             }
           ],
@@ -628,7 +977,13 @@
               "quality": "best",
               "score": 4,
               "method": "Exploration of ambivalence (decisional balance)",
-              "effects": { "trust": 6, "needs": 5, "risk": -2, "motivation": 4, "resources": 3 },
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "risk": -2,
+                "motivation": 4,
+                "resources": 3
+              },
               "feedback": "Treats both the wish for a home and the fear of settling as understandable, and lets Sera weigh the offer with you rather than being pushed.",
               "next": "n2"
             },
@@ -637,7 +992,11 @@
               "quality": "good",
               "score": 3,
               "method": "Reflecting feeling and normalising",
-              "effects": { "trust": 5, "needs": 4, "motivation": 2 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 2
+              },
               "feedback": "Normalises fear without pathologising it and connects it to her history.",
               "next": "n2"
             },
@@ -646,7 +1005,12 @@
               "quality": "good",
               "score": 3,
               "method": "Practical problem-solving",
-              "effects": { "trust": 4, "needs": 4, "resources": 3, "risk": -2 },
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "resources": 3,
+                "risk": -2
+              },
               "feedback": "Turns dread into concrete conditions she can negotiate.",
               "next": "n2"
             },
@@ -655,7 +1019,12 @@
               "quality": "good",
               "score": 2,
               "method": "Permission-giving and self-determination support",
-              "effects": { "trust": 3, "needs": 3, "motivation": 2, "resources": 1 },
+              "effects": {
+                "trust": 3,
+                "needs": 3,
+                "motivation": 2,
+                "resources": 1
+              },
               "feedback": "Reinforces that Sera, not the worker or the clock, controls the pace of her own resettlement.",
               "next": "n2"
             },
@@ -664,7 +1033,12 @@
               "quality": "mixed",
               "score": 0,
               "method": "Reassurance without exploration",
-              "effects": { "trust": 0, "needs": -1, "motivation": 1, "risk": 1 },
+              "effects": {
+                "trust": 0,
+                "needs": -1,
+                "motivation": 1,
+                "risk": 1
+              },
               "feedback": "Well-intentioned cheerleading skips the ambivalence that usually accompanies new stability after displacement; small practical conditions would be more helpful.",
               "next": "n2"
             }
@@ -679,8 +1053,17 @@
               "quality": "best",
               "score": 5,
               "method": "Meaning-making, loyalty reframing and peer-network brokerage",
-              "effects": { "trust": 6, "needs": 6, "risk": -2, "motivation": 5, "resources": 4, "ziki": 4 },
-              "setFlags": ["sera_peer_circle"],
+              "effects": {
+                "trust": 6,
+                "needs": 6,
+                "risk": -2,
+                "motivation": 5,
+                "resources": 4,
+                "ziki": 4
+              },
+              "setFlags": [
+                "sera_peer_circle"
+              ],
               "feedback": "Reframes stability as loyal remembrance rather than abandonment, and offers a warm, low-threshold introduction to peer support that she can accept or refuse.",
               "next": "n3"
             },
@@ -689,8 +1072,15 @@
               "quality": "good",
               "score": 4,
               "method": "Peer-network brokerage",
-              "effects": { "trust": 4, "needs": 4, "motivation": 4, "resources": 3 },
-              "setFlags": ["sera_peer_circle"],
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "motivation": 4,
+                "resources": 3
+              },
+              "setFlags": [
+                "sera_peer_circle"
+              ],
               "feedback": "Offers peer belonging in a low-threshold way while keeping the choice firmly with Sera.",
               "next": "n3"
             },
@@ -699,7 +1089,11 @@
               "quality": "good",
               "score": 3,
               "method": "Validating grief and inviting grief work",
-              "effects": { "trust": 5, "needs": 4, "motivation": 2 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 2
+              },
               "feedback": "Making room for loss prevents 'moving on' from becoming a split between the old life and the new.",
               "next": "n3"
             },
@@ -708,7 +1102,12 @@
               "quality": "mixed",
               "score": 1,
               "method": "Sequencing change",
-              "effects": { "trust": 1, "needs": 0, "motivation": 0, "resources": 0 },
+              "effects": {
+                "trust": 1,
+                "needs": 0,
+                "motivation": 0,
+                "resources": 0
+              },
               "feedback": "Sequencing can be respectful, but postponing connection removes support that might carry her through the very change she is making.",
               "next": "n3"
             },
@@ -717,7 +1116,12 @@
               "quality": "poor",
               "score": -2,
               "method": "Dismissing grief and peer support (non-recommended)",
-              "effects": { "trust": -4, "needs": -4, "motivation": -1, "risk": 2 },
+              "effects": {
+                "trust": -4,
+                "needs": -4,
+                "motivation": -1,
+                "risk": 2
+              },
               "feedback": "Telling her not to look back sets her present against her past and dismisses a peer network that buffers displacement stress. Grief does not shrink when it is forbidden.",
               "next": "n3"
             }
@@ -728,7 +1132,11 @@
           "text": "'I want to go back to my clockwright studies. The Archive Guild said I can sit in on lectures as a guest listener, but full study rights wait for the appeal. If I start again and the appeal fails, I don't know what I'll do.'",
           "textVariants": [
             {
-              "when": { "flagsAll": ["sera_benefits_mapped"] },
+              "when": {
+                "flagsAll": [
+                  "sera_benefits_mapped"
+                ]
+              },
               "text": "'You made me that entitlements list,' Sera says, unfolding the paper. 'Guest listener at the Guild, emergency support, the health check. I have been carrying it around like a ticket. Now I want to know which of these I can actually turn into a life while the appeal drags on.'"
             }
           ],
@@ -738,8 +1146,17 @@
               "quality": "best",
               "score": 5,
               "method": "Graded re-entry planning and strengths-based goal-setting",
-              "effects": { "trust": 6, "needs": 6, "risk": -2, "motivation": 5, "resources": 4, "ziki": 4 },
-              "setFlags": ["sera_study_return"],
+              "effects": {
+                "trust": 6,
+                "needs": 6,
+                "risk": -2,
+                "motivation": 5,
+                "resources": 4,
+                "ziki": 4
+              },
+              "setFlags": [
+                "sera_study_return"
+              ],
               "feedback": "A low-risk, concrete step that protects her identity and motivation without betting everything on the appeal.",
               "next": "n4"
             },
@@ -748,7 +1165,11 @@
               "quality": "good",
               "score": 4,
               "method": "Decisional balance questioning",
-              "effects": { "trust": 5, "needs": 4, "motivation": 3 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 3
+              },
               "feedback": "Helps her step back from the all-or-nothing choice and weigh the options herself.",
               "next": "n4"
             },
@@ -757,7 +1178,12 @@
               "quality": "good",
               "score": 3,
               "method": "Warm handover to study support",
-              "effects": { "trust": 4, "needs": 4, "resources": 3, "motivation": 2 },
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "resources": 3,
+                "motivation": 2
+              },
               "feedback": "Concrete information and a human contact reduce the fear of the unknown.",
               "next": "n4"
             },
@@ -766,7 +1192,12 @@
               "quality": "mixed",
               "score": 0,
               "method": "Over-protective caution",
-              "effects": { "trust": 1, "needs": -1, "motivation": -3, "resources": 0 },
+              "effects": {
+                "trust": 1,
+                "needs": -1,
+                "motivation": -3,
+                "resources": 0
+              },
               "feedback": "Meant to protect her from disappointment, but waiting keeps her identity and daily structure on hold and may deepen isolation.",
               "next": "n4"
             },
@@ -775,7 +1206,12 @@
               "quality": "poor",
               "score": -2,
               "method": "Overpromising beyond mandate",
-              "effects": { "trust": -3, "needs": -2, "motivation": -1, "risk": 2 },
+              "effects": {
+                "trust": -3,
+                "needs": -2,
+                "motivation": -1,
+                "risk": 2
+              },
               "feedback": "Promising an outcome you cannot deliver undermines trust and sets her up for a second rejection; honest brokerage of the guest-listener route is the alternative.",
               "next": "n4"
             }
@@ -790,8 +1226,17 @@
               "quality": "best",
               "score": 4,
               "method": "Anchoring ritual and grounding in the present",
-              "effects": { "trust": 5, "needs": 5, "risk": -3, "motivation": 4, "resources": 3, "ziki": 3 },
-              "setFlags": ["sera_tuesday_ritual"],
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "risk": -3,
+                "motivation": 4,
+                "resources": 3,
+                "ziki": 3
+              },
+              "setFlags": [
+                "sera_tuesday_ritual"
+              ],
               "feedback": "A self-chosen ritual turns the repeating Tuesday from a threat into a marker of her own present; rituals are concrete, portable grounding tools.",
               "next": "end"
             },
@@ -800,8 +1245,17 @@
               "quality": "best",
               "score": 4,
               "method": "Home-making as grounding",
-              "effects": { "trust": 5, "needs": 5, "risk": -3, "motivation": 4, "resources": 4, "ziki": 3 },
-              "setFlags": ["sera_home_anchor"],
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "risk": -3,
+                "motivation": 4,
+                "resources": 4,
+                "ziki": 3
+              },
+              "setFlags": [
+                "sera_home_anchor"
+              ],
               "feedback": "A concrete act of taking up space with her own objects fosters belonging and continuity between the life she lost and the room she has now.",
               "next": "end"
             },
@@ -810,8 +1264,15 @@
               "quality": "good",
               "score": 3,
               "method": "Early-warning and coping plan",
-              "effects": { "trust": 4, "needs": 4, "risk": -2, "motivation": 2 },
-              "setFlags": ["sera_tuesday_ritual"],
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "risk": -2,
+                "motivation": 2
+              },
+              "setFlags": [
+                "sera_tuesday_ritual"
+              ],
               "feedback": "A written coping plan converts a frightening possibility into something with steps and contacts.",
               "next": "end"
             },
@@ -820,7 +1281,12 @@
               "quality": "good",
               "score": 3,
               "method": "Supported decision-making",
-              "effects": { "trust": 4, "needs": 3, "risk": -2, "resources": 2 },
+              "effects": {
+                "trust": 4,
+                "needs": 3,
+                "risk": -2,
+                "resources": 2
+              },
               "feedback": "Encourages an informed, unhurried decision about housing without deciding for her.",
               "next": "end"
             },
@@ -829,13 +1295,22 @@
               "quality": "mixed",
               "score": 1,
               "method": "Premature closure",
-              "effects": { "trust": 0, "needs": -2, "motivation": -1, "risk": 1 },
+              "effects": {
+                "trust": 0,
+                "needs": -2,
+                "motivation": -1,
+                "risk": 1
+              },
               "feedback": "Her practical gains are real, but ending contact abruptly ignores review points and the new support network still taking shape.",
               "next": "end"
             }
           ]
         },
-        "end": { "end": true, "speaker": "client", "text": "Sera turns the brass gear once between her fingers and smiles. 'Next Tuesday, then. I'll let you know which one it is.'" }
+        "end": {
+          "end": true,
+          "speaker": "client",
+          "text": "Sera turns the brass gear once between her fingers and smiles. 'Next Tuesday, then. I'll let you know which one it is.'"
+        }
       },
       "outcomes": {
         "strong": "Sera signs for the room and buys a second-hand kettle. She starts as a guest listener at the Archive Guild, meets two members of the Unraveled Threads circle, and leaves with a key and a small Tuesday ritual of her own. She still grieves the old timeline, but she no longer waits for the week to fold her back.",
@@ -850,25 +1325,54 @@
       },
       "documentation": {
         "bio": {
-          "observations": ["bio_obs_low_energy"],
-          "needs": ["bio_need_sleep_routine"],
-          "protective": ["bio_pro_good_health"],
+          "observations": [
+            "bio_obs_low_energy"
+          ],
+          "needs": [
+            "bio_need_sleep_routine"
+          ],
+          "protective": [
+            "bio_pro_good_health"
+          ],
           "risks": [],
           "planned": []
         },
         "psych": {
-          "observations": ["psy_obs_hope_insight", "psy_obs_grief_loss"],
-          "needs": ["psy_need_grief_support", "psy_need_empowerment"],
-          "protective": ["psy_pro_motivation"],
+          "observations": [
+            "psy_obs_hope_insight",
+            "psy_obs_grief_loss"
+          ],
+          "needs": [
+            "psy_need_grief_support",
+            "psy_need_empowerment"
+          ],
+          "protective": [
+            "psy_pro_motivation"
+          ],
           "risks": [],
-          "planned": ["psy_plan_grief_work"]
+          "planned": [
+            "psy_plan_grief_work"
+          ]
         },
         "social": {
-          "observations": ["soc_obs_community_connection", "soc_obs_support_network"],
-          "needs": ["soc_need_community_belonging", "soc_need_school_support", "soc_need_housing_support"],
-          "protective": ["soc_pro_friends", "soc_pro_community"],
+          "observations": [
+            "soc_obs_community_connection",
+            "soc_obs_support_network"
+          ],
+          "needs": [
+            "soc_need_community_belonging",
+            "soc_need_school_support",
+            "soc_need_housing_support"
+          ],
+          "protective": [
+            "soc_pro_friends",
+            "soc_pro_community"
+          ],
           "risks": [],
-          "planned": ["soc_plan_community_referral", "soc_plan_followup"]
+          "planned": [
+            "soc_plan_community_referral",
+            "soc_plan_followup"
+          ]
         },
         "feedback": "This session shows a shift from crisis to participation: emerging hope and insight alongside continuing grief, growing community connection and a widening support network. The picks record needs for belonging, study and housing support and the planned grief work, community referral and follow-up."
       }

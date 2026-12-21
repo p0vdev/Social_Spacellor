@@ -17,6 +17,7 @@ const roles = read('roles.json').roles;
 const planets = read('planets.json').planets;
 const campaign = read('campaign.json');
 const bank = read('documentation.json');
+const extensions = (read('extensions.json').modules || []);
 const index = read('cases/index.json');
 const clients = index.files.map((f) => read(`cases/${f}`));
 const clientById = new Map(clients.map((c) => [c.id, c]));
@@ -80,20 +81,22 @@ function resolvePendingEvents(state, log) {
   }
 }
 
-function playSession(state, client, session, { skipped = false, log = [] } = {}) {
+function playSession(state, client, session, { skipped = false, log = [], durationMin = null } = {}) {
   const key = core.requestKey(client.id, session.id);
   const req = state.requests[key];
   if (!req) throw new Error(`missing request for ${key} before play`);
+  const dur = durationMin === 30 || durationMin === 60 ? durationMin : core.normalizeSessionDuration(session, config);
   // Move the clock to the request's booked slot? For simulation, book and start properly.
-  const slot = req.offered[0];
-  const book = core.bookRequest(state, key, slot);
+  const slot = req.offered.find((s) => core.slotFitsDuration(s, dur, config)) || req.offered[0];
+  const book = core.bookRequest(state, key, slot, dur, config);
   assert.equal(book.ok, true, `book failed ${key}: ${book.reason}`);
   // Travel to the client's planet and wait until the slot (this also exercises missed handling / refresh).
   const guard = 0;
   state.clock = { day: slot.day, hour: slot.hour };
   state.currentPlanetId = client.planetId;
-  const started = core.startMeeting(state, client, session, { clients, config });
+  const started = core.startMeeting(state, client, session, { clients, config, extensions });
   assert.equal(started.ok, true, `start failed ${key}: ${started.reason}`);
+  assert.equal(started.durationMin, dur);
   const finalLive = state.activeSession.live;
   if (skipped) {
     core.autoCompleteDialogue(state, client, session, finalLive, { scale: 0.5 });
@@ -101,7 +104,7 @@ function playSession(state, client, session, { skipped = false, log = [] } = {})
     let g = 0;
     while (g++ < 30) {
       if (finalLive.ended) break;
-      const node = session.nodes[finalLive.nodeId];
+      const node = core.getDialogueNode(session, finalLive);
       if (!node || node.end) { finalLive.atEnd = true; break; }
       const visible = core.visibleOptions(node, core.buildContext(state, client));
       let bestPos = 0;
@@ -113,6 +116,7 @@ function playSession(state, client, session, { skipped = false, log = [] } = {})
     finalLive.atEnd = true;
     finalLive.skipped = false;
   }
+  assert.equal(finalLive.decisionCount, core.sessionTargetExchanges(dur), `${key}: ${dur}-minute meeting should have ${core.sessionTargetExchanges(dur)} exchanges, got ${finalLive.decisionCount}`);
   const picked = core.autoFillDocumentation(session, bank, skipped ? 0.6 : 1);
   const ideas = 'Simulated reflection: noted what mattered and what to follow up.';
   const res = core.completeSession(state, client, session, finalLive, { picked, ideas, bank, config, skipped, clients });
@@ -143,7 +147,8 @@ for (const role of roles) {
     const [key, req] = pendingKeys[0];
     const client = clientById.get(req.clientId);
     const session = client.sessions.find((s) => s.id === req.sessionId);
-    playSession(state, client, session, { log });
+    // Alternate 30-minute (5 exchanges) and 60-minute (10 exchanges) meetings so both paths are exercised.
+    playSession(state, client, session, { log, durationMin: (guard % 3 === 1) ? 60 : 30 });
     // Resolve war modal state silently for simulation.
     state.meta.warModalSeen = true;
   }
@@ -185,8 +190,8 @@ while (guard++ < 200) {
   const client = clientById.get(req.clientId);
   const session = client.sessions.find((s) => s.id === req.sessionId);
   // Every 7th session, let the borzoi do the work (tests skip flow on real data too).
-  const useSkip = skippedCount < 5 && guard % 13 === 0;
-  playSession(state, client, session, { skipped: useSkip, log });
+  const useSkip = skippedCount < 6 && guard % 13 === 0;
+  playSession(state, client, session, { skipped: useSkip, log, durationMin: (guard % 4 === 1) ? 60 : 30 });
   if (useSkip) skippedCount++;
   state.meta.warModalSeen = true;
 }

@@ -4,12 +4,14 @@ import {
   advanceTime,
   endDay as coreEndDay,
   travelTo,
+  getTravelHours,
   canStartSession,
   isSummitAvailable,
   requestKey,
   formatSlot,
   formatHour,
   formatDay,
+  formatTravelHours,
   hashString
 } from './core.js';
 import {
@@ -23,6 +25,7 @@ import {
 } from './art.js';
 import { sfx } from './audio.js';
 import { svgIcon, zikiIcon, toast, openModal, roleLabel, humanList, meterClass } from './ui.js';
+import { t } from './i18n.js';
 
 let shellStarfield = null;
 
@@ -53,13 +56,13 @@ function statusForClient(state, client) {
   const done = client.sessions.filter((s) => state.sessions?.[client.id]?.[s.id]?.completed).length;
   if (bookedReq) {
     const session = client.sessions.find((s) => s.id === bookedReq.req.sessionId);
-    return { type: 'booked', key: bookedReq.key, request: bookedReq.req, session, text: `Booked: ${formatSlot(bookedReq.req.booked)} — ${session ? session.title : 'meeting'}`, done };
+    return { type: 'booked', key: bookedReq.key, request: bookedReq.req, session, text: t('Booked: {slot} — {title}', { slot: formatSlot(bookedReq.req.booked), title: session ? session.title : t('meeting') }), done };
   }
   if (pendingReq) {
     const session = client.sessions.find((s) => s.id === pendingReq.req.sessionId);
-    return { type: 'pending', key: pendingReq.key, request: pendingReq.req, session, text: `Awaiting a time you can keep — ${session ? session.title : 'meeting'}`, done };
+    return { type: 'pending', key: pendingReq.key, request: pendingReq.req, session, text: t('Awaiting a time you can keep — {title}', { title: session ? session.title : t('meeting') }), done };
   }
-  return { type: 'none', text: done > 0 ? 'No open request right now. Check messages.' : 'No open request yet.', done };
+  return { type: 'none', text: done > 0 ? t('No open request right now. Check messages.') : t('No open request yet.'), done };
 }
 
 function ridgeSvg(seedStr, width, height, baseY, rough, fill, opacity = 1) {
@@ -93,8 +96,12 @@ function ridgeSvg(seedStr, width, height, baseY, rough, fill, opacity = 1) {
 
 function missedMessage(ctx, missed) {
   if (!missed || !missed.length) return '';
-  const names = missed.map((m) => ctx.data.clientById.get(m.clientId)?.name || 'a client');
-  return `You missed ${missed.length} appointment${missed.length === 1 ? '' : 's'} (${humanList(names)}). Each client has sent new times — check your smart device.`;
+  const names = missed.map((m) => ctx.data.clientById.get(m.clientId)?.name || t('a client'));
+  return t('You missed {count} {appointments} ({names}). Each client has sent new times — check your smart device.', {
+    count: missed.length,
+    appointments: missed.length === 1 ? t('appointment') : t('appointments'),
+    names: esc(humanList(names))
+  });
 }
 
 function doWait(ctx, hours = 1) {
@@ -123,19 +130,24 @@ function confirmEndDay(ctx) {
       toast(missedMessage(ctx, res.missed), { type: 'warn', duration: 5600 });
     } else {
       sfx('select');
-      toast(`A new day begins: Day ${state.clock.day}, ${formatHour(state.clock.hour)}.`, { type: 'info' });
+      toast(t('A new day begins: Day {day}, {hour}.', { day: state.clock.day, hour: formatHour(state.clock.hour) }), { type: 'info' });
     }
     ctx.refresh();
   };
   if (todayBooked.length) {
-    const names = todayBooked.map(([, r]) => ctx.data.clientById.get(r.clientId)?.name || 'a client');
+    const names = todayBooked.map(([, r]) => ctx.data.clientById.get(r.clientId)?.name || t('a client'));
+    const bookings = todayBooked.length === 1 ? t('1 booked appointment') : t('{count} booked appointments', { count: todayBooked.length });
     openModal({
-      title: 'End the day?',
+      title: t('End the day?'),
       icon: 'clock',
-      html: `<p>You still have <strong>${todayBooked.length} booked appointment${todayBooked.length === 1 ? '' : 's'}</strong> today with ${esc(humanList(names))}. Ending the day now means missing ${todayBooked.length === 1 ? 'it' : 'them'} — trust will drop and the clients will need to reschedule.</p><p class="muted">You can instead wait hour by hour, or travel to the right planet before the appointment time.</p>`,
+      html: `<p>${t('You still have <strong>{bookings}</strong> today with {names}. Ending the day now means missing {them} — trust will drop and the clients will need to reschedule.', {
+        bookings,
+        names: esc(humanList(names)),
+        them: todayBooked.length === 1 ? t('the appointment') : t('the appointments')
+      })}</p><p class="muted">${t('You can instead wait hour by hour, or travel to the right planet before the appointment time.')}</p>`,
       buttons: [
-        { text: 'Keep working', kind: 'btn-ghost' },
-        { text: 'End day anyway', kind: 'btn-danger', onClick: proceed }
+        { text: t('Keep working'), kind: 'btn-ghost' },
+        { text: t('End day anyway'), kind: 'btn-danger', onClick: proceed }
       ]
     });
   } else {
@@ -157,27 +169,27 @@ function hudMarkup(ctx) {
         <span class="hud-logo">✶</span><div><strong>Social Spacellor</strong><small>${esc((state.player && state.player.name) || 'Nova')} · ${esc((state.player && state.player.speciesName) || 'Starling')}</small></div>
       </div>
       <div class="hud-chips">
-        <span class="hud-chip hud-time">${svgIcon('clock')}<span>Day ${state.clock.day} · ${formatHour(state.clock.hour)}</span></span>
+        <span class="hud-chip hud-time">${svgIcon('clock')}<span>${t('Day {day} · {hour}', { day: state.clock.day, hour: formatHour(state.clock.hour) })}</span></span>
         <span class="hud-chip hud-place">${svgIcon('planet')}<span>${esc(planet.name)}</span></span>
         <span class="hud-chip hud-ziki">${zikiIcon()}<strong>${state.ziki}</strong><span>ziki</span></span>
       </div>
       <div class="hud-meters">
-        <div class="hud-meter ${meterClass(rep)}" title="Reputation: how much the galaxy trusts your practice">
-          <span class="hud-meter-label">Reputation</span>
+        <div class="hud-meter ${meterClass(rep)}" title="${t('Reputation: how much the galaxy trusts your practice')}">
+          <span class="hud-meter-label">${t('Reputation')}</span>
           <div class="meter"><span style="width:${rep}%"></span></div>
           <strong>${rep}</strong>
         </div>
-        <div class="hud-meter tension-meter ${tension >= 70 ? 'meter-danger' : tension >= 45 ? 'meter-mid' : 'meter-low'}" title="Interplanetary tension: high tension can lead to war">
-          <span class="hud-meter-label">Tension</span>
+        <div class="hud-meter tension-meter ${tension >= 70 ? 'meter-danger' : tension >= 45 ? 'meter-mid' : 'meter-low'}" title="${t('Interplanetary tension: high tension can lead to war')}">
+          <span class="hud-meter-label">${t('Tension')}</span>
           <div class="meter"><span style="width:${tension}%"></span></div>
           <strong>${tension}</strong>
         </div>
       </div>
       <div class="hud-actions">
-        ${war ? `<span class="war-pill">${svgIcon('warn')} At war</span>` : ''}
-        ${summit ? `<button class="btn btn-summit btn-small" id="hud-summit">${svgIcon('star')} ${war ? 'Ceasefire table' : 'Prismara Summit'}</button>` : ''}
-        <button class="btn btn-device btn-small" id="hud-device">${svgIcon('device')} Smart device${pending ? `<span class="hud-badge">${pending}</span>` : ''}</button>
-        <button class="icon-btn hud-settings" id="hud-settings" aria-label="Options">${svgIcon('settings')}</button>
+        ${war ? `<span class="war-pill">${svgIcon('warn')} ${t('At war')}</span>` : ''}
+        ${summit ? `<button class="btn btn-summit btn-small" id="hud-summit">${svgIcon('star')} ${war ? t('Ceasefire table') : t('Prismara Summit')}</button>` : ''}
+        <button class="btn btn-device btn-small" id="hud-device">${svgIcon('device')} ${t('Smart device')}${pending ? `<span class="hud-badge">${pending}</span>` : ''}</button>
+        <button class="icon-btn hud-settings" id="hud-settings" aria-label="${t('Options')}">${svgIcon('settings')}</button>
       </div>
     </header>`;
 }
@@ -194,8 +206,9 @@ function bindHud(ctx, root) {
 function timeControlsMarkup() {
   return `
     <div class="time-controls">
-      <button class="btn btn-ghost btn-small" data-time="wait">Wait 1 hour</button>
-      <button class="btn btn-ghost btn-small" data-time="endday">End day →</button>
+      <button class="btn btn-ghost btn-small" data-time="wait30">${t('Wait 30 min')}</button>
+      <button class="btn btn-ghost btn-small" data-time="wait">${t('Wait 1 hour')}</button>
+      <button class="btn btn-ghost btn-small" data-time="endday">${t('End day →')}</button>
     </div>`;
 }
 
@@ -203,6 +216,7 @@ function bindTimeControls(scope, ctx) {
   scope.querySelectorAll('[data-time]').forEach((btn) => {
     btn.addEventListener('click', () => {
       if (btn.dataset.time === 'wait') doWait(ctx, 1);
+      else if (btn.dataset.time === 'wait30') doWait(ctx, 0.5);
       else confirmEndDay(ctx);
     });
   });
@@ -219,6 +233,7 @@ function renderMapPanel(ctx, viewEl) {
   const panel = viewEl.querySelector('#planet-panel');
   if (!panel) return;
   const isHere = planet.id === state.currentPlanetId;
+  const travelHours = isHere ? 0 : getTravelHours(state.currentPlanetId, planet.id, data.routes, data.config);
   const activeHere = (state.activeClients || []).map((id) => data.clientById.get(id)).filter((c) => c && c.planetId === planet.id);
   const pc = planet.palette || {};
   const leaderPortrait = renderCreature(planet.leader.portrait, { size: 54, decorative: true });
@@ -227,25 +242,25 @@ function renderMapPanel(ctx, viewEl) {
       <div class="panel-planet-head">
         <div class="panel-planet-mini">${renderPlanet(planet, { size: 74, decorative: true })}</div>
         <div>
-          <span class="eyebrow">${isHere ? 'You are here' : 'Destination'}</span>
+          <span class="eyebrow">${isHere ? t('You are here') : t('Destination')}</span>
           <h2>${esc(planet.name)}</h2>
           <p class="panel-tagline">${esc(planet.tagline)}</p>
         </div>
       </div>
       <p class="panel-desc">${esc(planet.description)}</p>
-      <div class="pill-row"><span class="pill" style="border-color:${pc.accent || '#ffd166'}">${esc(planet.species.name)}</span><span class="pill pill-soft">${activeHere.length} active client${activeHere.length === 1 ? '' : 's'}</span>${state.war && state.war.active ? '<span class="pill pill-danger">War zone</span>' : ''}</div>
+      <div class="pill-row"><span class="pill" style="border-color:${pc.accent || '#ffd166'}">${esc(planet.species.name)}</span><span class="pill pill-soft">${t('{count} {clients}', { count: activeHere.length, clients: activeHere.length === 1 ? t('active client') : t('active clients') })}</span>${state.war && state.war.active ? `<span class="pill pill-danger">${t('War zone')}</span>` : ''}</div>
     </div>
     <div class="panel-scroll">
-      <div class="info-block"><h3>${svgIcon('heart')} Culture</h3><p>${esc(planet.culture)}</p></div>
-      <div class="info-block"><h3>${svgIcon('star')} Politics &amp; dispute</h3><strong>${esc(planet.dispute.title)}</strong><p>${esc(planet.dispute.summary)}</p><p class="muted">${esc(planet.politics)}</p></div>
-      <div class="info-block"><h3>${svgIcon('planet')} A little strange</h3><p>${esc(planet.supernatural)}</p></div>
-      <div class="info-block leader-block"><h3>${svgIcon('star')} Leader</h3><div class="leader-row"><div class="leader-mini">${leaderPortrait}</div><div><span>${esc(planet.leader.title)}</span><strong>${esc(planet.leader.name)}</strong></div></div></div>
+      <div class="info-block"><h3>${svgIcon('heart')} ${t('Culture')}</h3><p>${esc(planet.culture)}</p></div>
+      <div class="info-block"><h3>${svgIcon('star')} ${t('Politics & dispute')}</h3><strong>${esc(planet.dispute.title)}</strong><p>${esc(planet.dispute.summary)}</p><p class="muted">${esc(planet.politics)}</p></div>
+      <div class="info-block"><h3>${svgIcon('planet')} ${t('A little strange')}</h3><p>${esc(planet.supernatural)}</p></div>
+      <div class="info-block leader-block"><h3>${svgIcon('star')} ${t('Leader')}</h3><div class="leader-row"><div class="leader-mini">${leaderPortrait}</div><div><span>${esc(planet.leader.title)}</span><strong>${esc(planet.leader.name)}</strong></div></div></div>
     </div>
     <div class="panel-foot">
       ${isHere
-        ? `<button class="btn btn-primary btn-big" id="panel-visit">Step onto ${esc(planet.name)} →</button>`
-        : `<button class="btn btn-primary btn-big" id="panel-travel">${svgIcon('rocket')} Travel here <small>(1 hour)</small></button>`}
-      <small class="panel-hint">${isHere ? 'Your client meetings happen on the planet surface and on your smart device.' : 'Travelling takes 1 hour. If you leave at an appointment hour, a booking then will be missed.'}</small>
+        ? `<button class="btn btn-primary btn-big" id="panel-visit">${t('Step onto {planet} →', { planet: esc(planet.name) })}</button>`
+        : `<button class="btn btn-primary btn-big" id="panel-travel">${svgIcon('rocket')} ${t('Travel here')} <small>(${esc(formatTravelHours(travelHours))})</small></button>`}
+      <small class="panel-hint">${isHere ? t('Your client meetings happen on the planet surface and on your smart device.') : t('Travelling takes {time}. Every missed half-hour on the way can cost you an appointment — plan around booked meetings.', { time: esc(formatTravelHours(travelHours)) })}</small>
     </div>`;
 
   const visitBtn = panel.querySelector('#panel-visit');
@@ -263,7 +278,8 @@ function renderMapPanel(ctx, viewEl) {
       viewEl._traveling = true;
       const dest = planet;
       const { data: d, state: s } = ctx;
-      const res = travelTo(s, dest.id, { clients: d.clients, config: d.config });
+      const res = travelTo(s, dest.id, { clients: d.clients, config: d.config, routes: d.routes });
+      const routeHours = res.hours || 1;
       ctx.selectedPlanetId = dest.id;
       ctx.save();
       sfx('warp');
@@ -275,7 +291,7 @@ function renderMapPanel(ctx, viewEl) {
       }
       viewEl.querySelectorAll('.planet-node').forEach((n) => n.classList.toggle('selected', n.dataset.planet === dest.id));
       travelBtn.disabled = true;
-      travelBtn.innerHTML = 'Travelling…';
+      travelBtn.innerHTML = t('Travelling…');
       const missed = res.missed || [];
       setTimeout(() => {
         if (ctx.screen !== 'game' || ctx.state.currentPlanetId !== dest.id) return;
@@ -285,7 +301,7 @@ function renderMapPanel(ctx, viewEl) {
           sfx('missed');
           toast(missedMessage(ctx, missed), { type: 'warn', duration: 5600 });
         }
-      }, 980);
+      }, Math.min(2300, 700 + 340 * routeHours));
     });
   }
 }
@@ -302,7 +318,7 @@ function renderMapView(viewEl, ctx) {
       <div class="map-nebula nebula-one"></div>
       <div class="map-nebula nebula-two"></div>
       <div class="map-stage" id="map-stage">
-        <div class="map-heading"><span class="eyebrow">Concord of Care · Galaxy map</span><h2>Six worlds, one caseload</h2><p>Pick a planet to read its brief and travel. Your ship, the <em>Good Listener</em>, is parked beside ${esc(current.name)}.</p></div>
+        <div class="map-heading"><span class="eyebrow">${t('Concord of Care · Galaxy map')}</span><h2>${t('Six worlds, one caseload')}</h2><p>${t('Pick a planet to read its brief and travel. Your ship, the <em>Good Listener</em>, is parked beside {planet}.', { planet: esc(current.name) })}</p></div>
         <div class="map-routes" aria-hidden="true"></div>
         ${data.planets.map((p) => {
           const activeCount = (state.activeClients || []).map((id) => data.clientById.get(id)).filter((c) => c && c.planetId === p.id).length;
@@ -311,8 +327,8 @@ function renderMapView(viewEl, ctx) {
             <span class="planet-glow"></span>
             <span class="planet-sprite">${renderPlanet(p, { size: 132, decorative: true })}</span>
             <span class="planet-label"><strong>${esc(p.name)}</strong><small>${esc(p.species.name)}</small></span>
-            ${activeCount || pendingCount ? `<span class="planet-badge" title="Active clients / pending requests">${activeCount}${pendingCount ? `<i>${pendingCount}</i>` : ''}</span>` : ''}
-            ${p.id === current.id ? '<span class="here-pin">You</span>' : ''}
+            ${activeCount || pendingCount ? `<span class="planet-badge" title="${t('Active clients / pending requests')}">${activeCount}${pendingCount ? `<i>${pendingCount}</i>` : ''}</span>` : ''}
+            ${p.id === current.id ? `<span class="here-pin">${t('You')}</span>` : ''}
           </button>`;
         }).join('')}
         <div class="map-ship" id="map-ship" style="left:${current.map.x}%;top:${current.map.y}%" aria-hidden="true">
@@ -369,9 +385,9 @@ function renderPlanetView(viewEl, ctx) {
       <div class="planet-particles" aria-hidden="true">${Array.from({ length: 14 }, (_, i) => `<span style="left:${(i * 137) % 100}%;animation-delay:${(i * 0.7) % 6}s;animation-duration:${7 + (i % 5)}s;background:${i % 2 ? pal.accent : (pal.glow || '#fff')}"></span>`).join('')}</div>
       <div class="planet-surface-inner">
         <div class="planet-hero">
-          <button class="btn btn-ghost btn-small" id="planet-back-map">← Galaxy map</button>
+          <button class="btn btn-ghost btn-small" id="planet-back-map">← ${t('Galaxy map')}</button>
           <div class="planet-heading">
-            <span class="eyebrow">Now visiting · ${esc(planet.species.name)} homeworld</span>
+            <span class="eyebrow">${t('Now visiting · {species} homeworld', { species: esc(planet.species.name) })}</span>
             <h1>${esc(planet.name)}</h1>
             <p>${esc(planet.tagline)}</p>
           </div>
@@ -382,18 +398,18 @@ function renderPlanetView(viewEl, ctx) {
         </div>
         <div class="planet-columns">
           <section class="planet-brief surface-card">
-            <h2>Planet brief</h2>
+            <h2>${t('Planet brief')}</h2>
             <p class="lead">${esc(planet.description)}</p>
             <div class="brief-grid">
-              <div class="info-block"><h3>${svgIcon('heart')} Culture</h3><p>${esc(planet.culture)}</p></div>
-              <div class="info-block"><h3>${svgIcon('star')} Politics &amp; dispute</h3><strong>${esc(planet.dispute.title)}</strong><p>${esc(planet.dispute.summary)}</p></div>
-              <div class="info-block"><h3>${svgIcon('planet')} A little strange</h3><p>${esc(planet.supernatural)}</p></div>
+              <div class="info-block"><h3>${svgIcon('heart')} ${t('Culture')}</h3><p>${esc(planet.culture)}</p></div>
+              <div class="info-block"><h3>${svgIcon('star')} ${t('Politics & dispute')}</h3><strong>${esc(planet.dispute.title)}</strong><p>${esc(planet.dispute.summary)}</p></div>
+              <div class="info-block"><h3>${svgIcon('planet')} ${t('A little strange')}</h3><p>${esc(planet.supernatural)}</p></div>
             </div>
           </section>
           <section class="planet-clients surface-card">
             <div class="surface-card-head">
-              <div><h2>Your clients on ${esc(planet.name)}</h2><small>${activeHere.length ? 'Their next steps appear below. Book and meet through your smart device.' : 'No active clients here yet.'}</small></div>
-              <button class="btn btn-primary btn-small" id="surface-device">${svgIcon('device')} Open smart device</button>
+              <div><h2>${t('Your clients on {planet}', { planet: esc(planet.name) })}</h2><small>${activeHere.length ? t('Their next steps appear below. Book and meet through your smart device.') : t('No active clients here yet.')}</small></div>
+              <button class="btn btn-primary btn-small" id="surface-device">${svgIcon('device')} ${t('Open smart device')}</button>
             </div>
             <div class="surface-client-list">
               ${activeHere.length ? activeHere.map((c) => {
@@ -406,10 +422,10 @@ function renderPlanetView(viewEl, ctx) {
                     <h3>${esc(c.name)}</h3>
                     <p>${esc(c.tagline)}</p>
                     <div class="client-status ${st.type}">${st.type === 'booked' ? svgIcon('calendar') : st.type === 'pending' ? svgIcon('inbox') : svgIcon('check')}<span>${esc(st.text)}</span></div>
-                    ${ready ? `<button class="btn btn-primary btn-small" data-start-client="${c.id}">Start session now →</button>` : ''}
+                    ${ready ? `<button class="btn btn-primary btn-small" data-start-client="${c.id}">${t('Start session now →')}</button>` : ''}
                   </div>
                 </article>`;
-              }).join('') : `<div class="empty-state"><strong>Quiet skies for now.</strong><span>Complete sessions or enable more roles in Options to meet more clients on ${esc(planet.name)}.</span></div>`}
+              }).join('') : `<div class="empty-state"><strong>${t('Quiet skies for now.')}</strong><span>${t('Complete sessions or enable more roles in Options to meet more clients on {planet}.', { planet: esc(planet.name) })}</span></div>`}
             </div>
           </section>
         </div>

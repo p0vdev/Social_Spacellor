@@ -305,7 +305,64 @@ export function sfx(name) {
   }
 }
 
-/** Borzoi theme: bouncy, goofy, galloping "let me do this for you" melody (~4.5 s). */
+/** Borzoi theme. The user-supplied meme track is the primary music; the synthesized melody remains as a fallback. */
+let borzoiAudio = null;
+let borzoiFadeTimer = null;
+const BORZOI_TRACK_URL = new URL('../assets/audio/let-me-do-it-for-you.mp3', import.meta.url).href;
+
+export function playBorzoiTrack() {
+  stopBorzoiTrack(true);
+  try {
+    borzoiAudio = new Audio(BORZOI_TRACK_URL);
+    borzoiAudio.preload = 'auto';
+    borzoiAudio.volume = Math.min(1, Math.max(0.05, A.sfxVolume));
+    const p = borzoiAudio.play();
+    if (p && typeof p.catch === 'function') {
+      p.catch(() => {
+        // Autoplay blocked or file unavailable: fall back to the synthesized melody.
+        try { playBorzoiMelody(); } catch (_e) { /* ignore */ }
+      });
+    }
+    return borzoiAudio;
+  } catch (_e) {
+    try { playBorzoiMelody(); } catch (_e2) { /* ignore */ }
+    return null;
+  }
+}
+
+export function stopBorzoiTrack(immediate = false) {
+  if (borzoiFadeTimer) {
+    clearInterval(borzoiFadeTimer);
+    borzoiFadeTimer = null;
+  }
+  const audio = borzoiAudio;
+  borzoiAudio = null;
+  if (!audio) return;
+  if (immediate) {
+    try { audio.pause(); audio.currentTime = 0; } catch (_e) { /* ignore */ }
+    return;
+  }
+  // Gentle fade-out over ~0.65 s so the track ends with the overlay instead of cutting abruptly.
+  const startVol = audio.volume;
+  let ticks = 0;
+  borzoiFadeTimer = setInterval(() => {
+    ticks += 1;
+    try {
+      audio.volume = Math.max(0, startVol * (1 - ticks / 13));
+      if (ticks >= 13) {
+        clearInterval(borzoiFadeTimer);
+        borzoiFadeTimer = null;
+        audio.pause();
+        audio.currentTime = 0;
+      }
+    } catch (_e) {
+      clearInterval(borzoiFadeTimer);
+      borzoiFadeTimer = null;
+    }
+  }, 50);
+}
+
+/** Borzoi theme fallback: bouncy, goofy, galloping "let me do this for you" melody (~4.5 s). */
 export function playBorzoiMelody() {
   const ctx = ensureContext();
   if (!ctx) return 4.4;

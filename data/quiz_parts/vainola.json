@@ -219,7 +219,7 @@
         "A class lesson on belonging and study skills delivered to all first-year pupils.",
         "A parenting group open to every family in the district.",
         "A peer-support network offered to all carers of ageing relatives.",
-        "Individual kuraattori support and a network meeting for a pupil who is already missing many school mornings."
+        "Individual school counsellor support and a network meeting for a pupil who is already missing many school mornings."
       ],
       "answer": 3,
       "explanation": "Indicated prevention addresses individuals who already show clear early signs or elevated risk, such as a pupil whose absences are already frequent, in order to prevent escalation. A and B are universal measures, and C is selective prevention aimed at carers as a group."
@@ -242,7 +242,7 @@
       "id": "vainola_q18",
       "category": "Prevention levels",
       "difficulty": "applied",
-      "question": "A school kuraattori runs a twelve-session programme on belonging, study skills and help-seeking for every first-year class. Which prevention level is this?",
+      "question": "A school counsellor runs a twelve-session programme on belonging, study skills and help-seeking for every first-year class. Which prevention level is this?",
       "options": [
         "Universal prevention",
         "Selective prevention",
@@ -284,11 +284,11 @@
       "id": "vainola_q21",
       "category": "Prevention levels",
       "difficulty": "applied",
-      "question": "The Wellbeing Coalition proposes open-access family counselling and a kuraattori in every school, funded for the whole population. Which prevention level does this policy represent, and why?",
+      "question": "The Wellbeing Coalition proposes open-access family counselling and a school counsellor in every school, funded for the whole population. Which prevention level does this policy represent, and why?",
       "options": [
         "Universal prevention, because the services are available to everyone without a risk test and aim to prevent difficulties before they become crises.",
         "Selective prevention, because children and families are sometimes a high-risk group.",
-        "Indicated prevention, because kuraattori only see pupils with problems.",
+        "Indicated prevention, because school counsellors only see pupils with problems.",
         "Neither, because prevention only means providing treatment after problems appear."
       ],
       "answer": 0,
@@ -357,9 +357,9 @@
       "question": "Which list correctly matches the three prevention levels?",
       "options": [
         "Universal: individual crisis plan for a pupil with severe absence; Selective: class lesson on wellbeing; Indicated: group for pupils who moved school.",
-        "Universal: wellbeing lessons for all pupils; Selective: support group for pupils who moved school this year; Indicated: individual kuraattori support and network plan for a pupil already missing many mornings.",
-        "Universal: support group for pupils who moved school this year; Selective: wellbeing lessons for all pupils; Indicated: individual kuraattori support for a pupil already missing many mornings.",
-        "Universal: individual kuraattori support for a pupil already missing many mornings; Selective: wellbeing lessons for all pupils; Indicated: support group for pupils who moved school this year."
+        "Universal: wellbeing lessons for all pupils; Selective: support group for pupils who moved school this year; Indicated: individual school counsellor support and network plan for a pupil already missing many mornings.",
+        "Universal: support group for pupils who moved school this year; Selective: wellbeing lessons for all pupils; Indicated: individual school counsellor support for a pupil already missing many mornings.",
+        "Universal: individual school counsellor support for a pupil already missing many mornings; Selective: wellbeing lessons for all pupils; Indicated: support group for pupils who moved school this year."
       ],
       "answer": 1,
       "explanation": "Option B correctly places a whole-school measure at universal level, a group defined by an elevated-risk circumstance (moving school) at selective level, and individual work with a pupil already showing significant absences at indicated level. A, C and D scramble or reverse these examples, so they do not match the levels."

@@ -78,7 +78,7 @@
       "visit": 1,
       "title": "First meeting: When Pip turns into Pebble",
       "kind": "initial",
-      "durationMin": 60,
+      "durationMin": 30,
       "summary": "Marlo, Ysia and Pip come together after Pip spent an evening as a small, silent orb. We hear both parents and give Pebble a name and a meaning.",
       "requestMessage": "Hello. I'm the one who called. Pip came home as a tiny orb last week and stayed like that all evening. My partner Ysia says it is because I am always at the market. I think Pip needs someone outside the house to help us. Can we all come in? - Marlo Qen",
       "requires": {
@@ -421,7 +421,7 @@
       "visit": 2,
       "title": "Second meeting: Pebble and the market clock",
       "kind": "return",
-      "durationMin": 60,
+      "durationMin": 30,
       "summary": "Evening tariff sittings have kept Marlo away three bedtimes in a row and Pebble has returned. We explore the dilemma, Ysia's generosity and Pip's wish to be chosen.",
       "requestMessage": "The market has evening sittings for the tariff talks now and I missed bedtime three times this week. Pebble came back twice. Ysia says I choose the market. Can we come in before the school meeting? - Marlo",
       "requires": {
@@ -786,7 +786,7 @@
       "visit": 3,
       "title": "Third meeting: A chair for Pip",
       "kind": "return",
-      "durationMin": 60,
+      "durationMin": 30,
       "summary": "A network meeting with school and chosen family. Pip's voice shapes a lift-home rota, a speaking pebble for family meetings, and Marlo negotiates a boundary with the market.",
       "requestMessage": "The school meeting is today and Auntie Bo is coming. Honestly, I am scared they will decide I am an unfit parent. Can you help us keep Pip in the middle of it, not on the outside? - Marlo",
       "requires": {

@@ -82,7 +82,7 @@
       "visit": 1,
       "title": "Two hearts, one tide",
       "kind": "initial",
-      "durationMin": 60,
+      "durationMin": 30,
       "summary": "First couples session with Coral and Tidean, whose empathic bond has become so porous that care feels like drowning.",
       "requestMessage": "Hello Spacellor. We've been together eleven years and we love each other, but lately we can't tell whose anxiety is whose. If Tidean is worried, I can't breathe; if I'm tired, he thinks I'm leaving. We need help before one of us floods us both. Can we come together? — Coral & Tidean",
       "requires": {
@@ -398,7 +398,7 @@
       "visit": 2,
       "title": "Whose wave is this?",
       "kind": "return",
-      "durationMin": 60,
+      "durationMin": 30,
       "summary": "Coral and Tidean return after a mixed week: a pause signal worked once, a moment of dread could not be placed, and Tidean went silent after Coral's evening with Mira.",
       "requestMessage": "We tried the pause word twice this week. Once it worked, once we both got tense again. Coral saw Mira and Tidean didn't spiral — mostly. But Tidean still went quiet afterwards, and we'd like to keep going, especially about the jealousy and the night tides. — Coral & Tidean",
       "requires": {
@@ -763,7 +763,7 @@
       "visit": 3,
       "title": "Separate currents, shared shore",
       "kind": "return",
-      "durationMin": 60,
+      "durationMin": 30,
       "summary": "A hopeful week gives Coral and Tidean a chance to consolidate their new agreements and plan how to keep them alive after sessions end.",
       "requestMessage": "We had a good week. Tidean told me the hot current was coming and stayed in his own tide instead of going quiet. I went to the night market and came home to tea, not silence. We want to keep this going after our sessions end — how do we not slip back? — Coral & Tidean",
       "requires": {

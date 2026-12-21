@@ -493,3 +493,36 @@ input:checked + .role-check::after { content: "✓"; color: #33203b; font-weight
 
 /* reduced motion */
 .reduced-motion *, .reduced-motion *::before, .reduced-motion *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+
+/* v2: persistent language toggle (always top-right), placement panel, modal helpers */
+#lang-toggle-root.lang-toggle {
+  position: fixed; top: 10px; right: 12px; z-index: 5700; display: inline-flex; gap: 2px; padding: 3px;
+  border-radius: 999px; background: rgba(8, 8, 28, 0.88); border: 1px solid var(--border-strong);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.38); backdrop-filter: blur(8px); font-family: var(--font-body);
+}
+.lang-toggle button {
+  border: none; background: transparent; color: var(--muted); font-weight: 800; font-size: 0.75rem;
+  letter-spacing: 0.04em; padding: 5px 10px; border-radius: 999px; cursor: pointer; line-height: 1.1;
+}
+.lang-toggle button:hover { color: var(--ink); }
+.lang-toggle button.active { background: linear-gradient(135deg, #ffe08a, #ffb04d); color: #2b1732; box-shadow: 0 3px 8px rgba(255, 177, 70, 0.3); }
+.lang-toggle button:focus-visible { outline: 2px solid var(--accent2); outline-offset: 2px; }
+
+.creator-top { padding-right: 96px; }
+.placement-panel { margin-top: 14px; padding-top: 12px; border-top: 1px dashed var(--border); }
+.slider-grid.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.proposal-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 12px; margin: 10px 0 8px; }
+.proposal-note { display: block; margin-top: 4px; color: var(--faint); font-size: 0.8rem; line-height: 1.45; }
+.report-modal { width: min(900px, 100%) !important; }
+.report-modal .paper-sheet { box-shadow: none; border-radius: 12px; margin-bottom: 4px; }
+.report-modal .modal-body { padding-top: 4px; }
+.report-modal .paper-sheet strong { color: var(--paper-ink); }
+.report-modal .paper-score-box span { color: var(--paper-muted); }
+.hud { padding-right: 106px; }
+.device-head { padding-right: 104px; }
+.study-head { padding-right: 104px; }
+.settings-head { padding-right: 104px; }
+@media (max-width: 620px) {
+  .slider-grid.three { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .proposal-grid { grid-template-columns: 1fr; }
+}

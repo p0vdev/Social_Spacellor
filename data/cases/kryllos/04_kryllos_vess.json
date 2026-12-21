@@ -8,32 +8,91 @@
   "ageStage": "Close-knit pod of two: Ondra (parent, mid-life) and Kessa (16 cycles, final years of hive-school)",
   "tagline": "A pod that sang in one voice for sixteen cycles now has to learn to hold two.",
   "summary": "Ondra, a lifelong Chorus keeper, and her 16-cycle-old child Kessa come to family counselling after increasingly bitter arguments over Kessa's wish to leave the Chorus; Kessa's other parent Rill left for the Quiet Quarter last season. The pod loves each other deeply, and both want to stay close without either having to stop being who they are.",
-  "portrait": { "body": "pear", "limbs": "insect", "eyes": "stalk", "mouth": "soft", "pattern": "stripes", "primary": "#6cc58f", "secondary": "#e9b44c", "accent": "#d8ff8f" },
+  "portrait": {
+    "body": "pear",
+    "limbs": "insect",
+    "eyes": "stalk",
+    "mouth": "soft",
+    "pattern": "stripes",
+    "primary": "#6cc58f",
+    "secondary": "#e9b44c",
+    "accent": "#d8ff8f"
+  },
   "situation": {
     "developmentalStage": "Family transition: adolescent separation and a pod reorganising after one parent's departure from the Chorus.",
-    "serviceNeeds": ["Family counselling and mediation between parent and teen", "A network meeting with school, trusted relatives and, if Kessa wishes, Rill", "Support for Ondra's own grief and fear within the Chorus", "Agreeing contact, rituals and belonging that both Kessa and Ondra can live with"],
+    "serviceNeeds": [
+      "Family counselling and mediation between parent and teen",
+      "A network meeting with school, trusted relatives and, if Kessa wishes, Rill",
+      "Support for Ondra's own grief and fear within the Chorus",
+      "Agreeing contact, rituals and belonging that both Kessa and Ondra can live with"
+    ],
     "preventionLevel": "selective",
-    "wishes": ["(Ondra) To keep my child close without fighting every day", "(Kessa) To be heard as Kessa, not as 'a rupture'", "(Both) To stop hurting each other when we talk about the Chorus", "(Kessa) To know my parent still loves me if I leave"],
+    "wishes": [
+      "(Ondra) To keep my child close without fighting every day",
+      "(Kessa) To be heard as Kessa, not as 'a rupture'",
+      "(Both) To stop hurting each other when we talk about the Chorus",
+      "(Kessa) To know my parent still loves me if I leave"
+    ],
     "biological": "Both are physically healthy. Kessa's wing-glow has been flickering and sleep has thinned during the conflict; Ondra gets tension headaches and loses her appetite when the pod's 'single voice' feels broken.",
     "psychological": "Ondra experiences Kessa's wish to leave as a second loss after Rill's departure; grief, fear and anger are tangled with love. Kessa loves her parent and feels guilt for wanting a different life; she is torn between loyalty and an emerging sense of self, and weary of being treated as a symptom of Rill's leaving.",
     "social": "The Vess pod lives in a Chorus hive-spire, where Ondra is a respected keeper and Kessa attends hive-school. Rill left the Chorus last season and lives in the Quiet Quarter. Arguments at home have escalated, and the school contacted family counselling after Kessa's wing-glow dimmed and her study suffered.",
-    "riskFactors": ["Escalating conflict and communication breakdown at home", "Kessa's growing isolation, guilt and stress-related sleep change", "Ondra's grief and fear of losing her child as well as her partner", "Pressure from Chorus relatives and Wardens to 'bring Kessa back into tune'", "Family breakdown if either side feels forced to choose between love and identity"],
-    "protectiveFactors": ["Strong mutual love and a long history of closeness", "Both willing to attend family counselling", "Kessa's school and a wider clutch including a trusted aunt", "Rill remains a caring parent, though contact is strained", "Shared family rituals such as lamp-lighting at Second-meal"],
-    "strengths": ["Ondra's warmth and practical care", "Kessa's honesty and courage to speak up", "Shared humour and family rituals", "Both can say what they still want: each other"]
+    "riskFactors": [
+      "Escalating conflict and communication breakdown at home",
+      "Kessa's growing isolation, guilt and stress-related sleep change",
+      "Ondra's grief and fear of losing her child as well as her partner",
+      "Pressure from Chorus relatives and Wardens to 'bring Kessa back into tune'",
+      "Family breakdown if either side feels forced to choose between love and identity"
+    ],
+    "protectiveFactors": [
+      "Strong mutual love and a long history of closeness",
+      "Both willing to attend family counselling",
+      "Kessa's school and a wider clutch including a trusted aunt",
+      "Rill remains a caring parent, though contact is strained",
+      "Shared family rituals such as lamp-lighting at Second-meal"
+    ],
+    "strengths": [
+      "Ondra's warmth and practical care",
+      "Kessa's honesty and courage to speak up",
+      "Shared humour and family rituals",
+      "Both can say what they still want: each other"
+    ]
   },
-  "hidden": { "trust": 35, "needs": 60, "risk": 50, "motivation": 45, "resources": 50 },
-  "methods": ["Family mediation", "Network meeting", "Solution-focused questions", "Reflecting each member's feelings", "Psychoeducation on adolescent separation", "Contact and belonging agreement planning"],
-  "political": { "isLeader": false, "stakes": "The Vess pod's conflict mirrors Kryllos's wider dispute: Chorus Wardens call leaving a rupture, while the Quiet Ones call it growing up. How this family negotiates difference previews what the Hive Council must decide for solitary Kryll." },
+  "hidden": {
+    "trust": 35,
+    "needs": 60,
+    "risk": 50,
+    "motivation": 45,
+    "resources": 50
+  },
+  "methods": [
+    "Family mediation",
+    "Network meeting",
+    "Solution-focused questions",
+    "Reflecting each member's feelings",
+    "Psychoeducation on adolescent separation",
+    "Contact and belonging agreement planning"
+  ],
+  "political": {
+    "isLeader": false,
+    "stakes": "The Vess pod's conflict mirrors Kryllos's wider dispute: Chorus Wardens call leaving a rupture, while the Quiet Ones call it growing up. How this family negotiates difference previews what the Hive Council must decide for solitary Kryll."
+  },
   "sessions": [
     {
       "id": "s1",
       "visit": 1,
       "title": "First meeting: Two voices in one pod",
       "kind": "initial",
-      "durationMin": 90,
+      "durationMin": 60,
       "summary": "Ondra and Kessa bring their love and their fear into the same room; the family counsellor joins both perspectives and begins to separate the pod's shared rituals from the question of the Chorus.",
       "requestMessage": "We had another shouting match at Second-meal. Ondra says I'm tearing the pod apart; I say I'm just trying to breathe. The school asked if we'd come to family counselling. We'll both come—but please don't tell me to be someone I'm not, and don't tell her she's the enemy. —Kessa, for the Vess pod",
-      "requires": { "session": null, "flagsAll": [], "flagsAny": [], "notFlags": [], "minTrust": null, "maxTrust": null },
+      "requires": {
+        "session": null,
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
       "start": "n1",
       "startVariants": [],
       "nodes": {
@@ -41,43 +100,281 @@
           "speaker": "family",
           "text": "Kessa: 'I said I want to leave the Chorus when I finish hive-school. That's all.' Ondra: 'That's not all. You said you'd rather live in the Quiet Quarter, with your other parent. Do you know what that does to me?'",
           "options": [
-            { "text": "I can hear how much you both care—and how much this hurts. Ondra, what are you most afraid of losing? Kessa, what are you most hoping to find?", "quality": "best", "score": 4, "method": "Reflective listening and joining both perspectives", "effects": { "trust": 8, "needs": 6, "risk": -4, "motivation": 5 }, "setFlags": ["vess_both_heard"], "feedback": "Names the care beneath the conflict and gives each person a question that opens longing rather than defence. This joins both perspectives without taking sides, which is the foundation of family mediation.", "next": "n2" },
-            { "text": "Let's start with some ground rules: each of you speaks for yourself, and I'll make sure both voices are heard before we decide anything.", "quality": "good", "score": 3, "method": "Setting a fair conversational contract", "effects": { "trust": 5, "needs": 4, "risk": -2, "motivation": 3 }, "feedback": "A clear structure lowers the risk of the session turning into another argument and signals that both voices count. It would be warmer to also acknowledge the hurt already in the room.", "next": "n2" },
-            { "text": "Ondra, you have to see that the Chorus is smothering Kessa. Kessa is right to want out.", "quality": "poor", "score": -3, "method": "Taking sides and blaming the parent", "effects": { "trust": -8, "needs": -6, "risk": 6, "motivation": -5, "reputation": -1 }, "setFlags": ["vess_ondra_blamed"], "feedback": "Taking Kessa's side against Ondra may briefly feel supportive to the teen, but it deepens the wedge and ends Ondra's trust in the process. Family counselling must hold both members' dignity if it is to help.", "next": "n2" },
-            { "text": "Kessa, your parent has given you everything. Staying in the Chorus until your naming season is the least you owe her.", "quality": "harmful", "score": -4, "method": "Loyalty coercion", "effects": { "trust": -9, "needs": -8, "risk": 7, "motivation": -7, "reputation": -1 }, "setFlags": ["vess_kessa_pressured"], "feedback": "Shames Kessa with debt and presses her to stay for her parent's sake, modelling the very loyalty conflict that is tearing the pod. It silences the teen and tells Ondra that the counsellor will 'fix' Kessa rather than help the family.", "next": "n2" }
+            {
+              "text": "I can hear how much you both care—and how much this hurts. Ondra, what are you most afraid of losing? Kessa, what are you most hoping to find?",
+              "quality": "best",
+              "score": 4,
+              "method": "Reflective listening and joining both perspectives",
+              "effects": {
+                "trust": 8,
+                "needs": 6,
+                "risk": -4,
+                "motivation": 5
+              },
+              "setFlags": [
+                "vess_both_heard"
+              ],
+              "feedback": "Names the care beneath the conflict and gives each person a question that opens longing rather than defence. This joins both perspectives without taking sides, which is the foundation of family mediation.",
+              "next": "n2"
+            },
+            {
+              "text": "Let's start with some ground rules: each of you speaks for yourself, and I'll make sure both voices are heard before we decide anything.",
+              "quality": "good",
+              "score": 3,
+              "method": "Setting a fair conversational contract",
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "risk": -2,
+                "motivation": 3
+              },
+              "feedback": "A clear structure lowers the risk of the session turning into another argument and signals that both voices count. It would be warmer to also acknowledge the hurt already in the room.",
+              "next": "n2"
+            },
+            {
+              "text": "Ondra, you have to see that the Chorus is smothering Kessa. Kessa is right to want out.",
+              "quality": "poor",
+              "score": -3,
+              "method": "Taking sides and blaming the parent",
+              "effects": {
+                "trust": -8,
+                "needs": -6,
+                "risk": 6,
+                "motivation": -5,
+                "reputation": -1
+              },
+              "setFlags": [
+                "vess_ondra_blamed"
+              ],
+              "feedback": "Taking Kessa's side against Ondra may briefly feel supportive to the teen, but it deepens the wedge and ends Ondra's trust in the process. Family counselling must hold both members' dignity if it is to help.",
+              "next": "n2"
+            },
+            {
+              "text": "Kessa, your parent has given you everything. Staying in the Chorus until your naming season is the least you owe her.",
+              "quality": "harmful",
+              "score": -4,
+              "method": "Loyalty coercion",
+              "effects": {
+                "trust": -9,
+                "needs": -8,
+                "risk": 7,
+                "motivation": -7,
+                "reputation": -1
+              },
+              "setFlags": [
+                "vess_kessa_pressured"
+              ],
+              "feedback": "Shames Kessa with debt and presses her to stay for her parent's sake, modelling the very loyalty conflict that is tearing the pod. It silences the teen and tells Ondra that the counsellor will 'fix' Kessa rather than help the family.",
+              "next": "n2"
+            }
           ]
         },
         "n2": {
           "speaker": "family",
           "text": "Kessa: 'It's not that I hate the Chorus. I loved the lamp-lighting and Second-meal. I just… when everyone hums the same chord, I can't hear my own note. I want to know what my own note sounds like.' Ondra: 'Your own note. That's what Rill said, too.'",
           "options": [
-            { "text": "Kessa, you named something precious—the lamp-lighting, the Second-meal. What if those belong to the pod, not to one side of the Chorus question?", "quality": "best", "score": 4, "method": "Separating ritual from ideology; solution-focused exception", "effects": { "trust": 6, "needs": 5, "risk": -3, "motivation": 4 }, "setFlags": ["vess_contact_ritual_kept"], "feedback": "Finds a concrete piece of shared belonging that does not depend on resolving the Chorus question, giving the pod something to keep while they work on the harder differences. This is solution-focused exception-finding.", "next": "n3" },
-            { "text": "Ondra, that last sentence carried a lot of hurt. Rill's leaving and Kessa's wish sound like they're tangled together for you. What is the fear underneath the anger?", "quality": "best", "score": 4, "method": "Empathic reflection of the parent's grief", "effects": { "trust": 7, "needs": 6, "risk": -3, "motivation": 4 }, "setFlags": ["vess_both_heard"], "feedback": "Gently names the link between Rill's departure and Ondra's fear without using it as a weapon against Kessa. Reflecting the fear beneath anger helps Ondra feel understood and lowers defensiveness.", "next": "n3" },
-            { "text": "Kessa, how long have you known you wanted to leave? What made it feel possible to say it?", "quality": "good", "score": 3, "method": "Exploring the teen's meaning and timeline", "effects": { "trust": 5, "needs": 4, "risk": -1, "motivation": 3 }, "feedback": "Shows real interest in Kessa's experience and lets her story be heard in detail. It gives less attention to Ondra at a moment when she has just revealed her hurt.", "next": "n3" },
-            { "text": "Ondra, let's not make this about Rill. Kessa is not Rill.", "quality": "mixed", "score": 0, "method": "Prematurely dismissing the parent's grief", "effects": { "trust": -3, "needs": -3, "risk": 2, "motivation": -2 }, "feedback": "The statement is true—Kessa is not Rill—but said now it cuts off the loss Ondra has just voiced. Naming the link gently would have helped Ondra separate them herself.", "next": "n3" }
+            {
+              "text": "Kessa, you named something precious—the lamp-lighting, the Second-meal. What if those belong to the pod, not to one side of the Chorus question?",
+              "quality": "best",
+              "score": 4,
+              "method": "Separating ritual from ideology; solution-focused exception",
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "risk": -3,
+                "motivation": 4
+              },
+              "setFlags": [
+                "vess_contact_ritual_kept"
+              ],
+              "feedback": "Finds a concrete piece of shared belonging that does not depend on resolving the Chorus question, giving the pod something to keep while they work on the harder differences. This is solution-focused exception-finding.",
+              "next": "n3"
+            },
+            {
+              "text": "Ondra, that last sentence carried a lot of hurt. Rill's leaving and Kessa's wish sound like they're tangled together for you. What is the fear underneath the anger?",
+              "quality": "best",
+              "score": 4,
+              "method": "Empathic reflection of the parent's grief",
+              "effects": {
+                "trust": 7,
+                "needs": 6,
+                "risk": -3,
+                "motivation": 4
+              },
+              "setFlags": [
+                "vess_both_heard"
+              ],
+              "feedback": "Gently names the link between Rill's departure and Ondra's fear without using it as a weapon against Kessa. Reflecting the fear beneath anger helps Ondra feel understood and lowers defensiveness.",
+              "next": "n3"
+            },
+            {
+              "text": "Kessa, how long have you known you wanted to leave? What made it feel possible to say it?",
+              "quality": "good",
+              "score": 3,
+              "method": "Exploring the teen's meaning and timeline",
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "risk": -1,
+                "motivation": 3
+              },
+              "feedback": "Shows real interest in Kessa's experience and lets her story be heard in detail. It gives less attention to Ondra at a moment when she has just revealed her hurt.",
+              "next": "n3"
+            },
+            {
+              "text": "Ondra, let's not make this about Rill. Kessa is not Rill.",
+              "quality": "mixed",
+              "score": 0,
+              "method": "Prematurely dismissing the parent's grief",
+              "effects": {
+                "trust": -3,
+                "needs": -3,
+                "risk": 2,
+                "motivation": -2
+              },
+              "feedback": "The statement is true—Kessa is not Rill—but said now it cuts off the loss Ondra has just voiced. Naming the link gently would have helped Ondra separate them herself.",
+              "next": "n3"
+            }
           ]
         },
         "n3": {
           "speaker": "partner",
           "text": "Ondra: 'If Kessa leaves, the pod dissolves. That's what leaving means here. The Chorus holds us—when Rill left, I couldn't sleep for a season. And now I'm supposed to smile and say, go, be free? What about what Kessa leaves behind?'",
           "options": [
-            { "text": "Ondra, it sounds like you're being asked to lose your child without anyone noticing your loss. What would you need in order not to lose the pod?", "quality": "best", "score": 4, "method": "Validating the parent's loss and turning to needs", "effects": { "trust": 7, "needs": 6, "risk": -3, "motivation": 4 }, "feedback": "Receives Ondra's grief as legitimate rather than as possessiveness, and moves from fear to needs. When Ondra feels her loss is seen, she is far more able to hear Kessa's wish without panic.", "next": "n4" },
-            { "text": "Kessa, hearing your parent's fear—what do you want to say to Ondra about what you'd still want to keep between you, if you did leave?", "quality": "best", "score": 4, "method": "Direct dialogue facilitation (speaking to, not about)", "effects": { "trust": 6, "needs": 5, "risk": -3, "motivation": 4 }, "setFlags": ["vess_contact_ritual_kept"], "feedback": "Turns the exchange from accusations 'about' each other into a conversation 'between' them and invites Kessa to speak to what she wants to keep. This directly addresses loyalty conflict without forcing a choice.", "next": "n4" },
-            { "text": "Let's slow down. Ondra, you said you couldn't sleep for a season after Rill left. Who supported you then—and who could support you now?", "quality": "good", "score": 3, "method": "Support mapping for the parent", "effects": { "trust": 5, "needs": 4, "resources": 4, "motivation": 2 }, "feedback": "Normalises Ondra's need for support and begins to widen her circle beyond Kessa. It is practical and respectful, though it moves to problem-solving before Kessa has had a chance to respond to her parent's fear.", "next": "n4" },
-            { "text": "Maybe it would help to hear from someone else who has been through this—another Chorus parent, or a relative you both trust?", "quality": "good", "score": 3, "method": "Introducing wider network support with consent", "effects": { "trust": 4, "needs": 3, "risk": -1, "resources": 4, "motivation": 2 }, "feedback": "Gently hints that the pod does not have to carry this alone and opens the door to a wider circle. It needs both members' agreement and a clearer sense of who would actually be helpful.", "next": "n4" }
+            {
+              "text": "Ondra, it sounds like you're being asked to lose your child without anyone noticing your loss. What would you need in order not to lose the pod?",
+              "quality": "best",
+              "score": 4,
+              "method": "Validating the parent's loss and turning to needs",
+              "effects": {
+                "trust": 7,
+                "needs": 6,
+                "risk": -3,
+                "motivation": 4
+              },
+              "feedback": "Receives Ondra's grief as legitimate rather than as possessiveness, and moves from fear to needs. When Ondra feels her loss is seen, she is far more able to hear Kessa's wish without panic.",
+              "next": "n4"
+            },
+            {
+              "text": "Kessa, hearing your parent's fear—what do you want to say to Ondra about what you'd still want to keep between you, if you did leave?",
+              "quality": "best",
+              "score": 4,
+              "method": "Direct dialogue facilitation (speaking to, not about)",
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "risk": -3,
+                "motivation": 4
+              },
+              "setFlags": [
+                "vess_contact_ritual_kept"
+              ],
+              "feedback": "Turns the exchange from accusations 'about' each other into a conversation 'between' them and invites Kessa to speak to what she wants to keep. This directly addresses loyalty conflict without forcing a choice.",
+              "next": "n4"
+            },
+            {
+              "text": "Let's slow down. Ondra, you said you couldn't sleep for a season after Rill left. Who supported you then—and who could support you now?",
+              "quality": "good",
+              "score": 3,
+              "method": "Support mapping for the parent",
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "resources": 4,
+                "motivation": 2
+              },
+              "feedback": "Normalises Ondra's need for support and begins to widen her circle beyond Kessa. It is practical and respectful, though it moves to problem-solving before Kessa has had a chance to respond to her parent's fear.",
+              "next": "n4"
+            },
+            {
+              "text": "Maybe it would help to hear from someone else who has been through this—another Chorus parent, or a relative you both trust?",
+              "quality": "good",
+              "score": 3,
+              "method": "Introducing wider network support with consent",
+              "effects": {
+                "trust": 4,
+                "needs": 3,
+                "risk": -1,
+                "resources": 4,
+                "motivation": 2
+              },
+              "feedback": "Gently hints that the pod does not have to carry this alone and opens the door to a wider circle. It needs both members' agreement and a clearer sense of who would actually be helpful.",
+              "next": "n4"
+            }
           ]
         },
         "n4": {
           "speaker": "narrator",
           "text": "The lamps in the counselling room dim a little. Ondra and Kessa have shifted on the woven bench; their wing-glow no longer touches, but it is no longer turned away either.",
           "options": [
-            { "text": "Before we finish, let's agree what we'll do next: I'll ask Kessa's school and a trusted family member to join a network meeting, and until then we'll try one thing at home that belongs to the pod—not to the Chorus or the Quiet Quarter.", "quality": "best", "score": 4, "method": "Network meeting planning and a shared pod task", "effects": { "trust": 7, "needs": 5, "risk": -3, "motivation": 5, "resources": 3 }, "setFlags": ["vess_contact_ritual_kept"], "feedback": "Combines a wider circle of support with a small, shared task that belongs to the pod rather than to either ideology. Keeping lamp-lighting as 'ours' gives the family a safe place to stand while the bigger questions remain open.", "next": "end" },
-            { "text": "I'll arrange a network meeting with Kessa's school and a family member you both trust. What would each of you want that circle to know?", "quality": "best", "score": 4, "method": "Collaborative network planning", "effects": { "trust": 5, "needs": 4, "risk": -2, "motivation": 4, "resources": 4 }, "feedback": "Offers a wider support network while asking both members what should be shared, which protects their voice and privacy. It is a strong next step, though a concrete family ritual to try before then would add containment.", "next": "end" },
-            { "text": "Let's finish by each saying one small thing you'll do before we meet again that makes the other feel loved. Small things count.", "quality": "good", "score": 3, "method": "Behavioural exchange and shared task", "effects": { "trust": 4, "needs": 3, "risk": -1, "motivation": 3 }, "feedback": "Ends on an enactment of care that interrupts the cycle of accusation and withdraw. It is relational and gentle, though the wider network and the conflict's causes still need attention.", "next": "end" },
-            { "text": "I'll see you both next week, and I'll decide the plan in the meantime so neither of you has to worry about it.", "quality": "mixed", "score": 0, "method": "Worker takes ownership of the plan", "effects": { "trust": -3, "needs": -3, "risk": 1, "motivation": -3 }, "feedback": "Relieving the family of decisions may look kind, but it removes their ownership. The plan has to be co-produced with both Ondra and Kessa, or it will not survive the first argument at home.", "next": "end" }
+            {
+              "text": "Before we finish, let's agree what we'll do next: I'll ask Kessa's school and a trusted family member to join a network meeting, and until then we'll try one thing at home that belongs to the pod—not to the Chorus or the Quiet Quarter.",
+              "quality": "best",
+              "score": 4,
+              "method": "Network meeting planning and a shared pod task",
+              "effects": {
+                "trust": 7,
+                "needs": 5,
+                "risk": -3,
+                "motivation": 5,
+                "resources": 3
+              },
+              "setFlags": [
+                "vess_contact_ritual_kept"
+              ],
+              "feedback": "Combines a wider circle of support with a small, shared task that belongs to the pod rather than to either ideology. Keeping lamp-lighting as 'ours' gives the family a safe place to stand while the bigger questions remain open.",
+              "next": "end"
+            },
+            {
+              "text": "I'll arrange a network meeting with Kessa's school and a family member you both trust. What would each of you want that circle to know?",
+              "quality": "best",
+              "score": 4,
+              "method": "Collaborative network planning",
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "risk": -2,
+                "motivation": 4,
+                "resources": 4
+              },
+              "feedback": "Offers a wider support network while asking both members what should be shared, which protects their voice and privacy. It is a strong next step, though a concrete family ritual to try before then would add containment.",
+              "next": "end"
+            },
+            {
+              "text": "Let's finish by each saying one small thing you'll do before we meet again that makes the other feel loved. Small things count.",
+              "quality": "good",
+              "score": 3,
+              "method": "Behavioural exchange and shared task",
+              "effects": {
+                "trust": 4,
+                "needs": 3,
+                "risk": -1,
+                "motivation": 3
+              },
+              "feedback": "Ends on an enactment of care that interrupts the cycle of accusation and withdraw. It is relational and gentle, though the wider network and the conflict's causes still need attention.",
+              "next": "end"
+            },
+            {
+              "text": "I'll see you both next week, and I'll decide the plan in the meantime so neither of you has to worry about it.",
+              "quality": "mixed",
+              "score": 0,
+              "method": "Worker takes ownership of the plan",
+              "effects": {
+                "trust": -3,
+                "needs": -3,
+                "risk": 1,
+                "motivation": -3
+              },
+              "feedback": "Relieving the family of decisions may look kind, but it removes their ownership. The plan has to be co-produced with both Ondra and Kessa, or it will not survive the first argument at home.",
+              "next": "end"
+            }
           ]
         },
-        "end": { "end": true, "speaker": "family", "text": "Kessa: 'Next Second-meal, I'll light the lamp.' Ondra: '…I'll hold the bowl.'" }
+        "end": {
+          "end": true,
+          "speaker": "family",
+          "text": "Kessa: 'Next Second-meal, I'll light the lamp.' Ondra: '…I'll hold the bowl.'"
+        }
       },
       "outcomes": {
         "strong": "Ondra and Kessa leave with a wider circle agreed—school and a trusted family member for a network meeting—and a small ritual at home that belongs to the pod rather than to either side. Each has been heard without being asked to abandon who they are, and the counsellor has made clear that the goal is not to decide who is right but to help the pod hold two voices.",
@@ -91,9 +388,56 @@
         "theory": "In family mediation the counsellor is multipartial: committed to every member being heard, not to a false neutrality between equal positions. Joining the person's longing beneath their protective anger lowers defensiveness (empathic reflection). Solution-focused exception-finding looks for what already works—shared rituals—and separates it from the unresolvable either/or of the Chorus question, buying the family room to construct a both/and future. A network meeting extends support beyond the two members."
       },
       "documentation": {
-        "bio": { "observations": ["bio_obs_sleep_disturbance", "bio_obs_appetite_change"], "needs": ["bio_need_sleep_routine"], "protective": ["bio_pro_good_health"], "risks": [], "planned": [] },
-        "psych": { "observations": ["psy_obs_grief_loss", "psy_obs_anxiety_worry"], "needs": ["psy_need_grief_support", "psy_need_emotional_support"], "protective": ["psy_pro_help_seeking", "psy_pro_humour", "psy_pro_values"], "risks": [], "planned": [] },
-        "social": { "observations": ["soc_obs_family_conflict"], "needs": ["soc_need_family_mediation"], "protective": ["soc_pro_family_support", "soc_pro_culture"], "risks": ["soc_risk_family_breakdown"], "planned": ["soc_plan_family_mediation", "soc_plan_network_meeting"] },
+        "bio": {
+          "observations": [
+            "bio_obs_sleep_disturbance",
+            "bio_obs_appetite_change"
+          ],
+          "needs": [
+            "bio_need_sleep_routine"
+          ],
+          "protective": [
+            "bio_pro_good_health"
+          ],
+          "risks": [],
+          "planned": []
+        },
+        "psych": {
+          "observations": [
+            "psy_obs_grief_loss",
+            "psy_obs_anxiety_worry"
+          ],
+          "needs": [
+            "psy_need_grief_support",
+            "psy_need_emotional_support"
+          ],
+          "protective": [
+            "psy_pro_help_seeking",
+            "psy_pro_humour",
+            "psy_pro_values"
+          ],
+          "risks": [],
+          "planned": []
+        },
+        "social": {
+          "observations": [
+            "soc_obs_family_conflict"
+          ],
+          "needs": [
+            "soc_need_family_mediation"
+          ],
+          "protective": [
+            "soc_pro_family_support",
+            "soc_pro_culture"
+          ],
+          "risks": [
+            "soc_risk_family_breakdown"
+          ],
+          "planned": [
+            "soc_plan_family_mediation",
+            "soc_plan_network_meeting"
+          ]
+        },
         "feedback": "Both members are physically healthy; Kessa's thinner sleep and Ondra's appetite change are noted as observations with a sleep-routine need, without any diagnosis. Psychologically, grief and worry sit alongside the pod's willingness to seek help, humour and clear values, with grief and emotional support needed for both. Socially, family conflict is the central observation; the family's closeness and shared Chorus culture are protective, while family breakdown is the concern—so family mediation and a network meeting are the planned measures."
       }
     },
@@ -102,10 +446,17 @@
       "visit": 2,
       "title": "Return: The bench between two quarters",
       "kind": "return",
-      "durationMin": 90,
+      "durationMin": 60,
       "summary": "After a small shared ritual at home, a Chorus Warden's remark and a message from Rill put new strain on the pod; the session works on support for Ondra in her own right, Kessa's voice, and a contact plan with Rill.",
       "requestMessage": "We did our home thing: lamp-lighting at Second-meal. It was awkward and then it was… almost like before. But then a Chorus Warden stopped me after school and said Ondra shouldn't have to 'lose a second child'. I wanted to hide under my wings. Ondra was quiet all evening. Rill sent me a message too—they want to meet. I feel like everyone is pulling me. —Vess pod",
-      "requires": { "session": "s1", "flagsAll": [], "flagsAny": [], "notFlags": [], "minTrust": null, "maxTrust": null },
+      "requires": {
+        "session": "s1",
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
       "start": "n1",
       "startVariants": [],
       "nodes": {
@@ -113,47 +464,305 @@
           "speaker": "family",
           "text": "Kessa: 'We lit the lamp at Second-meal. Awkward, and then almost like before. Then a Chorus Warden stopped me after school and said Ondra shouldn't have to lose a second child. I wanted to hide under my wings. Ondra was quiet all evening. Rill sent me a message too—they want to meet. I feel like everyone is pulling me.'",
           "textVariants": [
-            { "when": { "flagsAll": ["vess_ondra_blamed"] }, "text": "Kessa: 'We're here. I wasn't sure we'd come back—I felt like you'd already decided Ondra was the problem last time.' Ondra: 'I came because Kessa asked me to.' Kessa: 'We lit the lamp at Second-meal. Then a Chorus Warden stopped me after school and said Ondra shouldn't have to lose a second child. I wanted to hide under my wings. Rill sent me a message, too—they want to meet.'" },
-            { "when": { "flagsAll": ["vess_contact_ritual_kept"] }, "text": "Kessa: 'We did it—lamp-lighting at Second-meal. It was awkward and then it was almost like before.' Ondra: 'Almost.' Kessa: 'But then a Chorus Warden stopped me after school and said you shouldn't have to lose a second child. I wanted to hide under my wings. And Rill sent me a message—they want to meet.'" }
+            {
+              "when": {
+                "flagsAll": [
+                  "vess_ondra_blamed"
+                ]
+              },
+              "text": "Kessa: 'We're here. I wasn't sure we'd come back—I felt like you'd already decided Ondra was the problem last time.' Ondra: 'I came because Kessa asked me to.' Kessa: 'We lit the lamp at Second-meal. Then a Chorus Warden stopped me after school and said Ondra shouldn't have to lose a second child. I wanted to hide under my wings. Rill sent me a message, too—they want to meet.'"
+            },
+            {
+              "when": {
+                "flagsAll": [
+                  "vess_contact_ritual_kept"
+                ]
+              },
+              "text": "Kessa: 'We did it—lamp-lighting at Second-meal. It was awkward and then it was almost like before.' Ondra: 'Almost.' Kessa: 'But then a Chorus Warden stopped me after school and said you shouldn't have to lose a second child. I wanted to hide under my wings. And Rill sent me a message—they want to meet.'"
+            }
           ],
           "options": [
-            { "text": "First, both of you—how are you holding up after that comment and that message? Ondra, you were quiet all evening.", "quality": "best", "score": 4, "method": "Checking in on each member's experience", "effects": { "trust": 6, "needs": 5, "risk": -2, "motivation": 3 }, "feedback": "Checks the state of both members before tackling the problems, which is especially important after a public shaming and a difficult message. It lowers reactivity and signals that each person's experience matters here.", "next": "n2" },
-            { "text": "Kessa, the Warden's comment and Rill's message both landed on the same day. Which feels most urgent to bring here today?", "quality": "best", "score": 4, "method": "Prioritising with the teen's agenda", "effects": { "trust": 6, "needs": 5, "risk": -2, "motivation": 4 }, "setFlags": ["vess_kessa_voice"], "feedback": "Lets Kessa set the starting point when two pressures have collided, which supports her participation in a process where adults could easily dominate. It still leaves room to check in with Ondra in the same session.", "next": "n2" },
-            { "text": "A Warden should know better than to say that to a pupil. Let's report them.", "quality": "mixed", "score": 0, "method": "Rushing to advocacy without the family's agenda", "effects": { "trust": -2, "needs": -3, "risk": 2, "motivation": -2 }, "feedback": "The comment was hurtful and may need addressing, but leaping to action before hearing what each member wants bypasses their choices. Advocacy should follow the family's decision, not replace it.", "next": "n2" },
-            { "text": "Last time you both let each other hear what you were afraid of losing. Ondra, what did the Warden's comment stir up in you just now?", "quality": "best", "score": 4, "method": "Following up on progress and checking the parent's experience", "effects": { "trust": 7, "needs": 5, "risk": -2, "motivation": 4 }, "setFlags": ["vess_ondra_supported"], "when": { "flagsAll": ["vess_both_heard"] }, "feedback": "Builds on the trust established in the first meeting and notices Ondra's silence as significant, inviting her experience in without labelling it. Continuity makes the earlier work with both perspectives pay off.", "next": "n2" }
+            {
+              "text": "First, both of you—how are you holding up after that comment and that message? Ondra, you were quiet all evening.",
+              "quality": "best",
+              "score": 4,
+              "method": "Checking in on each member's experience",
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "risk": -2,
+                "motivation": 3
+              },
+              "feedback": "Checks the state of both members before tackling the problems, which is especially important after a public shaming and a difficult message. It lowers reactivity and signals that each person's experience matters here.",
+              "next": "n2"
+            },
+            {
+              "text": "Kessa, the Warden's comment and Rill's message both landed on the same day. Which feels most urgent to bring here today?",
+              "quality": "best",
+              "score": 4,
+              "method": "Prioritising with the teen's agenda",
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "risk": -2,
+                "motivation": 4
+              },
+              "setFlags": [
+                "vess_kessa_voice"
+              ],
+              "feedback": "Lets Kessa set the starting point when two pressures have collided, which supports her participation in a process where adults could easily dominate. It still leaves room to check in with Ondra in the same session.",
+              "next": "n2"
+            },
+            {
+              "text": "A Warden should know better than to say that to a pupil. Let's report them.",
+              "quality": "mixed",
+              "score": 0,
+              "method": "Rushing to advocacy without the family's agenda",
+              "effects": {
+                "trust": -2,
+                "needs": -3,
+                "risk": 2,
+                "motivation": -2
+              },
+              "feedback": "The comment was hurtful and may need addressing, but leaping to action before hearing what each member wants bypasses their choices. Advocacy should follow the family's decision, not replace it.",
+              "next": "n2"
+            },
+            {
+              "text": "Last time you both let each other hear what you were afraid of losing. Ondra, what did the Warden's comment stir up in you just now?",
+              "quality": "best",
+              "score": 4,
+              "method": "Following up on progress and checking the parent's experience",
+              "effects": {
+                "trust": 7,
+                "needs": 5,
+                "risk": -2,
+                "motivation": 4
+              },
+              "setFlags": [
+                "vess_ondra_supported"
+              ],
+              "when": {
+                "flagsAll": [
+                  "vess_both_heard"
+                ]
+              },
+              "feedback": "Builds on the trust established in the first meeting and notices Ondra's silence as significant, inviting her experience in without labelling it. Continuity makes the earlier work with both perspectives pay off.",
+              "next": "n2"
+            }
           ]
         },
         "n2": {
           "speaker": "partner",
           "text": "Ondra: 'The Warden meant well. Everyone in the spire is watching us. They think I can't keep my own pod in tune.' Kessa: 'And they're wrong, but it still felt like a slap. And then Rill…' Ondra: 'Rill.'",
           "options": [
-            { "text": "Ondra, you've been carrying the judgement of the whole spire. What do you need—not for the spire, for you—right now?", "quality": "best", "score": 4, "method": "Separating external expectations from the parent's needs", "effects": { "trust": 7, "needs": 6, "risk": -3, "motivation": 4 }, "setFlags": ["vess_ondra_supported"], "feedback": "Offers Ondra a question that belongs to her alone, separating the spire's gaze from her own needs. Supporting the parent in her own right is not a betrayal of Kessa—it is what makes room for both.", "next": "n3" },
-            { "text": "Kessa, do you want to see Rill? That's yours to decide, and we can think carefully about how it might be arranged.", "quality": "best", "score": 4, "method": "Supporting the teen's contact decision", "effects": { "trust": 6, "needs": 5, "risk": -2, "motivation": 5 }, "setFlags": ["vess_kessa_voice"], "feedback": "Explicitly places the decision about contact with Rill in Kessa's hands and offers support with the practicalities rather than a verdict. This strengthens her agency in the middle of everyone pulling at her.", "next": "n3" },
-            { "text": "Ondra, have you thought about what it would do to Kessa if you forbade her from seeing Rill?", "quality": "mixed", "score": 0, "method": "Confronting the parent", "effects": { "trust": -3, "needs": -3, "risk": 2, "motivation": -3 }, "feedback": "Pre-empting Ondra's objection puts her on trial again and risks hardening her position. It would be more useful to ask what she fears for Kessa and what would help her feel secure.", "next": "n3" },
-            { "text": "Perhaps Ondra and Kessa should first agree on what Kessa would want Rill to know about her life now—before deciding anything about a meeting.", "quality": "good", "score": 3, "method": "Structuring a contact conversation", "effects": { "trust": 4, "needs": 4, "risk": -1, "motivation": 3 }, "feedback": "Creates a manageable first step that gives Kessa authorship over her story and gives Ondra a clearer sense of what contact involves. It postpones the direct decision, which may or may not be needed.", "next": "n3" }
+            {
+              "text": "Ondra, you've been carrying the judgement of the whole spire. What do you need—not for the spire, for you—right now?",
+              "quality": "best",
+              "score": 4,
+              "method": "Separating external expectations from the parent's needs",
+              "effects": {
+                "trust": 7,
+                "needs": 6,
+                "risk": -3,
+                "motivation": 4
+              },
+              "setFlags": [
+                "vess_ondra_supported"
+              ],
+              "feedback": "Offers Ondra a question that belongs to her alone, separating the spire's gaze from her own needs. Supporting the parent in her own right is not a betrayal of Kessa—it is what makes room for both.",
+              "next": "n3"
+            },
+            {
+              "text": "Kessa, do you want to see Rill? That's yours to decide, and we can think carefully about how it might be arranged.",
+              "quality": "best",
+              "score": 4,
+              "method": "Supporting the teen's contact decision",
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "risk": -2,
+                "motivation": 5
+              },
+              "setFlags": [
+                "vess_kessa_voice"
+              ],
+              "feedback": "Explicitly places the decision about contact with Rill in Kessa's hands and offers support with the practicalities rather than a verdict. This strengthens her agency in the middle of everyone pulling at her.",
+              "next": "n3"
+            },
+            {
+              "text": "Ondra, have you thought about what it would do to Kessa if you forbade her from seeing Rill?",
+              "quality": "mixed",
+              "score": 0,
+              "method": "Confronting the parent",
+              "effects": {
+                "trust": -3,
+                "needs": -3,
+                "risk": 2,
+                "motivation": -3
+              },
+              "feedback": "Pre-empting Ondra's objection puts her on trial again and risks hardening her position. It would be more useful to ask what she fears for Kessa and what would help her feel secure.",
+              "next": "n3"
+            },
+            {
+              "text": "Perhaps Ondra and Kessa should first agree on what Kessa would want Rill to know about her life now—before deciding anything about a meeting.",
+              "quality": "good",
+              "score": 3,
+              "method": "Structuring a contact conversation",
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "risk": -1,
+                "motivation": 3
+              },
+              "feedback": "Creates a manageable first step that gives Kessa authorship over her story and gives Ondra a clearer sense of what contact involves. It postpones the direct decision, which may or may not be needed.",
+              "next": "n3"
+            }
           ]
         },
         "n3": {
           "speaker": "client",
           "text": "Kessa: 'I want to see Rill. But I also don't want to come home and find Ondra crying, or hear that I've chosen Rill over her. I don't want to choose between my parents.'",
           "options": [
-            { "text": "Seeing Rill and loving Ondra don't have to cancel each other out. What if contact with Rill happens on a clear plan—when, where, and what you and Ondra will do together after—so nobody has to guess what it means?", "quality": "best", "score": 4, "method": "Contact agreement and building predictability", "effects": { "trust": 7, "needs": 6, "risk": -3, "motivation": 5 }, "setFlags": ["vess_rill_contact_agreed"], "feedback": "Replaces a loyalty competition with a predictable structure that protects both relationships. Clear arrangements reduce the ambiguity that feeds Ondra's fear and Kessa's guilt.", "next": "n4" },
-            { "text": "Kessa, you're allowed to want both. Ondra, could you say what would help you feel secure while Kessa sees Rill?", "quality": "best", "score": 4, "method": "Permission-giving and direct dialogue", "effects": { "trust": 6, "needs": 5, "risk": -2, "motivation": 4 }, "feedback": "Frees Kessa from the idea that love is a finite quantity and invites Ondra to name her own security needs instead of opposing the contact. It turns a loyalty dilemma into a design task between them.", "next": "n4" },
-            { "text": "If Kessa is going to see Rill, Ondra, you'll have to accept it. That's part of letting go.", "quality": "mixed", "score": 0, "method": "Brinkmanship advice", "effects": { "trust": -4, "needs": -4, "risk": 3, "motivation": -3 }, "feedback": "True that Ondra cannot forbid contact forever, but framing it as surrender pushes her to defend her role and deepens the divide. A plan invites her into the process instead of defeating her.", "next": "n4" },
-            { "text": "Kessa, maybe wait until you finish hive-school before contacting Rill. One thing at a time.", "quality": "mixed", "score": 0, "method": "Delay suggestion", "effects": { "trust": -2, "needs": -3, "risk": 1, "motivation": -2 }, "feedback": "Delaying contact might lower conflict for now, but it mirrors the pod's pattern of shelving Kessa's wishes and hands the decision to the adults. Whether to wait is Kessa's to weigh, with support.", "next": "n4" }
+            {
+              "text": "Seeing Rill and loving Ondra don't have to cancel each other out. What if contact with Rill happens on a clear plan—when, where, and what you and Ondra will do together after—so nobody has to guess what it means?",
+              "quality": "best",
+              "score": 4,
+              "method": "Contact agreement and building predictability",
+              "effects": {
+                "trust": 7,
+                "needs": 6,
+                "risk": -3,
+                "motivation": 5
+              },
+              "setFlags": [
+                "vess_rill_contact_agreed"
+              ],
+              "feedback": "Replaces a loyalty competition with a predictable structure that protects both relationships. Clear arrangements reduce the ambiguity that feeds Ondra's fear and Kessa's guilt.",
+              "next": "n4"
+            },
+            {
+              "text": "Kessa, you're allowed to want both. Ondra, could you say what would help you feel secure while Kessa sees Rill?",
+              "quality": "best",
+              "score": 4,
+              "method": "Permission-giving and direct dialogue",
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "risk": -2,
+                "motivation": 4
+              },
+              "feedback": "Frees Kessa from the idea that love is a finite quantity and invites Ondra to name her own security needs instead of opposing the contact. It turns a loyalty dilemma into a design task between them.",
+              "next": "n4"
+            },
+            {
+              "text": "If Kessa is going to see Rill, Ondra, you'll have to accept it. That's part of letting go.",
+              "quality": "mixed",
+              "score": 0,
+              "method": "Brinkmanship advice",
+              "effects": {
+                "trust": -4,
+                "needs": -4,
+                "risk": 3,
+                "motivation": -3
+              },
+              "feedback": "True that Ondra cannot forbid contact forever, but framing it as surrender pushes her to defend her role and deepens the divide. A plan invites her into the process instead of defeating her.",
+              "next": "n4"
+            },
+            {
+              "text": "Kessa, maybe wait until you finish hive-school before contacting Rill. One thing at a time.",
+              "quality": "mixed",
+              "score": 0,
+              "method": "Delay suggestion",
+              "effects": {
+                "trust": -2,
+                "needs": -3,
+                "risk": 1,
+                "motivation": -2
+              },
+              "feedback": "Delaying contact might lower conflict for now, but it mirrors the pod's pattern of shelving Kessa's wishes and hands the decision to the adults. Whether to wait is Kessa's to weigh, with support.",
+              "next": "n4"
+            }
           ]
         },
         "n4": {
           "speaker": "narrator",
           "text": "The lamp on the table hums softly. Ondra's antennae have relaxed a little; Kessa's wing-glow has brightened.",
           "options": [
-            { "text": "Let's write the first version of a contact plan together: when Kessa will see Rill, what Ondra needs in order to feel informed rather than excluded, and a ritual for the two of you afterward.", "quality": "best", "score": 4, "method": "Co-produced contact and belonging plan", "effects": { "trust": 7, "needs": 6, "risk": -3, "motivation": 5, "resources": 2 }, "setFlags": ["vess_rill_contact_agreed"], "feedback": "Co-authors a concrete plan that gives Kessa her relationship with Rill and Ondra a way to stay connected rather than excluded. Pairing contact with a shared ritual turns a potential loss into something the pod can hold together.", "next": "end" },
-            { "text": "Ondra, would you be open to meeting other Chorus parents who are raising a child who says 'I'? You shouldn't have to carry the spire's judgement alone.", "quality": "good", "score": 3, "method": "Peer support referral for the parent", "effects": { "trust": 5, "needs": 4, "risk": -2, "resources": 5, "motivation": 3 }, "setFlags": ["vess_ondra_supported"], "feedback": "Connects Ondra to others in a similar position, which can reduce shame and isolation and widen her support beyond Kessa. It offers peer support but does not yet settle the question of contact with Rill.", "next": "end" },
-            { "text": "I'll talk to the Warden myself and make clear that Kessa's choices are private. Would that be okay with both of you—and what exactly should I say?", "quality": "good", "score": 3, "method": "Advocacy with consent and information boundaries", "effects": { "trust": 5, "needs": 4, "risk": -2, "motivation": 2, "reputation": 1 }, "feedback": "Offers to use the counsellor's role to challenge a shaming comment, but only with the family's consent and clear boundaries about what is shared. It addresses stigma without making the contact plan for Rill.", "next": "end" },
-            { "text": "Kessa, you can tell Rill to wait. If Rill really cares, they'll understand that Ondra comes first now.", "quality": "poor", "score": -2, "method": "Reinforcing the loyalty hierarchy", "effects": { "trust": -5, "needs": -5, "risk": 3, "motivation": -4 }, "setFlags": ["vess_kessa_pressured"], "feedback": "Repeats the message that one parent must come first and asks Kessa to prove loyalty by postponing Rill. The goal is not a hierarchy of loyalties but a structure in which both parents and both parts of Kessa's life can fit.", "next": "end" }
+            {
+              "text": "Let's write the first version of a contact plan together: when Kessa will see Rill, what Ondra needs in order to feel informed rather than excluded, and a ritual for the two of you afterward.",
+              "quality": "best",
+              "score": 4,
+              "method": "Co-produced contact and belonging plan",
+              "effects": {
+                "trust": 7,
+                "needs": 6,
+                "risk": -3,
+                "motivation": 5,
+                "resources": 2
+              },
+              "setFlags": [
+                "vess_rill_contact_agreed"
+              ],
+              "feedback": "Co-authors a concrete plan that gives Kessa her relationship with Rill and Ondra a way to stay connected rather than excluded. Pairing contact with a shared ritual turns a potential loss into something the pod can hold together.",
+              "next": "end"
+            },
+            {
+              "text": "Ondra, would you be open to meeting other Chorus parents who are raising a child who says 'I'? You shouldn't have to carry the spire's judgement alone.",
+              "quality": "good",
+              "score": 3,
+              "method": "Peer support referral for the parent",
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "risk": -2,
+                "resources": 5,
+                "motivation": 3
+              },
+              "setFlags": [
+                "vess_ondra_supported"
+              ],
+              "feedback": "Connects Ondra to others in a similar position, which can reduce shame and isolation and widen her support beyond Kessa. It offers peer support but does not yet settle the question of contact with Rill.",
+              "next": "end"
+            },
+            {
+              "text": "I'll talk to the Warden myself and make clear that Kessa's choices are private. Would that be okay with both of you—and what exactly should I say?",
+              "quality": "good",
+              "score": 3,
+              "method": "Advocacy with consent and information boundaries",
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "risk": -2,
+                "motivation": 2,
+                "reputation": 1
+              },
+              "feedback": "Offers to use the counsellor's role to challenge a shaming comment, but only with the family's consent and clear boundaries about what is shared. It addresses stigma without making the contact plan for Rill.",
+              "next": "end"
+            },
+            {
+              "text": "Kessa, you can tell Rill to wait. If Rill really cares, they'll understand that Ondra comes first now.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Reinforcing the loyalty hierarchy",
+              "effects": {
+                "trust": -5,
+                "needs": -5,
+                "risk": 3,
+                "motivation": -4
+              },
+              "setFlags": [
+                "vess_kessa_pressured"
+              ],
+              "feedback": "Repeats the message that one parent must come first and asks Kessa to prove loyalty by postponing Rill. The goal is not a hierarchy of loyalties but a structure in which both parents and both parts of Kessa's life can fit.",
+              "next": "end"
+            }
           ]
         },
-        "end": { "end": true, "speaker": "family", "text": "Ondra: 'You'll tell me when you're going to see Rill?' Kessa: 'Yes. And we'll still light the lamp after.'" }
+        "end": {
+          "end": true,
+          "speaker": "family",
+          "text": "Ondra: 'You'll tell me when you're going to see Rill?' Kessa: 'Yes. And we'll still light the lamp after.'"
+        }
       },
       "outcomes": {
         "strong": "Ondra and Kessa leave with the bones of a contact plan: Kessa will see Rill, Ondra knows what she needs in order to feel informed rather than replaced, and the pod has a ritual to return to afterwards. Ondra's own support is on the agenda too—not as a price for Kessa's freedom, but because both members matter.",
@@ -167,9 +776,56 @@
         "theory": "Supporting the parent in her own right prevents the session from becoming a contest in which the counsellor must choose a side; it also reduces the parent's anxiety, which in turn gives the adolescent more room. Giving Kessa authority over contact with Rill is an expression of self-determination and recognises that contact with one parent need not diminish the other. A concrete, predictable contact plan lowers ambiguity, which is the fuel of loyalty conflicts, and joining contact with a shared pod ritual keeps belonging visible."
       },
       "documentation": {
-        "bio": { "observations": ["bio_obs_sleep_disturbance", "bio_obs_appetite_change"], "needs": [], "protective": ["bio_pro_good_health"], "risks": [], "planned": [] },
-        "psych": { "observations": ["psy_obs_grief_loss", "psy_obs_anxiety_worry"], "needs": ["psy_need_emotional_support", "psy_need_grief_support"], "protective": ["psy_pro_help_seeking", "psy_pro_resilience"], "risks": [], "planned": ["psy_plan_grief_work"] },
-        "social": { "observations": ["soc_obs_family_conflict"], "needs": ["soc_need_family_mediation", "soc_need_network_building"], "protective": ["soc_pro_family_support"], "risks": ["soc_risk_family_breakdown", "soc_risk_stigma"], "planned": ["soc_plan_network_meeting", "soc_plan_family_mediation"] },
+        "bio": {
+          "observations": [
+            "bio_obs_sleep_disturbance",
+            "bio_obs_appetite_change"
+          ],
+          "needs": [],
+          "protective": [
+            "bio_pro_good_health"
+          ],
+          "risks": [],
+          "planned": []
+        },
+        "psych": {
+          "observations": [
+            "psy_obs_grief_loss",
+            "psy_obs_anxiety_worry"
+          ],
+          "needs": [
+            "psy_need_emotional_support",
+            "psy_need_grief_support"
+          ],
+          "protective": [
+            "psy_pro_help_seeking",
+            "psy_pro_resilience"
+          ],
+          "risks": [],
+          "planned": [
+            "psy_plan_grief_work"
+          ]
+        },
+        "social": {
+          "observations": [
+            "soc_obs_family_conflict"
+          ],
+          "needs": [
+            "soc_need_family_mediation",
+            "soc_need_network_building"
+          ],
+          "protective": [
+            "soc_pro_family_support"
+          ],
+          "risks": [
+            "soc_risk_family_breakdown",
+            "soc_risk_stigma"
+          ],
+          "planned": [
+            "soc_plan_network_meeting",
+            "soc_plan_family_mediation"
+          ]
+        },
         "feedback": "Kessa's stress shows in thinner sleep and Ondra still carries physical signs of strain, while both remain in good general health. Psychologically, grief and worry are present for both, and the session calls for emotional and grief support while building on the family's willingness to seek help and their resilience. Socially, conflict and the Warden's stigmatising remark put the pod at risk of breakdown; family support remains protective, and the planned measures are family mediation and a network meeting, alongside a contact plan with Rill."
       }
     },
@@ -178,10 +834,17 @@
       "visit": 3,
       "title": "Return: Two lamps at Second-meal",
       "kind": "return",
-      "durationMin": 90,
+      "durationMin": 60,
       "summary": "After a network meeting that widened the pod's circle, Ondra and Kessa must decide how Kessa's coming naming season outside the Chorus will be marked and how the pod will stay connected across two worlds.",
       "requestMessage": "The network meeting happened. It was strange to have the school, my aunt Vela and Rill in one room—and Rill and I spoke without shouting. Ondra even asked Rill a question about the Quiet Quarter without her antennae going stiff. Now my naming season is in five weeks, and I want to spend it outside the Chorus with Rill and the Quiet Ones. Ondra keeps going quiet when I say it. Can we agree something before then? —Ondra & Kessa",
-      "requires": { "session": "s2", "flagsAll": [], "flagsAny": [], "notFlags": [], "minTrust": null, "maxTrust": null },
+      "requires": {
+        "session": "s2",
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
       "start": "n1",
       "startVariants": [],
       "nodes": {
@@ -189,49 +852,333 @@
           "speaker": "family",
           "text": "Kessa: 'The network meeting was strange—school, Aunt Vela, even Rill in one room. Rill and I spoke without shouting.' Ondra: 'I even asked Rill about the Quiet Quarter without my antennae going stiff. Now Kessa's naming season is in five weeks. Kessa wants to spend it outside the Chorus, with Rill and the Quiet Ones. I keep thinking: what will Second-meal look like if my child isn't humming beside me?'",
           "textVariants": [
-            { "when": { "flagsAll": ["vess_ondra_blamed"] }, "text": "Kessa: 'The network meeting was strange—school, Aunt Vela, even Rill in one room. Rill and I spoke without shouting.' Ondra: 'I even asked Rill about the Quiet Quarter. My antennae stayed upright.' Kessa: 'Now my naming season is in five weeks, and I want to spend it outside the Chorus, with Rill and the Quiet Ones. Ondra keeps going quiet when I say it.'" },
-            { "when": { "flagsAll": ["vess_rill_contact_agreed"] }, "text": "Kessa: 'The contact plan worked. I saw Rill on Eighthday, and Ondra lit the lamp with me afterward.' Ondra: 'It helped to know.' Kessa: 'At the network meeting Rill and I spoke without shouting—and Ondra asked Rill a question about the Quiet Quarter. Now my naming season is in five weeks, and I want to spend it outside the Chorus, with Rill and the Quiet Ones. Ondra keeps going quiet when I say it.'" }
+            {
+              "when": {
+                "flagsAll": [
+                  "vess_ondra_blamed"
+                ]
+              },
+              "text": "Kessa: 'The network meeting was strange—school, Aunt Vela, even Rill in one room. Rill and I spoke without shouting.' Ondra: 'I even asked Rill about the Quiet Quarter. My antennae stayed upright.' Kessa: 'Now my naming season is in five weeks, and I want to spend it outside the Chorus, with Rill and the Quiet Ones. Ondra keeps going quiet when I say it.'"
+            },
+            {
+              "when": {
+                "flagsAll": [
+                  "vess_rill_contact_agreed"
+                ]
+              },
+              "text": "Kessa: 'The contact plan worked. I saw Rill on Eighthday, and Ondra lit the lamp with me afterward.' Ondra: 'It helped to know.' Kessa: 'At the network meeting Rill and I spoke without shouting—and Ondra asked Rill a question about the Quiet Quarter. Now my naming season is in five weeks, and I want to spend it outside the Chorus, with Rill and the Quiet Ones. Ondra keeps going quiet when I say it.'"
+            }
           ],
           "options": [
-            { "text": "Ondra, you named the real question—what will Second-meal look like? Kessa, you named what you want for your naming season. Could both be true at once?", "quality": "best", "score": 4, "method": "Holding both truths and reframing the dilemma", "effects": { "trust": 7, "needs": 6, "risk": -3, "motivation": 5 }, "feedback": "Reframes the situation from 'who wins' to 'how can both be true', which is the core move of mediation. It honours Ondra's feared future and Kessa's wish without forcing either to give way.", "next": "n2" },
-            { "text": "Ondra, let's start with you. When you imagine Second-meal without Kessa humming beside you, what do you picture?", "quality": "best", "score": 4, "method": "Empathic exploration of the parent's feared future", "effects": { "trust": 6, "needs": 5, "risk": -3, "motivation": 4 }, "setFlags": ["vess_ondra_supported"], "feedback": "Invites Ondra to give her fear a concrete shape so it can be worked with rather than acted out. Exploring the feared picture often reveals what the parent truly longs to keep.", "next": "n2" },
-            { "text": "Kessa, a naming season is a big rite. Are you sure you want to spend it away from the Chorus? It might be easier to stay one more season and then decide.", "quality": "mixed", "score": 0, "method": "Second-guessing the teen's readiness", "effects": { "trust": -3, "needs": -4, "risk": 2, "motivation": -3 }, "feedback": "The question of readiness is real, but asking 'are you sure?' just after Kessa has spoken her wish sounds like doubt and subtly pushes her back. Explore what the naming season means to her instead of reopening her decision.", "next": "n2" },
-            { "text": "Ondra, this is what growing up looks like. You'll have to get used to it.", "quality": "poor", "score": -2, "method": "Dismissive reassurance that minimises the parent's grief", "effects": { "trust": -6, "needs": -5, "risk": 4, "motivation": -4 }, "feedback": "A dismissive truism that treats Ondra's grief as an obstacle to someone else's growth. It shuts the parent down, reopens the wound of the earlier blaming, and makes her less able to support Kessa's transition.", "next": "n2" },
-            { "text": "Ondra, since our first meeting I've been listening for the loss underneath your fear—and I hear it now. Let's make sure this plan protects you too.", "quality": "good", "score": 3, "method": "Repairing the alliance and naming the parent's loss", "effects": { "trust": 6, "needs": 4, "risk": -2, "motivation": 4 }, "when": { "flagsAll": ["vess_ondra_blamed"] }, "feedback": "Acknowledges the earlier imbalance and explicitly includes Ondra in the plan, which can repair the alliance after she felt blamed in the first meeting. Repair makes the subsequent agreement more likely to hold.", "next": "n2" }
+            {
+              "text": "Ondra, you named the real question—what will Second-meal look like? Kessa, you named what you want for your naming season. Could both be true at once?",
+              "quality": "best",
+              "score": 4,
+              "method": "Holding both truths and reframing the dilemma",
+              "effects": {
+                "trust": 7,
+                "needs": 6,
+                "risk": -3,
+                "motivation": 5
+              },
+              "feedback": "Reframes the situation from 'who wins' to 'how can both be true', which is the core move of mediation. It honours Ondra's feared future and Kessa's wish without forcing either to give way.",
+              "next": "n2"
+            },
+            {
+              "text": "Ondra, let's start with you. When you imagine Second-meal without Kessa humming beside you, what do you picture?",
+              "quality": "best",
+              "score": 4,
+              "method": "Empathic exploration of the parent's feared future",
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "risk": -3,
+                "motivation": 4
+              },
+              "setFlags": [
+                "vess_ondra_supported"
+              ],
+              "feedback": "Invites Ondra to give her fear a concrete shape so it can be worked with rather than acted out. Exploring the feared picture often reveals what the parent truly longs to keep.",
+              "next": "n2"
+            },
+            {
+              "text": "Kessa, a naming season is a big rite. Are you sure you want to spend it away from the Chorus? It might be easier to stay one more season and then decide.",
+              "quality": "mixed",
+              "score": 0,
+              "method": "Second-guessing the teen's readiness",
+              "effects": {
+                "trust": -3,
+                "needs": -4,
+                "risk": 2,
+                "motivation": -3
+              },
+              "feedback": "The question of readiness is real, but asking 'are you sure?' just after Kessa has spoken her wish sounds like doubt and subtly pushes her back. Explore what the naming season means to her instead of reopening her decision.",
+              "next": "n2"
+            },
+            {
+              "text": "Ondra, this is what growing up looks like. You'll have to get used to it.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Dismissive reassurance that minimises the parent's grief",
+              "effects": {
+                "trust": -6,
+                "needs": -5,
+                "risk": 4,
+                "motivation": -4
+              },
+              "feedback": "A dismissive truism that treats Ondra's grief as an obstacle to someone else's growth. It shuts the parent down, reopens the wound of the earlier blaming, and makes her less able to support Kessa's transition.",
+              "next": "n2"
+            },
+            {
+              "text": "Ondra, since our first meeting I've been listening for the loss underneath your fear—and I hear it now. Let's make sure this plan protects you too.",
+              "quality": "good",
+              "score": 3,
+              "method": "Repairing the alliance and naming the parent's loss",
+              "effects": {
+                "trust": 6,
+                "needs": 4,
+                "risk": -2,
+                "motivation": 4
+              },
+              "when": {
+                "flagsAll": [
+                  "vess_ondra_blamed"
+                ]
+              },
+              "feedback": "Acknowledges the earlier imbalance and explicitly includes Ondra in the plan, which can repair the alliance after she felt blamed in the first meeting. Repair makes the subsequent agreement more likely to hold.",
+              "next": "n2"
+            }
           ]
         },
         "n2": {
           "speaker": "client",
           "text": "Kessa: 'I want to spend my naming season outside the Chorus. But I don't want it to mean I don't love Ondra, or that the pod is over. Is there a way to do this that isn't leaving?'",
           "options": [
-            { "text": "What if we built a ritual with two voices in it—say, a Second-meal where one lamp is lit in the Quiet Quarter and one at home, at the same hour? Same pod, two lamps.", "quality": "best", "score": 4, "method": "Symbolic ritual co-creation", "effects": { "trust": 7, "needs": 6, "risk": -3, "motivation": 5, "resources": 2 }, "setFlags": ["vess_two_voice_ritual"], "feedback": "Creates a concrete, symbolic way for the pod to stay connected while Kessa's life takes a different shape. A shared ritual makes the transition visible and repeatable without asking either side to pretend the difference is not there.", "next": "n3" },
-            { "text": "Ondra, what would you want Kessa to take from the pod into her naming season—something she could carry?", "quality": "best", "score": 4, "method": "Strengths-based family identity exploration", "effects": { "trust": 6, "needs": 5, "risk": -2, "motivation": 4 }, "feedback": "Invites Ondra to give Kessa a blessing in the form of a family value or token, which strengthens the bond across the separation. It turns the naming season from a loss into a carrying-forward.", "next": "n3" },
-            { "text": "Let's plan the practical side: where Kessa will stay, how money works, what happens to her school place, and when you'll call each other.", "quality": "good", "score": 3, "method": "Concrete transition planning", "effects": { "trust": 5, "needs": 4, "risk": -2, "resources": 4, "motivation": 3 }, "feedback": "Addresses the real-life logistics of the transition, reducing uncertainty and building confidence. It should be paired with attention to the emotional meaning of the naming season.", "next": "n3" },
-            { "text": "Kessa, maybe you could spend the naming season at home but not hum at Second-meal. That way Ondra isn't alone.", "quality": "mixed", "score": 0, "method": "Compromise that asks one side to hide", "effects": { "trust": -2, "needs": -3, "risk": 2, "motivation": -3 }, "feedback": "Sounds like a compromise, but it asks Kessa to be physically present while silencing her 'I'. Ondra would still be humming beside someone who is not fully there, and Kessa would learn that belonging requires hiding.", "next": "n3" }
+            {
+              "text": "What if we built a ritual with two voices in it—say, a Second-meal where one lamp is lit in the Quiet Quarter and one at home, at the same hour? Same pod, two lamps.",
+              "quality": "best",
+              "score": 4,
+              "method": "Symbolic ritual co-creation",
+              "effects": {
+                "trust": 7,
+                "needs": 6,
+                "risk": -3,
+                "motivation": 5,
+                "resources": 2
+              },
+              "setFlags": [
+                "vess_two_voice_ritual"
+              ],
+              "feedback": "Creates a concrete, symbolic way for the pod to stay connected while Kessa's life takes a different shape. A shared ritual makes the transition visible and repeatable without asking either side to pretend the difference is not there.",
+              "next": "n3"
+            },
+            {
+              "text": "Ondra, what would you want Kessa to take from the pod into her naming season—something she could carry?",
+              "quality": "best",
+              "score": 4,
+              "method": "Strengths-based family identity exploration",
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "risk": -2,
+                "motivation": 4
+              },
+              "feedback": "Invites Ondra to give Kessa a blessing in the form of a family value or token, which strengthens the bond across the separation. It turns the naming season from a loss into a carrying-forward.",
+              "next": "n3"
+            },
+            {
+              "text": "Let's plan the practical side: where Kessa will stay, how money works, what happens to her school place, and when you'll call each other.",
+              "quality": "good",
+              "score": 3,
+              "method": "Concrete transition planning",
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "risk": -2,
+                "resources": 4,
+                "motivation": 3
+              },
+              "feedback": "Addresses the real-life logistics of the transition, reducing uncertainty and building confidence. It should be paired with attention to the emotional meaning of the naming season.",
+              "next": "n3"
+            },
+            {
+              "text": "Kessa, maybe you could spend the naming season at home but not hum at Second-meal. That way Ondra isn't alone.",
+              "quality": "mixed",
+              "score": 0,
+              "method": "Compromise that asks one side to hide",
+              "effects": {
+                "trust": -2,
+                "needs": -3,
+                "risk": 2,
+                "motivation": -3
+              },
+              "feedback": "Sounds like a compromise, but it asks Kessa to be physically present while silencing her 'I'. Ondra would still be humming beside someone who is not fully there, and Kessa would learn that belonging requires hiding.",
+              "next": "n3"
+            }
           ]
         },
         "n3": {
           "speaker": "partner",
           "text": "Ondra: 'I keep thinking of my own naming season when I was sixteen. All of us hummed the same chord from the first lamp to the last. If Kessa isn't beside me, what do I tell the spire? What do I tell myself?'",
           "options": [
-            { "text": "Ondra, your naming season is a memory that belongs to you. What would you like to tell yourself about the keeper your child is becoming—even if that becoming happens partly away from you?", "quality": "best", "score": 4, "method": "Re-authoring the parent's story and strengths-based reframe", "effects": { "trust": 6, "needs": 5, "risk": -3, "motivation": 4 }, "feedback": "Separates Ondra's memory from Kessa's path and invites her to author a new story of herself as a keeper whose child is becoming someone. This opens space for pride alongside grief.", "next": "n4" },
-            { "text": "What if you had other Chorus parents beside you at Second-meal—parents who are also raising children who say 'I'? You wouldn't be humming alone, and the spire would see that.", "quality": "best", "score": 4, "method": "Peer support and community building for the parent", "effects": { "trust": 6, "needs": 5, "risk": -3, "resources": 5, "motivation": 4, "reputation": 1 }, "setFlags": ["vess_ondra_peer_support"], "feedback": "Builds a new source of belonging for Ondra inside the Chorus, reducing her isolation and giving the spire another story about what faithfulness looks like. Support for the parent is not a distraction from the teen's freedom; it helps the freedom survive.", "next": "n4" },
-            { "text": "Maybe Kessa could stay just for the first lamp of the naming season. A short appearance would satisfy the spire, and then she could go.", "quality": "mixed", "score": 0, "method": "Performance compromise for appearances", "effects": { "trust": -3, "needs": -4, "risk": 2, "motivation": -3 }, "feedback": "Borrowing Kessa's presence to satisfy the spire treats her identity as a public-relations problem. If she chooses to come home for the first lamp as her own gesture, that is different—it must come from her, not from optics.", "next": "n4" },
-            { "text": "Ondra, you could also leave the Chorus and join Kessa and Rill in the Quiet Quarter. Then nobody would be alone.", "quality": "poor", "score": -2, "method": "Overcorrecting and deciding for the parent", "effects": { "trust": -6, "needs": -6, "risk": 4, "motivation": -5 }, "feedback": "Trades one forced choice for another. Ondra's life in the Chorus is not an error to fix, and suggesting she abandon it dismisses the loss she is trying to articulate—while modelling the same 'just leave' logic that hurt her when it came from others.", "next": "n4" }
+            {
+              "text": "Ondra, your naming season is a memory that belongs to you. What would you like to tell yourself about the keeper your child is becoming—even if that becoming happens partly away from you?",
+              "quality": "best",
+              "score": 4,
+              "method": "Re-authoring the parent's story and strengths-based reframe",
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "risk": -3,
+                "motivation": 4
+              },
+              "feedback": "Separates Ondra's memory from Kessa's path and invites her to author a new story of herself as a keeper whose child is becoming someone. This opens space for pride alongside grief.",
+              "next": "n4"
+            },
+            {
+              "text": "What if you had other Chorus parents beside you at Second-meal—parents who are also raising children who say 'I'? You wouldn't be humming alone, and the spire would see that.",
+              "quality": "best",
+              "score": 4,
+              "method": "Peer support and community building for the parent",
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "risk": -3,
+                "resources": 5,
+                "motivation": 4,
+                "reputation": 1
+              },
+              "setFlags": [
+                "vess_ondra_peer_support"
+              ],
+              "feedback": "Builds a new source of belonging for Ondra inside the Chorus, reducing her isolation and giving the spire another story about what faithfulness looks like. Support for the parent is not a distraction from the teen's freedom; it helps the freedom survive.",
+              "next": "n4"
+            },
+            {
+              "text": "Maybe Kessa could stay just for the first lamp of the naming season. A short appearance would satisfy the spire, and then she could go.",
+              "quality": "mixed",
+              "score": 0,
+              "method": "Performance compromise for appearances",
+              "effects": {
+                "trust": -3,
+                "needs": -4,
+                "risk": 2,
+                "motivation": -3
+              },
+              "feedback": "Borrowing Kessa's presence to satisfy the spire treats her identity as a public-relations problem. If she chooses to come home for the first lamp as her own gesture, that is different—it must come from her, not from optics.",
+              "next": "n4"
+            },
+            {
+              "text": "Ondra, you could also leave the Chorus and join Kessa and Rill in the Quiet Quarter. Then nobody would be alone.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Overcorrecting and deciding for the parent",
+              "effects": {
+                "trust": -6,
+                "needs": -6,
+                "risk": 4,
+                "motivation": -5
+              },
+              "feedback": "Trades one forced choice for another. Ondra's life in the Chorus is not an error to fix, and suggesting she abandon it dismisses the loss she is trying to articulate—while modelling the same 'just leave' logic that hurt her when it came from others.",
+              "next": "n4"
+            }
           ]
         },
         "n4": {
           "speaker": "narrator",
           "text": "Five weeks remain. Two lamps stand on the table between them—one amber, one jade. Ondra's hand rests near one; Kessa's near the other.",
           "options": [
-            { "text": "Let's write the pod's agreement for the naming season: Kessa spends it in the Quiet Quarter with Rill, the two-lamp Second-meal on Sixthdays, a visit for the first lamp if Kessa chooses, and Ondra's peer group. You both sign—or amend it until you can.", "quality": "best", "score": 4, "method": "Co-produced written family agreement", "effects": { "trust": 8, "needs": 6, "risk": -4, "motivation": 5, "resources": 3, "reputation": 1 }, "setFlags": ["vess_family_agreement", "vess_two_voice_ritual"], "feedback": "Turns the two-lamp idea into a concrete, reciprocal agreement that both members sign, protecting Kessa's transition and Ondra's need for contact and belonging. Written, co-authored agreements are easier to revisit when emotions run high.", "next": "end" },
-            { "text": "You don't need to solve the whole season today. What's one agreement you can both make for the first week—something small and likely to hold?", "quality": "best", "score": 4, "method": "Small-step solution-focused agreement", "effects": { "trust": 5, "needs": 4, "risk": -2, "motivation": 4 }, "setFlags": ["vess_family_agreement"], "feedback": "Shrinks an overwhelming transition into a first-week experiment that both can realistically keep. Small agreements that succeed build the confidence to negotiate the bigger ones later.", "next": "end" },
-            { "text": "Let's agree that for now Kessa stays in the Chorus through the naming season, and we revisit leaving when she's older and the conflict has cooled.", "quality": "mixed", "score": 0, "method": "Postponing the transition", "effects": { "trust": -4, "needs": -5, "risk": 3, "motivation": -4 }, "feedback": "Postponing seems to protect everyone, yet Kessa hears 'not yet' as 'never', Ondra's fear grows roots, and the naming season happens only once. If the family needs more time, agree a short trial and a review date instead of shelving the question.", "next": "end" },
-            { "text": "You two clearly need a break from each other. Kessa can go to Rill's now, and Ondra can call once a week.", "quality": "mixed", "score": 0, "method": "Worker-prescribed distance", "effects": { "trust": -3, "needs": -4, "risk": 2, "motivation": -3 }, "feedback": "Cutting contact to once a week may reduce immediate conflict, but it contradicts what both members said they want—closeness on new terms. The frequency and form of contact are theirs to decide, not the counsellor's.", "next": "end" },
-            { "text": "The contact plan with Rill has been holding. Should we build the naming-season agreement from what worked there—regular contact, clear expectations and a ritual to return to?", "quality": "good", "score": 3, "method": "Building on earlier success", "effects": { "trust": 5, "needs": 4, "risk": -2, "motivation": 4 }, "when": { "flagsAll": ["vess_rill_contact_agreed"] }, "feedback": "Uses the contact plan that already worked as evidence that the pod can manage contact across two worlds. Generalising a previous success makes the new agreement feel achievable rather than abstract.", "next": "end" }
+            {
+              "text": "Let's write the pod's agreement for the naming season: Kessa spends it in the Quiet Quarter with Rill, the two-lamp Second-meal on Sixthdays, a visit for the first lamp if Kessa chooses, and Ondra's peer group. You both sign—or amend it until you can.",
+              "quality": "best",
+              "score": 4,
+              "method": "Co-produced written family agreement",
+              "effects": {
+                "trust": 8,
+                "needs": 6,
+                "risk": -4,
+                "motivation": 5,
+                "resources": 3,
+                "reputation": 1
+              },
+              "setFlags": [
+                "vess_family_agreement",
+                "vess_two_voice_ritual"
+              ],
+              "feedback": "Turns the two-lamp idea into a concrete, reciprocal agreement that both members sign, protecting Kessa's transition and Ondra's need for contact and belonging. Written, co-authored agreements are easier to revisit when emotions run high.",
+              "next": "end"
+            },
+            {
+              "text": "You don't need to solve the whole season today. What's one agreement you can both make for the first week—something small and likely to hold?",
+              "quality": "best",
+              "score": 4,
+              "method": "Small-step solution-focused agreement",
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "risk": -2,
+                "motivation": 4
+              },
+              "setFlags": [
+                "vess_family_agreement"
+              ],
+              "feedback": "Shrinks an overwhelming transition into a first-week experiment that both can realistically keep. Small agreements that succeed build the confidence to negotiate the bigger ones later.",
+              "next": "end"
+            },
+            {
+              "text": "Let's agree that for now Kessa stays in the Chorus through the naming season, and we revisit leaving when she's older and the conflict has cooled.",
+              "quality": "mixed",
+              "score": 0,
+              "method": "Postponing the transition",
+              "effects": {
+                "trust": -4,
+                "needs": -5,
+                "risk": 3,
+                "motivation": -4
+              },
+              "feedback": "Postponing seems to protect everyone, yet Kessa hears 'not yet' as 'never', Ondra's fear grows roots, and the naming season happens only once. If the family needs more time, agree a short trial and a review date instead of shelving the question.",
+              "next": "end"
+            },
+            {
+              "text": "You two clearly need a break from each other. Kessa can go to Rill's now, and Ondra can call once a week.",
+              "quality": "mixed",
+              "score": 0,
+              "method": "Worker-prescribed distance",
+              "effects": {
+                "trust": -3,
+                "needs": -4,
+                "risk": 2,
+                "motivation": -3
+              },
+              "feedback": "Cutting contact to once a week may reduce immediate conflict, but it contradicts what both members said they want—closeness on new terms. The frequency and form of contact are theirs to decide, not the counsellor's.",
+              "next": "end"
+            },
+            {
+              "text": "The contact plan with Rill has been holding. Should we build the naming-season agreement from what worked there—regular contact, clear expectations and a ritual to return to?",
+              "quality": "good",
+              "score": 3,
+              "method": "Building on earlier success",
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "risk": -2,
+                "motivation": 4
+              },
+              "when": {
+                "flagsAll": [
+                  "vess_rill_contact_agreed"
+                ]
+              },
+              "feedback": "Uses the contact plan that already worked as evidence that the pod can manage contact across two worlds. Generalising a previous success makes the new agreement feel achievable rather than abstract.",
+              "next": "end"
+            }
           ]
         },
-        "end": { "end": true, "speaker": "family", "text": "Kessa: 'Same pod.' Ondra: 'Two lamps.'" }
+        "end": {
+          "end": true,
+          "speaker": "family",
+          "text": "Kessa: 'Same pod.' Ondra: 'Two lamps.'"
+        }
       },
       "outcomes": {
         "strong": "Ondra and Kessa leave with a two-voice agreement they both shaped: Kessa will spend her naming season in the Quiet Quarter with Rill, the pod will light two lamps at the same hour each Sixthday—one by the Chorus windows, one in the Quiet Quarter—and Ondra has a peer group of other Chorus parents to turn to. The pod has not been dissolved; it has been given a new shape that can hold two voices.",
@@ -245,9 +1192,58 @@
         "theory": "Composite (both/and) solutions replace either/or loyalty tests with designs that allow connection and separation to coexist. Rituals such as the two-lamp Second-meal make belonging visible and repeatable, helping a family hold a transition without treating it as rupture. Peer support for the parent reduces the isolation that feeds possessive anxiety and allows the adolescent more room, while a written, co-authored agreement with a review point protects both members' voice and makes the plan more durable than a verbal promise."
       },
       "documentation": {
-        "bio": { "observations": ["bio_obs_sleep_disturbance"], "needs": ["bio_need_sleep_routine"], "protective": ["bio_pro_good_health"], "risks": [], "planned": ["bio_plan_sleep_hygiene"] },
-        "psych": { "observations": ["psy_obs_grief_loss", "psy_obs_hope_insight"], "needs": ["psy_need_grief_support"], "protective": ["psy_pro_help_seeking", "psy_pro_values", "psy_pro_humour"], "risks": [], "planned": ["psy_plan_grief_work"] },
-        "social": { "observations": ["soc_obs_family_conflict"], "needs": ["soc_need_family_mediation"], "protective": ["soc_pro_family_support", "soc_pro_culture"], "risks": ["soc_risk_family_breakdown"], "planned": ["soc_plan_network_meeting", "soc_plan_followup"] },
+        "bio": {
+          "observations": [
+            "bio_obs_sleep_disturbance"
+          ],
+          "needs": [
+            "bio_need_sleep_routine"
+          ],
+          "protective": [
+            "bio_pro_good_health"
+          ],
+          "risks": [],
+          "planned": [
+            "bio_plan_sleep_hygiene"
+          ]
+        },
+        "psych": {
+          "observations": [
+            "psy_obs_grief_loss",
+            "psy_obs_hope_insight"
+          ],
+          "needs": [
+            "psy_need_grief_support"
+          ],
+          "protective": [
+            "psy_pro_help_seeking",
+            "psy_pro_values",
+            "psy_pro_humour"
+          ],
+          "risks": [],
+          "planned": [
+            "psy_plan_grief_work"
+          ]
+        },
+        "social": {
+          "observations": [
+            "soc_obs_family_conflict"
+          ],
+          "needs": [
+            "soc_need_family_mediation"
+          ],
+          "protective": [
+            "soc_pro_family_support",
+            "soc_pro_culture"
+          ],
+          "risks": [
+            "soc_risk_family_breakdown"
+          ],
+          "planned": [
+            "soc_plan_network_meeting",
+            "soc_plan_followup"
+          ]
+        },
         "feedback": "By the third meeting Kessa's sleep is still recovering and a sleep routine remains relevant, while both members' good health is protective and no physical concerns dominate. Psychologically, grief and hope now coexist: the pod's values, humour and willingness to seek help are strengths, grief support continues to be needed and grief work is planned. Socially, the family conflict is real and family breakdown remains the concern, but family support and shared Chorus culture are protective; mediation continues, and a network meeting and follow-up are the planned ways to consolidate the two-voice agreement."
       }
     }

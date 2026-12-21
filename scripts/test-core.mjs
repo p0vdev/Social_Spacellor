@@ -896,6 +896,301 @@ test('role changes: applyUnlockWave only activates enabled roles and catches up 
   assert.ok(added2.includes('c4'));
 });
 
+// ---------------------------------------------------------------------------
+// v2 tests: half-hour time, 30/60-minute meetings (5/10 exchanges), travel routes,
+// none-of-these-times / custom proposals / rebooking, client feedback, old-save compatibility
+// ---------------------------------------------------------------------------
+
+const extModules = Array.from({ length: 10 }, (_, i) => ({
+  id: `ext_${i}`,
+  text: `Let us look more closely at {wish} and {need} (module ${i}).`,
+  options: [
+    { text: 'Explore that together with curiosity.', quality: 'best', score: 4, method: 'Exploration', effects: { trust: 1, needs: 1 }, feedback: 'Keeps the client in charge.' },
+    { text: 'Offer a gentle reflection.', quality: 'good', score: 2, method: 'Reflection', effects: { trust: 1 }, feedback: 'Helpful and respectful.' },
+    { text: 'Change the subject to paperwork.', quality: 'mixed', score: 0, method: 'Procedural shift', effects: {}, feedback: 'Neutral but off-focus.' },
+    { text: 'Tell them what to do.', quality: 'poor', score: -2, method: 'Directing', effects: { trust: -2, motivation: -1 }, feedback: 'Removes choice.' }
+  ]
+}));
+
+test('v2: 30-minute meeting uses exactly 5 exchanges and 60-minute meeting uses 10', () => {
+  for (const [durationMin, expected] of [[30, 5], [60, 10]]) {
+    const state = bootGame();
+    const client = clients[0];
+    const session = client.sessions[0];
+    const slot = { day: 2, hour: 10 };
+    state.requests['c1:s1'].offered = [slot, { day: 3, hour: 10 }, { day: 4, hour: 10 }];
+    assert.equal(core.bookRequest(state, 'c1:s1', slot, durationMin, gameConfig).ok, true);
+    assert.equal(state.requests['c1:s1'].durationMin, durationMin);
+    state.clock = { day: 2, hour: 10 };
+    state.currentPlanetId = 'p1';
+    const started = core.startMeeting(state, client, session, { clients, config: gameConfig, extensions: extModules });
+    assert.equal(started.ok, true);
+    assert.equal(started.durationMin, durationMin);
+    const live = state.activeSession.live;
+    assert.equal(live.durationMin, durationMin);
+    assert.equal(live.targetExchanges, expected);
+    assert.equal(live.extensionQueue.length, expected);
+    assert.ok(!/module 0/.test(live.transcript[0].text), 'base opening text should be unchanged');
+    core.autoCompleteDialogue(state, client, session, live, { scale: 0.5 });
+    assert.equal(live.decisionCount, expected, `${durationMin}min should have ${expected} exchanges`);
+    assert.equal(live.atEnd, true);
+    const finalNode = core.getDialogueNode(session, live);
+    assert.ok(finalNode && finalNode.end === true, 'meeting should finish at the original closing node');
+    assert.equal(live.transcript[live.transcript.length - 1].speaker, 'client', 'conversation closes with the client speaking');
+    // placeholders resolved in extension text
+    const extNode = live.transcript.find((e) => e.type === 'node' && /module/.test(e.text));
+    assert.ok(extNode && !/\{wish\}|\{need\}/.test(extNode.text), 'placeholders should be filled from client data');
+    // completing a 30-min meeting advances 30 minutes; 60-min advances 1 hour
+    const picked = core.autoFillDocumentation(session, miniBank, 0.6);
+    const res = core.completeSession(state, client, session, live, { picked, ideas: 'x', bank: miniBank, config: gameConfig, skipped: true, clients });
+    assert.equal(res.record.durationMin, durationMin);
+    if (durationMin === 30) assert.deepEqual(state.clock, { day: 2, hour: 10.5 });
+    else assert.deepEqual(state.clock, { day: 2, hour: 11 });
+    assert.ok(res.record.caseworkPct <= 45 && res.record.documentationPct <= 45);
+  }
+});
+
+test('v2: autoResolveDialogue honours durationMin and extension modules', () => {
+  const state = freshState();
+  const client = clients[0];
+  const live = core.autoResolveDialogue(state, client, client.sessions[1], { scale: 1, durationMin: 30, extensions: extModules });
+  assert.equal(live.decisionCount, 5);
+  assert.equal(live.skipped, true);
+  assert.equal(live.durationMin, 30);
+  assert.ok(live.extensionQueue.some((n) => n.id.startsWith('__ext_')));
+});
+
+test('v2: half-hour clock steps, endDay at 16:30 and slotFit/duration boundaries', () => {
+  const state = bootGame();
+  state.clock = { day: 1, hour: 16 };
+  core.advanceTime(state, 0.5, { clients, config: gameConfig });
+  assert.deepEqual(state.clock, { day: 1, hour: 16.5 });
+  assert.equal(core.formatHour(state.clock.hour), '16:30');
+  core.advanceTime(state, 0.5, { clients, config: gameConfig });
+  assert.deepEqual(state.clock, { day: 2, hour: 9 });
+  state.clock = { day: 2, hour: 16.5 };
+  const res = core.endDay(state, { clients, config: gameConfig });
+  assert.deepEqual(state.clock, { day: 3, hour: 9 });
+  assert.equal(res.daysPassed, 1);
+  assert.equal(core.slotFitsDuration({ hour: 16.5 }, 30, gameConfig), true);
+  assert.equal(core.slotFitsDuration({ hour: 16.5 }, 60, gameConfig), false);
+  assert.equal(core.slotFitsDuration({ hour: 16 }, 60, gameConfig), true);
+  assert.equal(core.slotFitsDuration({ hour: 15.5 }, 60, gameConfig), true);
+});
+
+test('v2: booking validates 30/60-minute fit, including custom 16:30 slot', () => {
+  const state = bootGame();
+  const req = state.requests['c1:s1'];
+  req.offered.push({ day: 2, hour: 16.5 });
+  const long = core.bookRequest(state, 'c1:s1', { day: 2, hour: 16.5 }, 60, gameConfig);
+  assert.equal(long.ok, false);
+  assert.equal(long.reason, 'duration_does_not_fit');
+  assert.equal(state.requests['c1:s1'].status, 'pending');
+  const short = core.bookRequest(state, 'c1:s1', { day: 2, hour: 16.5 }, 30, gameConfig);
+  assert.equal(short.ok, true);
+  assert.deepEqual(state.requests['c1:s1'].booked, { day: 2, hour: 16.5 });
+  assert.equal(state.requests['c1:s1'].durationMin, 30);
+});
+
+test('v2: different travel times per route; missing routes fall back', () => {
+  const routes = { routes: [{ from: 'p1', to: 'p2', hours: 2.5 }] };
+  assert.equal(core.getTravelHours('p1', 'p2', routes, gameConfig), 2.5);
+  assert.equal(core.getTravelHours('p2', 'p1', routes, gameConfig), 2.5);
+  assert.equal(core.getTravelHours('p1', 'p2', null, gameConfig), 1);
+  const state = bootGame();
+  state.clock = { day: 1, hour: 9 };
+  state.currentPlanetId = 'p1';
+  const res = core.travelTo(state, 'p2', { clients, config: gameConfig, routes });
+  assert.equal(res.hours, 2.5);
+  assert.deepEqual(state.clock, { day: 1, hour: 11.5 });
+  assert.equal(state.currentPlanetId, 'p2');
+  // A 2.5-hour journey leaves every intermediate half-hour: two bookings along the way are missed.
+  const st2 = bootGame();
+  st2.requests['c1:s1'].offered = [{ day: 2, hour: 10 }, { day: 3, hour: 9 }, { day: 4, hour: 9 }];
+  st2.requests['c4:s1'].offered = [{ day: 2, hour: 11.5 }, { day: 3, hour: 9 }, { day: 4, hour: 9 }];
+  assert.equal(core.bookRequest(st2, 'c1:s1', { day: 2, hour: 10 }, 30, gameConfig).ok, true);
+  assert.equal(core.bookRequest(st2, 'c4:s1', { day: 2, hour: 11.5 }, 30, gameConfig).ok, true);
+  st2.clock = { day: 2, hour: 10 };
+  st2.currentPlanetId = 'p1';
+  const res2 = core.travelTo(st2, 'p2', { clients, config: gameConfig, routes });
+  assert.equal(res2.missed.length, 2, 'leaving 10:00 and 11:30 slots should miss both bookings');
+  assert.equal(st2.requests['c1:s1'].status, 'pending');
+  assert.equal(st2.requests['c4:s1'].status, 'pending');
+});
+
+test('v2: askForMoreTimes sets waiting state and delivers new offers after an hour', () => {
+  const state = bootGame();
+  state.clock = { day: 1, hour: 9 };
+  const beforeOffers = core.generateOffers(state, clients[0], clients[0].sessions[0], gameConfig.clock.meetingHours, 1, 0, 0);
+  const res = core.askForMoreTimes(state, 'c1:s1', gameConfig, clients);
+  assert.equal(res.ok, true);
+  assert.equal(state.requests['c1:s1'].awaitingNewTimes, true);
+  assert.deepEqual(res.reofferAt, { day: 1, hour: 10 });
+  assert.equal(core.bookRequest(state, 'c1:s1', state.requests['c1:s1'].offered[0]).reason, 'awaiting_times');
+  assert.ok(state.inbox.some((m) => m.template === 'inbox.moreTimesAck'));
+  // Waiting 30 min is not enough
+  core.advanceTime(state, 0.5, { clients, config: gameConfig });
+  assert.equal(state.requests['c1:s1'].awaitingNewTimes, true);
+  // Another 30 min reaches Day 1, 10:00 -> new offers + inbox message
+  core.advanceTime(state, 0.5, { clients, config: gameConfig });
+  assert.equal(state.requests['c1:s1'].awaitingNewTimes, false);
+  assert.equal(state.requests['c1:s1'].reofferAt, null);
+  assert.equal(state.requests['c1:s1'].offersRevision, 1);
+  assert.equal(state.requests['c1:s1'].offered.length, 3);
+  assert.ok(state.requests['c1:s1'].offered.every((s) => s.day >= 2));
+  assert.notDeepEqual(state.requests['c1:s1'].offered, beforeOffers);
+  assert.ok(state.inbox.some((m) => m.template === 'inbox.moreTimes'));
+  // The refreshed request can now be booked.
+  assert.equal(core.bookRequest(state, 'c1:s1', state.requests['c1:s1'].offered[0], 30, gameConfig).ok, true);
+});
+
+test('v2: pending offers do not refresh while waiting for a client reply', () => {
+  const state = bootGame();
+  core.askForMoreTimes(state, 'c1:s1', gameConfig, clients);
+  const old = state.requests['c1:s1'].offered.map((s) => ({ ...s }));
+  core.advanceTime(state, 0.5, { clients, config: gameConfig });
+  assert.deepEqual(state.requests['c1:s1'].offered, old);
+});
+
+test('v2: proposeCustomTimes accepts the first valid proposal, reports conflicts, stores message', () => {
+  const state = bootGame();
+  state.clock = { day: 1, hour: 9 };
+  // occupied slot to test conflict reporting
+  const conflictSlot = { day: 2, hour: 10 };
+  state.requests['c4:s1'].offered = [conflictSlot, { day: 2, hour: 11 }, { day: 3, hour: 9 }];
+  assert.equal(core.bookRequest(state, 'c4:s1', conflictSlot, 30, gameConfig).ok, true);
+  const slots = [
+    { day: 1, hour: 9 }, // past/current -> invalid
+    { day: 2, hour: 16.5 }, // too late for 60 min -> invalid for duration 60
+    { day: 2, hour: 10 }, // valid, conflict with c4
+    { day: 2, hour: 12 } // later valid
+  ];
+  const res = core.proposeCustomTimes(state, 'c1:s1', slots, 60, gameConfig, clients);
+  assert.equal(res.ok, true);
+  assert.deepEqual(res.slot, { day: 2, hour: 10 });
+  assert.deepEqual(res.conflicts, ['c4:s1']);
+  assert.equal(state.requests['c1:s1'].status, 'booked');
+  assert.equal(state.requests['c1:s1'].custom, true);
+  assert.equal(state.requests['c1:s1'].durationMin, 60);
+  assert.ok(state.inbox.some((m) => m.template === 'inbox.customAccepted' && m.clientId === 'c1'));
+  // No valid proposals -> rejected, request stays pending
+  const st2 = bootGame();
+  const bad = core.proposeCustomTimes(st2, 'c1:s1', [{ day: 1, hour: 9 }, { day: 2, hour: 16.5 }], 60, gameConfig, clients);
+  assert.equal(bad.ok, false);
+  assert.equal(bad.reason, 'no_valid_proposal');
+  assert.equal(st2.requests['c1:s1'].status, 'pending');
+  // Empty / non-array proposals rejected
+  assert.equal(core.proposeCustomTimes(st2, 'c1:s1', [], 30, gameConfig, clients).ok, false);
+});
+
+test('v2: rebookRequest moves a booked appointment to another offered slot', () => {
+  const state = bootGame();
+  const req = state.requests['c1:s1'];
+  req.offered = [{ day: 2, hour: 9 }, { day: 2, hour: 13.5 }, { day: 3, hour: 16 }];
+  assert.equal(core.bookRequest(state, 'c1:s1', { day: 2, hour: 9 }, 60, gameConfig).ok, true);
+  const res = core.rebookRequest(state, 'c1:s1', { day: 2, hour: 13.5 }, null, gameConfig);
+  assert.equal(res.ok, true);
+  assert.deepEqual(state.requests['c1:s1'].booked, { day: 2, hour: 13.5 });
+  assert.equal(state.requests['c1:s1'].durationMin, 60);
+  assert.equal(core.rebookRequest(state, 'c1:s1', { day: 2, hour: 13.5 }, null, gameConfig).reason, 'same_slot');
+  // A 60-minute meeting cannot be rebooked to an unfitting 16:30 custom slot even if offered manually
+  state.requests['c1:s1'].offered.push({ day: 3, hour: 16.5 });
+  assert.equal(core.rebookRequest(state, 'c1:s1', { day: 3, hour: 16.5 }, null, gameConfig).reason, 'duration_does_not_fit');
+  // Moving to a time that overlaps another booking reports the conflict
+  state.requests['c4:s1'].offered = [{ day: 2, hour: 9 }, { day: 2, hour: 12 }, { day: 2, hour: 14 }];
+  assert.equal(core.bookRequest(state, 'c4:s1', { day: 2, hour: 9 }, 30, gameConfig).ok, true);
+  const res2 = core.rebookRequest(state, 'c1:s1', { day: 2, hour: 9 }, null, gameConfig);
+  assert.equal(res2.ok, true);
+  assert.deepEqual(res2.conflicts, ['c4:s1']);
+  assert.deepEqual(state.requests['c1:s1'].booked, { day: 2, hour: 9 });
+});
+
+test('v2: client feedback before recording gives quote params, outcome and 3-4 doc hints', () => {
+  const state = freshState();
+  const client = { ...clients[0], situation: { ...clients[0].situation, wishes: ['sleep better'], serviceNeeds: ['a sleep routine'] } };
+  core.ensureClientState(state, client);
+  const s1 = client.sessions[0];
+  const best = core.startDialogue(state, client, s1);
+  core.stepDialogue(state, client, s1, best, 0);
+  core.stepDialogue(state, client, s1, best, 0);
+  core.stepDialogue(state, client, s1, best, 0);
+  const fb = core.buildClientFeedback(client, s1, best, { config: gameConfig });
+  assert.equal(fb.outcome, 'strong');
+  assert.equal(fb.caseworkPct, 100);
+  assert.equal(fb.key, 'feedback.strong');
+  assert.deepEqual(fb.params, { wish: 'sleep better', need: 'a sleep routine', strength: 'my strengths' });
+  assert.ok(fb.hints.length >= 3 && fb.hints.length <= 4, `expected 3-4 hints, got ${fb.hints.length}`);
+  assert.equal(new Set(fb.hints.map((h) => h.id)).size, fb.hints.length);
+  for (const h of fb.hints) assert.ok(['bio', 'psych', 'social'].includes(h.section) && h.category && h.id);
+  assert.equal(new Set(fb.hints.map((h) => h.section)).size, 3, 'hints should cover all three sections when available');
+  // Weak path -> still 3-4 hints and poor/mixed feedback
+  const poor = core.startDialogue(state, client, s1);
+  core.stepDialogue(state, client, s1, poor, 3);
+  core.stepDialogue(state, client, s1, poor, 3);
+  core.stepDialogue(state, client, s1, poor, 3);
+  const fbPoor = core.buildClientFeedback(client, s1, poor, { config: gameConfig });
+  assert.ok(['poor', 'mixed'].includes(fbPoor.outcome));
+  assert.ok(fbPoor.hints.length >= 3);
+});
+
+test('v2: ensureRequests messages carry template metadata for client requests', () => {
+  const state = bootGame();
+  const msg = state.inbox.find((m) => m.kind === 'request' && m.clientId === 'c1');
+  assert.ok(msg);
+  assert.equal(msg.template, 'inbox.request');
+  assert.equal(msg.params.clientId, 'c1');
+  assert.equal(msg.params.sessionId, 's1');
+  assert.equal(msg.params.title, 'Meeting s1');
+  assert.equal(msg.params.slots.length, 3);
+  assert.equal(msg.from, 'Client c1');
+  const req = state.requests['c1:s1'];
+  assert.equal(req.awaitingNewTimes, false);
+  assert.equal(req.durationMin, null);
+  assert.equal(req.offersRevision, 0);
+});
+
+test('v2: old v1 saves hydrate with defaults and old active dialogue still finishes', () => {
+  const oldSave = {
+    version: 1, createdAt: '2025-01-01T00:00:00.000Z', updatedAt: '2025-01-01T00:00:00.000Z',
+    player: { name: 'Old Timer', speciesName: 'Starling', creature: { body: 'orb', limbs: 'stubby', eyes: 'button', mouth: 'soft', pattern: 'spots', primary: '#8fd3ff', secondary: '#7c5cff', accent: '#ffd166', size: 1, stretch: 1, clothes: null, accessory: null }, ship: { hull: 'saucer', paint: 'aurora', part: null } },
+    settings: { roles: ['family_counselling'], musicVolume: 0.3, sfxVolume: 0.6, textSpeed: 'normal', reducedMotion: false },
+    clock: { day: 2, hour: 9 }, currentPlanetId: 'p1', ziki: 77, reputation: 46, tension: 33,
+    war: { active: false, startedDay: null },
+    hidden: { c1: { trust: 40, needs: 55, risk: 35, motivation: 50, resources: 50, extraOld: 1 } },
+    clientFlags: { c1: ['warm'] }, globalFlags: [], activeClients: ['c1'],
+    sessions: {}, requests: { 'c1:s1': { clientId: 'c1', sessionId: 's1', status: 'booked', offered: [{ day: 2, hour: 9 }, { day: 3, hour: 10 }, { day: 4, hour: 11 }], booked: { day: 2, hour: 9 }, createdDay: 1, missedCount: 0 } },
+    activeSession: { clientId: 'c1', sessionId: 's1', requestKey: 'c1:s1', live: { clientId: 'c1', sessionId: 's1', nodeId: 'n2', transcript: [{ type: 'node', nodeId: 'n1', speaker: 'client', text: 'old' }, { type: 'choice', speaker: 'player', text: 'old choice' }, { type: 'node', nodeId: 'n2', speaker: 'client', text: 'old node' }], choices: [{ node: 'n1', option: 0, text: 'old', score: 4, quality: 'best', method: 'x', feedback: 'y', next: 'n2', effectsApplied: { hidden: { trust: 8 }, reputation: 0, tension: 0, ziki: 0 }, scale: 1, flags: ['warm'] }], rawScore: 4, minPossible: -3, maxPossible: 4, decisionCount: 1, optionZiki: 0, flagsSet: ['warm'], ended: false, atEnd: false }, skipped: false, pendingDoc: false, docPicked: null, docIdeas: '', startedDay: 2, startedHour: 9 },
+    inbox: [{ id: 'msg_1', day: 1, hour: 9, from: 'Old Sender', subject: 'Old subject', body: 'Old body', read: false, kind: 'system' }],
+    nextMsgId: 2, events: { triggered: [], history: [], summitDone: false, endingId: null, ended: false }, ownedCosmetics: ['eyes_star'], recordIds: ['c1:s0'], quiz: { answered: { q1: { correct: true } }, streak: 2, bestStreak: 3, totalCorrect: 1, totalAnswered: 1, zikiEarned: 5 }
+  };
+  const imported = importSave(JSON.stringify(oldSave), gameConfig);
+  assert.equal(imported.player.name, 'Old Timer');
+  assert.equal(imported.player.creature.eyeSpacing, 27);
+  assert.equal(imported.player.creature.eyeHeight, -16);
+  assert.equal(imported.player.creature.clothesOffsetX, 0);
+  assert.equal(imported.player.creature.clothesOffsetY, 0);
+  assert.equal(imported.player.creature.clothesScale, 1);
+  assert.equal(imported.clock.hour, 9);
+  assert.equal(imported.requests['c1:s1'].durationMin, null);
+  assert.equal(imported.requests['c1:s1'].awaitingNewTimes, false);
+  assert.equal(imported.requests['c1:s1'].offersRevision, 0);
+  assert.equal(imported.activeSession.startedHour, 9);
+  assert.ok(imported.inbox[0].subject === 'Old subject');
+  // Resume old live dialogue: no targetExchanges / extensionQueue -> natural end, no crash
+  const live = imported.activeSession.live;
+  assert.equal(core.getDialogueNode(clients[0].sessions[0], live).text, 'Things have been hard at home.');
+  assert.equal(live.targetExchanges, undefined);
+  // old leftover option ziki etc. Step to n3 and END with target still Infinity
+  core.stepDialogue(imported, clients[0], clients[0].sessions[0], live, 0);
+  core.stepDialogue(imported, clients[0], clients[0].sessions[0], live, 0);
+  assert.equal(live.ended, true);
+  assert.equal(live.decisionCount, 3);
+  // Old pending/booked request flows still work with new functions (book missing duration -> normalized)
+  assert.equal(core.canStartSession(imported, clients[0], clients[0].sessions[0], gameConfig).reason, 'busy'); // activeSession exists
+  // Old modals / events arrays untouched; hydrateSave accepted it.
+  assert.deepEqual(imported.ownedCosmetics, ['eyes_star']);
+});
+
 // Report
 const total = passed + failures.length;
 if (failures.length) {

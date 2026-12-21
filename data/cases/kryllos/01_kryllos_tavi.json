@@ -7,93 +7,439 @@
   "pronouns": "they/them",
   "ageStage": "12 cycles, final cycle of Chorus-run hive-school",
   "tagline": "The first 'I' in a classroom that had only ever said 'we'.",
-  "summary": "Tavi is a thoughtful, curious hive-school pupil who recently began saying 'I' and discovered both the thrill of an own voice and the chill of classmates' antennae going flat. Their clutch-family loves them, the school is worried, and Tavi is excited and scared in equal measure; the kuraattori's task is to protect Tavi's right to explore identity while rebuilding belonging in the classroom.",
-  "portrait": { "body": "bean", "limbs": "insect", "eyes": "lantern", "mouth": "tiny", "pattern": "spots", "primary": "#7bf1a8", "secondary": "#2f5d3a", "accent": "#ffd166" },
+  "summary": "Tavi is a thoughtful, curious hive-school pupil who recently began saying 'I' and discovered both the thrill of an own voice and the chill of classmates' antennae going flat. Their clutch-family loves them, the school is worried, and Tavi is excited and scared in equal measure; the school counsellor's task is to protect Tavi's right to explore identity while rebuilding belonging in the classroom.",
+  "portrait": {
+    "body": "bean",
+    "limbs": "insect",
+    "eyes": "lantern",
+    "mouth": "tiny",
+    "pattern": "spots",
+    "primary": "#7bf1a8",
+    "secondary": "#2f5d3a",
+    "accent": "#ffd166"
+  },
   "situation": {
     "developmentalStage": "Early adolescence; beginning to form a separate sense of self within a collectively minded school culture.",
-    "serviceNeeds": ["School counselling (kuraattori) and a space to explore identity at their own pace", "Pupil welfare planning that keeps Tavi's own voice at the centre", "Support for peer relationships and classroom belonging", "Cooperation between teachers, clutch-family and Tavi"],
+    "serviceNeeds": [
+      "School counselling (school counsellor) and a space to explore identity at their own pace",
+      "Pupil welfare planning that keeps Tavi's own voice at the centre",
+      "Support for peer relationships and classroom belonging",
+      "Cooperation between teachers, clutch-family and Tavi"
+    ],
     "preventionLevel": "selective",
-    "wishes": ["To keep saying 'I' without losing my friends", "To find out who I am when the Chorus is quiet", "For lessons to stop feeling like everyone is watching me", "To stay at my school and feel safe there"],
+    "wishes": [
+      "To keep saying 'I' without losing my friends",
+      "To find out who I am when the Chorus is quiet",
+      "For lessons to stop feeling like everyone is watching me",
+      "To stay at my school and feel safe there"
+    ],
     "biological": "Physical health is good and appetite is steady. Sleep has become lighter since Tavi began keeping a private inner voice, and the Chorus-link feels 'thin' at times, which is tiring and new. Tavi's wing-glow dims when they feel judged.",
     "psychological": "Tavi is excited, proud and curious about the new 'I', and at the same time frightened of losing belonging. Moments of guilt and self-doubt ('is something wrong with me?') alternate with delight in naming what they want, and Tavi needs both individuality and community to be treated as legitimate.",
     "social": "Tavi lives with their Chorus-lifelong clutch-parents and attends a Chorus-run hive-school. Over the last two moon-cycles some classmates have edged away and a teacher described the class chord as 'out of tune', so the school convened a pupil welfare meeting.",
-    "riskFactors": ["Peer exclusion and teasing after saying 'I'", "Adults framing individuality as a sickness or disruption", "Pupil welfare measures that pressure Tavi to conform", "Growing school avoidance if the classroom feels unsafe"],
-    "protectiveFactors": ["Clutch-family who love Tavi even while unsure about 'I'", "A trusted teacher and two quietly loyal classmates", "Tavi's strong curiosity and ability to describe feelings", "The school's willingness to convene pupil welfare support"],
-    "strengths": ["Articulate about inner experience", "Courage to ask questions out loud", "Loyalty to friends", "Knows what helps: art, a quiet corner, small groups"]
+    "riskFactors": [
+      "Peer exclusion and teasing after saying 'I'",
+      "Adults framing individuality as a sickness or disruption",
+      "Pupil welfare measures that pressure Tavi to conform",
+      "Growing school avoidance if the classroom feels unsafe"
+    ],
+    "protectiveFactors": [
+      "Clutch-family who love Tavi even while unsure about 'I'",
+      "A trusted teacher and two quietly loyal classmates",
+      "Tavi's strong curiosity and ability to describe feelings",
+      "The school's willingness to convene pupil welfare support"
+    ],
+    "strengths": [
+      "Articulate about inner experience",
+      "Courage to ask questions out loud",
+      "Loyalty to friends",
+      "Knows what helps: art, a quiet corner, small groups"
+    ]
   },
-  "hidden": { "trust": 45, "needs": 55, "risk": 35, "motivation": 60, "resources": 55 },
-  "methods": ["Pupil welfare meeting", "Solution-focused conversations", "Belonging-building", "Reflective listening", "Psychoeducation on identity and belonging"],
-  "political": { "isLeader": false, "stakes": "Kryllos is watching whether its first pupils to say 'I' can be supported inside Chorus-run schools or whether difference is treated as disruption; Tavi's experience will shape how other solitary pupils are met." },
+  "hidden": {
+    "trust": 45,
+    "needs": 55,
+    "risk": 35,
+    "motivation": 60,
+    "resources": 55
+  },
+  "methods": [
+    "Pupil welfare meeting",
+    "Solution-focused conversations",
+    "Belonging-building",
+    "Reflective listening",
+    "Psychoeducation on identity and belonging"
+  ],
+  "political": {
+    "isLeader": false,
+    "stakes": "Kryllos is watching whether its first pupils to say 'I' can be supported inside Chorus-run schools or whether difference is treated as disruption; Tavi's experience will shape how other solitary pupils are met."
+  },
   "sessions": [
     {
       "id": "s1",
       "visit": 1,
       "title": "First meeting: The day Tavi said 'I'",
       "kind": "initial",
-      "durationMin": 45,
-      "summary": "Tavi comes to the kuraattori frightened that saying 'I' has broken something, and together they explore what the word means and how Tavi wants to be present in the pupil welfare meeting.",
-      "requestMessage": "Kuraattori — I think I broke something. Yesterday in pollen-lamp class I said 'I want to sit by the window' out loud, and the whole room went cold. The teacher says my Chorus-link is 'out of tune'. Am I sick? Can we talk before the pupil welfare meeting? —Tavi",
-      "requires": { "session": null, "flagsAll": [], "flagsAny": [], "notFlags": [], "minTrust": null, "maxTrust": null },
+      "durationMin": 30,
+      "summary": "Tavi comes to the school counsellor frightened that saying 'I' has broken something, and together they explore what the word means and how Tavi wants to be present in the pupil welfare meeting.",
+      "requestMessage": "School counsellor — I think I broke something. Yesterday in pollen-lamp class I said 'I want to sit by the window' out loud, and the whole room went cold. The teacher says my Chorus-link is 'out of tune'. Am I sick? Can we talk before the pupil welfare meeting? —Tavi",
+      "requires": {
+        "session": null,
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
       "start": "n1",
       "startVariants": [],
       "nodes": {
         "n1": {
           "speaker": "client",
-          "text": "Kuraattori… yesterday in pollen-lamp class I said 'I want to sit by the window.' Not 'we'. The words just came out of me. Everyone's antennae went flat. Am I broken?",
+          "text": "School counsellor… yesterday in pollen-lamp class I said 'I want to sit by the window.' Not 'we'. The words just came out of me. Everyone's antennae went flat. Am I broken?",
           "options": [
-            { "text": "You're not broken, Tavi. Something new happened, and I'd like to understand it with you. What was it like to hear your own 'I'?", "quality": "best", "score": 4, "method": "Affirming and exploratory response", "effects": { "trust": 8, "needs": 6, "risk": -4, "motivation": 5 }, "setFlags": ["tavi_identity_welcomed"], "feedback": "Names Tavi's fear directly, answers it with acceptance rather than a verdict, and invites Tavi to make meaning of the experience. This lowers the sense of being a problem and opens exploration.", "next": "n2" },
-            { "text": "Let's slow down. Before anything else—how have you been sleeping and eating since that day?", "quality": "good", "score": 3, "method": "Holistic wellbeing check-in", "effects": { "trust": 4, "needs": 4, "motivation": 2, "resources": 2 }, "feedback": "Attending to body and daily rhythm shows whole-person care and gives useful information, though it leaves Tavi's central question about being 'broken' waiting for a moment.", "next": "n2" },
-            { "text": "An 'I' is just a word, Tavi. Everyone says 'I' sometimes—it doesn't have to be a big thing.", "quality": "mixed", "score": 1, "method": "Minimising reassurance", "effects": { "trust": -2, "needs": -4, "risk": 2, "motivation": -2 }, "feedback": "Meant to calm Tavi, but it brushes aside how much the word matters to them. Minimising can leave a pupil feeling unheard and teach them to hide what is important.", "next": "n2" },
-            { "text": "If your classmates are uncomfortable, the kind thing might be to go back to 'we' for a while.", "quality": "poor", "score": -3, "method": "Conformity pressure", "effects": { "trust": -8, "needs": -8, "risk": 6, "motivation": -6, "reputation": -1 }, "setFlags": ["tavi_conform_pressure"], "feedback": "Frames Tavi's emerging self as an inconvenience to others and asks them to silence it. This pressures assimilation, weakens trust and can confirm Tavi's fear that something is wrong with them.", "next": "n2" }
+            {
+              "text": "You're not broken, Tavi. Something new happened, and I'd like to understand it with you. What was it like to hear your own 'I'?",
+              "quality": "best",
+              "score": 4,
+              "method": "Affirming and exploratory response",
+              "effects": {
+                "trust": 8,
+                "needs": 6,
+                "risk": -4,
+                "motivation": 5
+              },
+              "setFlags": [
+                "tavi_identity_welcomed"
+              ],
+              "feedback": "Names Tavi's fear directly, answers it with acceptance rather than a verdict, and invites Tavi to make meaning of the experience. This lowers the sense of being a problem and opens exploration.",
+              "next": "n2"
+            },
+            {
+              "text": "Let's slow down. Before anything else—how have you been sleeping and eating since that day?",
+              "quality": "good",
+              "score": 3,
+              "method": "Holistic wellbeing check-in",
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "motivation": 2,
+                "resources": 2
+              },
+              "feedback": "Attending to body and daily rhythm shows whole-person care and gives useful information, though it leaves Tavi's central question about being 'broken' waiting for a moment.",
+              "next": "n2"
+            },
+            {
+              "text": "An 'I' is just a word, Tavi. Everyone says 'I' sometimes—it doesn't have to be a big thing.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Minimising reassurance",
+              "effects": {
+                "trust": -2,
+                "needs": -4,
+                "risk": 2,
+                "motivation": -2
+              },
+              "feedback": "Meant to calm Tavi, but it brushes aside how much the word matters to them. Minimising can leave a pupil feeling unheard and teach them to hide what is important.",
+              "next": "n2"
+            },
+            {
+              "text": "If your classmates are uncomfortable, the kind thing might be to go back to 'we' for a while.",
+              "quality": "poor",
+              "score": -3,
+              "method": "Conformity pressure",
+              "effects": {
+                "trust": -8,
+                "needs": -8,
+                "risk": 6,
+                "motivation": -6,
+                "reputation": -1
+              },
+              "setFlags": [
+                "tavi_conform_pressure"
+              ],
+              "feedback": "Frames Tavi's emerging self as an inconvenience to others and asks them to silence it. This pressures assimilation, weakens trust and can confirm Tavi's fear that something is wrong with them.",
+              "next": "n2"
+            }
           ]
         },
         "n2": {
           "speaker": "client",
           "text": "When I said it, it was like… my own pollen-lamp lit up inside my chest. Excited. And then I felt everyone's antennae go cold and I wanted to disappear. Both happened at the same time. Is that allowed?",
           "options": [
-            { "text": "So saying 'I' felt like a small light of your own—and being met with coldness hurt. Both are true, and both are allowed here. What would you like to do with this small light?", "quality": "best", "score": 4, "method": "Reflecting mixed feelings and opening a goal", "effects": { "trust": 6, "needs": 6, "risk": -3, "motivation": 4 }, "setFlags": ["tavi_own_goals_set"], "feedback": "Holds the excitement and the hurt together without choosing between them, then hands the next step to Tavi. Reflection plus a goal question supports agency.", "next": "n3" },
-            { "text": "It sounds like you found something that belongs to you—not against anyone, just yours. What does your 'I' want?", "quality": "best", "score": 4, "method": "Strengths-based exploration of the new 'I'", "effects": { "trust": 6, "needs": 5, "risk": -3, "motivation": 5 }, "setFlags": ["tavi_own_goals_set"], "feedback": "Reframes the 'I' as an ownership of experience rather than a rebellion, which reduces guilt and invites Tavi to define it. This is person-centred curiosity in action.", "next": "n3" },
-            { "text": "Maybe your classmates just need time. Don't worry too much about their antennae.", "quality": "mixed", "score": 1, "method": "Premature reassurance", "effects": { "trust": 1, "needs": -2, "risk": 1, "motivation": -1 }, "feedback": "Offers hope about peers but skips the sting of exclusion Tavi just described. Tavi's hurt needs to be acknowledged before it can be contained.", "next": "n3" },
-            { "text": "That 'cold' feeling might be your Chorus-link warning you that you're drifting too far from the field. Maybe you should listen to it.", "quality": "mixed", "score": 0, "method": "Framing identity as danger / symptom", "effects": { "trust": -7, "needs": -7, "risk": 5, "motivation": -6 }, "setFlags": ["tavi_conform_pressure"], "feedback": "Turns a social experience (peers going cold) into a bodily warning that Tavi is doing something wrong. This is a subtle diagnostic-like framing that feeds guilt and fear.", "next": "n3" }
+            {
+              "text": "So saying 'I' felt like a small light of your own—and being met with coldness hurt. Both are true, and both are allowed here. What would you like to do with this small light?",
+              "quality": "best",
+              "score": 4,
+              "method": "Reflecting mixed feelings and opening a goal",
+              "effects": {
+                "trust": 6,
+                "needs": 6,
+                "risk": -3,
+                "motivation": 4
+              },
+              "setFlags": [
+                "tavi_own_goals_set"
+              ],
+              "feedback": "Holds the excitement and the hurt together without choosing between them, then hands the next step to Tavi. Reflection plus a goal question supports agency.",
+              "next": "n3"
+            },
+            {
+              "text": "It sounds like you found something that belongs to you—not against anyone, just yours. What does your 'I' want?",
+              "quality": "best",
+              "score": 4,
+              "method": "Strengths-based exploration of the new 'I'",
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "risk": -3,
+                "motivation": 5
+              },
+              "setFlags": [
+                "tavi_own_goals_set"
+              ],
+              "feedback": "Reframes the 'I' as an ownership of experience rather than a rebellion, which reduces guilt and invites Tavi to define it. This is person-centred curiosity in action.",
+              "next": "n3"
+            },
+            {
+              "text": "Maybe your classmates just need time. Don't worry too much about their antennae.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Premature reassurance",
+              "effects": {
+                "trust": 1,
+                "needs": -2,
+                "risk": 1,
+                "motivation": -1
+              },
+              "feedback": "Offers hope about peers but skips the sting of exclusion Tavi just described. Tavi's hurt needs to be acknowledged before it can be contained.",
+              "next": "n3"
+            },
+            {
+              "text": "That 'cold' feeling might be your Chorus-link warning you that you're drifting too far from the field. Maybe you should listen to it.",
+              "quality": "mixed",
+              "score": 0,
+              "method": "Framing identity as danger / symptom",
+              "effects": {
+                "trust": -7,
+                "needs": -7,
+                "risk": 5,
+                "motivation": -6
+              },
+              "setFlags": [
+                "tavi_conform_pressure"
+              ],
+              "feedback": "Turns a social experience (peers going cold) into a bodily warning that Tavi is doing something wrong. This is a subtle diagnostic-like framing that feeds guilt and fear.",
+              "next": "n3"
+            }
           ]
         },
         "n3": {
           "speaker": "client",
           "text": "The teacher already called a pupil welfare meeting. I'm scared they'll all talk about me like I'm a draft in the hive. What do I say?",
           "options": [
-            { "text": "You'll be in the room, and we'll write your own goal first. What would you like the adults to understand about that day?", "quality": "best", "score": 4, "method": "Participation planning and pupil voice", "effects": { "trust": 6, "needs": 6, "risk": -3, "motivation": 5 }, "setFlags": ["tavi_own_goals_set"], "feedback": "Secures Tavi's place in the meeting and starts from Tavi's message rather than the adults' concerns. This makes participation real: Tavi shapes both the agenda and the goal.", "next": "n4" },
-            { "text": "We can practise what you'd like to say, and you can decide whether you speak yourself or I read it for you.", "quality": "good", "score": 3, "method": "Role rehearsal and self-advocacy support", "effects": { "trust": 5, "needs": 4, "risk": -2, "motivation": 3 }, "setFlags": ["tavi_own_goals_set"], "feedback": "Offers preparation and a choice of how to take part, which lowers anxiety and respects Tavi's pace. It could go further by asking what goal Tavi wants the meeting to serve.", "next": "n4" },
-            { "text": "Your teachers want to help. Let me handle the meeting—you focus on your lessons, and I'll explain everything to them.", "quality": "mixed", "score": 0, "method": "Deciding for the pupil", "effects": { "trust": -5, "needs": -5, "risk": 2, "motivation": -4 }, "feedback": "Kindly meant, but it removes Tavi from the conversation about their own life. Adults deciding for a pupil usually deepens helplessness and may produce a plan Tavi will not own.", "next": "n4" },
-            { "text": "In that meeting we should explain that saying 'I' is only a phase and ask everyone to stop making a fuss.", "quality": "mixed", "score": 0, "method": "Dismissing the concern as a phase", "effects": { "trust": -6, "needs": -7, "risk": 4, "motivation": -5, "reputation": -1 }, "setFlags": ["tavi_conform_pressure"], "feedback": "Labels the 'I' a phase and sets out to calm others rather than understand Tavi. It silences the very experience the meeting is supposed to address.", "next": "n4" }
+            {
+              "text": "You'll be in the room, and we'll write your own goal first. What would you like the adults to understand about that day?",
+              "quality": "best",
+              "score": 4,
+              "method": "Participation planning and pupil voice",
+              "effects": {
+                "trust": 6,
+                "needs": 6,
+                "risk": -3,
+                "motivation": 5
+              },
+              "setFlags": [
+                "tavi_own_goals_set"
+              ],
+              "feedback": "Secures Tavi's place in the meeting and starts from Tavi's message rather than the adults' concerns. This makes participation real: Tavi shapes both the agenda and the goal.",
+              "next": "n4"
+            },
+            {
+              "text": "We can practise what you'd like to say, and you can decide whether you speak yourself or I read it for you.",
+              "quality": "good",
+              "score": 3,
+              "method": "Role rehearsal and self-advocacy support",
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "risk": -2,
+                "motivation": 3
+              },
+              "setFlags": [
+                "tavi_own_goals_set"
+              ],
+              "feedback": "Offers preparation and a choice of how to take part, which lowers anxiety and respects Tavi's pace. It could go further by asking what goal Tavi wants the meeting to serve.",
+              "next": "n4"
+            },
+            {
+              "text": "Your teachers want to help. Let me handle the meeting—you focus on your lessons, and I'll explain everything to them.",
+              "quality": "mixed",
+              "score": 0,
+              "method": "Deciding for the pupil",
+              "effects": {
+                "trust": -5,
+                "needs": -5,
+                "risk": 2,
+                "motivation": -4
+              },
+              "feedback": "Kindly meant, but it removes Tavi from the conversation about their own life. Adults deciding for a pupil usually deepens helplessness and may produce a plan Tavi will not own.",
+              "next": "n4"
+            },
+            {
+              "text": "In that meeting we should explain that saying 'I' is only a phase and ask everyone to stop making a fuss.",
+              "quality": "mixed",
+              "score": 0,
+              "method": "Dismissing the concern as a phase",
+              "effects": {
+                "trust": -6,
+                "needs": -7,
+                "risk": 4,
+                "motivation": -5,
+                "reputation": -1
+              },
+              "setFlags": [
+                "tavi_conform_pressure"
+              ],
+              "feedback": "Labels the 'I' a phase and sets out to calm others rather than understand Tavi. It silences the very experience the meeting is supposed to address.",
+              "next": "n4"
+            }
           ]
         },
         "n4": {
           "speaker": "narrator",
           "text": "Outside, the pollen-lamps are dimming along the honeycomb corridor. Tavi's wings flicker, waiting to hear what happens next.",
           "options": [
-            { "text": "Let's agree on what I'll share at the meeting and what stays between us. I keep what you tell me private, except if someone is at risk of serious harm—then I'll tell you first and we'll act together.", "quality": "best", "score": 4, "method": "Transparent confidentiality and safety agreement", "effects": { "trust": 7, "needs": 4, "risk": -3, "motivation": 2 }, "setFlags": ["tavi_privacy_clear"], "feedback": "States the limits of confidentiality honestly and concretely, without frightening Tavi. Transparency about what will be shared builds trust and models safety.", "next": "end" },
-            { "text": "I'll walk you to your next class, and we can check in tomorrow at the quiet end of the corridor.", "quality": "good", "score": 3, "method": "Brief check-in and continuity", "effects": { "trust": 4, "needs": 3, "risk": -1, "motivation": 2 }, "feedback": "A small, practical bridge back to class and a clear next contact. It supports continuity, though the confidentiality agreement still needs to be made explicit.", "next": "end" },
-            { "text": "Don't worry about the meeting—I'll make sure the teachers go easy on you, and nobody needs to know what you said here.", "quality": "poor", "score": -3, "method": "Overpromising secrecy and protection", "effects": { "trust": -4, "needs": -3, "risk": 4, "motivation": -1, "reputation": -1 }, "feedback": "Promises outcomes the kuraattori cannot guarantee and promises blanket secrecy that cannot be kept. Overpromising feels soothing now but breaks trust when reality intervenes.", "next": "end" },
-            { "text": "Before the meeting, let's think of one adult and one friend in school who feel safe—so you're not carrying this on your own.", "quality": "good", "score": 3, "method": "Mapping safe people in the school", "effects": { "trust": 5, "needs": 3, "risk": -2, "resources": 3, "motivation": 2 }, "feedback": "Broadens Tavi's support beyond the kuraattori and makes the school feel less like a room of strangers, which supports belonging. It complements, rather than replaces, a clear agreement about confidentiality.", "next": "end" }
+            {
+              "text": "Let's agree on what I'll share at the meeting and what stays between us. I keep what you tell me private, except if someone is at risk of serious harm—then I'll tell you first and we'll act together.",
+              "quality": "best",
+              "score": 4,
+              "method": "Transparent confidentiality and safety agreement",
+              "effects": {
+                "trust": 7,
+                "needs": 4,
+                "risk": -3,
+                "motivation": 2
+              },
+              "setFlags": [
+                "tavi_privacy_clear"
+              ],
+              "feedback": "States the limits of confidentiality honestly and concretely, without frightening Tavi. Transparency about what will be shared builds trust and models safety.",
+              "next": "end"
+            },
+            {
+              "text": "I'll walk you to your next class, and we can check in tomorrow at the quiet end of the corridor.",
+              "quality": "good",
+              "score": 3,
+              "method": "Brief check-in and continuity",
+              "effects": {
+                "trust": 4,
+                "needs": 3,
+                "risk": -1,
+                "motivation": 2
+              },
+              "feedback": "A small, practical bridge back to class and a clear next contact. It supports continuity, though the confidentiality agreement still needs to be made explicit.",
+              "next": "end"
+            },
+            {
+              "text": "Don't worry about the meeting—I'll make sure the teachers go easy on you, and nobody needs to know what you said here.",
+              "quality": "poor",
+              "score": -3,
+              "method": "Overpromising secrecy and protection",
+              "effects": {
+                "trust": -4,
+                "needs": -3,
+                "risk": 4,
+                "motivation": -1,
+                "reputation": -1
+              },
+              "feedback": "Promises outcomes the school counsellor cannot guarantee and promises blanket secrecy that cannot be kept. Overpromising feels soothing now but breaks trust when reality intervenes.",
+              "next": "end"
+            },
+            {
+              "text": "Before the meeting, let's think of one adult and one friend in school who feel safe—so you're not carrying this on your own.",
+              "quality": "good",
+              "score": 3,
+              "method": "Mapping safe people in the school",
+              "effects": {
+                "trust": 5,
+                "needs": 3,
+                "risk": -2,
+                "resources": 3,
+                "motivation": 2
+              },
+              "feedback": "Broadens Tavi's support beyond the school counsellor and makes the school feel less like a room of strangers, which supports belonging. It complements, rather than replaces, a clear agreement about confidentiality.",
+              "next": "end"
+            }
           ]
         },
-        "end": { "end": true, "speaker": "client", "text": "Okay. I'm still a bit scared… but I think I can bring my 'I' to that meeting." }
+        "end": {
+          "end": true,
+          "speaker": "client",
+          "text": "Okay. I'm still a bit scared… but I think I can bring my 'I' to that meeting."
+        }
       },
       "outcomes": {
-        "strong": "Tavi leaves the first meeting with their fear of being 'broken' answered by acceptance instead of a verdict. They have named a goal of their own for the pupil welfare meeting, chosen how they might take part, and heard clearly what the kuraattori will and will not share. The 'I' is beginning to look less like a fault and more like something Tavi is allowed to explore.",
-        "mixed": "Tavi leaves calmer than they came, though parts of the conversation glossed over how much the 'I' matters. The pupil welfare meeting is on the calendar, but Tavi is not yet sure whether their own voice will be in the room or whether adults will speak about them. The kuraattori will need to return to Tavi's goal and to clear confidentiality before the meeting.",
+        "strong": "Tavi leaves the first meeting with their fear of being 'broken' answered by acceptance instead of a verdict. They have named a goal of their own for the pupil welfare meeting, chosen how they might take part, and heard clearly what the school counsellor will and will not share. The 'I' is beginning to look less like a fault and more like something Tavi is allowed to explore.",
+        "mixed": "Tavi leaves calmer than they came, though parts of the conversation glossed over how much the 'I' matters. The pupil welfare meeting is on the calendar, but Tavi is not yet sure whether their own voice will be in the room or whether adults will speak about them. The school counsellor will need to return to Tavi's goal and to clear confidentiality before the meeting.",
         "poor": "Tavi leaves quieter than they arrived. The message they received is that their 'I' is a problem to be managed or hidden, and that adults will decide what happens at the pupil welfare meeting. The risk of Tavi withdrawing from class and from adults has grown, and repairing the relationship will take careful, patient listening."
       },
       "debrief": {
         "method": "Affirming exploration, reflecting mixed feelings, participation planning and transparent confidentiality",
         "whatWentWell": "Accepting Tavi's experience without diagnosing or correcting it, asking what Tavi wants, and making the pupil welfare process something Tavi can shape.",
         "alternatives": "If exploration moves too fast, begin with a wellbeing check-in. Avoid minimising ('it's just a word') or asking Tavi to conform; both increase guilt and risk. Acknowledge the reality of peers' coldness while separating it from Tavi's worth.",
-        "theory": "Person-centred work (Rogers) emphasises unconditional positive regard, empathy and congruence: the kuraattori does not need to settle whether 'I' is good or bad, only to receive Tavi's experience accurately. Identity exploration is a normal developmental task in adolescence, and sense of belonging is a core protective factor for school wellbeing. Offering Tavi real influence over the pupil welfare meeting applies participation and self-determination principles, while honest explanation of confidentiality limits is an ethical requirement rather than an obstacle to trust."
+        "theory": "Person-centred work (Rogers) emphasises unconditional positive regard, empathy and congruence: the school counsellor does not need to settle whether 'I' is good or bad, only to receive Tavi's experience accurately. Identity exploration is a normal developmental task in adolescence, and sense of belonging is a core protective factor for school wellbeing. Offering Tavi real influence over the pupil welfare meeting applies participation and self-determination principles, while honest explanation of confidentiality limits is an ethical requirement rather than an obstacle to trust."
       },
       "documentation": {
-        "bio": { "observations": ["bio_obs_good_health", "bio_obs_sleep_disturbance"], "needs": ["bio_need_sleep_routine"], "protective": ["bio_pro_good_health"], "risks": [], "planned": ["bio_plan_sleep_hygiene"] },
-        "psych": { "observations": ["psy_obs_anxiety_worry", "psy_obs_hope_insight"], "needs": ["psy_need_identity_exploration", "psy_need_emotional_support"], "protective": ["psy_pro_motivation", "psy_pro_help_seeking"], "risks": [], "planned": [] },
-        "social": { "observations": [], "needs": ["soc_need_school_support", "soc_need_community_belonging"], "protective": ["soc_pro_family_support", "soc_pro_school_engagement"], "risks": ["soc_risk_stigma"], "planned": ["soc_plan_school_meeting", "soc_plan_followup"] },
+        "bio": {
+          "observations": [
+            "bio_obs_good_health",
+            "bio_obs_sleep_disturbance"
+          ],
+          "needs": [
+            "bio_need_sleep_routine"
+          ],
+          "protective": [
+            "bio_pro_good_health"
+          ],
+          "risks": [],
+          "planned": [
+            "bio_plan_sleep_hygiene"
+          ]
+        },
+        "psych": {
+          "observations": [
+            "psy_obs_anxiety_worry",
+            "psy_obs_hope_insight"
+          ],
+          "needs": [
+            "psy_need_identity_exploration",
+            "psy_need_emotional_support"
+          ],
+          "protective": [
+            "psy_pro_motivation",
+            "psy_pro_help_seeking"
+          ],
+          "risks": [],
+          "planned": []
+        },
+        "social": {
+          "observations": [],
+          "needs": [
+            "soc_need_school_support",
+            "soc_need_community_belonging"
+          ],
+          "protective": [
+            "soc_pro_family_support",
+            "soc_pro_school_engagement"
+          ],
+          "risks": [
+            "soc_risk_stigma"
+          ],
+          "planned": [
+            "soc_plan_school_meeting",
+            "soc_plan_followup"
+          ]
+        },
         "feedback": "Tavi is in good physical health but sleeps more lightly since the 'I' began, so sleep is noted as an observation and a routine support need. Psychologically, worry and fear of exclusion sit alongside hope and insight; Tavi needs identity exploration and emotional support that treat having an own voice as legitimate. Socially, the school and the pupil welfare meeting are the key arena: Tavi is engaged and supported by family and school culture, but faces early stigmatisation, so school support, belonging, a school meeting and follow-up are planned."
       }
     },
@@ -102,66 +448,390 @@
       "visit": 2,
       "title": "Return: Rehearsing a voice for the room",
       "kind": "return",
-      "durationMin": 45,
-      "summary": "Tavi and the kuraattori prepare for the pupil welfare meeting and for a classmate's question about 'I', practising Tavi's own words and choosing who gets to hear them.",
-      "requestMessage": "Kuraattori, the pupil welfare meeting is tomorrow and I've been practising my sentence in the quiet corner. Miri from my class asked me why I say 'I'—not in a mean way—and my antennae just forgot how to talk. Can we rehearse both? —Tavi",
-      "requires": { "session": "s1", "flagsAll": [], "flagsAny": [], "notFlags": [], "minTrust": null, "maxTrust": null },
+      "durationMin": 30,
+      "summary": "Tavi and the school counsellor prepare for the pupil welfare meeting and for a classmate's question about 'I', practising Tavi's own words and choosing who gets to hear them.",
+      "requestMessage": "School counsellor, the pupil welfare meeting is tomorrow and I've been practising my sentence in the quiet corner. Miri from my class asked me why I say 'I'—not in a mean way—and my antennae just forgot how to talk. Can we rehearse both? —Tavi",
+      "requires": {
+        "session": "s1",
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
       "start": "n1",
       "startVariants": [],
       "nodes": {
         "n1": {
           "speaker": "client",
-          "text": "Kuraattori, Miri from my class asked me why I say 'I'. Not in a mean way. I froze—it was like my antennae forgot how to talk. And the pupil welfare meeting is tomorrow. What if I ruin it?",
+          "text": "School counsellor, Miri from my class asked me why I say 'I'. Not in a mean way. I froze—it was like my antennae forgot how to talk. And the pupil welfare meeting is tomorrow. What if I ruin it?",
           "textVariants": [
-            { "when": { "flagsAll": ["tavi_conform_pressure"] }, "text": "I wasn't sure I wanted to come back. Last time an adult told me to just go back to 'we', and I kept hearing it all week. But Miri asked me why I say 'I'—not in a mean way—and I froze. The pupil welfare meeting is tomorrow. What if I ruin it?" },
-            { "when": { "flagsAll": ["tavi_own_goals_set"] }, "text": "I've been practising the goal we wrote down for the pupil welfare meeting. But then Miri from my class asked me why I say 'I', and my antennae forgot how to talk. Can we practise both—Miri and the meeting?" }
+            {
+              "when": {
+                "flagsAll": [
+                  "tavi_conform_pressure"
+                ]
+              },
+              "text": "I wasn't sure I wanted to come back. Last time an adult told me to just go back to 'we', and I kept hearing it all week. But Miri asked me why I say 'I'—not in a mean way—and I froze. The pupil welfare meeting is tomorrow. What if I ruin it?"
+            },
+            {
+              "when": {
+                "flagsAll": [
+                  "tavi_own_goals_set"
+                ]
+              },
+              "text": "I've been practising the goal we wrote down for the pupil welfare meeting. But then Miri from my class asked me why I say 'I', and my antennae forgot how to talk. Can we practise both—Miri and the meeting?"
+            }
           ],
           "options": [
-            { "text": "Let's start with Miri. You don't owe anyone a full explanation—you could say, 'I'm finding my own voice, and I'd like you to know me while I do.' How does that sound?", "quality": "best", "score": 4, "method": "Narrative rehearsal and self-advocacy", "effects": { "trust": 6, "needs": 5, "risk": -2, "motivation": 4 }, "setFlags": ["tavi_peer_bridge"], "feedback": "Offers Tavi a short, dignified way to answer curiosity without exposing everything, and checks fit. This supports agency and gives language for a real social situation.", "next": "n2" },
-            { "text": "Before we plan, how are you feeling about tomorrow—excited, nervous, or both?", "quality": "good", "score": 3, "method": "Emotion check-in", "effects": { "trust": 4, "needs": 4, "risk": -2, "motivation": 2 }, "feedback": "Names feelings and slows the pace before problem-solving, which helps Tavi feel met. It does not yet give Tavi tools for Miri or the meeting.", "next": "n2" },
-            { "text": "Why not tell the whole class about your 'I' in assembly? Then everyone will understand at once.", "quality": "poor", "score": -2, "method": "Pressuring public disclosure", "effects": { "trust": -5, "needs": -6, "risk": 5, "motivation": -4, "reputation": -1 }, "setFlags": ["tavi_forced_disclosure"], "feedback": "Puts a 12-year-old on a public stage without consent. Public disclosure can expose Tavi to teasing and ridicule, removes their choice about who hears their story, and confuses the kuraattori's role with publicity.", "next": "n2" },
-            { "text": "You told me last time that 'I' felt like a small lamp lighting inside you. Maybe Miri doesn't need a speech—just a little of that honesty, in your own words.", "quality": "best", "score": 4, "method": "Strengths-based recall and reframe", "effects": { "trust": 6, "needs": 5, "risk": -2, "motivation": 4 }, "setFlags": ["tavi_peer_bridge"], "when": { "flagsAll": ["tavi_identity_welcomed"] }, "feedback": "Returns to Tavi's own image from the first meeting, showing that earlier work matters, and scales the task to something safe. It reinforces Tavi's authorship of their 'I'.", "next": "n2" }
+            {
+              "text": "Let's start with Miri. You don't owe anyone a full explanation—you could say, 'I'm finding my own voice, and I'd like you to know me while I do.' How does that sound?",
+              "quality": "best",
+              "score": 4,
+              "method": "Narrative rehearsal and self-advocacy",
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "risk": -2,
+                "motivation": 4
+              },
+              "setFlags": [
+                "tavi_peer_bridge"
+              ],
+              "feedback": "Offers Tavi a short, dignified way to answer curiosity without exposing everything, and checks fit. This supports agency and gives language for a real social situation.",
+              "next": "n2"
+            },
+            {
+              "text": "Before we plan, how are you feeling about tomorrow—excited, nervous, or both?",
+              "quality": "good",
+              "score": 3,
+              "method": "Emotion check-in",
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "risk": -2,
+                "motivation": 2
+              },
+              "feedback": "Names feelings and slows the pace before problem-solving, which helps Tavi feel met. It does not yet give Tavi tools for Miri or the meeting.",
+              "next": "n2"
+            },
+            {
+              "text": "Why not tell the whole class about your 'I' in assembly? Then everyone will understand at once.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Pressuring public disclosure",
+              "effects": {
+                "trust": -5,
+                "needs": -6,
+                "risk": 5,
+                "motivation": -4,
+                "reputation": -1
+              },
+              "setFlags": [
+                "tavi_forced_disclosure"
+              ],
+              "feedback": "Puts a 12-year-old on a public stage without consent. Public disclosure can expose Tavi to teasing and ridicule, removes their choice about who hears their story, and confuses the school counsellor's role with publicity.",
+              "next": "n2"
+            },
+            {
+              "text": "You told me last time that 'I' felt like a small lamp lighting inside you. Maybe Miri doesn't need a speech—just a little of that honesty, in your own words.",
+              "quality": "best",
+              "score": 4,
+              "method": "Strengths-based recall and reframe",
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "risk": -2,
+                "motivation": 4
+              },
+              "setFlags": [
+                "tavi_peer_bridge"
+              ],
+              "when": {
+                "flagsAll": [
+                  "tavi_identity_welcomed"
+                ]
+              },
+              "feedback": "Returns to Tavi's own image from the first meeting, showing that earlier work matters, and scales the task to something safe. It reinforces Tavi's authorship of their 'I'.",
+              "next": "n2"
+            }
           ]
         },
         "n2": {
           "speaker": "client",
           "text": "At the pupil welfare meeting, the teachers will be there. And my clutch-parents. I want to say something, but my voice goes small when everyone's antennae turn toward me.",
           "options": [
-            { "text": "Let's write your one sentence on a card. You choose the words—and if your voice goes small, I can read it with you, or you can hand it to me. What would you like it to say?", "quality": "best", "score": 4, "method": "Pupil voice and co-planning with choice", "effects": { "trust": 7, "needs": 5, "risk": -2, "motivation": 5 }, "setFlags": ["tavi_teacher_plan"], "feedback": "Gives Tavi a concrete scaffold, keeps the words theirs, and builds in options for how the sentence reaches the room. This turns participation from a slogan into a workable plan.", "next": "n3" },
-            { "text": "We can plan the room so it's easier: you sit by the door, the lamp stays low, and the teacher speaks first. Would that help?", "quality": "good", "score": 3, "method": "Environmental accommodation planning", "effects": { "trust": 5, "needs": 4, "risk": -2, "resources": 2, "motivation": 2 }, "setFlags": ["tavi_teacher_plan"], "feedback": "Small environmental adjustments lower the sensory and social load and give Tavi some control. It complements but does not replace planning what Tavi wants to say.", "next": "n3" },
-            { "text": "I'll draft the plan and hand it to the teachers. You don't have to say anything—I'll speak for you.", "quality": "mixed", "score": 0, "method": "Speaking for the pupil", "effects": { "trust": -2, "needs": -3, "risk": 2, "motivation": -3 }, "feedback": "Well-meaning protection that risks talking over Tavi in the very meeting meant to hear them. Convenient for adults, but it can teach Tavi that their voice only counts through someone else.", "next": "n3" },
-            { "text": "Everyone there cares about you. Just tell them what you told me—it will be easier than you think.", "quality": "mixed", "score": 1, "method": "Encouragement without scaffolding", "effects": { "trust": 2, "needs": 1, "risk": 1, "motivation": 1 }, "feedback": "Warm encouragement can steady a pupil, but without practising words or choosing supports it leaves Tavi facing the hardest moment alone.", "next": "n3" },
-            { "text": "Let's rehearse your sentence out loud in this room first, and you can decide at the table whether you want to say it yourself.", "quality": "good", "score": 3, "method": "Role rehearsal", "effects": { "trust": 5, "needs": 4, "risk": -1, "motivation": 3 }, "setFlags": ["tavi_teacher_plan"], "when": { "notFlags": ["tavi_conform_pressure"] }, "feedback": "Practice in a safe room builds confidence and preserves Tavi's choice at the meeting. It works best when the earlier alliance was not strained by pressure to conform.", "next": "n3" }
+            {
+              "text": "Let's write your one sentence on a card. You choose the words—and if your voice goes small, I can read it with you, or you can hand it to me. What would you like it to say?",
+              "quality": "best",
+              "score": 4,
+              "method": "Pupil voice and co-planning with choice",
+              "effects": {
+                "trust": 7,
+                "needs": 5,
+                "risk": -2,
+                "motivation": 5
+              },
+              "setFlags": [
+                "tavi_teacher_plan"
+              ],
+              "feedback": "Gives Tavi a concrete scaffold, keeps the words theirs, and builds in options for how the sentence reaches the room. This turns participation from a slogan into a workable plan.",
+              "next": "n3"
+            },
+            {
+              "text": "We can plan the room so it's easier: you sit by the door, the lamp stays low, and the teacher speaks first. Would that help?",
+              "quality": "good",
+              "score": 3,
+              "method": "Environmental accommodation planning",
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "risk": -2,
+                "resources": 2,
+                "motivation": 2
+              },
+              "setFlags": [
+                "tavi_teacher_plan"
+              ],
+              "feedback": "Small environmental adjustments lower the sensory and social load and give Tavi some control. It complements but does not replace planning what Tavi wants to say.",
+              "next": "n3"
+            },
+            {
+              "text": "I'll draft the plan and hand it to the teachers. You don't have to say anything—I'll speak for you.",
+              "quality": "mixed",
+              "score": 0,
+              "method": "Speaking for the pupil",
+              "effects": {
+                "trust": -2,
+                "needs": -3,
+                "risk": 2,
+                "motivation": -3
+              },
+              "feedback": "Well-meaning protection that risks talking over Tavi in the very meeting meant to hear them. Convenient for adults, but it can teach Tavi that their voice only counts through someone else.",
+              "next": "n3"
+            },
+            {
+              "text": "Everyone there cares about you. Just tell them what you told me—it will be easier than you think.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Encouragement without scaffolding",
+              "effects": {
+                "trust": 2,
+                "needs": 1,
+                "risk": 1,
+                "motivation": 1
+              },
+              "feedback": "Warm encouragement can steady a pupil, but without practising words or choosing supports it leaves Tavi facing the hardest moment alone.",
+              "next": "n3"
+            },
+            {
+              "text": "Let's rehearse your sentence out loud in this room first, and you can decide at the table whether you want to say it yourself.",
+              "quality": "good",
+              "score": 3,
+              "method": "Role rehearsal",
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "risk": -1,
+                "motivation": 3
+              },
+              "setFlags": [
+                "tavi_teacher_plan"
+              ],
+              "when": {
+                "notFlags": [
+                  "tavi_conform_pressure"
+                ]
+              },
+              "feedback": "Practice in a safe room builds confidence and preserves Tavi's choice at the meeting. It works best when the earlier alliance was not strained by pressure to conform.",
+              "next": "n3"
+            }
           ]
         },
         "n3": {
           "speaker": "client",
           "text": "Before the meeting, the teacher asked if we should 'prepare the class' for my sake. I don't know if I want everyone talking about me before I even walk in.",
           "options": [
-            { "text": "You get to decide who hears your story. Who are the one or two people in class you'd trust with it?", "quality": "best", "score": 4, "method": "Consent-based circle of support", "effects": { "trust": 7, "needs": 5, "risk": -3, "motivation": 4 }, "setFlags": ["tavi_peer_bridge"], "feedback": "Keeps Tavi as the author of their own disclosure and identifies safe allies rather than a whole-class announcement. This is how peer support grows without exposure.", "next": "n4" },
-            { "text": "What would feel safest—a short message the teacher gives without your name, or talking with one or two friends first, with me nearby?", "quality": "good", "score": 3, "method": "Solution-focused choice and tiered disclosure", "effects": { "trust": 6, "needs": 5, "risk": -2, "motivation": 4 }, "setFlags": ["tavi_peer_bridge"], "feedback": "Offers graded options and lets Tavi choose the level of openness, which lowers the sense of exposure. The focus on safety could be paired with naming specific trusted friends.", "next": "n4" },
-            { "text": "It's better if the teachers just tell you what to do—they know how classrooms work.", "quality": "mixed", "score": 0, "method": "Deferring to authority without the pupil", "effects": { "trust": -3, "needs": -3, "risk": 2, "motivation": -3 }, "feedback": "Hands the decision back to adults and abandons the participation you have been building. Teachers do know classrooms, but only Tavi knows what feels safe for Tavi.", "next": "n4" },
-            { "text": "The teacher means well. Let her decide how to tell the class—she knows the pupils.", "quality": "mixed", "score": 1, "method": "Trusting teacher judgement without pupil input", "effects": { "trust": -1, "needs": -2, "risk": 1, "motivation": -2 }, "feedback": "Respects the teacher's professional view but leaves Tavi out of a decision that is about Tavi's identity. Consent and preparation should be built in.", "next": "n4" },
-            { "text": "You set your own goal for the pupil welfare meeting last time—let's use the same approach with your class: small steps, your words, your pace.", "quality": "good", "score": 3, "method": "Generalising the pupil's own goal", "effects": { "trust": 5, "needs": 4, "risk": -2, "motivation": 4 }, "setFlags": ["tavi_peer_bridge"], "when": { "flagsAll": ["tavi_own_goals_set"] }, "feedback": "Builds continuity between Tavi's own goal for the meeting and the classroom, reinforcing Tavi's sense of control and authorship. It still needs Tavi's concrete choice of who, if anyone, hears the story first.", "next": "n4" }
+            {
+              "text": "You get to decide who hears your story. Who are the one or two people in class you'd trust with it?",
+              "quality": "best",
+              "score": 4,
+              "method": "Consent-based circle of support",
+              "effects": {
+                "trust": 7,
+                "needs": 5,
+                "risk": -3,
+                "motivation": 4
+              },
+              "setFlags": [
+                "tavi_peer_bridge"
+              ],
+              "feedback": "Keeps Tavi as the author of their own disclosure and identifies safe allies rather than a whole-class announcement. This is how peer support grows without exposure.",
+              "next": "n4"
+            },
+            {
+              "text": "What would feel safest—a short message the teacher gives without your name, or talking with one or two friends first, with me nearby?",
+              "quality": "good",
+              "score": 3,
+              "method": "Solution-focused choice and tiered disclosure",
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "risk": -2,
+                "motivation": 4
+              },
+              "setFlags": [
+                "tavi_peer_bridge"
+              ],
+              "feedback": "Offers graded options and lets Tavi choose the level of openness, which lowers the sense of exposure. The focus on safety could be paired with naming specific trusted friends.",
+              "next": "n4"
+            },
+            {
+              "text": "It's better if the teachers just tell you what to do—they know how classrooms work.",
+              "quality": "mixed",
+              "score": 0,
+              "method": "Deferring to authority without the pupil",
+              "effects": {
+                "trust": -3,
+                "needs": -3,
+                "risk": 2,
+                "motivation": -3
+              },
+              "feedback": "Hands the decision back to adults and abandons the participation you have been building. Teachers do know classrooms, but only Tavi knows what feels safe for Tavi.",
+              "next": "n4"
+            },
+            {
+              "text": "The teacher means well. Let her decide how to tell the class—she knows the pupils.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Trusting teacher judgement without pupil input",
+              "effects": {
+                "trust": -1,
+                "needs": -2,
+                "risk": 1,
+                "motivation": -2
+              },
+              "feedback": "Respects the teacher's professional view but leaves Tavi out of a decision that is about Tavi's identity. Consent and preparation should be built in.",
+              "next": "n4"
+            },
+            {
+              "text": "You set your own goal for the pupil welfare meeting last time—let's use the same approach with your class: small steps, your words, your pace.",
+              "quality": "good",
+              "score": 3,
+              "method": "Generalising the pupil's own goal",
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "risk": -2,
+                "motivation": 4
+              },
+              "setFlags": [
+                "tavi_peer_bridge"
+              ],
+              "when": {
+                "flagsAll": [
+                  "tavi_own_goals_set"
+                ]
+              },
+              "feedback": "Builds continuity between Tavi's own goal for the meeting and the classroom, reinforcing Tavi's sense of control and authorship. It still needs Tavi's concrete choice of who, if anyone, hears the story first.",
+              "next": "n4"
+            }
           ]
         },
         "n4": {
           "speaker": "narrator",
           "text": "The meeting is in the morning. Tavi's antennae are still, listening for the plan.",
           "options": [
-            { "text": "So we have a plan: your card, your choice about who speaks, and a check-in right after the meeting. I'll be there as your kuraattori, and the plan starts with your words.", "quality": "best", "score": 4, "method": "Summarising the co-produced plan", "effects": { "trust": 6, "needs": 4, "risk": -3, "motivation": 4 }, "setFlags": ["tavi_teacher_plan"], "feedback": "Summarising the agreed steps makes the plan concrete and memorable, and confirms that Tavi's voice leads it. It strengthens commitment and reduces uncertainty.", "next": "end" },
-            { "text": "If tomorrow gets too loud, you can use our quiet signal and I'll step in. We'll try it out now—one tap on the table means 'I need a pause'.", "quality": "best", "score": 4, "method": "Safety signal and self-advocacy rehearsal", "effects": { "trust": 5, "needs": 4, "risk": -3, "motivation": 3 }, "feedback": "Gives Tavi a non-verbal way to ask for a pause in a stressful meeting and practises it with Tavi. This supports self-advocacy and reduces the risk of Tavi going silent or fleeing.", "next": "end" },
-            { "text": "Tomorrow I'll tell the teachers that you're just going through a phase and they shouldn't worry. That should keep everyone calm.", "quality": "poor", "score": -2, "method": "Reassurance that minimises identity", "effects": { "trust": -4, "needs": -5, "risk": 3, "motivation": -3 }, "feedback": "Calms the adults by shrinking Tavi's experience to a phase. It undercuts Tavi's own goal, risks a plan based on waiting rather than support, and tells Tavi their 'I' is not to be taken seriously.", "next": "end" },
-            { "text": "Try not to think about it tonight—just go home and keep quiet, and it'll be over tomorrow.", "quality": "mixed", "score": 0, "method": "Avoidant reassurance", "effects": { "trust": -1, "needs": -3, "risk": 2, "motivation": -2 }, "feedback": "Offers relief by suggesting avoidance, which leaves Tavi unprepared and alone with anxiety. A plan and a check-in would contain the worry better.", "next": "end" },
-            { "text": "Remember what we agreed about privacy: I'll only share what you and I decided, and if anything worries me about your safety, I'll tell you first.", "quality": "good", "score": 3, "method": "Reinforcing the confidentiality agreement", "effects": { "trust": 5, "needs": 3, "risk": -2, "motivation": 2 }, "when": { "flagsAll": ["tavi_privacy_clear"] }, "feedback": "Consistent, honest boundary-setting reinforces that Tavi can trust what the kuraattori says about information. This matters especially before a meeting with several adults in the room.", "next": "end" }
+            {
+              "text": "So we have a plan: your card, your choice about who speaks, and a check-in right after the meeting. I'll be there as your school counsellor, and the plan starts with your words.",
+              "quality": "best",
+              "score": 4,
+              "method": "Summarising the co-produced plan",
+              "effects": {
+                "trust": 6,
+                "needs": 4,
+                "risk": -3,
+                "motivation": 4
+              },
+              "setFlags": [
+                "tavi_teacher_plan"
+              ],
+              "feedback": "Summarising the agreed steps makes the plan concrete and memorable, and confirms that Tavi's voice leads it. It strengthens commitment and reduces uncertainty.",
+              "next": "end"
+            },
+            {
+              "text": "If tomorrow gets too loud, you can use our quiet signal and I'll step in. We'll try it out now—one tap on the table means 'I need a pause'.",
+              "quality": "best",
+              "score": 4,
+              "method": "Safety signal and self-advocacy rehearsal",
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "risk": -3,
+                "motivation": 3
+              },
+              "feedback": "Gives Tavi a non-verbal way to ask for a pause in a stressful meeting and practises it with Tavi. This supports self-advocacy and reduces the risk of Tavi going silent or fleeing.",
+              "next": "end"
+            },
+            {
+              "text": "Tomorrow I'll tell the teachers that you're just going through a phase and they shouldn't worry. That should keep everyone calm.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Reassurance that minimises identity",
+              "effects": {
+                "trust": -4,
+                "needs": -5,
+                "risk": 3,
+                "motivation": -3
+              },
+              "feedback": "Calms the adults by shrinking Tavi's experience to a phase. It undercuts Tavi's own goal, risks a plan based on waiting rather than support, and tells Tavi their 'I' is not to be taken seriously.",
+              "next": "end"
+            },
+            {
+              "text": "Try not to think about it tonight—just go home and keep quiet, and it'll be over tomorrow.",
+              "quality": "mixed",
+              "score": 0,
+              "method": "Avoidant reassurance",
+              "effects": {
+                "trust": -1,
+                "needs": -3,
+                "risk": 2,
+                "motivation": -2
+              },
+              "feedback": "Offers relief by suggesting avoidance, which leaves Tavi unprepared and alone with anxiety. A plan and a check-in would contain the worry better.",
+              "next": "end"
+            },
+            {
+              "text": "Remember what we agreed about privacy: I'll only share what you and I decided, and if anything worries me about your safety, I'll tell you first.",
+              "quality": "good",
+              "score": 3,
+              "method": "Reinforcing the confidentiality agreement",
+              "effects": {
+                "trust": 5,
+                "needs": 3,
+                "risk": -2,
+                "motivation": 2
+              },
+              "when": {
+                "flagsAll": [
+                  "tavi_privacy_clear"
+                ]
+              },
+              "feedback": "Consistent, honest boundary-setting reinforces that Tavi can trust what the school counsellor says about information. This matters especially before a meeting with several adults in the room.",
+              "next": "end"
+            }
           ]
         },
-        "end": { "end": true, "speaker": "client", "text": "I've got my sentence. I've got my quiet tap. I think I'm ready to walk in with my 'I'." }
+        "end": {
+          "end": true,
+          "speaker": "client",
+          "text": "I've got my sentence. I've got my quiet tap. I think I'm ready to walk in with my 'I'."
+        }
       },
       "outcomes": {
-        "strong": "Tavi leaves with a one-sentence card in their own words, a choice about whether to read it or hand it over, a quiet signal to ask for a pause, and a clear idea of who in class might be a safe ally. The pupil welfare meeting now has a plan that starts with Tavi, and the kuraattori has kept confidentiality honest and predictable.",
+        "strong": "Tavi leaves with a one-sentence card in their own words, a choice about whether to read it or hand it over, a quiet signal to ask for a pause, and a clear idea of who in class might be a safe ally. The pupil welfare meeting now has a plan that starts with Tavi, and the school counsellor has kept confidentiality honest and predictable.",
         "mixed": "Tavi is a little steadier about the meeting, though some of the plan still sits with adults. Practising has helped, but Tavi may not yet know exactly how their sentence will be heard or who in class knows what. Another brief check before or after the meeting can close the gap.",
-        "poor": "Tavi leaves the rehearsal more exposed than prepared: the pressure to disclose publicly or the shrink-wrapping of the 'I' into a phase has strengthened the fear that being seen as oneself is unsafe. The kuraattori will need to repair trust, restore Tavi's control over who hears their story, and rebuild a plan that Tavi owns."
+        "poor": "Tavi leaves the rehearsal more exposed than prepared: the pressure to disclose publicly or the shrink-wrapping of the 'I' into a phase has strengthened the fear that being seen as oneself is unsafe. The school counsellor will need to repair trust, restore Tavi's control over who hears their story, and rebuild a plan that Tavi owns."
       },
       "debrief": {
         "method": "Pupil voice planning, rehearsal, consent-based disclosure and co-produced next steps",
@@ -170,9 +840,55 @@
         "theory": "Self-advocacy rehearsal and graded exposure build a pupil's sense of efficacy in stressful social settings. Participation requires more than being present: Tavi needs real influence over the agenda, the wording and the disclosure. The quiet signal is a simple self-advocacy tool that shifts the power balance in a room full of adults, and returning to Tavi's earlier image ('small lamp') shows how previous sessions can become resources for new challenges."
       },
       "documentation": {
-        "bio": { "observations": ["bio_obs_good_health", "bio_obs_sleep_disturbance"], "needs": [], "protective": ["bio_pro_good_health"], "risks": [], "planned": [] },
-        "psych": { "observations": ["psy_obs_anxiety_worry", "psy_obs_hope_insight"], "needs": ["psy_need_empowerment", "psy_need_coping_skills"], "protective": ["psy_pro_motivation", "psy_pro_insight"], "risks": [], "planned": ["psy_plan_empowerment_plan", "psy_plan_coping_strategies"] },
-        "social": { "observations": [], "needs": ["soc_need_school_support", "soc_need_community_belonging"], "protective": ["soc_pro_family_support", "soc_pro_friends"], "risks": ["soc_risk_stigma"], "planned": ["soc_plan_school_meeting", "soc_plan_followup"] },
+        "bio": {
+          "observations": [
+            "bio_obs_good_health",
+            "bio_obs_sleep_disturbance"
+          ],
+          "needs": [],
+          "protective": [
+            "bio_pro_good_health"
+          ],
+          "risks": [],
+          "planned": []
+        },
+        "psych": {
+          "observations": [
+            "psy_obs_anxiety_worry",
+            "psy_obs_hope_insight"
+          ],
+          "needs": [
+            "psy_need_empowerment",
+            "psy_need_coping_skills"
+          ],
+          "protective": [
+            "psy_pro_motivation",
+            "psy_pro_insight"
+          ],
+          "risks": [],
+          "planned": [
+            "psy_plan_empowerment_plan",
+            "psy_plan_coping_strategies"
+          ]
+        },
+        "social": {
+          "observations": [],
+          "needs": [
+            "soc_need_school_support",
+            "soc_need_community_belonging"
+          ],
+          "protective": [
+            "soc_pro_family_support",
+            "soc_pro_friends"
+          ],
+          "risks": [
+            "soc_risk_stigma"
+          ],
+          "planned": [
+            "soc_plan_school_meeting",
+            "soc_plan_followup"
+          ]
+        },
         "feedback": "The session rehearses Tavi's own words and quiet signal, so anxiety and hope remain present while empowerment, coping skills, a strengths-based action plan and existing motivation and insight are recorded. Socially, Miri's question and the pupil welfare meeting make school support and peer belonging central; Tavi's family and quietly loyal friends are protective, while stigmatisation remains the key social risk. The planned measures are the co-produced school meeting and follow-up, not public exposure."
       }
     },
@@ -181,10 +897,17 @@
       "visit": 3,
       "title": "Return: A classroom that can hold two tunes",
       "kind": "return",
-      "durationMin": 45,
+      "durationMin": 30,
       "summary": "After the pupil welfare meeting, Tavi wants to take part in the class pollination dance as themself; the work turns to repairing classroom belonging and agreeing how the school will respond to peers' questions.",
-      "requestMessage": "Kuraattori, the meeting went… okay? Two teachers said they'd try. But at break some pupils still hum our old class-chord at me, like I'm a wrong note. And there's the pollination dance next week—I want to be in it as me. Can we think about what happens next? —Tavi",
-      "requires": { "session": "s2", "flagsAll": [], "flagsAny": [], "notFlags": [], "minTrust": null, "maxTrust": null },
+      "requestMessage": "School counsellor, the meeting went… okay? Two teachers said they'd try. But at break some pupils still hum our old class-chord at me, like I'm a wrong note. And there's the pollination dance next week—I want to be in it as me. Can we think about what happens next? —Tavi",
+      "requires": {
+        "session": "s2",
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
       "start": "n1",
       "startVariants": [],
       "nodes": {
@@ -192,53 +915,370 @@
           "speaker": "client",
           "text": "The pupil welfare meeting went… okay? Two teachers said they'd try. But at break some pupils still hum our old class-chord at me, like I'm a wrong note. And there's the pollination dance next week—I want to be in it as me. What happens next?",
           "textVariants": [
-            { "when": { "flagsAll": ["tavi_forced_disclosure"] }, "text": "After the assembly was so loud, I didn't even say my sentence—I just walked off. Some pupils still hum the old class-chord at me. Maybe it was easier when I didn't… hm. I don't know if I want to be in the pollination dance now." },
-            { "when": { "flagsAll": ["tavi_peer_bridge"] }, "text": "Miri sat with me at second-meal! She told two others that 'Tavi's just Tavi'. It's not everyone, but it's not nobody. The pupil welfare meeting went okay, too. And the pollination dance is next week—I want to be in it as me. What happens next?" }
+            {
+              "when": {
+                "flagsAll": [
+                  "tavi_forced_disclosure"
+                ]
+              },
+              "text": "After the assembly was so loud, I didn't even say my sentence—I just walked off. Some pupils still hum the old class-chord at me. Maybe it was easier when I didn't… hm. I don't know if I want to be in the pollination dance now."
+            },
+            {
+              "when": {
+                "flagsAll": [
+                  "tavi_peer_bridge"
+                ]
+              },
+              "text": "Miri sat with me at second-meal! She told two others that 'Tavi's just Tavi'. It's not everyone, but it's not nobody. The pupil welfare meeting went okay, too. And the pollination dance is next week—I want to be in it as me. What happens next?"
+            }
           ],
           "options": [
-            { "text": "First, let's hear how you're really doing after all of that. 'Okay' can hide a lot. What felt good, and what stung?", "quality": "best", "score": 4, "method": "Open check-in and reflecting feelings", "effects": { "trust": 6, "needs": 5, "risk": -2, "motivation": 3 }, "feedback": "Invites the full picture rather than accepting a surface 'okay', which helps Tavi feel accurately understood. It also gathers what has worked before planning the next step.", "next": "n2" },
-            { "text": "Miri and the others who stayed close—that's a real seed. Who else might be glad to hear from you, and how could the dance help them see Tavi as Tavi?", "quality": "best", "score": 4, "method": "Strengths-based network expansion", "effects": { "trust": 6, "needs": 5, "risk": -2, "motivation": 4 }, "setFlags": ["tavi_belonging_plan"], "when": { "flagsAll": ["tavi_peer_bridge"] }, "feedback": "Builds on the peer bridge Tavi already began, treating Miri's friendship as a seed rather than a small exception. It links belonging to a concrete, chosen activity.", "next": "n2" },
-            { "text": "Let's not overthink it. If you want the class to accept you, just fit in and let the 'I' talk rest for the rest of term.", "quality": "poor", "score": -3, "method": "Assimilation pressure", "effects": { "trust": -7, "needs": -7, "risk": 5, "motivation": -6, "reputation": -1 }, "setFlags": ["tavi_conform_pressure"], "feedback": "Tells Tavi that acceptance has to be bought by hiding who they are. This repeats the conformity pressure that caused the distress and can deepen shame and school avoidance.", "next": "n2" },
-            { "text": "Tell me about the pollination dance. What would you like to do in it—and what would it look like to do it as you?", "quality": "good", "score": 3, "method": "Solution-focused goal exploration", "effects": { "trust": 4, "needs": 4, "motivation": 3, "risk": -1 }, "setFlags": ["tavi_self_advocacy"], "feedback": "Moves toward Tavi's preferred picture of taking part as themself, which is energising and concretely useful. A fuller check-in first would give more room to the sting of the old class-chord.", "next": "n2" }
+            {
+              "text": "First, let's hear how you're really doing after all of that. 'Okay' can hide a lot. What felt good, and what stung?",
+              "quality": "best",
+              "score": 4,
+              "method": "Open check-in and reflecting feelings",
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "risk": -2,
+                "motivation": 3
+              },
+              "feedback": "Invites the full picture rather than accepting a surface 'okay', which helps Tavi feel accurately understood. It also gathers what has worked before planning the next step.",
+              "next": "n2"
+            },
+            {
+              "text": "Miri and the others who stayed close—that's a real seed. Who else might be glad to hear from you, and how could the dance help them see Tavi as Tavi?",
+              "quality": "best",
+              "score": 4,
+              "method": "Strengths-based network expansion",
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "risk": -2,
+                "motivation": 4
+              },
+              "setFlags": [
+                "tavi_belonging_plan"
+              ],
+              "when": {
+                "flagsAll": [
+                  "tavi_peer_bridge"
+                ]
+              },
+              "feedback": "Builds on the peer bridge Tavi already began, treating Miri's friendship as a seed rather than a small exception. It links belonging to a concrete, chosen activity.",
+              "next": "n2"
+            },
+            {
+              "text": "Let's not overthink it. If you want the class to accept you, just fit in and let the 'I' talk rest for the rest of term.",
+              "quality": "poor",
+              "score": -3,
+              "method": "Assimilation pressure",
+              "effects": {
+                "trust": -7,
+                "needs": -7,
+                "risk": 5,
+                "motivation": -6,
+                "reputation": -1
+              },
+              "setFlags": [
+                "tavi_conform_pressure"
+              ],
+              "feedback": "Tells Tavi that acceptance has to be bought by hiding who they are. This repeats the conformity pressure that caused the distress and can deepen shame and school avoidance.",
+              "next": "n2"
+            },
+            {
+              "text": "Tell me about the pollination dance. What would you like to do in it—and what would it look like to do it as you?",
+              "quality": "good",
+              "score": 3,
+              "method": "Solution-focused goal exploration",
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "motivation": 3,
+                "risk": -1
+              },
+              "setFlags": [
+                "tavi_self_advocacy"
+              ],
+              "feedback": "Moves toward Tavi's preferred picture of taking part as themself, which is energising and concretely useful. A fuller check-in first would give more room to the sting of the old class-chord.",
+              "next": "n2"
+            }
           ]
         },
         "n2": {
           "speaker": "client",
           "text": "The pollination dance is a whole-class thing. Everyone moves in one pattern, like one body. If I move differently, they'll say I'm ruining it. If I don't join, they'll say I think I'm better than them.",
           "options": [
-            { "text": "What if you stay in the dance and we ask the teacher for one part where you choose your own turn? Same hive, your own wingbeat.", "quality": "best", "score": 4, "method": "Integrative belonging and accommodation negotiation", "effects": { "trust": 7, "needs": 6, "risk": -3, "motivation": 5 }, "setFlags": ["tavi_belonging_plan", "tavi_gradual_transition"], "feedback": "Reframes belonging and individuality as compatible: Tavi stays part of the group while having a self-authored contribution. This is a gradual, integrative transition rather than a forced choice.", "next": "n3" },
-            { "text": "You don't have to decide today. What would 'joining as Tavi' look like—and what would feel like too much too fast?", "quality": "best", "score": 4, "method": "Pacing and gradual transition planning", "effects": { "trust": 6, "needs": 5, "risk": -3, "motivation": 4 }, "setFlags": ["tavi_gradual_transition"], "feedback": "Allows Tavi to set the pace and define what a manageable step looks like. This respects self-determination and reduces the risk of Tavi opting out altogether.", "next": "n3" },
-            { "text": "Maybe skip the dance this year. It'll be easier for everyone than watching you struggle.", "quality": "mixed", "score": 0, "method": "Avoidance suggestion", "effects": { "trust": -2, "needs": -3, "risk": 2, "motivation": -3 }, "feedback": "A protective-sounding suggestion that actually sidelines Tavi from a shared class ritual and confirms the fear of not fitting. Avoiding the struggle also avoids the belonging Tavi wants.", "next": "n3" },
-            { "text": "Ask the teacher to let you lead the whole dance your way—the class should adapt to you.", "quality": "mixed", "score": 1, "method": "Individual accommodation without the group", "effects": { "trust": 1, "risk": 2, "motivation": 2 }, "feedback": "Champions Tavi's individuality but ignores the class's shared ownership of the dance and could sharpen the 'Tavi versus the class' divide. Tavi wants to belong, not to replace the group's tradition.", "next": "n3" },
-            { "text": "How do your clutch-parents feel about the dance? Could they sit in the front row so you have a familiar glow to look at?", "quality": "good", "score": 3, "method": "Family and school collaboration", "effects": { "trust": 4, "needs": 3, "risk": -2, "resources": 3, "motivation": 2 }, "when": { "notFlags": ["tavi_conform_pressure"] }, "feedback": "A practical, warm support that connects home and school. It works well alongside, not instead of, negotiating what Tavi's own turn in the dance will be.", "next": "n3" }
+            {
+              "text": "What if you stay in the dance and we ask the teacher for one part where you choose your own turn? Same hive, your own wingbeat.",
+              "quality": "best",
+              "score": 4,
+              "method": "Integrative belonging and accommodation negotiation",
+              "effects": {
+                "trust": 7,
+                "needs": 6,
+                "risk": -3,
+                "motivation": 5
+              },
+              "setFlags": [
+                "tavi_belonging_plan",
+                "tavi_gradual_transition"
+              ],
+              "feedback": "Reframes belonging and individuality as compatible: Tavi stays part of the group while having a self-authored contribution. This is a gradual, integrative transition rather than a forced choice.",
+              "next": "n3"
+            },
+            {
+              "text": "You don't have to decide today. What would 'joining as Tavi' look like—and what would feel like too much too fast?",
+              "quality": "best",
+              "score": 4,
+              "method": "Pacing and gradual transition planning",
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "risk": -3,
+                "motivation": 4
+              },
+              "setFlags": [
+                "tavi_gradual_transition"
+              ],
+              "feedback": "Allows Tavi to set the pace and define what a manageable step looks like. This respects self-determination and reduces the risk of Tavi opting out altogether.",
+              "next": "n3"
+            },
+            {
+              "text": "Maybe skip the dance this year. It'll be easier for everyone than watching you struggle.",
+              "quality": "mixed",
+              "score": 0,
+              "method": "Avoidance suggestion",
+              "effects": {
+                "trust": -2,
+                "needs": -3,
+                "risk": 2,
+                "motivation": -3
+              },
+              "feedback": "A protective-sounding suggestion that actually sidelines Tavi from a shared class ritual and confirms the fear of not fitting. Avoiding the struggle also avoids the belonging Tavi wants.",
+              "next": "n3"
+            },
+            {
+              "text": "Ask the teacher to let you lead the whole dance your way—the class should adapt to you.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Individual accommodation without the group",
+              "effects": {
+                "trust": 1,
+                "risk": 2,
+                "motivation": 2
+              },
+              "feedback": "Champions Tavi's individuality but ignores the class's shared ownership of the dance and could sharpen the 'Tavi versus the class' divide. Tavi wants to belong, not to replace the group's tradition.",
+              "next": "n3"
+            },
+            {
+              "text": "How do your clutch-parents feel about the dance? Could they sit in the front row so you have a familiar glow to look at?",
+              "quality": "good",
+              "score": 3,
+              "method": "Family and school collaboration",
+              "effects": {
+                "trust": 4,
+                "needs": 3,
+                "risk": -2,
+                "resources": 3,
+                "motivation": 2
+              },
+              "when": {
+                "notFlags": [
+                  "tavi_conform_pressure"
+                ]
+              },
+              "feedback": "A practical, warm support that connects home and school. It works well alongside, not instead of, negotiating what Tavi's own turn in the dance will be.",
+              "next": "n3"
+            }
           ]
         },
         "n3": {
           "speaker": "narrator",
           "text": "A message arrives from the class teacher: 'Some parents have asked how we will explain Tavi's change to the children. Should we address the class at all?'",
           "options": [
-            { "text": "Let's suggest a simple classroom circle: the teacher explains that people can be both part of the Chorus and have their own voice, and Tavi decides how much to share.", "quality": "best", "score": 4, "method": "Whole-class belonging intervention with consent", "effects": { "trust": 6, "needs": 6, "risk": -4, "motivation": 4, "reputation": 1 }, "setFlags": ["tavi_belonging_plan"], "feedback": "Normalises difference for the whole class while keeping Tavi's personal story under Tavi's control. This targets the peer culture, not just Tavi's coping, and supports inclusion.", "next": "n4" },
-            { "text": "I'd advise the teacher to answer questions one at a time, without discussing Tavi in front of the class. We can role-play how Tavi might answer a curious friend.", "quality": "good", "score": 3, "method": "Protecting privacy with individual rehearsal", "effects": { "trust": 5, "needs": 4, "risk": -2, "motivation": 3 }, "feedback": "Protects Tavi from being discussed as a topic and prepares a response for curious peers. It leaves the wider classroom culture untouched, so it may need pairing with a group-level approach later.", "next": "n4" },
-            { "text": "Tell the teacher to say nothing about it. The other pupils will forget in a few days.", "quality": "mixed", "score": 1, "method": "Silence / avoidance", "effects": { "trust": -2, "needs": -3, "risk": 2, "motivation": -1 }, "feedback": "Hopes the issue will fade, but unexplained change often invites rumour and exclusion. Silence also leaves the 'old class-chord' unexamined.", "next": "n4" },
-            { "text": "We already have a plan that the teachers helped build. Let's ask them to use the same approach in the classroom circle—small steps, your words, your pace.", "quality": "best", "score": 4, "method": "Consistency across the agreed plan", "effects": { "trust": 6, "needs": 5, "risk": -3, "motivation": 4, "reputation": 1 }, "setFlags": ["tavi_belonging_plan", "tavi_gradual_transition"], "when": { "flagsAll": ["tavi_teacher_plan"] }, "feedback": "Extends the plan already agreed with Tavi and the teachers into the classroom, which makes support coherent and reinforces Tavi's authorship. Continuity across settings is a core principle of effective pupil welfare work.", "next": "n4" },
-            { "text": "Let the teacher say Tavi is 'going through a phase' and will soon be back to normal. That keeps it simple for the children.", "quality": "poor", "score": -2, "method": "Minimising identity to the class", "effects": { "trust": -5, "needs": -5, "risk": 3, "motivation": -3 }, "feedback": "Buys classmates' calm by telling them Tavi's 'I' is temporary and not to be respected. It undermines Tavi's plan, invites peers to wait for Tavi to 'return', and silences difference.", "next": "n4" }
+            {
+              "text": "Let's suggest a simple classroom circle: the teacher explains that people can be both part of the Chorus and have their own voice, and Tavi decides how much to share.",
+              "quality": "best",
+              "score": 4,
+              "method": "Whole-class belonging intervention with consent",
+              "effects": {
+                "trust": 6,
+                "needs": 6,
+                "risk": -4,
+                "motivation": 4,
+                "reputation": 1
+              },
+              "setFlags": [
+                "tavi_belonging_plan"
+              ],
+              "feedback": "Normalises difference for the whole class while keeping Tavi's personal story under Tavi's control. This targets the peer culture, not just Tavi's coping, and supports inclusion.",
+              "next": "n4"
+            },
+            {
+              "text": "I'd advise the teacher to answer questions one at a time, without discussing Tavi in front of the class. We can role-play how Tavi might answer a curious friend.",
+              "quality": "good",
+              "score": 3,
+              "method": "Protecting privacy with individual rehearsal",
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "risk": -2,
+                "motivation": 3
+              },
+              "feedback": "Protects Tavi from being discussed as a topic and prepares a response for curious peers. It leaves the wider classroom culture untouched, so it may need pairing with a group-level approach later.",
+              "next": "n4"
+            },
+            {
+              "text": "Tell the teacher to say nothing about it. The other pupils will forget in a few days.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Silence / avoidance",
+              "effects": {
+                "trust": -2,
+                "needs": -3,
+                "risk": 2,
+                "motivation": -1
+              },
+              "feedback": "Hopes the issue will fade, but unexplained change often invites rumour and exclusion. Silence also leaves the 'old class-chord' unexamined.",
+              "next": "n4"
+            },
+            {
+              "text": "We already have a plan that the teachers helped build. Let's ask them to use the same approach in the classroom circle—small steps, your words, your pace.",
+              "quality": "best",
+              "score": 4,
+              "method": "Consistency across the agreed plan",
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "risk": -3,
+                "motivation": 4,
+                "reputation": 1
+              },
+              "setFlags": [
+                "tavi_belonging_plan",
+                "tavi_gradual_transition"
+              ],
+              "when": {
+                "flagsAll": [
+                  "tavi_teacher_plan"
+                ]
+              },
+              "feedback": "Extends the plan already agreed with Tavi and the teachers into the classroom, which makes support coherent and reinforces Tavi's authorship. Continuity across settings is a core principle of effective pupil welfare work.",
+              "next": "n4"
+            },
+            {
+              "text": "Let the teacher say Tavi is 'going through a phase' and will soon be back to normal. That keeps it simple for the children.",
+              "quality": "poor",
+              "score": -2,
+              "method": "Minimising identity to the class",
+              "effects": {
+                "trust": -5,
+                "needs": -5,
+                "risk": 3,
+                "motivation": -3
+              },
+              "feedback": "Buys classmates' calm by telling them Tavi's 'I' is temporary and not to be respected. It undermines Tavi's plan, invites peers to wait for Tavi to 'return', and silences difference.",
+              "next": "n4"
+            }
           ]
         },
         "n4": {
           "speaker": "narrator",
           "text": "The final moon-cycle of term is here, and the pollination dance is next week. Tavi's wings are still, waiting to hear what support will look like.",
           "options": [
-            { "text": "Let's put the plan on paper together, with your words first: your own turn in the dance, a classroom circle, a quiet signal, and a check-in after. I'll bring it to the pupil welfare team as your kuraattori.", "quality": "best", "score": 4, "method": "Co-produced written plan, advocacy and follow-up", "effects": { "trust": 7, "needs": 5, "risk": -3, "motivation": 5, "reputation": 1 }, "setFlags": ["tavi_belonging_plan", "tavi_self_advocacy"], "feedback": "Turns the conversation into a concrete, Tavi-authored plan and offers to carry it into the pupil welfare team. This is participation plus advocacy: the kuraattori uses institutional power on Tavi's behalf.", "next": "end" },
-            { "text": "One step at a time: you try your own turn in rehearsal, and we ask the teacher to watch how the class responds. Nothing bigger until you say so.", "quality": "good", "score": 3, "method": "Graded participation and pacing", "effects": { "trust": 5, "needs": 4, "risk": -3, "motivation": 4 }, "setFlags": ["tavi_gradual_transition"], "feedback": "A safe, stepwise way to test the water and review together, with Tavi holding the pace. It offers less institutional follow-through than a written plan brought to the pupil welfare team.", "next": "end" },
-            { "text": "You don't need a plan. Just enjoy the dance and see what happens.", "quality": "mixed", "score": 0, "method": "Leaving to chance", "effects": { "needs": -2, "risk": 2 }, "feedback": "Expresses confidence in Tavi but abandons the careful scaffolding built so far. Without the plan, a difficult moment in rehearsal could confirm Tavi's fear of exclusion.", "next": "end" },
-            { "text": "I'll recommend that the school keeps an eye on you from a distance and doesn't make a fuss. Less attention is better.", "quality": "mixed", "score": 1, "method": "Unobtrusive monitoring", "effects": { "trust": -1, "needs": -2, "risk": 1, "motivation": -1 }, "feedback": "Quiet monitoring may reduce adult scrutiny, but it offers no skill, no peer intervention and no plan. It leaves Tavi alone with the same classroom dynamics.", "next": "end" },
-            { "text": "As before, I'll keep what you tell me private unless your safety is at risk, and I'll tell you first if I ever need to share more.", "quality": "good", "score": 3, "method": "Transparency of confidentiality", "effects": { "trust": 5, "needs": 2, "risk": -2, "motivation": 2 }, "when": { "flagsAll": ["tavi_privacy_clear"] }, "feedback": "Repeating the honest limits of confidentiality is reassuring and consistent with the earlier agreement. It strengthens the trust Tavi needs to keep using support.", "next": "end" }
+            {
+              "text": "Let's put the plan on paper together, with your words first: your own turn in the dance, a classroom circle, a quiet signal, and a check-in after. I'll bring it to the pupil welfare team as your school counsellor.",
+              "quality": "best",
+              "score": 4,
+              "method": "Co-produced written plan, advocacy and follow-up",
+              "effects": {
+                "trust": 7,
+                "needs": 5,
+                "risk": -3,
+                "motivation": 5,
+                "reputation": 1
+              },
+              "setFlags": [
+                "tavi_belonging_plan",
+                "tavi_self_advocacy"
+              ],
+              "feedback": "Turns the conversation into a concrete, Tavi-authored plan and offers to carry it into the pupil welfare team. This is participation plus advocacy: the school counsellor uses institutional power on Tavi's behalf.",
+              "next": "end"
+            },
+            {
+              "text": "One step at a time: you try your own turn in rehearsal, and we ask the teacher to watch how the class responds. Nothing bigger until you say so.",
+              "quality": "good",
+              "score": 3,
+              "method": "Graded participation and pacing",
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "risk": -3,
+                "motivation": 4
+              },
+              "setFlags": [
+                "tavi_gradual_transition"
+              ],
+              "feedback": "A safe, stepwise way to test the water and review together, with Tavi holding the pace. It offers less institutional follow-through than a written plan brought to the pupil welfare team.",
+              "next": "end"
+            },
+            {
+              "text": "You don't need a plan. Just enjoy the dance and see what happens.",
+              "quality": "mixed",
+              "score": 0,
+              "method": "Leaving to chance",
+              "effects": {
+                "needs": -2,
+                "risk": 2
+              },
+              "feedback": "Expresses confidence in Tavi but abandons the careful scaffolding built so far. Without the plan, a difficult moment in rehearsal could confirm Tavi's fear of exclusion.",
+              "next": "end"
+            },
+            {
+              "text": "I'll recommend that the school keeps an eye on you from a distance and doesn't make a fuss. Less attention is better.",
+              "quality": "mixed",
+              "score": 1,
+              "method": "Unobtrusive monitoring",
+              "effects": {
+                "trust": -1,
+                "needs": -2,
+                "risk": 1,
+                "motivation": -1
+              },
+              "feedback": "Quiet monitoring may reduce adult scrutiny, but it offers no skill, no peer intervention and no plan. It leaves Tavi alone with the same classroom dynamics.",
+              "next": "end"
+            },
+            {
+              "text": "As before, I'll keep what you tell me private unless your safety is at risk, and I'll tell you first if I ever need to share more.",
+              "quality": "good",
+              "score": 3,
+              "method": "Transparency of confidentiality",
+              "effects": {
+                "trust": 5,
+                "needs": 2,
+                "risk": -2,
+                "motivation": 2
+              },
+              "when": {
+                "flagsAll": [
+                  "tavi_privacy_clear"
+                ]
+              },
+              "feedback": "Repeating the honest limits of confidentiality is reassuring and consistent with the earlier agreement. It strengthens the trust Tavi needs to keep using support.",
+              "next": "end"
+            }
           ]
         },
-        "end": { "end": true, "speaker": "client", "text": "Same hive… my own wingbeat. I like that. I'm going to try." }
+        "end": {
+          "end": true,
+          "speaker": "client",
+          "text": "Same hive… my own wingbeat. I like that. I'm going to try."
+        }
       },
       "outcomes": {
-        "strong": "Tavi leaves with a belonging plan they helped author: a dance that keeps the class together while making room for Tavi's own wingbeat, a planned classroom circle that normalises having a voice, and a quiet signal for when the room feels too loud. The kuraattori will carry the written plan into the pupil welfare team, and Tavi's 'I' is now something the school is learning to hold.",
+        "strong": "Tavi leaves with a belonging plan they helped author: a dance that keeps the class together while making room for Tavi's own wingbeat, a planned classroom circle that normalises having a voice, and a quiet signal for when the room feels too loud. The school counsellor will carry the written plan into the pupil welfare team, and Tavi's 'I' is now something the school is learning to hold.",
         "mixed": "Some pieces are in place: Tavi has thought about the dance and the class has been considered. But the plan is not yet fully Tavi's, or the classroom piece has been left to chance. Tavi may still be holding their 'I' cautiously, and a follow-up that turns the ideas into a written, Tavi-owned plan would strengthen belonging.",
         "poor": "The session has pushed Tavi back toward fitting in or hiding their 'I', and the classroom response has been left vague or reassuring rather than structured. Tavi's sense of being a 'wrong note' has been confirmed rather than challenged, and the risk of withdrawal from the dance, and possibly from school, has increased. Repairing this will require a fresh, pupil-led plan."
       },
@@ -246,12 +1286,59 @@
         "method": "Belonging-building, integrative negotiation of difference, whole-class inclusion work from a strengths perspective",
         "whatWentWell": "Checking in genuinely before problem-solving, using Tavi's existing friendship as a seed, framing the dance as 'same hive, your own wingbeat', and keeping the class discussion under Tavi's consent.",
         "alternatives": "If Tavi is exhausted or pessimistic, slow down and spend the session on what has been happening at break before planning. Avoid assimilation ('just fit in') and avoidance ('skip the dance') alike—both reduce Tavi's contact with the group. When the teacher asks about addressing the class, respond at the level of peer culture, not only individual coping.",
-        "theory": "Belonging is a relational phenomenon, not only an individual feeling, so effective kuraattori work targets the classroom culture as well as Tavi's coping. Integrative solutions allow both/and thinking: Tavi can be part of the Chorus and be an 'I', and the class dance can keep its shared form while making space for personal expression. Whole-class circle work draws on inclusion and norm-changing approaches to stigma, while Tavi's consent over self-disclosure protects autonomy and dignity."
+        "theory": "Belonging is a relational phenomenon, not only an individual feeling, so effective school counsellor work targets the classroom culture as well as Tavi's coping. Integrative solutions allow both/and thinking: Tavi can be part of the Chorus and be an 'I', and the class dance can keep its shared form while making space for personal expression. Whole-class circle work draws on inclusion and norm-changing approaches to stigma, while Tavi's consent over self-disclosure protects autonomy and dignity."
       },
       "documentation": {
-        "bio": { "observations": ["bio_obs_good_health", "bio_obs_sleep_disturbance"], "needs": [], "protective": ["bio_pro_good_health", "bio_pro_sensory_strategies"], "risks": [], "planned": ["bio_plan_sensory_plan"] },
-        "psych": { "observations": ["psy_obs_hope_insight"], "needs": ["psy_need_empowerment", "psy_need_coping_skills"], "protective": ["psy_pro_motivation", "psy_pro_resilience"], "risks": ["psy_risk_withdrawal_isolation"], "planned": [] },
-        "social": { "observations": [], "needs": ["soc_need_community_belonging", "soc_need_social_participation"], "protective": ["soc_pro_school_engagement", "soc_pro_friends"], "risks": ["soc_risk_stigma"], "planned": ["soc_plan_school_meeting", "soc_plan_followup"] },
+        "bio": {
+          "observations": [
+            "bio_obs_good_health",
+            "bio_obs_sleep_disturbance"
+          ],
+          "needs": [],
+          "protective": [
+            "bio_pro_good_health",
+            "bio_pro_sensory_strategies"
+          ],
+          "risks": [],
+          "planned": [
+            "bio_plan_sensory_plan"
+          ]
+        },
+        "psych": {
+          "observations": [
+            "psy_obs_hope_insight"
+          ],
+          "needs": [
+            "psy_need_empowerment",
+            "psy_need_coping_skills"
+          ],
+          "protective": [
+            "psy_pro_motivation",
+            "psy_pro_resilience"
+          ],
+          "risks": [
+            "psy_risk_withdrawal_isolation"
+          ],
+          "planned": []
+        },
+        "social": {
+          "observations": [],
+          "needs": [
+            "soc_need_community_belonging",
+            "soc_need_social_participation"
+          ],
+          "protective": [
+            "soc_pro_school_engagement",
+            "soc_pro_friends"
+          ],
+          "risks": [
+            "soc_risk_stigma"
+          ],
+          "planned": [
+            "soc_plan_school_meeting",
+            "soc_plan_followup"
+          ]
+        },
         "feedback": "By the third meeting Tavi's hope, motivation, resilience and existing sensory strategies (a quiet corner and a pause signal) are protective alongside good physical health, while lighter sleep is still noted and a sensory regulation plan continues. Psychologically, the concern is withdrawal and isolation rather than any diagnosis, so empowerment and coping skills are prioritised. Socially, friends and school engagement are real resources, but peer stigmatisation and the strain on Tavi's peer network make belonging, social participation, a school meeting and follow-up the focus."
       }
     }

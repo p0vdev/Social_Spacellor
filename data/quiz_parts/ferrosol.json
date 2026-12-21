@@ -19,7 +19,12 @@
       "category": "Intervention methods",
       "difficulty": "applied",
       "question": "A client says: 'I know the emberbrew is causing problems at home, but I'm not ready to change anything yet.' Using the stages-of-change model, which stage best describes this person?",
-      "options": ["Action", "Contemplation", "Preparation", "Maintenance"],
+      "options": [
+        "Action",
+        "Contemplation",
+        "Preparation",
+        "Maintenance"
+      ],
       "answer": 1,
       "explanation": "In the contemplation stage a person is aware of a problem and weighing reasons for and against change but is not yet committed to acting. Action and maintenance describe people already making or sustaining change, and preparation involves intending and planning concrete steps in the near future."
     },

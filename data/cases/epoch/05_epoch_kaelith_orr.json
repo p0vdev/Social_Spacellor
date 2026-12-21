@@ -60,8 +60,21 @@
       "Dry humour and warmth"
     ]
   },
-  "hidden": { "trust": 34, "needs": 30, "risk": 55, "motivation": 66, "resources": 50 },
-  "methods": ["individual counselling", "values clarification", "decision support", "reflective listening", "psychoeducation on stress and moral distress", "de-escalation and bridge-building"],
+  "hidden": {
+    "trust": 34,
+    "needs": 30,
+    "risk": 55,
+    "motivation": 66,
+    "resources": 50
+  },
+  "methods": [
+    "individual counselling",
+    "values clarification",
+    "decision support",
+    "reflective listening",
+    "psychoeducation on stress and moral distress",
+    "de-escalation and bridge-building"
+  ],
   "political": {
     "isLeader": true,
     "stakes": "The Unraveling Accord would regulate time-anomaly research and fund care for the time-displaced, while the Accelerationists want to harvest the Unraveling for commercial and military use. Kaelith's stance will decide whether Epoch regulates the Unraveling and cares for those displaced by it, or opens it for profit — and whether the city's tension calms or escalates."
@@ -72,10 +85,17 @@
       "visit": 1,
       "title": "First meeting: Three ledgers",
       "kind": "initial",
-      "durationMin": 60,
+      "durationMin": 30,
       "summary": "Kaelith Orr remembers three possible Epochs — one where the Accord holds, one stripped by harvest rigs, one bought with silence — and comes to think clearly before choosing a stance.",
       "requestMessage": "I have kept this appointment off the public ledger, as we agreed. I remember three futures for Epoch as clearly as I remember yesterday, and the Concord expects a decision from me soon. I need a room where no one wants my vote — only my thinking. — Archivist-Sovereign Kaelith Orr",
-      "requires": { "session": null, "flagsAll": [], "flagsAny": [], "notFlags": [], "minTrust": null, "maxTrust": null },
+      "requires": {
+        "session": null,
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
       "start": "n1",
       "nodes": {
         "n1": {
@@ -87,7 +107,13 @@
               "quality": "best",
               "score": 4,
               "method": "Containing the pressure and collaborative agenda-setting",
-              "effects": { "trust": 8, "needs": 5, "risk": -2, "motivation": 4, "tension": -2 },
+              "effects": {
+                "trust": 8,
+                "needs": 5,
+                "risk": -2,
+                "motivation": 4,
+                "tension": -2
+              },
               "feedback": "Slows the moment down, separates memory from choice and lets Kaelith define what she needs from counselling rather than receiving a recommendation. Lowering the sense of urgency also lowers public tension.",
               "next": "n2"
             },
@@ -96,7 +122,12 @@
               "quality": "good",
               "score": 3,
               "method": "Empathic reflection and exploring the felt sense",
-              "effects": { "trust": 6, "needs": 4, "motivation": 3, "tension": -1 },
+              "effects": {
+                "trust": 6,
+                "needs": 4,
+                "motivation": 3,
+                "tension": -1
+              },
               "feedback": "Acknowledges the strain of holding multiple possible futures and invites Kaelith to notice her own state.",
               "next": "n2"
             },
@@ -105,7 +136,12 @@
               "quality": "good",
               "score": 3,
               "method": "Role clarity and confidentiality frame",
-              "effects": { "trust": 5, "needs": 4, "motivation": 3, "tension": -1 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 3,
+                "tension": -1
+              },
               "feedback": "Clear, honest boundaries around confidentiality and advice build the safe space a leader under pressure needs.",
               "next": "n2"
             },
@@ -114,7 +150,12 @@
               "quality": "mixed",
               "score": 1,
               "method": "Premature prediction framing",
-              "effects": { "trust": 2, "needs": 0, "motivation": 1, "tension": 1 },
+              "effects": {
+                "trust": 2,
+                "needs": 0,
+                "motivation": 1,
+                "tension": 1
+              },
               "feedback": "Treating possible futures as probabilities may appeal to a strategist, but it short-circuits the values work Kaelith needs and heightens the sense that everything depends on her calculation.",
               "next": "n2"
             },
@@ -123,8 +164,16 @@
               "quality": "poor",
               "score": -2,
               "method": "Advising and pressing a position (non-recommended)",
-              "effects": { "trust": -5, "needs": -3, "motivation": -2, "risk": 2, "tension": 3 },
-              "setFlags": ["kaelith_pushed"],
+              "effects": {
+                "trust": -5,
+                "needs": -3,
+                "motivation": -2,
+                "risk": 2,
+                "tension": 3
+              },
+              "setFlags": [
+                "kaelith_pushed"
+              ],
               "feedback": "A counsellor who lobbies a political client is not counselling: it narrows Kaelith's own deliberation, confuses the relationship and heats up a decision that belongs to her and the Concord. If she feels pushed, she may perform compliance rather than think.",
               "next": "n2"
             }
@@ -139,8 +188,18 @@
               "quality": "best",
               "score": 5,
               "method": "Values clarification through legacy and self-confrontation questions",
-              "effects": { "trust": 8, "needs": 6, "risk": -2, "motivation": 5, "resources": 4, "ziki": 4, "tension": -2 },
-              "setFlags": ["kaelith_values_named"],
+              "effects": {
+                "trust": 8,
+                "needs": 6,
+                "risk": -2,
+                "motivation": 5,
+                "resources": 4,
+                "ziki": 4,
+                "tension": -2
+              },
+              "setFlags": [
+                "kaelith_values_named"
+              ],
               "feedback": "Values clarification is the heart of values-based decision support: asking what she would want her legacy to say helps Kaelith find her own ground without the counsellor supplying a position.",
               "next": "n3"
             },
@@ -149,7 +208,12 @@
               "quality": "good",
               "score": 4,
               "method": "Responsibilities mapping and role clarification",
-              "effects": { "trust": 5, "needs": 4, "motivation": 4, "tension": -1 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 4,
+                "tension": -1
+              },
               "feedback": "Helps Kaelith separate competing demands from her own responsibility, reducing the sense of being pulled in all directions.",
               "next": "n3"
             },
@@ -158,7 +222,12 @@
               "quality": "good",
               "score": 4,
               "method": "Perspective-taking question",
-              "effects": { "trust": 6, "needs": 5, "motivation": 4, "tension": -1 },
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "motivation": 4,
+                "tension": -1
+              },
               "feedback": "Bringing the most affected group into the values conversation without telling her what to conclude.",
               "next": "n3"
             },
@@ -167,7 +236,12 @@
               "quality": "good",
               "score": 3,
               "method": "Surfacing the client's own voice",
-              "effects": { "trust": 5, "needs": 4, "motivation": 4, "tension": -1 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 4,
+                "tension": -1
+              },
               "feedback": "Invites Kaelith to find her own position beneath the louder voices around her.",
               "next": "n3"
             },
@@ -176,7 +250,13 @@
               "quality": "mixed",
               "score": 0,
               "method": "Cost-benefit framing",
-              "effects": { "trust": 1, "needs": 0, "motivation": -1, "risk": 1, "tension": 1 },
+              "effects": {
+                "trust": 1,
+                "needs": 0,
+                "motivation": -1,
+                "risk": 1,
+                "tension": 1
+              },
               "feedback": "A tactical calculation can be useful later, but reducing a moral question to 'which costs less' skips the values work and may leave Kaelith feeling pushed toward expediency.",
               "next": "n3"
             }
@@ -191,8 +271,17 @@
               "quality": "best",
               "score": 4,
               "method": "Addressing leadership isolation and building a confidant plan",
-              "effects": { "trust": 6, "needs": 6, "risk": -3, "motivation": 4, "resources": 4, "tension": -1 },
-              "setFlags": ["kaelith_confidants"],
+              "effects": {
+                "trust": 6,
+                "needs": 6,
+                "risk": -3,
+                "motivation": 4,
+                "resources": 4,
+                "tension": -1
+              },
+              "setFlags": [
+                "kaelith_confidants"
+              ],
               "feedback": "Normalises the isolation of leadership, identifies an existing trustworthy relationship and supports Kaelith to build honest counsel without demanding it.",
               "next": "n4"
             },
@@ -201,7 +290,13 @@
               "quality": "good",
               "score": 4,
               "method": "Permission-giving and containment",
-              "effects": { "trust": 6, "needs": 5, "risk": -2, "motivation": 3, "tension": -1 },
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "risk": -2,
+                "motivation": 3,
+                "tension": -1
+              },
               "feedback": "Offers a confidential space where she can be a person rather than an office.",
               "next": "n4"
             },
@@ -210,7 +305,12 @@
               "quality": "good",
               "score": 3,
               "method": "Exploring relational wishes and support",
-              "effects": { "trust": 5, "needs": 4, "motivation": 3, "tension": -1 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 3,
+                "tension": -1
+              },
               "feedback": "Helps name the support she longs for and who might provide it.",
               "next": "n4"
             },
@@ -219,7 +319,13 @@
               "quality": "good",
               "score": 3,
               "method": "Psychoeducation on stress and body awareness",
-              "effects": { "trust": 5, "needs": 4, "risk": -2, "motivation": 3, "tension": -1 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "risk": -2,
+                "motivation": 3,
+                "tension": -1
+              },
               "feedback": "Attends to the physical toll of leadership pressure and opens practical rest and recovery support.",
               "next": "n4"
             },
@@ -228,7 +334,13 @@
               "quality": "poor",
               "score": -2,
               "method": "Reinforcing isolation (non-recommended)",
-              "effects": { "trust": -4, "needs": -3, "risk": 3, "motivation": -1, "tension": 2 },
+              "effects": {
+                "trust": -4,
+                "needs": -3,
+                "risk": 3,
+                "motivation": -1,
+                "tension": 2
+              },
               "feedback": "Isolating a leader under pressure is dangerous: it removes the truth-telling checks and pushes toward unilateral decisions that escalate public tension. The task is to widen her counsel, not shrink it.",
               "next": "n4"
             }
@@ -243,8 +355,17 @@
               "quality": "best",
               "score": 4,
               "method": "Decision-support contracting and pacing",
-              "effects": { "trust": 6, "needs": 6, "risk": -3, "motivation": 5, "resources": 4, "tension": -2 },
-              "setFlags": ["kaelith_slowed"],
+              "effects": {
+                "trust": 6,
+                "needs": 6,
+                "risk": -3,
+                "motivation": 5,
+                "resources": 4,
+                "tension": -2
+              },
+              "setFlags": [
+                "kaelith_slowed"
+              ],
               "feedback": "Contracts a structured, paced deliberation that separates memories from the choice and lowers the pressure around the vote.",
               "next": "end"
             },
@@ -253,7 +374,12 @@
               "quality": "good",
               "score": 3,
               "method": "Reflective preparation task",
-              "effects": { "trust": 5, "needs": 4, "motivation": 4, "tension": -1 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 4,
+                "tension": -1
+              },
               "feedback": "A simple written exercise helps Kaelith sort her own hopes and fears before the deliberation.",
               "next": "end"
             },
@@ -262,7 +388,13 @@
               "quality": "good",
               "score": 3,
               "method": "Stakeholder mapping and avoidance check",
-              "effects": { "trust": 5, "needs": 4, "motivation": 4, "resources": 2, "tension": -1 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 4,
+                "resources": 2,
+                "tension": -1
+              },
               "feedback": "Prepares a broader evidence-gathering process and notices avoided voices.",
               "next": "end"
             },
@@ -271,7 +403,12 @@
               "quality": "mixed",
               "score": 1,
               "method": "Speech drafting offer",
-              "effects": { "trust": 2, "needs": 1, "motivation": 2, "tension": 1 },
+              "effects": {
+                "trust": 2,
+                "needs": 1,
+                "motivation": 2,
+                "tension": 1
+              },
               "feedback": "Helpful craft, but a speech that keeps every side happy may postpone the honest stance Kaelith needs to find; a leader's counselling should guard her clarity, not polish ambiguity.",
               "next": "end"
             },
@@ -280,13 +417,23 @@
               "quality": "good",
               "score": 2,
               "method": "Rest and recovery support",
-              "effects": { "trust": 4, "needs": 4, "risk": -2, "motivation": 3, "tension": -1 },
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "risk": -2,
+                "motivation": 3,
+                "tension": -1
+              },
               "feedback": "Supports her depleted body and relational life between sessions.",
               "next": "end"
             }
           ]
         },
-        "end": { "end": true, "speaker": "leader", "text": "Kaelith pauses at the door. 'Three ledgers, and one pen,' she says. 'Next time, we open the Accord itself.'" }
+        "end": {
+          "end": true,
+          "speaker": "leader",
+          "text": "Kaelith pauses at the door. 'Three ledgers, and one pen,' she says. 'Next time, we open the Accord itself.'"
+        }
       },
       "outcomes": {
         "strong": "Kaelith leaves with a clearer sense of her own values, a confidant she might dare to tell the truth to, and a shared plan for a paced deliberation before the Concord votes. The three futures still sit with her, but she is no longer carrying all of them alone — and the heat around her decision has cooled a little.",
@@ -301,25 +448,57 @@
       },
       "documentation": {
         "bio": {
-          "observations": ["bio_obs_sleep_disturbance", "bio_obs_low_energy"],
-          "needs": ["bio_need_sleep_routine"],
-          "protective": ["bio_pro_good_health"],
-          "risks": ["bio_risk_self_neglect"],
-          "planned": ["bio_plan_sleep_hygiene"]
+          "observations": [
+            "bio_obs_sleep_disturbance",
+            "bio_obs_low_energy"
+          ],
+          "needs": [
+            "bio_need_sleep_routine"
+          ],
+          "protective": [
+            "bio_pro_good_health"
+          ],
+          "risks": [
+            "bio_risk_self_neglect"
+          ],
+          "planned": [
+            "bio_plan_sleep_hygiene"
+          ]
         },
         "psych": {
-          "observations": ["psy_obs_intrusive_memories", "psy_obs_anxiety_worry"],
-          "needs": ["psy_need_emotional_support"],
-          "protective": ["psy_pro_insight", "psy_pro_values"],
-          "risks": ["psy_risk_emotional_overwhelm"],
-          "planned": ["psy_plan_psychoeducation"]
+          "observations": [
+            "psy_obs_intrusive_memories",
+            "psy_obs_anxiety_worry"
+          ],
+          "needs": [
+            "psy_need_emotional_support"
+          ],
+          "protective": [
+            "psy_pro_insight",
+            "psy_pro_values"
+          ],
+          "risks": [
+            "psy_risk_emotional_overwhelm"
+          ],
+          "planned": [
+            "psy_plan_psychoeducation"
+          ]
         },
         "social": {
-          "observations": ["soc_obs_social_isolation", "soc_obs_work_study_stress"],
-          "needs": ["soc_need_network_building"],
-          "protective": ["soc_pro_meaningful_activity"],
+          "observations": [
+            "soc_obs_social_isolation",
+            "soc_obs_work_study_stress"
+          ],
+          "needs": [
+            "soc_need_network_building"
+          ],
+          "protective": [
+            "soc_pro_meaningful_activity"
+          ],
           "risks": [],
-          "planned": ["soc_plan_followup"]
+          "planned": [
+            "soc_plan_followup"
+          ]
         },
         "feedback": "The record documents little sleep and low energy, the vivid memories of possible futures as intrusive and anxiety-provoking experience, and Kaelith's insight and clear values as strengths. It notes social isolation and role pressure, the need to build a confiding network, and the planned sleep hygiene, emotional support, psychoeducation and follow-up without imposing any political position."
       }
@@ -329,10 +508,17 @@
       "visit": 2,
       "title": "Second meeting: The Unraveling Accord",
       "kind": "political",
-      "durationMin": 75,
+      "durationMin": 60,
       "summary": "A new slip wave has struck the Lower Clock District and the Accelerationists have issued an ultimatum; Kaelith weighs the Accord's terms and chooses the stance she will announce.",
       "requestMessage": "The Lower Clock District has had another slip wave — thirty people displaced from yesterday, or tomorrow, nobody can tell yet. First Speaker Lorn Sisk has given the Concord an ultimatum: open the Unraveling or he walks. The displaced are camped at the Archive steps. I need to think before I speak to the chamber. — Kaelith",
-      "requires": { "session": "s1", "flagsAll": [], "flagsAny": [], "notFlags": [], "minTrust": null, "maxTrust": null },
+      "requires": {
+        "session": "s1",
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
       "start": "n1",
       "nodes": {
         "n1": {
@@ -340,11 +526,19 @@
           "text": "Kaelith arrives with yesterday's protest notice in her hand. 'Thirty more people slipped in the Lower Clock District last night. Sisk stood on the Archive steps this morning and promised his followers that if the Concord meets, he will open the Unraveling under an \"Open Harvest Charter\" whether we vote or not. The displaced families have camped at the Archive gate. The chamber is a kettle with no lid.'",
           "textVariants": [
             {
-              "when": { "flagsAll": ["kaelith_pushed"] },
+              "when": {
+                "flagsAll": [
+                  "kaelith_pushed"
+                ]
+              },
               "text": "Kaelith arrives with a protest notice in her hand and a careful distance in her voice. 'Thirty more people slipped in the Lower Clock District last night. Sisk has promised to open the Unraveling under his own charter if the Concord votes. I asked you here for thinking, not for a verdict — last time I felt told what to choose. Can we keep this one mine? The chamber is a kettle with no lid.'"
             },
             {
-              "when": { "flagsAll": ["kaelith_slowed"] },
+              "when": {
+                "flagsAll": [
+                  "kaelith_slowed"
+                ]
+              },
               "text": "Kaelith arrives with a protest notice in her hand. 'Thirty more people slipped in the Lower Clock District last night. Sisk has promised to open the Unraveling under his own charter if the Concord votes. The chamber is a kettle with no lid — and I keep hearing your voice saying we prepared for exactly this: slowly, not in panic.'"
             }
           ],
@@ -354,7 +548,13 @@
               "quality": "best",
               "score": 4,
               "method": "De-escalation, pacing and separating urgent needs from the vote",
-              "effects": { "trust": 6, "needs": 5, "risk": -2, "motivation": 4, "tension": -3 },
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "risk": -2,
+                "motivation": 4,
+                "tension": -3
+              },
               "feedback": "Lowering arousal first makes deliberation possible, and separating immediate care from the political decision keeps either from contaminating the other. Calm pacing lowers the temperature around the vote.",
               "next": "n2"
             },
@@ -363,7 +563,12 @@
               "quality": "good",
               "score": 3,
               "method": "Reflecting feeling and reviewing action taken",
-              "effects": { "trust": 5, "needs": 4, "motivation": 3, "tension": -2 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 3,
+                "tension": -2
+              },
               "feedback": "Acknowledges the double pressure and recognises Kaelith's agency and whatever immediate steps she has already taken.",
               "next": "n2"
             },
@@ -372,7 +577,13 @@
               "quality": "good",
               "score": 3,
               "method": "Practical triage of immediate welfare needs",
-              "effects": { "trust": 5, "needs": 5, "risk": -1, "motivation": 4, "tension": -2 },
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "risk": -1,
+                "motivation": 4,
+                "tension": -2
+              },
               "feedback": "Keeps the people most affected at the centre and separates their urgent care from the political fight.",
               "next": "n2"
             },
@@ -381,7 +592,12 @@
               "quality": "good",
               "score": 2,
               "method": "Consequence-mapping question",
-              "effects": { "trust": 4, "needs": 4, "motivation": 3, "tension": -1 },
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "motivation": 3,
+                "tension": -1
+              },
               "feedback": "Uses perspective-taking about timing to help Kaelith weigh urgency against deliberation.",
               "next": "n2"
             },
@@ -390,7 +606,13 @@
               "quality": "mixed",
               "score": 0,
               "method": "Escalatory security framing",
-              "effects": { "trust": 0, "needs": 0, "motivation": 2, "risk": 2, "tension": 4 },
+              "effects": {
+                "trust": 0,
+                "needs": 0,
+                "motivation": 2,
+                "risk": 2,
+                "tension": 4
+              },
               "feedback": "Meeting an ultimatum with stewards might feel decisive, but it raises tension, risks confrontation with the displaced camp and narrows the options later; de-escalation first serves the decision better.",
               "next": "n2"
             }
@@ -401,7 +623,11 @@
           "text": "Kaelith spreads the draft Accord across the table. 'Read it with me. Research on the Unraveling only under licence. A care compact: anchor houses, records reform, a fund for the time-displaced. An oversight board with displaced representatives. Yune Sabal wrote the care clauses. Sisk calls them a chain on progress. The Accelerationists want the Unraveling open for commercial and military use — and they have money, followers and a talent for making regulation look like fear.'",
           "textVariants": [
             {
-              "when": { "flagsAll": ["kaelith_values_named"] },
+              "when": {
+                "flagsAll": [
+                  "kaelith_values_named"
+                ]
+              },
               "text": "Kaelith spreads the draft Accord across the table. 'Research only under licence, a care compact for the time-displaced, an oversight board with displaced representatives. Sisk calls it a chain on progress. Read it with me — and remind me what I said I wanted the ledger to remember.'"
             }
           ],
@@ -411,7 +637,14 @@
               "quality": "best",
               "score": 5,
               "method": "Deliberative clause-by-clause analysis and stakeholder check",
-              "effects": { "trust": 7, "needs": 6, "risk": -2, "motivation": 5, "resources": 4, "tension": -3 },
+              "effects": {
+                "trust": 7,
+                "needs": 6,
+                "risk": -2,
+                "motivation": 5,
+                "resources": 4,
+                "tension": -3
+              },
               "feedback": "Moves beyond slogans to the actual content of the Accord, helping Kaelith identify her non-negotiables and the voices still missing; careful analysis lowers the temperature of the debate.",
               "next": "n3"
             },
@@ -420,7 +653,12 @@
               "quality": "good",
               "score": 4,
               "method": "Bringing affected voices into the deliberation",
-              "effects": { "trust": 6, "needs": 5, "motivation": 4, "tension": -2 },
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "motivation": 4,
+                "tension": -2
+              },
               "feedback": "Directly includes the people the Accord is meant to protect, which is both a democratic and a grounding step.",
               "next": "n3"
             },
@@ -429,7 +667,13 @@
               "quality": "good",
               "score": 4,
               "method": "Strengthening the regulatory design (policy option analysis)",
-              "effects": { "trust": 6, "needs": 5, "motivation": 4, "resources": 3, "tension": -2 },
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "motivation": 4,
+                "resources": 3,
+                "tension": -2
+              },
               "feedback": "Helps Kaelith see where the Accord can be made credible rather than merely passable, which could win wavering Concord members.",
               "next": "n3"
             },
@@ -438,7 +682,12 @@
               "quality": "good",
               "score": 3,
               "method": "Consequence analysis from multiple perspectives",
-              "effects": { "trust": 5, "needs": 4, "motivation": 4, "tension": -1 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 4,
+                "tension": -1
+              },
               "feedback": "Puts both the progress arguments and the harm evidence on the table without telling Kaelith which weighs more.",
               "next": "n3"
             },
@@ -447,7 +696,13 @@
               "quality": "mixed",
               "score": 1,
               "method": "Compromise exploring at the expense of the care compact",
-              "effects": { "trust": 1, "needs": -1, "motivation": 2, "risk": 1, "tension": -1 },
+              "effects": {
+                "trust": 1,
+                "needs": -1,
+                "motivation": 2,
+                "risk": 1,
+                "tension": -1
+              },
               "feedback": "Testing what Sisk might accept is legitimate, but delaying the care compact to buy his signature would leave the time-displaced paying the price of peace — a trade-off Kaelith should make consciously, not by drift.",
               "next": "n3"
             }
@@ -458,11 +713,19 @@
           "text": "Kaelith is quiet for a long moment. 'Then it comes to this. The chamber sits tomorrow. I can sign the Accord as it stands and dare Sisk to walk. I can declare support and take care-first amendments to the floor. I can delay the vote and talk to Sisk. Or I can open the Unraveling and let the market do what markets do. I have seen all four futures. Tell me how to weigh them — not what to choose.'",
           "textVariants": [
             {
-              "when": { "flagsAll": ["kaelith_pushed"] },
+              "when": {
+                "flagsAll": [
+                  "kaelith_pushed"
+                ]
+              },
               "text": "Kaelith is quiet for a long moment. 'Then it comes to this. The chamber sits tomorrow: sign the Accord as it stands, take care-first amendments to the floor, delay and talk to Sisk, or open the Unraveling to the market. I have seen all four futures. Last time you told me to sign. I am asking you to help me weigh them this time — not to choose for me.'"
             },
             {
-              "when": { "flagsAll": ["kaelith_values_named"] },
+              "when": {
+                "flagsAll": [
+                  "kaelith_values_named"
+                ]
+              },
               "text": "Kaelith is quiet for a long moment. 'Then it comes to this. The chamber sits tomorrow: sign the Accord as it stands, take care-first amendments to the floor, delay and talk to Sisk, or open the Unraveling to the market. We have looked at the clauses and what I wanted the ledger to remember. Now help me weigh the futures — not what to choose.'"
             }
           ],
@@ -472,9 +735,22 @@
               "quality": "best",
               "score": 5,
               "method": "Stance formulation and values-congruent decision support",
-              "effects": { "trust": 6, "needs": 6, "risk": -2, "motivation": 5, "resources": 5, "reputation": 4, "tension": -8, "ziki": 10 },
-              "setFlags": ["kaelith_signed_accord"],
-              "globalFlags": ["epoch_unraveling_accord"],
+              "effects": {
+                "trust": 6,
+                "needs": 6,
+                "risk": -2,
+                "motivation": 5,
+                "resources": 5,
+                "reputation": 4,
+                "tension": -8,
+                "ziki": 10
+              },
+              "setFlags": [
+                "kaelith_signed_accord"
+              ],
+              "globalFlags": [
+                "epoch_unraveling_accord"
+              ],
               "feedback": "This is the constructive path: Kaelith chooses a regulated Unraveling with a funded care compact, consistent with the archival duty of care. Tension falls because the public sees the Concord hold firm and care for the displaced; the Accelerationists threaten a breakaway but lose the moral high ground.",
               "next": "n4"
             },
@@ -483,9 +759,22 @@
               "quality": "good",
               "score": 4,
               "method": "Deliberative option refinement",
-              "effects": { "trust": 5, "needs": 5, "risk": -1, "motivation": 4, "resources": 3, "reputation": 3, "tension": -5, "ziki": 8 },
-              "setFlags": ["kaelith_amended_accord"],
-              "globalFlags": ["epoch_unraveling_accord"],
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "risk": -1,
+                "motivation": 4,
+                "resources": 3,
+                "reputation": 3,
+                "tension": -5,
+                "ziki": 8
+              },
+              "setFlags": [
+                "kaelith_amended_accord"
+              ],
+              "globalFlags": [
+                "epoch_unraveling_accord"
+              ],
               "feedback": "Also constructive: it commits to the Accord's protective core while strengthening participation and oversight. Amendment takes longer than signing as it stands, so tension falls a little less, but it may bring wavering Concord members on board.",
               "next": "n4"
             },
@@ -494,8 +783,17 @@
               "quality": "mixed",
               "score": 1,
               "method": "Conciliatory delay",
-              "effects": { "trust": 0, "needs": -1, "risk": 1, "motivation": -2, "resources": 1, "tension": -3 },
-              "setFlags": ["kaelith_delayed_vote"],
+              "effects": {
+                "trust": 0,
+                "needs": -1,
+                "risk": 1,
+                "motivation": -2,
+                "resources": 1,
+                "tension": -3
+              },
+              "setFlags": [
+                "kaelith_delayed_vote"
+              ],
               "feedback": "Delay lowers the immediate heat, but it leaves the displaced families without the care compact and gives the Accelerationists time to license pilots; it postpones rather than resolves the choice.",
               "next": "n4"
             },
@@ -504,8 +802,18 @@
               "quality": "harmful",
               "score": -4,
               "method": "Yielding to the Accelerationists (harmful)",
-              "effects": { "trust": -6, "needs": -6, "risk": 4, "motivation": -4, "resources": 2, "reputation": -5, "tension": 6 },
-              "setFlags": ["kaelith_opened_unraveling"],
+              "effects": {
+                "trust": -6,
+                "needs": -6,
+                "risk": 4,
+                "motivation": -4,
+                "resources": 2,
+                "reputation": -5,
+                "tension": 6
+              },
+              "setFlags": [
+                "kaelith_opened_unraveling"
+              ],
               "feedback": "Opening the Unraveling for harvest without oversight is exactly what the memories warned against: more slips, exploitation of the displaced and public protest. Tension rises rather than falls because the streets and the Archive answer.",
               "next": "n4"
             }
@@ -516,11 +824,19 @@
           "text": "Kaelith looks up from the draft. 'The chamber waits for my word, and the city waits for the chamber. Whatever I say tomorrow will be heard on both sides of the gate. How should I carry this into the chamber?'",
           "textVariants": [
             {
-              "when": { "flagsAll": ["kaelith_delayed_vote"] },
+              "when": {
+                "flagsAll": [
+                  "kaelith_delayed_vote"
+                ]
+              },
               "text": "Kaelith folds the draft Accord. 'If I delay, the chamber will read it as hesitation — or as a door left open for Sisk. However I say it tomorrow, the city will hear it on both sides of the gate. How should I carry this into the chamber?'"
             },
             {
-              "when": { "flagsAll": ["kaelith_opened_unraveling"] },
+              "when": {
+                "flagsAll": [
+                  "kaelith_opened_unraveling"
+                ]
+              },
               "text": "Kaelith does not look up from the draft. 'If I open the Unraveling, the Archive steps will not be quiet tonight. However I say it tomorrow, the city will hear it on both sides of the gate. How should I carry this into the chamber?'"
             }
           ],
@@ -530,8 +846,21 @@
               "quality": "best",
               "score": 4,
               "method": "Bridge-building, inclusion and de-escalation",
-              "effects": { "trust": 5, "needs": 5, "risk": -2, "motivation": 4, "resources": 4, "reputation": 3, "tension": -4, "ziki": 6 },
-              "when": { "globalFlagsAll": ["epoch_unraveling_accord"] },
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "risk": -2,
+                "motivation": 4,
+                "resources": 4,
+                "reputation": 3,
+                "tension": -4,
+                "ziki": 6
+              },
+              "when": {
+                "globalFlagsAll": [
+                  "epoch_unraveling_accord"
+                ]
+              },
               "feedback": "Putting a person the decision protects beside the Sovereign makes the stakes visible and gives the Accord legitimacy; offering Sisk a seat on oversight while keeping the rules firm de-escalates without capitulating.",
               "next": "end"
             },
@@ -540,7 +869,16 @@
               "quality": "good",
               "score": 4,
               "method": "Transparency and implementation commitment",
-              "effects": { "trust": 4, "needs": 4, "risk": -1, "motivation": 3, "resources": 4, "reputation": 2, "tension": -2, "ziki": 5 },
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "risk": -1,
+                "motivation": 3,
+                "resources": 4,
+                "reputation": 2,
+                "tension": -2,
+                "ziki": 5
+              },
               "feedback": "Concrete commitments and transparency reduce rumours and show the city that a decision has consequences beyond the speech.",
               "next": "end"
             },
@@ -549,7 +887,16 @@
               "quality": "good",
               "score": 3,
               "method": "Offering participation to opponents (conflict transformation)",
-              "effects": { "trust": 3, "needs": 3, "risk": -1, "motivation": 2, "resources": 2, "reputation": 2, "tension": -3, "ziki": 4 },
+              "effects": {
+                "trust": 3,
+                "needs": 3,
+                "risk": -1,
+                "motivation": 2,
+                "resources": 2,
+                "reputation": 2,
+                "tension": -3,
+                "ziki": 4
+              },
               "feedback": "Including opponents in implementation can turn a walkout into a negotiation, provided the protective core of the decision is not traded away.",
               "next": "end"
             },
@@ -558,7 +905,13 @@
               "quality": "mixed",
               "score": 0,
               "method": "Avoiding ownership of the decision",
-              "effects": { "trust": -2, "needs": -1, "motivation": -1, "reputation": -1, "tension": 1 },
+              "effects": {
+                "trust": -2,
+                "needs": -1,
+                "motivation": -1,
+                "reputation": -1,
+                "tension": 1
+              },
               "feedback": "A leader who hides behind whips when the city is anxious leaves a vacuum that rumours and Sisk's storytellers fill; clarity would serve better.",
               "next": "end"
             },
@@ -567,13 +920,24 @@
               "quality": "poor",
               "score": -2,
               "method": "Confrontational escalation (non-recommended)",
-              "effects": { "trust": -4, "needs": -2, "risk": 3, "motivation": -1, "reputation": -3, "tension": 5 },
+              "effects": {
+                "trust": -4,
+                "needs": -2,
+                "risk": 3,
+                "motivation": -1,
+                "reputation": -3,
+                "tension": 5
+              },
               "feedback": "Public threats escalate the standoff, make Sisk a martyr and narrow the room for negotiation; firm rules can be stated without turning a political opponent into an enemy of the state.",
               "next": "end"
             }
           ]
         },
-        "end": { "end": true, "speaker": "narrator", "text": "Kaelith rolls the Accord into her sleeve. Outside, the bells of the Archive mark the hour — and the city waits to hear what she will say in the chamber." }
+        "end": {
+          "end": true,
+          "speaker": "narrator",
+          "text": "Kaelith rolls the Accord into her sleeve. Outside, the bells of the Archive mark the hour — and the city waits to hear what she will say in the chamber."
+        }
       },
       "outcomes": {
         "strong": "Kaelith enters the chamber with a stance she can defend. If she signs or amends the Accord, the care compact becomes law, the Unraveling is placed under licence and oversight, and the city exhales a little: the displaced have a fund and a voice, and Sisk's ultimatum loses its edge. Tension falls, though the Accelerationists have not finished fighting.",
@@ -588,25 +952,52 @@
       },
       "documentation": {
         "bio": {
-          "observations": ["bio_obs_sleep_disturbance", "bio_obs_low_energy"],
-          "needs": ["bio_need_sleep_routine"],
+          "observations": [
+            "bio_obs_sleep_disturbance",
+            "bio_obs_low_energy"
+          ],
+          "needs": [
+            "bio_need_sleep_routine"
+          ],
           "protective": [],
-          "risks": ["bio_risk_self_neglect"],
-          "planned": ["bio_plan_sleep_hygiene"]
+          "risks": [
+            "bio_risk_self_neglect"
+          ],
+          "planned": [
+            "bio_plan_sleep_hygiene"
+          ]
         },
         "psych": {
-          "observations": ["psy_obs_anxiety_worry"],
-          "needs": ["psy_need_empowerment"],
-          "protective": ["psy_pro_values", "psy_pro_insight"],
-          "risks": ["psy_risk_emotional_overwhelm"],
-          "planned": ["psy_plan_empowerment_plan"]
+          "observations": [
+            "psy_obs_anxiety_worry"
+          ],
+          "needs": [
+            "psy_need_empowerment"
+          ],
+          "protective": [
+            "psy_pro_values",
+            "psy_pro_insight"
+          ],
+          "risks": [
+            "psy_risk_emotional_overwhelm"
+          ],
+          "planned": [
+            "psy_plan_empowerment_plan"
+          ]
         },
         "social": {
-          "observations": ["soc_obs_work_study_stress", "soc_obs_legal_pressure"],
+          "observations": [
+            "soc_obs_work_study_stress",
+            "soc_obs_legal_pressure"
+          ],
           "needs": [],
-          "protective": ["soc_pro_meaningful_activity"],
+          "protective": [
+            "soc_pro_meaningful_activity"
+          ],
           "risks": [],
-          "planned": ["soc_plan_followup"]
+          "planned": [
+            "soc_plan_followup"
+          ]
         },
         "feedback": "In this political session the record documents the pressure on Kaelith — broken sleep, low energy, anxiety and risk of emotional overwhelm — alongside her values and insight as decision-making resources. It notes role stress and institutional pressure from the ultimatum, her sense of meaningful work, the empowerment plan and follow-up, while keeping the political deliberation itself out of the clinical narrative."
       }
@@ -616,10 +1007,17 @@
       "visit": 3,
       "title": "Third meeting: What the archive remembers",
       "kind": "political",
-      "durationMin": 75,
+      "durationMin": 60,
       "summary": "After the chamber's decision, Kaelith and the counsellor reckon with its consequences: the care compact in practice, oversight of the Unraveling, and whether Epoch's tensions calm or harden.",
       "requestMessage": "The chamber has spoken, or failed to. Either way, the city is watching what I do next — and the first anchor house is meant to open within the month. One more hour of clear thinking, before the next session of the Concord. — Kaelith",
-      "requires": { "session": "s2", "flagsAll": [], "flagsAny": [], "notFlags": [], "minTrust": null, "maxTrust": null },
+      "requires": {
+        "session": "s2",
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
       "start": "n1",
       "nodes": {
         "n1": {
@@ -627,19 +1025,35 @@
           "text": "Kaelith's residence is quiet, but the city outside is not. 'The Concord has met,' she says. 'The streets are still loud, the Archive gate still has its camp, and Sisk is on every balcony that will have him. The first anchor house is meant to open within the month. The Accord is not a speech anymore — it is a budget line, a licence, a family with nowhere to sleep tonight. Tell me: how do we make sure it holds?'",
           "textVariants": [
             {
-              "when": { "flagsAll": ["kaelith_opened_unraveling"] },
+              "when": {
+                "flagsAll": [
+                  "kaelith_opened_unraveling"
+                ]
+              },
               "text": "Kaelith stands at the window. 'I opened the Unraveling,' she says flatly. 'The first harvest rigs lit up the sky last night, and the Lower Clock District had another slip wave by morning. Sisk is toasting his charter. The displaced are back at the Archive gate with nowhere else to go. The Accord is off the table — and I have to live in the Epoch I chose. What now?'"
             },
             {
-              "when": { "flagsAll": ["kaelith_delayed_vote"] },
+              "when": {
+                "flagsAll": [
+                  "kaelith_delayed_vote"
+                ]
+              },
               "text": "Kaelith stands at the window. 'I delayed the vote,' she says. 'Sisk used the week to license two pilot rigs, and the camp at the Archive steps has doubled. The Accord is still draft paper. The Concord is losing patience with me, and the displaced are losing patience with all of us. What now?'"
             },
             {
-              "when": { "flagsAll": ["kaelith_amended_accord"] },
+              "when": {
+                "flagsAll": [
+                  "kaelith_amended_accord"
+                ]
+              },
               "text": "Kaelith is tired but steady. 'The Concord passed the Accord with the care-first amendments,' she says. 'Displaced delegates sit on the oversight board from day one. Sisk is challenging the licence rules in the courts and calling it a brake on progress, but the first anchor house is already being fitted. How do we make sure it holds?'"
             },
             {
-              "when": { "flagsAll": ["kaelith_signed_accord"] },
+              "when": {
+                "flagsAll": [
+                  "kaelith_signed_accord"
+                ]
+              },
               "text": "Kaelith is tired but steady. 'The Accord passed,' she says. 'Research is licensed, the care compact is funded, and Sisk walked out of the chamber promising to fight it at every gate. The first anchor house opens within the month. How do we make sure it holds?'"
             }
           ],
@@ -649,7 +1063,14 @@
               "quality": "best",
               "score": 4,
               "method": "Stocktake and priority setting",
-              "effects": { "trust": 6, "needs": 6, "risk": -2, "motivation": 5, "resources": 3, "tension": -2 },
+              "effects": {
+                "trust": 6,
+                "needs": 6,
+                "risk": -2,
+                "motivation": 5,
+                "resources": 3,
+                "tension": -2
+              },
               "feedback": "Grounds Kaelith in what is real right now — neither catastrophe nor triumph — and lets her name her own priorities.",
               "next": "n2"
             },
@@ -658,8 +1079,19 @@
               "quality": "best",
               "score": 4,
               "method": "Continuity of support and checking sustainability",
-              "effects": { "trust": 5, "needs": 5, "risk": -2, "motivation": 4, "resources": 3, "tension": -2 },
-              "when": { "flagsAll": ["kaelith_confidants"] },
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "risk": -2,
+                "motivation": 4,
+                "resources": 3,
+                "tension": -2
+              },
+              "when": {
+                "flagsAll": [
+                  "kaelith_confidants"
+                ]
+              },
               "feedback": "Returns to the support plan Kaelith made in the first session; protecting her own capacity is a precondition for protecting the city.",
               "next": "n2"
             },
@@ -668,7 +1100,12 @@
               "quality": "good",
               "score": 3,
               "method": "Goal-setting and outcome visualisation",
-              "effects": { "trust": 5, "needs": 4, "motivation": 4, "tension": -1 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 4,
+                "tension": -1
+              },
               "feedback": "Shifts attention from the politics of the vote to the concrete outcomes that matter.",
               "next": "n2"
             },
@@ -677,7 +1114,12 @@
               "quality": "good",
               "score": 3,
               "method": "Bringing the affected people into the frame",
-              "effects": { "trust": 5, "needs": 5, "motivation": 4, "tension": -1 },
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "motivation": 4,
+                "tension": -1
+              },
               "feedback": "Keeps the human faces of the policy visible, which supports values-congruent follow-through.",
               "next": "n2"
             },
@@ -686,7 +1128,13 @@
               "quality": "mixed",
               "score": 0,
               "method": "Continuing the political fight",
-              "effects": { "trust": 1, "needs": 0, "motivation": 2, "risk": 2, "tension": 3 },
+              "effects": {
+                "trust": 1,
+                "needs": 0,
+                "motivation": 2,
+                "risk": 2,
+                "tension": 3
+              },
               "feedback": "Winning the argument may matter to the Concord, but a counsellor's focus is Kaelith's capacity to govern and the welfare stakes; more rallies raise the temperature instead of lowering it.",
               "next": "n2"
             }
@@ -697,11 +1145,19 @@
           "text": "Kaelith lowers herself into a chair. 'The care compact is either law or it is not. Either way, I have to fight for it now — in the budget, in the licence conditions, on the oversight board. Sisk's lawyers are already calling the care clauses unconstitutional charity. And the first anchor house opens within the month.'",
           "textVariants": [
             {
-              "when": { "flagsAll": ["kaelith_delayed_vote"] },
+              "when": {
+                "flagsAll": [
+                  "kaelith_delayed_vote"
+                ]
+              },
               "text": "Kaelith rubs her temples. 'There is no care compact yet. If I bring the Accord back to the floor now, Sisk's lawyers will fight every clause, and half the Concord is furious that I hesitated. And the first anchor house has no funding line.'"
             },
             {
-              "when": { "flagsAll": ["kaelith_opened_unraveling"] },
+              "when": {
+                "flagsAll": [
+                  "kaelith_opened_unraveling"
+                ]
+              },
               "text": "Kaelith's voice is flat. 'There is no care compact. There is a harvest charter and a fund Sisk controls. If I table the Accord now, I am asking the chamber to undo my own signature. And the families at the gate are sleeping in the rain.'"
             }
           ],
@@ -711,9 +1167,24 @@
               "quality": "best",
               "score": 5,
               "method": "Implementation safeguarding of the care compact",
-              "effects": { "trust": 6, "needs": 6, "risk": -3, "motivation": 5, "resources": 5, "reputation": 3, "tension": -5, "ziki": 8 },
-              "setFlags": ["kaelith_care_compact_held"],
-              "when": { "globalFlagsAll": ["epoch_unraveling_accord"] },
+              "effects": {
+                "trust": 6,
+                "needs": 6,
+                "risk": -3,
+                "motivation": 5,
+                "resources": 5,
+                "reputation": 3,
+                "tension": -5,
+                "ziki": 8
+              },
+              "setFlags": [
+                "kaelith_care_compact_held"
+              ],
+              "when": {
+                "globalFlagsAll": [
+                  "epoch_unraveling_accord"
+                ]
+              },
               "feedback": "Builds on the Accord she achieved: defending the budget line, naming concrete deliverables and seating displaced representatives turns a legal victory into lived care, which lowers public tension.",
               "next": "n3"
             },
@@ -722,9 +1193,22 @@
               "quality": "best",
               "score": 4,
               "method": "Legislative follow-through and re-tabling",
-              "effects": { "trust": 6, "needs": 5, "risk": -2, "motivation": 5, "resources": 4, "reputation": 2, "tension": -3, "ziki": 6 },
-              "setFlags": ["kaelith_care_compact_held"],
-              "globalFlags": ["epoch_unraveling_accord"],
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "risk": -2,
+                "motivation": 5,
+                "resources": 4,
+                "reputation": 2,
+                "tension": -3,
+                "ziki": 6
+              },
+              "setFlags": [
+                "kaelith_care_compact_held"
+              ],
+              "globalFlags": [
+                "epoch_unraveling_accord"
+              ],
               "feedback": "The same constructive commitment whichever path was taken: the care compact and regulated research go on the agenda and stay there until funded, which is what steadies the city.",
               "next": "n3"
             },
@@ -733,8 +1217,18 @@
               "quality": "good",
               "score": 4,
               "method": "Testimony-based advocacy and participation",
-              "effects": { "trust": 5, "needs": 5, "risk": -1, "motivation": 4, "resources": 3, "reputation": 2, "tension": -2 },
-              "setFlags": ["kaelith_care_compact_held"],
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "risk": -1,
+                "motivation": 4,
+                "resources": 3,
+                "reputation": 2,
+                "tension": -2
+              },
+              "setFlags": [
+                "kaelith_care_compact_held"
+              ],
               "feedback": "Involving affected people directly in budget scrutiny is both empowering and persuasive; it makes the cost of delay concrete.",
               "next": "n3"
             },
@@ -743,7 +1237,15 @@
               "quality": "good",
               "score": 3,
               "method": "Practical financial brokerage and transparency",
-              "effects": { "trust": 4, "needs": 4, "risk": -1, "motivation": 3, "resources": 4, "reputation": 1, "tension": -2 },
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "risk": -1,
+                "motivation": 3,
+                "resources": 4,
+                "reputation": 1,
+                "tension": -2
+              },
               "feedback": "A practical stopgap that keeps the first house moving while accountability is maintained.",
               "next": "n3"
             },
@@ -752,7 +1254,13 @@
               "quality": "mixed",
               "score": 0,
               "method": "Postponing the care compact",
-              "effects": { "trust": -1, "needs": -2, "risk": 2, "motivation": -2, "tension": 1 },
+              "effects": {
+                "trust": -1,
+                "needs": -2,
+                "risk": 2,
+                "motivation": -2,
+                "tension": 1
+              },
               "feedback": "Waiting may feel prudent, but every week without care deepens displacement and increases pressure on the camp at the Archive steps; delaying care is not neutral.",
               "next": "n3"
             }
@@ -763,15 +1271,27 @@
           "text": "Kaelith straightens. 'Then there is the Unraveling itself: the licence regime, the oversight board, the researchers who want to study it and the Accelerationists who want to sell it. Whatever happened in the chamber, this is where the future of time research will be decided.'",
           "textVariants": [
             {
-              "when": { "flagsAll": ["kaelith_opened_unraveling"] },
+              "when": {
+                "flagsAll": [
+                  "kaelith_opened_unraveling"
+                ]
+              },
               "text": "Kaelith straightens. 'And then there is the Unraveling I opened: harvest rigs under a charter I signed. I can still regulate what I opened — licences, oversight, a safety code — or order a shutdown the Accelerationists will fight in the streets and the courts.'"
             },
             {
-              "when": { "flagsAll": ["kaelith_amended_accord"] },
+              "when": {
+                "flagsAll": [
+                  "kaelith_amended_accord"
+                ]
+              },
               "text": "Kaelith straightens. 'Then there is the Unraveling itself: the licence regime with the care-first amendments, the oversight board that now has displaced representatives, and the researchers already applying for permits. This is where the future of time research will be decided.'"
             },
             {
-              "when": { "flagsAll": ["kaelith_signed_accord"] },
+              "when": {
+                "flagsAll": [
+                  "kaelith_signed_accord"
+                ]
+              },
               "text": "Kaelith straightens. 'Then there is the Unraveling itself: the licence regime, the oversight board, the researchers already applying for permits and Sisk's lawyers looking for loopholes. This is where the future of time research will be decided.'"
             }
           ],
@@ -781,9 +1301,24 @@
               "quality": "best",
               "score": 4,
               "method": "Institutionalising oversight and transparency",
-              "effects": { "trust": 5, "needs": 5, "risk": -2, "motivation": 4, "resources": 4, "reputation": 3, "tension": -3, "ziki": 5 },
-              "setFlags": ["kaelith_oversight_public"],
-              "when": { "flagsAll": ["kaelith_signed_accord"] },
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "risk": -2,
+                "motivation": 4,
+                "resources": 4,
+                "reputation": 3,
+                "tension": -3,
+                "ziki": 5
+              },
+              "setFlags": [
+                "kaelith_oversight_public"
+              ],
+              "when": {
+                "flagsAll": [
+                  "kaelith_signed_accord"
+                ]
+              },
               "feedback": "Secures the Accord's credibility before commercial and military interests can hollow it out; public minutes and early displaced representation are the teeth of the licence regime.",
               "next": "n4"
             },
@@ -792,8 +1327,19 @@
               "quality": "best",
               "score": 5,
               "method": "Regulatory design and public accountability",
-              "effects": { "trust": 6, "needs": 5, "risk": -3, "motivation": 5, "resources": 5, "reputation": 3, "tension": -4, "ziki": 7 },
-              "setFlags": ["kaelith_oversight_public"],
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "risk": -3,
+                "motivation": 5,
+                "resources": 5,
+                "reputation": 3,
+                "tension": -4,
+                "ziki": 7
+              },
+              "setFlags": [
+                "kaelith_oversight_public"
+              ],
               "feedback": "Concrete, credible regulation reduces both the harm of unfettered harvest and the public fear that drives tension; publishing reports and compensating harm builds legitimacy.",
               "next": "n4"
             },
@@ -802,7 +1348,16 @@
               "quality": "good",
               "score": 4,
               "method": "Regulated pilot as a compromise on research",
-              "effects": { "trust": 5, "needs": 5, "risk": -2, "motivation": 4, "resources": 4, "reputation": 2, "tension": -3, "ziki": 5 },
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "risk": -2,
+                "motivation": 4,
+                "resources": 4,
+                "reputation": 2,
+                "tension": -3,
+                "ziki": 5
+              },
               "feedback": "A credible middle path when a full board is not yet in place: it tests the technology under rules rather than either banning or opening it wholesale.",
               "next": "n4"
             },
@@ -811,7 +1366,15 @@
               "quality": "good",
               "score": 3,
               "method": "Public knowledge and archival accountability",
-              "effects": { "trust": 4, "needs": 4, "risk": -1, "motivation": 4, "resources": 3, "reputation": 2, "tension": -2 },
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "risk": -1,
+                "motivation": 4,
+                "resources": 3,
+                "reputation": 2,
+                "tension": -2
+              },
               "feedback": "Transparency through the archive reduces the asymmetry of information that lets fear and rumour drive policy.",
               "next": "n4"
             },
@@ -820,8 +1383,18 @@
               "quality": "harmful",
               "score": -4,
               "method": "Coercive shutdown (harmful)",
-              "effects": { "trust": -6, "needs": -4, "risk": 4, "motivation": -3, "resources": -2, "reputation": -4, "tension": 6 },
-              "setFlags": ["kaelith_forced_shutdown"],
+              "effects": {
+                "trust": -6,
+                "needs": -4,
+                "risk": 4,
+                "motivation": -3,
+                "resources": -2,
+                "reputation": -4,
+                "tension": 6
+              },
+              "setFlags": [
+                "kaelith_forced_shutdown"
+              ],
               "feedback": "Force escalates the conflict, invites resistance and reprisals and violates the very accountability the Accord would stand for; it sharply raises public tension. Legitimate oversight is the alternative even when the labs are provocative.",
               "next": "n4"
             }
@@ -832,11 +1405,19 @@
           "text": "Kaelith gathers her cloak. 'The next session of the Concord opens on Monday. The first anchor house is meant to open its doors the day before. What do I leave the city with?'",
           "textVariants": [
             {
-              "when": { "flagsAll": ["kaelith_forced_shutdown"] },
+              "when": {
+                "flagsAll": [
+                  "kaelith_forced_shutdown"
+                ]
+              },
               "text": "Kaelith gathers her cloak. 'The stewards have their orders for tonight, and the Concord opens on Monday. The first anchor house has nobody to open its doors. What do I leave the city with — and can I still change my mind about the labs?'"
             },
             {
-              "when": { "flagsAll": ["kaelith_care_compact_held"] },
+              "when": {
+                "flagsAll": [
+                  "kaelith_care_compact_held"
+                ]
+              },
               "text": "Kaelith gathers her cloak. 'The first anchor house is meant to open its doors the day before the Concord sits. What do I leave the city with?'"
             }
           ],
@@ -846,9 +1427,24 @@
               "quality": "best",
               "score": 5,
               "method": "Ritual of accountability, inclusion and renewal of commitment",
-              "effects": { "trust": 6, "needs": 6, "risk": -3, "motivation": 5, "resources": 5, "reputation": 4, "tension": -5, "ziki": 10 },
-              "setFlags": ["kaelith_legacy_pledged"],
-              "when": { "globalFlagsAll": ["epoch_unraveling_accord"] },
+              "effects": {
+                "trust": 6,
+                "needs": 6,
+                "risk": -3,
+                "motivation": 5,
+                "resources": 5,
+                "reputation": 4,
+                "tension": -5,
+                "ziki": 10
+              },
+              "setFlags": [
+                "kaelith_legacy_pledged"
+              ],
+              "when": {
+                "globalFlagsAll": [
+                  "epoch_unraveling_accord"
+                ]
+              },
               "feedback": "Publicly tying the Accord to a real family's new home and a published report makes its benefits tangible, calms the city and commits Kaelith to implementation beyond the vote.",
               "next": "end"
             },
@@ -857,8 +1453,19 @@
               "quality": "good",
               "score": 4,
               "method": "Public commitment and progress accountability",
-              "effects": { "trust": 5, "needs": 5, "risk": -2, "motivation": 4, "resources": 4, "reputation": 3, "tension": -2, "ziki": 6 },
-              "setFlags": ["kaelith_legacy_pledged"],
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "risk": -2,
+                "motivation": 4,
+                "resources": 4,
+                "reputation": 3,
+                "tension": -2,
+                "ziki": 6
+              },
+              "setFlags": [
+                "kaelith_legacy_pledged"
+              ],
               "feedback": "A public ledger turns intentions into trackable promises and gives citizens a concrete way to hold the Sovereign to account, which lowers the temperature of the debate.",
               "next": "end"
             },
@@ -867,8 +1474,19 @@
               "quality": "good",
               "score": 4,
               "method": "Symbolic and practical inclusion of the displaced",
-              "effects": { "trust": 5, "needs": 5, "risk": -2, "motivation": 4, "resources": 3, "reputation": 3, "tension": -4, "ziki": 6 },
-              "setFlags": ["kaelith_legacy_pledged"],
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "risk": -2,
+                "motivation": 4,
+                "resources": 3,
+                "reputation": 3,
+                "tension": -4,
+                "ziki": 6
+              },
+              "setFlags": [
+                "kaelith_legacy_pledged"
+              ],
               "feedback": "A leader who shows up without guards and shares authorship of the care compact builds trust and reduces the confrontational dynamic around the Archive.",
               "next": "end"
             },
@@ -877,7 +1495,13 @@
               "quality": "mixed",
               "score": 1,
               "method": "Risk-averse distancing",
-              "effects": { "trust": 0, "needs": -1, "motivation": -1, "reputation": -1, "tension": 1 },
+              "effects": {
+                "trust": 0,
+                "needs": -1,
+                "motivation": -1,
+                "reputation": -1,
+                "tension": 1
+              },
               "feedback": "Protecting the Sovereign from blame also removes her from the success of the care compact and leaves the displaced wondering whether she stands by it.",
               "next": "end"
             },
@@ -886,13 +1510,24 @@
               "quality": "poor",
               "score": -2,
               "method": "Electoral escalation (non-recommended)",
-              "effects": { "trust": -4, "needs": -2, "risk": 2, "motivation": -2, "reputation": -2, "tension": 5 },
+              "effects": {
+                "trust": -4,
+                "needs": -2,
+                "risk": 2,
+                "motivation": -2,
+                "reputation": -2,
+                "tension": 5
+              },
               "feedback": "Turning a policy settlement into a polarising election raises public tension, delays the care compact and puts the anchor houses in limbo. De-escalation and delivery serve the city better.",
               "next": "end"
             }
           ]
         },
-        "end": { "end": true, "speaker": "leader", "text": "Kaelith looks towards the Archive gate, where the first anchor house is waiting for its keys. 'Then let the ledger remember that we did not look away,' she says." }
+        "end": {
+          "end": true,
+          "speaker": "leader",
+          "text": "Kaelith looks towards the Archive gate, where the first anchor house is waiting for its keys. 'Then let the ledger remember that we did not look away,' she says."
+        }
       },
       "outcomes": {
         "strong": "Kaelith leaves with the Accord defended in practice: the care compact funded, the oversight board real and public, the first anchor house about to open with the displaced beside her at the door. Tension in the city eases as promises turn into keys and licences. The memories of other Epochs do not vanish — but the one she is living in has begun to hold.",
@@ -907,25 +1542,54 @@
       },
       "documentation": {
         "bio": {
-          "observations": ["bio_obs_sleep_disturbance", "bio_obs_low_energy"],
-          "needs": ["bio_need_sleep_routine"],
+          "observations": [
+            "bio_obs_sleep_disturbance",
+            "bio_obs_low_energy"
+          ],
+          "needs": [
+            "bio_need_sleep_routine"
+          ],
           "protective": [],
-          "risks": ["bio_risk_self_neglect"],
-          "planned": ["bio_plan_sleep_hygiene"]
+          "risks": [
+            "bio_risk_self_neglect"
+          ],
+          "planned": [
+            "bio_plan_sleep_hygiene"
+          ]
         },
         "psych": {
-          "observations": ["psy_obs_anxiety_worry", "psy_obs_hope_insight"],
-          "needs": ["psy_need_empowerment"],
-          "protective": ["psy_pro_values", "psy_pro_resilience"],
+          "observations": [
+            "psy_obs_anxiety_worry",
+            "psy_obs_hope_insight"
+          ],
+          "needs": [
+            "psy_need_empowerment"
+          ],
+          "protective": [
+            "psy_pro_values",
+            "psy_pro_resilience"
+          ],
           "risks": [],
-          "planned": ["psy_plan_empowerment_plan"]
+          "planned": [
+            "psy_plan_empowerment_plan"
+          ]
         },
         "social": {
-          "observations": ["soc_obs_work_study_stress", "soc_obs_support_network"],
-          "needs": ["soc_need_network_building"],
-          "protective": ["soc_pro_meaningful_activity", "soc_pro_services"],
+          "observations": [
+            "soc_obs_work_study_stress",
+            "soc_obs_support_network"
+          ],
+          "needs": [
+            "soc_need_network_building"
+          ],
+          "protective": [
+            "soc_pro_meaningful_activity",
+            "soc_pro_services"
+          ],
           "risks": [],
-          "planned": ["soc_plan_followup"]
+          "planned": [
+            "soc_plan_followup"
+          ]
         },
         "feedback": "The final political session records Kaelith's continuing exhaustion and anxiety alongside growing hope and insight, with values and resilience as protective resources and empowerment work continuing. It notes role pressure alongside a widening support network, meaningful work and civic services as protective, and plans follow-up while respecting the boundaries of the counselling mandate."
       }

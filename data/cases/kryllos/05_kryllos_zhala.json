@@ -8,32 +8,91 @@
   "ageStage": "Speaker-Mother of the Chorus, late adulthood, in her third term of leadership",
   "tagline": "Can a Chorus hold a note it did not sing?",
   "summary": "Speaker-Mother Zhala has kept the Hive Council and its spire assemblies calm for thirty cycles, and now faces a petition from three hundred and twelve Quiet Ones asking for legal personhood. Chorus Wardens call it the first note of a schism; the Quiet Ones call it the law catching up with their lives. Zhala seeks a space to think aloud with someone who belongs to neither camp, and later asks the spacellor to help her steer the Council toward a decision her whole world will remember.",
-  "portrait": { "body": "tall", "limbs": "insect", "eyes": "cluster", "mouth": "mandibles", "pattern": "spots", "primary": "#7bc96f", "secondary": "#f4d06f", "accent": "#ff9f5a" },
+  "portrait": {
+    "body": "tall",
+    "limbs": "insect",
+    "eyes": "cluster",
+    "mouth": "mandibles",
+    "pattern": "spots",
+    "primary": "#7bc96f",
+    "secondary": "#f4d06f",
+    "accent": "#ff9f5a"
+  },
   "situation": {
     "developmentalStage": "Civic leadership at a constitutional turning point: late adulthood, third term as Speaker-Mother, facing the greatest test of her leadership.",
-    "serviceNeeds": ["Civic mediation between Chorus Wardens and Quiet Ones", "Legal and policy options for recognising solitary Kryll", "Maintaining public calm and safety across the spires", "A participation process that includes Quiet Ones and ordinary Chorus members"],
+    "serviceNeeds": [
+      "Civic mediation between Chorus Wardens and Quiet Ones",
+      "Legal and policy options for recognising solitary Kryll",
+      "Maintaining public calm and safety across the spires",
+      "A participation process that includes Quiet Ones and ordinary Chorus members"
+    ],
     "preventionLevel": "universal",
-    "wishes": ["To keep the Chorus safe without making it a prison", "To hear the Quiet Ones without treating them as a rupture", "To leave Kryllos more able to hold difference than she found it", "Not to be the Speaker who split the hive—or the one who froze it"],
+    "wishes": [
+      "To keep the Chorus safe without making it a prison",
+      "To hear the Quiet Ones without treating them as a rupture",
+      "To leave Kryllos more able to hold difference than she found it",
+      "Not to be the Speaker who split the hive—or the one who froze it"
+    ],
     "biological": "Healthy for her age, but sleep is shortened by late-night Council sessions, her wing-glow is dimmer in the morning, and she has been skipping meals during negotiations—old habits from her early days as a spire-keeper.",
     "psychological": "Zhala grieves the unity she remembers and fears she is the one asked to break it. She feels genuine love for the Chorus alongside real curiosity about what the Quiet Ones are becoming; guilt and hope alternate, and she is more tired than she admits.",
     "social": "Speaker-Mother of the Hive Council, raised by the spire assemblies; a lifetime Chorus member with a wide network of Wardens, keepers, artists and ordinary families. The Quiet Ones have petitioned the Council for legal personhood; Chorus Wardens demand the petition be refused, and the spire assemblies are split.",
-    "riskFactors": ["Escalating tension between Chorus Wardens and Quiet Ones", "Pressure to choose between unity and justice", "Risk of street clashes or a rupture in the Hive Council", "Zhala's own exhaustion and isolation in the decision", "Hasty policy becoming a precedent for exclusion"],
-    "protectiveFactors": ["Zhala's moral authority and long experience of mediation", "Legal scholars and Council clerks who can draft options", "The Quiet Ones' commitment to a peaceful, legal process", "Most Chorus members' wish to avoid open conflict", "Quiet Ones mutual-help networks willing to negotiate"],
-    "strengths": ["Deep listening and ceremonial steadiness", "Can hold ambivalence without rushing to a verdict", "Trusted by Chorus Wardens and addressed respectfully by the Quiet Ones", "Long record of keeping the spire assemblies fed and calm"]
+    "riskFactors": [
+      "Escalating tension between Chorus Wardens and Quiet Ones",
+      "Pressure to choose between unity and justice",
+      "Risk of street clashes or a rupture in the Hive Council",
+      "Zhala's own exhaustion and isolation in the decision",
+      "Hasty policy becoming a precedent for exclusion"
+    ],
+    "protectiveFactors": [
+      "Zhala's moral authority and long experience of mediation",
+      "Legal scholars and Council clerks who can draft options",
+      "The Quiet Ones' commitment to a peaceful, legal process",
+      "Most Chorus members' wish to avoid open conflict",
+      "Quiet Ones mutual-help networks willing to negotiate"
+    ],
+    "strengths": [
+      "Deep listening and ceremonial steadiness",
+      "Can hold ambivalence without rushing to a verdict",
+      "Trusted by Chorus Wardens and addressed respectfully by the Quiet Ones",
+      "Long record of keeping the spire assemblies fed and calm"
+    ]
   },
-  "hidden": { "trust": 50, "needs": 50, "risk": 55, "motivation": 60, "resources": 60 },
-  "methods": ["Civic mediation", "Negotiation and consensus-building", "Perspective-taking and reflective listening", "Policy option appraisal", "Public participation and consultation", "Conflict transformation"],
-  "political": { "isLeader": true, "stakes": "Whether Kryllos becomes a hive-world where difference can be recognised without rupture—or the first to split over who counts as a person. The Hive Council's decision will be watched by every spire and every hive-world." },
+  "hidden": {
+    "trust": 50,
+    "needs": 50,
+    "risk": 55,
+    "motivation": 60,
+    "resources": 60
+  },
+  "methods": [
+    "Civic mediation",
+    "Negotiation and consensus-building",
+    "Perspective-taking and reflective listening",
+    "Policy option appraisal",
+    "Public participation and consultation",
+    "Conflict transformation"
+  ],
+  "political": {
+    "isLeader": true,
+    "stakes": "Whether Kryllos becomes a hive-world where difference can be recognised without rupture—or the first to split over who counts as a person. The Hive Council's decision will be watched by every spire and every hive-world."
+  },
   "sessions": [
     {
       "id": "s1",
       "visit": 1,
       "title": "First meeting: The Speaker-Mother's private question",
       "kind": "initial",
-      "durationMin": 60,
+      "durationMin": 30,
       "summary": "Speaker-Mother Zhala meets the spacellor privately in the honeycomb garden to think through the Quiet Ones' petition for legal personhood before the Hive Council convenes, and to find her own note among the Wardens' fear and the petitioners' claim.",
       "requestMessage": "Spacellor. Three hundred and twelve Quiet Ones have signed a petition asking the Hive Council to recognise them as legal persons. The Chorus Wardens call it the first note of a schism. I have kept the spire assemblies calm for thirty cycles, and now I find I cannot sleep. Before I stand before the Council, I want to think aloud with someone who is not already singing one of the two songs. Will you come to the honeycomb garden at dusk? —Zhala, Speaker-Mother of the Chorus",
-      "requires": { "session": null, "flagsAll": [], "flagsAny": [], "notFlags": [], "minTrust": null, "maxTrust": null },
+      "requires": {
+        "session": null,
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
       "start": "n1",
       "startVariants": [],
       "nodes": {
@@ -41,46 +100,339 @@
           "speaker": "leader",
           "text": "Three hundred and twelve Quiet Ones have signed a petition. Legal personhood for solitary Kryll. The Chorus Wardens say it is the first note of a schism; the Quiet Ones say it is simply the law catching up with how some of us already live. I sit between them, and for the first time in thirty cycles I do not know which note is mine.",
           "options": [
-            { "text": "You've held the Chorus together for thirty cycles. Before we talk about what to do, what does your own note say when you strip away the Wardens and the petitioners?", "quality": "best", "score": 4, "method": "Person-centred exploration of the leader's own values", "effects": { "trust": 8, "needs": 5, "risk": -3, "motivation": 5, "tension": -3 }, "setFlags": ["zhala_own_question"], "feedback": "Slows the rush to a decision and returns Zhala to her own values, which is where a sustainable stance must come from. Leaders, like any client, need room to hear themselves before they can weigh others' demands.", "next": "n2" },
-            { "text": "Tell me about the Quiet Ones who signed. What do you know of their lives—not their petition, their lives?", "quality": "best", "score": 4, "method": "Perspective-taking and narrative curiosity", "effects": { "trust": 7, "needs": 5, "risk": -2, "motivation": 4, "tension": -2 }, "setFlags": ["zhala_quiet_heard"], "feedback": "Moves the conversation from an abstract constitutional threat to concrete people, which tends to lower fear and open options. Seeing the petitioners as neighbours and workers makes recognition thinkable without denying the conflict.", "next": "n2" },
-            { "text": "And the Wardens' fear—what do they think will happen if the petition succeeds? What are they protecting?", "quality": "good", "score": 3, "method": "Exploring the hardliners' protective intent", "effects": { "trust": 6, "needs": 4, "risk": -2, "motivation": 4, "tension": -2 }, "setFlags": ["zhala_warden_fear_heard"], "feedback": "Takes the Wardens' fear seriously as something protective rather than merely obstructive, which is necessary if a settlement is to hold. It gives less space to the Quiet Ones' lived reality and to Zhala's own note.", "next": "n2" },
-            { "text": "Let's be clear: the Quiet Ones are a rupture in the Chorus. Your job is to heal it before it spreads.", "quality": "poor", "score": -3, "method": "Reinforcing the rupture frame", "effects": { "trust": -6, "needs": -6, "risk": 3, "motivation": -5, "tension": 4, "reputation": -1 }, "setFlags": ["zhala_rupture_frame"], "feedback": "Adopting the Wardens' language of rupture turns people into a sickness of the body politic and narrows the options to suppression. It raises tension and makes the Quiet Ones' claim seem like something to excise rather than a question of law.", "next": "n2" },
-            { "text": "I can tell you what to do: refuse the petition now and announce it before the Council meets. Delay makes you look weak.", "quality": "poor", "score": -3, "method": "Premature directive advice", "effects": { "trust": -5, "needs": -4, "risk": 3, "motivation": -4, "tension": 3 }, "feedback": "Pushes a leader toward a snap decision that belongs to her and the Council together, and forecloses the deliberation the Quiet Ones are asking for. It also mistakes firmness for wisdom and would likely escalate the standoff.", "next": "n2" }
+            {
+              "text": "You've held the Chorus together for thirty cycles. Before we talk about what to do, what does your own note say when you strip away the Wardens and the petitioners?",
+              "quality": "best",
+              "score": 4,
+              "method": "Person-centred exploration of the leader's own values",
+              "effects": {
+                "trust": 8,
+                "needs": 5,
+                "risk": -3,
+                "motivation": 5,
+                "tension": -3
+              },
+              "setFlags": [
+                "zhala_own_question"
+              ],
+              "feedback": "Slows the rush to a decision and returns Zhala to her own values, which is where a sustainable stance must come from. Leaders, like any client, need room to hear themselves before they can weigh others' demands.",
+              "next": "n2"
+            },
+            {
+              "text": "Tell me about the Quiet Ones who signed. What do you know of their lives—not their petition, their lives?",
+              "quality": "best",
+              "score": 4,
+              "method": "Perspective-taking and narrative curiosity",
+              "effects": {
+                "trust": 7,
+                "needs": 5,
+                "risk": -2,
+                "motivation": 4,
+                "tension": -2
+              },
+              "setFlags": [
+                "zhala_quiet_heard"
+              ],
+              "feedback": "Moves the conversation from an abstract constitutional threat to concrete people, which tends to lower fear and open options. Seeing the petitioners as neighbours and workers makes recognition thinkable without denying the conflict.",
+              "next": "n2"
+            },
+            {
+              "text": "And the Wardens' fear—what do they think will happen if the petition succeeds? What are they protecting?",
+              "quality": "good",
+              "score": 3,
+              "method": "Exploring the hardliners' protective intent",
+              "effects": {
+                "trust": 6,
+                "needs": 4,
+                "risk": -2,
+                "motivation": 4,
+                "tension": -2
+              },
+              "setFlags": [
+                "zhala_warden_fear_heard"
+              ],
+              "feedback": "Takes the Wardens' fear seriously as something protective rather than merely obstructive, which is necessary if a settlement is to hold. It gives less space to the Quiet Ones' lived reality and to Zhala's own note.",
+              "next": "n2"
+            },
+            {
+              "text": "Let's be clear: the Quiet Ones are a rupture in the Chorus. Your job is to heal it before it spreads.",
+              "quality": "poor",
+              "score": -3,
+              "method": "Reinforcing the rupture frame",
+              "effects": {
+                "trust": -6,
+                "needs": -6,
+                "risk": 3,
+                "motivation": -5,
+                "tension": 4,
+                "reputation": -1
+              },
+              "setFlags": [
+                "zhala_rupture_frame"
+              ],
+              "feedback": "Adopting the Wardens' language of rupture turns people into a sickness of the body politic and narrows the options to suppression. It raises tension and makes the Quiet Ones' claim seem like something to excise rather than a question of law.",
+              "next": "n2"
+            },
+            {
+              "text": "I can tell you what to do: refuse the petition now and announce it before the Council meets. Delay makes you look weak.",
+              "quality": "poor",
+              "score": -3,
+              "method": "Premature directive advice",
+              "effects": {
+                "trust": -5,
+                "needs": -4,
+                "risk": 3,
+                "motivation": -4,
+                "tension": 3
+              },
+              "feedback": "Pushes a leader toward a snap decision that belongs to her and the Council together, and forecloses the deliberation the Quiet Ones are asking for. It also mistakes firmness for wisdom and would likely escalate the standoff.",
+              "next": "n2"
+            }
           ]
         },
         "n2": {
           "speaker": "leader",
           "text": "The Quiet Ones are not strangers. One of them presses pollen-cakes at the market by the east gate; another repairs wing-lamps. They pay taxes. They simply do not hum in the field. And yet—when I walk through the spire at dusk and hear ten thousand voices breathe together, I think: who are we if anyone can step out and still call themselves Kryll?",
           "options": [
-            { "text": "You wonder whether 'Kryll' can mean someone who stands outside the field. What if recognition didn't have to answer that question for everyone—what if it only answered it for those who have already stepped out?", "quality": "best", "score": 4, "method": "Reframing unity as inclusive rather than uniform", "effects": { "trust": 7, "needs": 5, "risk": -2, "motivation": 4, "tension": -2 }, "feedback": "Loosens the either/or between 'one Chorus' and 'no Chorus' by distinguishing the Chorus's way of life from the legal question of who counts as a person. Recognition can protect the field for those inside it rather than abolish it.", "next": "n3" },
-            { "text": "What did the Quiet Ones themselves say they want from the Council? Not what the Wardens say they want—what did their petition actually ask for?", "quality": "best", "score": 4, "method": "Returning to the petitioners' own voice", "effects": { "trust": 6, "needs": 5, "risk": -2, "motivation": 4, "tension": -2 }, "setFlags": ["zhala_quiet_heard"], "feedback": "Checks the actual demand rather than the projected threat, which often shrinks the bogey and anchors the debate in concrete proposals. Reading a petitioner's own words accurately is a basic act of respect and a cornerstone of mediation.", "next": "n3" },
-            { "text": "The Chorus has always held dissent. You've sat through dozens of spire assemblies where keepers shouted at each other and then shared Second-meal. What makes this different?", "quality": "good", "score": 3, "method": "Exception-finding in the leader's own experience", "effects": { "trust": 5, "needs": 4, "risk": -1, "motivation": 3, "tension": -1 }, "feedback": "Reminds Zhala of her own successful experience of containing conflict and invites her to name what has changed. It builds confidence, though it could seem to minimise the constitutional novelty of the petition.", "next": "n3" },
-            { "text": "Do you think the Quiet Ones are simply ungrateful? After all the Chorus has given them?", "quality": "mixed", "score": 0, "method": "Leading question that invites defensiveness", "effects": { "trust": -4, "needs": -3, "risk": 2, "motivation": -3, "tension": 1 }, "feedback": "Invites Zhala to defend the Quiet Ones or resent them and narrows reflection instead of opening it. A leading question about gratitude turns a legal question into a loyalty test.", "next": "n3" },
-            { "text": "You've heard the Wardens' fear. What do you think they are most afraid of losing—the field itself, or the certainty that they belong?", "quality": "best", "score": 4, "method": "Deepening empathy for the hardliners' loss", "effects": { "trust": 6, "needs": 4, "risk": -2, "motivation": 4, "tension": -2 }, "feedback": "Builds on the Wardens' protective intent and deepens it into empathy for a threatened sense of belonging. Understanding the hardliners' loss is what allows their concern to be answered in a settlement rather than simply overruled.", "next": "n3" }
+            {
+              "text": "You wonder whether 'Kryll' can mean someone who stands outside the field. What if recognition didn't have to answer that question for everyone—what if it only answered it for those who have already stepped out?",
+              "quality": "best",
+              "score": 4,
+              "method": "Reframing unity as inclusive rather than uniform",
+              "effects": {
+                "trust": 7,
+                "needs": 5,
+                "risk": -2,
+                "motivation": 4,
+                "tension": -2
+              },
+              "feedback": "Loosens the either/or between 'one Chorus' and 'no Chorus' by distinguishing the Chorus's way of life from the legal question of who counts as a person. Recognition can protect the field for those inside it rather than abolish it.",
+              "next": "n3"
+            },
+            {
+              "text": "What did the Quiet Ones themselves say they want from the Council? Not what the Wardens say they want—what did their petition actually ask for?",
+              "quality": "best",
+              "score": 4,
+              "method": "Returning to the petitioners' own voice",
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "risk": -2,
+                "motivation": 4,
+                "tension": -2
+              },
+              "setFlags": [
+                "zhala_quiet_heard"
+              ],
+              "feedback": "Checks the actual demand rather than the projected threat, which often shrinks the bogey and anchors the debate in concrete proposals. Reading a petitioner's own words accurately is a basic act of respect and a cornerstone of mediation.",
+              "next": "n3"
+            },
+            {
+              "text": "The Chorus has always held dissent. You've sat through dozens of spire assemblies where keepers shouted at each other and then shared Second-meal. What makes this different?",
+              "quality": "good",
+              "score": 3,
+              "method": "Exception-finding in the leader's own experience",
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "risk": -1,
+                "motivation": 3,
+                "tension": -1
+              },
+              "feedback": "Reminds Zhala of her own successful experience of containing conflict and invites her to name what has changed. It builds confidence, though it could seem to minimise the constitutional novelty of the petition.",
+              "next": "n3"
+            },
+            {
+              "text": "Do you think the Quiet Ones are simply ungrateful? After all the Chorus has given them?",
+              "quality": "mixed",
+              "score": 0,
+              "method": "Leading question that invites defensiveness",
+              "effects": {
+                "trust": -4,
+                "needs": -3,
+                "risk": 2,
+                "motivation": -3,
+                "tension": 1
+              },
+              "feedback": "Invites Zhala to defend the Quiet Ones or resent them and narrows reflection instead of opening it. A leading question about gratitude turns a legal question into a loyalty test.",
+              "next": "n3"
+            },
+            {
+              "text": "You've heard the Wardens' fear. What do you think they are most afraid of losing—the field itself, or the certainty that they belong?",
+              "quality": "best",
+              "score": 4,
+              "method": "Deepening empathy for the hardliners' loss",
+              "effects": {
+                "trust": 6,
+                "needs": 4,
+                "risk": -2,
+                "motivation": 4,
+                "tension": -2
+              },
+              "feedback": "Builds on the Wardens' protective intent and deepens it into empathy for a threatened sense of belonging. Understanding the hardliners' loss is what allows their concern to be answered in a settlement rather than simply overruled.",
+              "next": "n3"
+            }
           ]
         },
         "n3": {
           "speaker": "leader",
           "text": "The Council meets in three days. My clerks have prepared three options: dismiss the petition, grant it, or create a commission to study it for a season. Each feels like a stone in my mandibles. What would you do, Spacellor?",
           "options": [
-            { "text": "You asked what I would do. My role isn't to decide for you—but I can help you weigh what each option protects and what it costs. Which consequence would you find hardest to live with?", "quality": "best", "score": 4, "method": "Maintaining role boundaries while supporting autonomous appraisal", "effects": { "trust": 7, "needs": 5, "risk": -2, "motivation": 5, "tension": -2 }, "feedback": "Declines the invitation to take over the decision while offering a structure for weighing consequences, which respects Zhala's authority and autonomy. Asking which consequence she could least live with connects the policy choice to her own values.", "next": "n4" },
-            { "text": "Let's look at the commission: a season of study could cool tempers and let Quiet Ones and Wardens give evidence—if its mandate includes Quiet Ones as full participants, not as specimens.", "quality": "good", "score": 3, "method": "Policy option appraisal with a participation safeguard", "effects": { "trust": 6, "needs": 4, "risk": -2, "motivation": 4, "tension": -3 }, "feedback": "Reads the commission option carefully and builds in a participation safeguard, which could buy time without humiliating the petitioners. Delay carries its own risks, so it should be offered as one option to weigh rather than as the answer.", "next": "n4" },
-            { "text": "Dismissing the petition protects the Chorus as it is, but the Quiet Ones will not disappear. Could you tell them that face to face, in Council, with the Wardens listening?", "quality": "good", "score": 3, "method": "Confronting the real-world consequences of each option", "effects": { "trust": 5, "needs": 4, "risk": -1, "motivation": 4, "tension": -1 }, "feedback": "Helps Zhala test dismissal against the reality of the people it would affect and of a public confrontation she would have to own. It clarifies the stakes without advocating any option.", "next": "n4" },
-            { "text": "Granting the petition would alarm the Wardens. What could accompany it—a guarantee for the Chorus's communal lands, a seat at the Council—so they don't hear it as surrender?", "quality": "best", "score": 4, "method": "Integrative negotiation and safeguard design", "effects": { "trust": 6, "needs": 5, "risk": -2, "motivation": 4, "tension": -3 }, "feedback": "Reframes recognition as something that can come with safeguards for the Chorus, lowering the sense that granting rights means losing everything. Designing the package alongside the right is what makes a settlement durable.", "next": "n4" },
-            { "text": "I'd dismiss it. A hive that lets its members opt out of the Chorus is no longer a hive.", "quality": "mixed", "score": 0, "method": "Echoing the hardline position", "effects": { "trust": -3, "needs": -3, "risk": 2, "motivation": -3, "tension": 3 }, "feedback": "Repeats the Wardens' conclusion without weighing it or owning its consequences. Dismissal may be on the table, but endorsing it as a slogan raises tension and gives Zhala no way to think about what follows.", "next": "n4" }
+            {
+              "text": "You asked what I would do. My role isn't to decide for you—but I can help you weigh what each option protects and what it costs. Which consequence would you find hardest to live with?",
+              "quality": "best",
+              "score": 4,
+              "method": "Maintaining role boundaries while supporting autonomous appraisal",
+              "effects": {
+                "trust": 7,
+                "needs": 5,
+                "risk": -2,
+                "motivation": 5,
+                "tension": -2
+              },
+              "feedback": "Declines the invitation to take over the decision while offering a structure for weighing consequences, which respects Zhala's authority and autonomy. Asking which consequence she could least live with connects the policy choice to her own values.",
+              "next": "n4"
+            },
+            {
+              "text": "Let's look at the commission: a season of study could cool tempers and let Quiet Ones and Wardens give evidence—if its mandate includes Quiet Ones as full participants, not as specimens.",
+              "quality": "good",
+              "score": 3,
+              "method": "Policy option appraisal with a participation safeguard",
+              "effects": {
+                "trust": 6,
+                "needs": 4,
+                "risk": -2,
+                "motivation": 4,
+                "tension": -3
+              },
+              "feedback": "Reads the commission option carefully and builds in a participation safeguard, which could buy time without humiliating the petitioners. Delay carries its own risks, so it should be offered as one option to weigh rather than as the answer.",
+              "next": "n4"
+            },
+            {
+              "text": "Dismissing the petition protects the Chorus as it is, but the Quiet Ones will not disappear. Could you tell them that face to face, in Council, with the Wardens listening?",
+              "quality": "good",
+              "score": 3,
+              "method": "Confronting the real-world consequences of each option",
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "risk": -1,
+                "motivation": 4,
+                "tension": -1
+              },
+              "feedback": "Helps Zhala test dismissal against the reality of the people it would affect and of a public confrontation she would have to own. It clarifies the stakes without advocating any option.",
+              "next": "n4"
+            },
+            {
+              "text": "Granting the petition would alarm the Wardens. What could accompany it—a guarantee for the Chorus's communal lands, a seat at the Council—so they don't hear it as surrender?",
+              "quality": "best",
+              "score": 4,
+              "method": "Integrative negotiation and safeguard design",
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "risk": -2,
+                "motivation": 4,
+                "tension": -3
+              },
+              "feedback": "Reframes recognition as something that can come with safeguards for the Chorus, lowering the sense that granting rights means losing everything. Designing the package alongside the right is what makes a settlement durable.",
+              "next": "n4"
+            },
+            {
+              "text": "I'd dismiss it. A hive that lets its members opt out of the Chorus is no longer a hive.",
+              "quality": "mixed",
+              "score": 0,
+              "method": "Echoing the hardline position",
+              "effects": {
+                "trust": -3,
+                "needs": -3,
+                "risk": 2,
+                "motivation": -3,
+                "tension": 3
+              },
+              "feedback": "Repeats the Wardens' conclusion without weighing it or owning its consequences. Dismissal may be on the table, but endorsing it as a slogan raises tension and gives Zhala no way to think about what follows.",
+              "next": "n4"
+            }
           ]
         },
         "n4": {
           "speaker": "narrator",
           "text": "Dusk has settled over the honeycomb garden. The first pollen-lamps are coming on along the spires, and Zhala's wing-glow rises and falls with the distant hum of the Chorus.",
           "options": [
-            { "text": "Before you go back to the Council, what is the one question you want to carry into that hall—the one that is yours, not the Wardens' or the petitioners'?", "quality": "best", "score": 4, "method": "Consolidating the leader's own stance", "effects": { "trust": 6, "needs": 4, "risk": -2, "motivation": 4, "tension": -2 }, "setFlags": ["zhala_own_question"], "feedback": "Turns the evening's reflection into a touchstone Zhala can carry into a noisy hall. A self-authored question is harder to hijack by either camp than a pre-decided answer.", "next": "end" },
-            { "text": "Let's agree on next steps: I can gather what Quiet Ones and Wardens actually want, with their consent, so you walk into the Council with evidence rather than fear.", "quality": "best", "score": 4, "method": "Collaborative fact-finding and stakeholder voice", "effects": { "trust": 6, "needs": 5, "risk": -2, "motivation": 4, "resources": 3, "tension": -2 }, "setFlags": ["zhala_quiet_heard"], "feedback": "Offers a concrete, consent-based way to bring both communities' actual wishes into the Council's deliberation, moving from rumour to evidence. This is a service-guidance contribution that supports the leader without taking over her decision.", "next": "end" },
-            { "text": "You've heard enough for one evening. Sleep on it. No leader should decide a hive's future with no sleep.", "quality": "good", "score": 3, "method": "Wellbeing check and pacing", "effects": { "trust": 5, "needs": 4, "risk": -1, "motivation": 2, "tension": -1 }, "feedback": "Attends to Zhala's exhausted body and resists the romance of the sleepless leader. It is caring and grounding, though it leaves the Council preparation without a concrete next step.", "next": "end" },
-            { "text": "I'll draft the Council speech for you tonight. You can read it as your own, and you won't have to wrestle with it.", "quality": "mixed", "score": 0, "method": "Taking over the leader's voice", "effects": { "trust": -4, "needs": -2, "risk": 1, "motivation": -4, "tension": 1 }, "feedback": "A speech that is not hers will not hold a hall, and outsourcing the wording outsources the stance. Leaders are not clients whose decisions can be taken over, and the point of the work is to strengthen her own voice.", "next": "end" }
+            {
+              "text": "Before you go back to the Council, what is the one question you want to carry into that hall—the one that is yours, not the Wardens' or the petitioners'?",
+              "quality": "best",
+              "score": 4,
+              "method": "Consolidating the leader's own stance",
+              "effects": {
+                "trust": 6,
+                "needs": 4,
+                "risk": -2,
+                "motivation": 4,
+                "tension": -2
+              },
+              "setFlags": [
+                "zhala_own_question"
+              ],
+              "feedback": "Turns the evening's reflection into a touchstone Zhala can carry into a noisy hall. A self-authored question is harder to hijack by either camp than a pre-decided answer.",
+              "next": "end"
+            },
+            {
+              "text": "Let's agree on next steps: I can gather what Quiet Ones and Wardens actually want, with their consent, so you walk into the Council with evidence rather than fear.",
+              "quality": "best",
+              "score": 4,
+              "method": "Collaborative fact-finding and stakeholder voice",
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "risk": -2,
+                "motivation": 4,
+                "resources": 3,
+                "tension": -2
+              },
+              "setFlags": [
+                "zhala_quiet_heard"
+              ],
+              "feedback": "Offers a concrete, consent-based way to bring both communities' actual wishes into the Council's deliberation, moving from rumour to evidence. This is a service-guidance contribution that supports the leader without taking over her decision.",
+              "next": "end"
+            },
+            {
+              "text": "You've heard enough for one evening. Sleep on it. No leader should decide a hive's future with no sleep.",
+              "quality": "good",
+              "score": 3,
+              "method": "Wellbeing check and pacing",
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "risk": -1,
+                "motivation": 2,
+                "tension": -1
+              },
+              "feedback": "Attends to Zhala's exhausted body and resists the romance of the sleepless leader. It is caring and grounding, though it leaves the Council preparation without a concrete next step.",
+              "next": "end"
+            },
+            {
+              "text": "I'll draft the Council speech for you tonight. You can read it as your own, and you won't have to wrestle with it.",
+              "quality": "mixed",
+              "score": 0,
+              "method": "Taking over the leader's voice",
+              "effects": {
+                "trust": -4,
+                "needs": -2,
+                "risk": 1,
+                "motivation": -4,
+                "tension": 1
+              },
+              "feedback": "A speech that is not hers will not hold a hall, and outsourcing the wording outsources the stance. Leaders are not clients whose decisions can be taken over, and the point of the work is to strengthen her own voice.",
+              "next": "end"
+            }
           ]
         },
-        "end": { "end": true, "speaker": "leader", "text": "Carry the question, not the answer. Yes. I think I can walk into the Council with that." }
+        "end": {
+          "end": true,
+          "speaker": "leader",
+          "text": "Carry the question, not the answer. Yes. I think I can walk into the Council with that."
+        }
       },
       "outcomes": {
         "strong": "Zhala returns to the spire with her own question in hand, having looked at the Quiet Ones and the Wardens as people protecting something rather than as two warring slogans. Three days of Council remain, but she is no longer alone inside the decision, and she has agreed to gather the communities' actual wishes with their consent.",
@@ -94,9 +446,55 @@
         "theory": "Working with a political leader is still client-centred work: the leader is the expert on her own values and mandate, and the adviser's role is to widen her reflective space, not to govern. Perspective-taking reduces threat appraisal and opens integrative options, while exploring hardliners' protective concerns is a conflict-transformation move that allows their fear to be addressed without granting them a veto over others' rights. Asking what consequence she could least live with links policy options to identity and values."
       },
       "documentation": {
-        "bio": { "observations": ["bio_obs_sleep_disturbance", "bio_obs_appetite_change", "bio_obs_low_energy"], "needs": ["bio_need_sleep_routine", "bio_need_nutrition"], "protective": [], "risks": [], "planned": [] },
-        "psych": { "observations": ["psy_obs_anxiety_worry", "psy_obs_grief_loss", "psy_obs_hope_insight"], "needs": ["psy_need_identity_exploration"], "protective": ["psy_pro_insight", "psy_pro_values"], "risks": [], "planned": [] },
-        "social": { "observations": ["soc_obs_legal_pressure", "soc_obs_community_connection"], "needs": ["soc_need_legal_info", "soc_need_network_building"], "protective": ["soc_pro_community"], "risks": ["soc_risk_stigma"], "planned": ["soc_plan_network_meeting"] },
+        "bio": {
+          "observations": [
+            "bio_obs_sleep_disturbance",
+            "bio_obs_appetite_change",
+            "bio_obs_low_energy"
+          ],
+          "needs": [
+            "bio_need_sleep_routine",
+            "bio_need_nutrition"
+          ],
+          "protective": [],
+          "risks": [],
+          "planned": []
+        },
+        "psych": {
+          "observations": [
+            "psy_obs_anxiety_worry",
+            "psy_obs_grief_loss",
+            "psy_obs_hope_insight"
+          ],
+          "needs": [
+            "psy_need_identity_exploration"
+          ],
+          "protective": [
+            "psy_pro_insight",
+            "psy_pro_values"
+          ],
+          "risks": [],
+          "planned": []
+        },
+        "social": {
+          "observations": [
+            "soc_obs_legal_pressure",
+            "soc_obs_community_connection"
+          ],
+          "needs": [
+            "soc_need_legal_info",
+            "soc_need_network_building"
+          ],
+          "protective": [
+            "soc_pro_community"
+          ],
+          "risks": [
+            "soc_risk_stigma"
+          ],
+          "planned": [
+            "soc_plan_network_meeting"
+          ]
+        },
         "feedback": "Zhala's shortened sleep, skipped meals and dimmer morning glow are observed as everyday strain of leadership, with sleep and nutrition support as practical needs—no diagnosis. Psychologically, worry and grief about the Chorus sit alongside hope and insight, with identity exploration as a need and her values and insight as protective. Socially, the constitutional pressure and her strong community connection are observations; the Quiet Ones face stigmatisation, and her own decision is isolated, so legal information, network building, community as a protective factor and a stakeholder network meeting are recorded."
       }
     },
@@ -105,10 +503,17 @@
       "visit": 2,
       "title": "The Honeycomb Hall hears two songs",
       "kind": "political",
-      "durationMin": 90,
+      "durationMin": 60,
       "summary": "At the Hive Council's first hearing on the Quiet Ones' petition, Speaker-Mother Zhala must steer a hall split between Chorus Wardens demanding a resolution against the Quiet Ones and petitioners asking to be heard as legal persons.",
       "requestMessage": "The Council convenes at first lamp. The Chorus Wardens have drafted a resolution declaring the Quiet Ones 'outside the Chorus body' and calling for their registration; the Quiet Ones' spokeskrill, Orun, has asked to be heard. The hall is packed with Wardens' wings, and the spire assemblies are watching. I have invited you to advise me—nothing more, I know. Will you sit beside me? —Zhala",
-      "requires": { "session": "s1", "flagsAll": [], "flagsAny": [], "notFlags": [], "minTrust": null, "maxTrust": null },
+      "requires": {
+        "session": "s1",
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
       "start": "n1",
       "startVariants": [],
       "nodes": {
@@ -116,50 +521,394 @@
           "speaker": "leader",
           "text": "The hall is fuller than I have seen it in ten cycles. Warden Kesh has proposed that the Quiet Ones be declared 'outside the Chorus body' and registered with the spires. Orun of the Quiet Ones stands at the petitioner's rail with three hundred and twelve signatures. Both look at me. Where do I begin?",
           "textVariants": [
-            { "when": { "flagsAll": ["zhala_rupture_frame"] }, "text": "The hall is fuller than I have seen it in ten cycles. Warden Kesh has proposed that the Quiet Ones be declared 'outside the Chorus body' and registered with the spires. I heard myself use that word once—'rupture'—and it is in my mandibles again now. Orun of the Quiet Ones stands at the petitioner's rail with three hundred and twelve signatures. Both look at me. Where do I begin?" }
+            {
+              "when": {
+                "flagsAll": [
+                  "zhala_rupture_frame"
+                ]
+              },
+              "text": "The hall is fuller than I have seen it in ten cycles. Warden Kesh has proposed that the Quiet Ones be declared 'outside the Chorus body' and registered with the spires. I heard myself use that word once—'rupture'—and it is in my mandibles again now. Orun of the Quiet Ones stands at the petitioner's rail with three hundred and twelve signatures. Both look at me. Where do I begin?"
+            }
           ],
           "options": [
-            { "text": "Give both sides a fair hearing before the Council: Warden Kesh first, then Orun, with a time the Council agrees to in advance.", "quality": "best", "score": 4, "method": "Fair process and structured hearing", "effects": { "trust": 7, "needs": 5, "risk": -3, "motivation": 4, "tension": -5, "reputation": 1 }, "feedback": "Sets a transparent process in which both sides know when and how long they will be heard, which calms the hall and signals impartial leadership. Being heard does not require the Council to agree with either side.", "next": "n2" },
-            { "text": "You told me the Quiet Ones are not strangers—they press pollen-cakes and repair wing-lamps. Open the hearing by naming that, before any resolution is read.", "quality": "best", "score": 4, "method": "Framing that humanises the petitioners", "effects": { "trust": 7, "needs": 5, "risk": -2, "motivation": 4, "tension": -4, "reputation": 1 }, "when": { "flagsAll": ["zhala_quiet_heard"] }, "feedback": "Draws on the personal knowledge Zhala shared in the first meeting to open the hearing with recognition of the petitioners as neighbours, which lowers the temperature of the hall. It makes earlier reflective work visible in real political action.", "next": "n2" },
-            { "text": "Read the Wardens' resolution first and ask for a show of wings. The hall is full of Wardens; the sooner it's done, the sooner the spire calms.", "quality": "poor", "score": -3, "method": "Rushing a majoritarian decision", "effects": { "trust": -6, "needs": -6, "risk": 4, "motivation": -5, "tension": 6, "reputation": -2 }, "setFlags": ["zhala_warden_crackdown"], "feedback": "Using the packed hall to force a resolution without hearing the petitioners will calm nothing: it confirms the Quiet Ones' fear that the Council only hears one song and is likely to inflame the spires. It also damages Zhala's reputation for fairness.", "next": "n2" },
-            { "text": "Begin by asking the hall to observe a moment of shared hum, then read both the Wardens' resolution and the Quiet Ones' petition in full.", "quality": "good", "score": 3, "method": "Ritual grounding and balanced transparency", "effects": { "trust": 5, "needs": 4, "risk": -2, "motivation": 3, "tension": -3 }, "feedback": "Uses the Chorus's own ritual to steady the room, then gives both documents the same weight by reading them in full. It lowers tension and models even-handedness, though asking Quiet Ones to join a Chorus hum should be done as an invitation.", "next": "n2" },
-            { "text": "Ask the Council to postpone the hearing for a season so the heat goes out of the hall.", "quality": "mixed", "score": 0, "method": "Avoiding the decision", "effects": { "trust": -3, "needs": -3, "risk": 2, "motivation": -3, "tension": 2 }, "feedback": "Delay can cool tempers, but after a public petition an unexplained postponement reads as evasion and leaves both sides' anger without a channel. It raises tension instead of lowering it.", "next": "n2" }
+            {
+              "text": "Give both sides a fair hearing before the Council: Warden Kesh first, then Orun, with a time the Council agrees to in advance.",
+              "quality": "best",
+              "score": 4,
+              "method": "Fair process and structured hearing",
+              "effects": {
+                "trust": 7,
+                "needs": 5,
+                "risk": -3,
+                "motivation": 4,
+                "tension": -5,
+                "reputation": 1
+              },
+              "feedback": "Sets a transparent process in which both sides know when and how long they will be heard, which calms the hall and signals impartial leadership. Being heard does not require the Council to agree with either side.",
+              "next": "n2"
+            },
+            {
+              "text": "You told me the Quiet Ones are not strangers—they press pollen-cakes and repair wing-lamps. Open the hearing by naming that, before any resolution is read.",
+              "quality": "best",
+              "score": 4,
+              "method": "Framing that humanises the petitioners",
+              "effects": {
+                "trust": 7,
+                "needs": 5,
+                "risk": -2,
+                "motivation": 4,
+                "tension": -4,
+                "reputation": 1
+              },
+              "when": {
+                "flagsAll": [
+                  "zhala_quiet_heard"
+                ]
+              },
+              "feedback": "Draws on the personal knowledge Zhala shared in the first meeting to open the hearing with recognition of the petitioners as neighbours, which lowers the temperature of the hall. It makes earlier reflective work visible in real political action.",
+              "next": "n2"
+            },
+            {
+              "text": "Read the Wardens' resolution first and ask for a show of wings. The hall is full of Wardens; the sooner it's done, the sooner the spire calms.",
+              "quality": "poor",
+              "score": -3,
+              "method": "Rushing a majoritarian decision",
+              "effects": {
+                "trust": -6,
+                "needs": -6,
+                "risk": 4,
+                "motivation": -5,
+                "tension": 6,
+                "reputation": -2
+              },
+              "setFlags": [
+                "zhala_warden_crackdown"
+              ],
+              "feedback": "Using the packed hall to force a resolution without hearing the petitioners will calm nothing: it confirms the Quiet Ones' fear that the Council only hears one song and is likely to inflame the spires. It also damages Zhala's reputation for fairness.",
+              "next": "n2"
+            },
+            {
+              "text": "Begin by asking the hall to observe a moment of shared hum, then read both the Wardens' resolution and the Quiet Ones' petition in full.",
+              "quality": "good",
+              "score": 3,
+              "method": "Ritual grounding and balanced transparency",
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "risk": -2,
+                "motivation": 3,
+                "tension": -3
+              },
+              "feedback": "Uses the Chorus's own ritual to steady the room, then gives both documents the same weight by reading them in full. It lowers tension and models even-handedness, though asking Quiet Ones to join a Chorus hum should be done as an invitation.",
+              "next": "n2"
+            },
+            {
+              "text": "Ask the Council to postpone the hearing for a season so the heat goes out of the hall.",
+              "quality": "mixed",
+              "score": 0,
+              "method": "Avoiding the decision",
+              "effects": {
+                "trust": -3,
+                "needs": -3,
+                "risk": 2,
+                "motivation": -3,
+                "tension": 2
+              },
+              "feedback": "Delay can cool tempers, but after a public petition an unexplained postponement reads as evasion and leaves both sides' anger without a channel. It raises tension instead of lowering it.",
+              "next": "n2"
+            }
           ]
         },
         "n2": {
           "speaker": "colleague",
           "text": "Warden Kesh: 'Speaker-Mother, the Quiet Ones ask to be a hive within the hive, with rights the Chorus never granted itself. If the Council concedes, every spire will have to ask who is ours and who is not. I say: register them, and let the law see them clearly.'",
           "options": [
-            { "text": "Warden Kesh, what are you protecting when you say that—the Chorus's care for its members, or its authority over them?", "quality": "best", "score": 4, "method": "Naming the value beneath the hardliner's position", "effects": { "trust": 6, "needs": 5, "risk": -2, "motivation": 4, "tension": -3 }, "feedback": "Invites Kesh to articulate what she is defending, which separates care for the Chorus from control over its members. It models respectful challenge without turning the Warden into an enemy.", "next": "n3" },
-            { "text": "Warden Kesh is right that the petition changes things. What would a register protect—and who would it expose to a spire's judgement?", "quality": "best", "score": 4, "method": "Appraising the hardline proposal's real harms", "effects": { "trust": 6, "needs": 5, "risk": -2, "motivation": 4, "tension": -2 }, "feedback": "Concedes the real disruption the petition brings while testing the register against its likely consequences for vulnerable people. This is balanced appraisal rather than dismissal of the Wardens' concern.", "next": "n3" },
-            { "text": "Kesh, the Speaker-Mother has heard your fear of losing the field's certainty. Could that fear be met without registering Quiet Ones like property—say, with a guarantee for communal care?", "quality": "best", "score": 4, "method": "Integrating the Wardens' concern into a rights-respecting design", "effects": { "trust": 6, "needs": 5, "risk": -2, "motivation": 4, "tension": -4 }, "when": { "flagsAll": ["zhala_warden_fear_heard"] }, "feedback": "Takes the fear Zhala explored in the first meeting and shows Kesh that it can be answered through guarantees for communal care rather than through a register. This is integrative negotiation: the concern is honoured, the rights violation is not.", "next": "n3" },
-            { "text": "Let's put the registration question to a vote after the Quiet Ones speak. The Council should hear from Orun before it counts wings.", "quality": "good", "score": 3, "method": "Sequencing the hearing before a decision", "effects": { "trust": 5, "needs": 4, "risk": -1, "motivation": 3, "tension": -2 }, "feedback": "Protects the hearing before any vote, which is procedurally fair and calming. It postpones engagement with the substance of Kesh's proposal, which will need addressing sooner or later.", "next": "n3" },
-            { "text": "Warden Kesh, if the Quiet Ones refuse registration, the spires should make them leave—no one is forced to stay in the Chorus.", "quality": "poor", "score": -3, "method": "Endorsing coercion and threat of expulsion", "effects": { "trust": -7, "needs": -7, "risk": 7, "motivation": -6, "tension": 8, "reputation": -2 }, "setFlags": ["zhala_warden_crackdown"], "feedback": "Threatening expulsion turns a legal question into a loyalty test and invites exactly the rupture the Wardens claim to fear. Tension rises sharply, and Zhala's authority as a fair Speaker is undermined.", "next": "n3" }
+            {
+              "text": "Warden Kesh, what are you protecting when you say that—the Chorus's care for its members, or its authority over them?",
+              "quality": "best",
+              "score": 4,
+              "method": "Naming the value beneath the hardliner's position",
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "risk": -2,
+                "motivation": 4,
+                "tension": -3
+              },
+              "feedback": "Invites Kesh to articulate what she is defending, which separates care for the Chorus from control over its members. It models respectful challenge without turning the Warden into an enemy.",
+              "next": "n3"
+            },
+            {
+              "text": "Warden Kesh is right that the petition changes things. What would a register protect—and who would it expose to a spire's judgement?",
+              "quality": "best",
+              "score": 4,
+              "method": "Appraising the hardline proposal's real harms",
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "risk": -2,
+                "motivation": 4,
+                "tension": -2
+              },
+              "feedback": "Concedes the real disruption the petition brings while testing the register against its likely consequences for vulnerable people. This is balanced appraisal rather than dismissal of the Wardens' concern.",
+              "next": "n3"
+            },
+            {
+              "text": "Kesh, the Speaker-Mother has heard your fear of losing the field's certainty. Could that fear be met without registering Quiet Ones like property—say, with a guarantee for communal care?",
+              "quality": "best",
+              "score": 4,
+              "method": "Integrating the Wardens' concern into a rights-respecting design",
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "risk": -2,
+                "motivation": 4,
+                "tension": -4
+              },
+              "when": {
+                "flagsAll": [
+                  "zhala_warden_fear_heard"
+                ]
+              },
+              "feedback": "Takes the fear Zhala explored in the first meeting and shows Kesh that it can be answered through guarantees for communal care rather than through a register. This is integrative negotiation: the concern is honoured, the rights violation is not.",
+              "next": "n3"
+            },
+            {
+              "text": "Let's put the registration question to a vote after the Quiet Ones speak. The Council should hear from Orun before it counts wings.",
+              "quality": "good",
+              "score": 3,
+              "method": "Sequencing the hearing before a decision",
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "risk": -1,
+                "motivation": 3,
+                "tension": -2
+              },
+              "feedback": "Protects the hearing before any vote, which is procedurally fair and calming. It postpones engagement with the substance of Kesh's proposal, which will need addressing sooner or later.",
+              "next": "n3"
+            },
+            {
+              "text": "Warden Kesh, if the Quiet Ones refuse registration, the spires should make them leave—no one is forced to stay in the Chorus.",
+              "quality": "poor",
+              "score": -3,
+              "method": "Endorsing coercion and threat of expulsion",
+              "effects": {
+                "trust": -7,
+                "needs": -7,
+                "risk": 7,
+                "motivation": -6,
+                "tension": 8,
+                "reputation": -2
+              },
+              "setFlags": [
+                "zhala_warden_crackdown"
+              ],
+              "feedback": "Threatening expulsion turns a legal question into a loyalty test and invites exactly the rupture the Wardens claim to fear. Tension rises sharply, and Zhala's authority as a fair Speaker is undermined.",
+              "next": "n3"
+            }
           ]
         },
         "n3": {
           "speaker": "leader",
           "text": "Orun of the Quiet Ones speaks: 'We are not asking to leave Kryllos. We are asking to be seen by its law. Recognise that a Kryll can be one, and we will keep pressing pollen-cakes and paying our share. Refuse, and you teach every solitary child that silence is a crime.' Half the hall is humming low; the other half is silent.",
           "options": [
-            { "text": "Orun has named what they came for. What do you notice in the hall right now, Zhala—and what would calm it without silencing anyone?", "quality": "best", "score": 4, "method": "Reading the room and naming the choice before Zhala", "effects": { "trust": 6, "needs": 5, "risk": -2, "motivation": 4, "tension": -3 }, "feedback": "Turns Zhala's attention to the live emotional field of the hall and asks her to find a response that does not require anyone to be silenced. This supports her own leadership presence rather than supplying her answer.", "next": "n4" },
-            { "text": "What if the Council responded to Orun by opening a negotiation: a mandate to draft a legal framework with Quiet Ones and Wardens at the same table, reporting back within a season?", "quality": "best", "score": 4, "method": "Proposing a negotiated mandate", "effects": { "trust": 6, "needs": 5, "risk": -4, "motivation": 5, "tension": -5, "reputation": 1, "ziki": 2 }, "setFlags": ["zhala_accord_mandate"], "globalFlags": ["kryllos_chorus_accord"], "feedback": "Turns the confrontation into a shared task: drafting a legal framework with both sides at the table. It acknowledges the legitimacy of the claim without handing the Wardens a defeat, lowers tension and puts a concrete accord on the record.", "next": "n4" },
-            { "text": "The Council could offer recognition in principle today—a proclamation that solitary Kryll are Kryll—and leave the legal rights for later.", "quality": "mixed", "score": 0, "method": "Symbolic recognition without substance", "effects": { "trust": -2, "needs": -3, "risk": 1, "motivation": -3, "tension": 2 }, "setFlags": ["zhala_symbolic_only"], "feedback": "A warm proclamation with nothing behind it may quiet the hall for an hour, but the Quiet Ones have been clear they are asking for law, not a poem. Empty recognition breeds deeper distrust and raises tension once the words are tested.", "next": "n4" },
-            { "text": "Let the Quiet Ones sit at the Council table as observers for this season, with the right to speak before any decision on their status—and let the spire assemblies send petitions too.", "quality": "good", "score": 3, "method": "Participation reform and public consultation", "effects": { "trust": 6, "needs": 5, "risk": -3, "motivation": 4, "tension": -4, "reputation": 1 }, "setFlags": ["zhala_public_consultation"], "feedback": "Opens the Council's process to Quiet Ones and ordinary spire voices, which addresses the exclusion at the heart of the conflict and lowers tension. It creates a lasting channel for voice, though it stops short of opening negotiations on rights tonight.", "next": "n4" },
-            { "text": "Refer the petition to a closed session of the Council and ask the Quiet Ones to wait outside until you decide.", "quality": "mixed", "score": 0, "method": "Excluding petitioners from deliberation", "effects": { "trust": -4, "needs": -4, "risk": 3, "motivation": -4, "tension": 3 }, "feedback": "Sending the petitioners out of the room signals that their fate is being decided over their heads. It may speed procedure, but it deepens distrust and raises tension in the hall and beyond.", "next": "n4" }
+            {
+              "text": "Orun has named what they came for. What do you notice in the hall right now, Zhala—and what would calm it without silencing anyone?",
+              "quality": "best",
+              "score": 4,
+              "method": "Reading the room and naming the choice before Zhala",
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "risk": -2,
+                "motivation": 4,
+                "tension": -3
+              },
+              "feedback": "Turns Zhala's attention to the live emotional field of the hall and asks her to find a response that does not require anyone to be silenced. This supports her own leadership presence rather than supplying her answer.",
+              "next": "n4"
+            },
+            {
+              "text": "What if the Council responded to Orun by opening a negotiation: a mandate to draft a legal framework with Quiet Ones and Wardens at the same table, reporting back within a season?",
+              "quality": "best",
+              "score": 4,
+              "method": "Proposing a negotiated mandate",
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "risk": -4,
+                "motivation": 5,
+                "tension": -5,
+                "reputation": 1,
+                "ziki": 2
+              },
+              "setFlags": [
+                "zhala_accord_mandate"
+              ],
+              "globalFlags": [
+                "kryllos_chorus_accord"
+              ],
+              "feedback": "Turns the confrontation into a shared task: drafting a legal framework with both sides at the table. It acknowledges the legitimacy of the claim without handing the Wardens a defeat, lowers tension and puts a concrete accord on the record.",
+              "next": "n4"
+            },
+            {
+              "text": "The Council could offer recognition in principle today—a proclamation that solitary Kryll are Kryll—and leave the legal rights for later.",
+              "quality": "mixed",
+              "score": 0,
+              "method": "Symbolic recognition without substance",
+              "effects": {
+                "trust": -2,
+                "needs": -3,
+                "risk": 1,
+                "motivation": -3,
+                "tension": 2
+              },
+              "setFlags": [
+                "zhala_symbolic_only"
+              ],
+              "feedback": "A warm proclamation with nothing behind it may quiet the hall for an hour, but the Quiet Ones have been clear they are asking for law, not a poem. Empty recognition breeds deeper distrust and raises tension once the words are tested.",
+              "next": "n4"
+            },
+            {
+              "text": "Let the Quiet Ones sit at the Council table as observers for this season, with the right to speak before any decision on their status—and let the spire assemblies send petitions too.",
+              "quality": "good",
+              "score": 3,
+              "method": "Participation reform and public consultation",
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "risk": -3,
+                "motivation": 4,
+                "tension": -4,
+                "reputation": 1
+              },
+              "setFlags": [
+                "zhala_public_consultation"
+              ],
+              "feedback": "Opens the Council's process to Quiet Ones and ordinary spire voices, which addresses the exclusion at the heart of the conflict and lowers tension. It creates a lasting channel for voice, though it stops short of opening negotiations on rights tonight.",
+              "next": "n4"
+            },
+            {
+              "text": "Refer the petition to a closed session of the Council and ask the Quiet Ones to wait outside until you decide.",
+              "quality": "mixed",
+              "score": 0,
+              "method": "Excluding petitioners from deliberation",
+              "effects": {
+                "trust": -4,
+                "needs": -4,
+                "risk": 3,
+                "motivation": -4,
+                "tension": 3
+              },
+              "feedback": "Sending the petitioners out of the room signals that their fate is being decided over their heads. It may speed procedure, but it deepens distrust and raises tension in the hall and beyond.",
+              "next": "n4"
+            }
           ]
         },
         "n4": {
           "speaker": "narrator",
           "text": "The Honeycomb Hall waits. Warden Kesh's wings are half-open; Orun's antennae are still. Speaker-Mother Zhala lifts her head, and the hall quiets to hear what the Council will do.",
           "options": [
-            { "text": "Put the Council's decision to a clear vote now: open a negotiation with Quiet Ones and Wardens, and announce it from the first lamp. I'll help draft the mandate so both sides are named in it.", "quality": "best", "score": 4, "method": "Turning deliberation into a clear, inclusive mandate", "effects": { "trust": 7, "needs": 5, "risk": -4, "motivation": 5, "tension": -5, "reputation": 2, "ziki": 3 }, "setFlags": ["zhala_accord_mandate", "zhala_public_consultation"], "globalFlags": ["kryllos_chorus_accord"], "feedback": "Converts the hearing into a concrete, time-bound negotiation with both sides named in the mandate, so no one can say the Quiet Ones were talked about rather than with. It calms the hall, strengthens Zhala's reputation for fair leadership and records the accord campaign-wide.", "next": "end" },
-            { "text": "Ask the Council for one night to consider the mandate, and invite Orun and Kesh to meet you at first lamp before the vote.", "quality": "good", "score": 3, "method": "Pre-vote mediation and cooling-off with a deadline", "effects": { "trust": 5, "needs": 4, "risk": -2, "motivation": 3, "tension": -2 }, "feedback": "A short, purposeful pause with a fixed next step lowers the temperature and gives Zhala a chance to meet both leaders privately. It keeps momentum because the deadline is clear, though it does not yet place an accord on the record.", "next": "end" },
-            { "text": "Call for a season-long study commission with Quiet Ones and Wardens as full members, taking evidence in the spires—and protect the Quiet Ones from registration while it sits.", "quality": "best", "score": 4, "method": "Participatory commission with interim protection", "effects": { "trust": 6, "needs": 5, "risk": -3, "motivation": 4, "tension": -3, "reputation": 1 }, "setFlags": ["zhala_public_consultation"], "feedback": "Creates a structured, participatory process that lets evidence and ordinary spires be heard, while protecting the Quiet Ones from registration during it. It is a legitimate step short of a full negotiation mandate and keeps both paths open.", "next": "end" },
-            { "text": "Close the hearing with a promise that the Council will 'look into it'—no mandate, no timeline, no named negotiators.", "quality": "mixed", "score": 0, "method": "Vague reassurance to a watching hall", "effects": { "trust": -3, "needs": -3, "risk": 2, "motivation": -4, "tension": 3 }, "feedback": "An empty promise is heard as evasion: the hall leaves calmer for an hour and angrier by morning. Tension rises because both sides see the Council buying time without committing to anything.", "next": "end" },
-            { "text": "Before the vote, read aloud the Quiet Ones' own words into the record, so no one can say the Council never heard them.", "quality": "good", "score": 3, "method": "Entering the petitioners' voice into the record", "effects": { "trust": 5, "needs": 4, "risk": -2, "motivation": 3, "tension": -2 }, "when": { "flagsAll": ["zhala_quiet_heard"] }, "feedback": "Ensures the petitioners' voice is preserved in the official record, which matters for legitimacy and for the Quiet Ones' dignity. Reading the words aloud lowers tension and honours the listening Zhala began in the first meeting.", "next": "end" }
+            {
+              "text": "Put the Council's decision to a clear vote now: open a negotiation with Quiet Ones and Wardens, and announce it from the first lamp. I'll help draft the mandate so both sides are named in it.",
+              "quality": "best",
+              "score": 4,
+              "method": "Turning deliberation into a clear, inclusive mandate",
+              "effects": {
+                "trust": 7,
+                "needs": 5,
+                "risk": -4,
+                "motivation": 5,
+                "tension": -5,
+                "reputation": 2,
+                "ziki": 3
+              },
+              "setFlags": [
+                "zhala_accord_mandate",
+                "zhala_public_consultation"
+              ],
+              "globalFlags": [
+                "kryllos_chorus_accord"
+              ],
+              "feedback": "Converts the hearing into a concrete, time-bound negotiation with both sides named in the mandate, so no one can say the Quiet Ones were talked about rather than with. It calms the hall, strengthens Zhala's reputation for fair leadership and records the accord campaign-wide.",
+              "next": "end"
+            },
+            {
+              "text": "Ask the Council for one night to consider the mandate, and invite Orun and Kesh to meet you at first lamp before the vote.",
+              "quality": "good",
+              "score": 3,
+              "method": "Pre-vote mediation and cooling-off with a deadline",
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "risk": -2,
+                "motivation": 3,
+                "tension": -2
+              },
+              "feedback": "A short, purposeful pause with a fixed next step lowers the temperature and gives Zhala a chance to meet both leaders privately. It keeps momentum because the deadline is clear, though it does not yet place an accord on the record.",
+              "next": "end"
+            },
+            {
+              "text": "Call for a season-long study commission with Quiet Ones and Wardens as full members, taking evidence in the spires—and protect the Quiet Ones from registration while it sits.",
+              "quality": "best",
+              "score": 4,
+              "method": "Participatory commission with interim protection",
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "risk": -3,
+                "motivation": 4,
+                "tension": -3,
+                "reputation": 1
+              },
+              "setFlags": [
+                "zhala_public_consultation"
+              ],
+              "feedback": "Creates a structured, participatory process that lets evidence and ordinary spires be heard, while protecting the Quiet Ones from registration during it. It is a legitimate step short of a full negotiation mandate and keeps both paths open.",
+              "next": "end"
+            },
+            {
+              "text": "Close the hearing with a promise that the Council will 'look into it'—no mandate, no timeline, no named negotiators.",
+              "quality": "mixed",
+              "score": 0,
+              "method": "Vague reassurance to a watching hall",
+              "effects": {
+                "trust": -3,
+                "needs": -3,
+                "risk": 2,
+                "motivation": -4,
+                "tension": 3
+              },
+              "feedback": "An empty promise is heard as evasion: the hall leaves calmer for an hour and angrier by morning. Tension rises because both sides see the Council buying time without committing to anything.",
+              "next": "end"
+            },
+            {
+              "text": "Before the vote, read aloud the Quiet Ones' own words into the record, so no one can say the Council never heard them.",
+              "quality": "good",
+              "score": 3,
+              "method": "Entering the petitioners' voice into the record",
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "risk": -2,
+                "motivation": 3,
+                "tension": -2
+              },
+              "when": {
+                "flagsAll": [
+                  "zhala_quiet_heard"
+                ]
+              },
+              "feedback": "Ensures the petitioners' voice is preserved in the official record, which matters for legitimacy and for the Quiet Ones' dignity. Reading the words aloud lowers tension and honours the listening Zhala began in the first meeting.",
+              "next": "end"
+            }
           ]
         },
-        "end": { "end": true, "speaker": "leader", "text": "Then the record will show that this Council heard two songs. Let the first lamp be lit." }
+        "end": {
+          "end": true,
+          "speaker": "leader",
+          "text": "Then the record will show that this Council heard two songs. Let the first lamp be lit."
+        }
       },
       "outcomes": {
         "strong": "The Honeycomb Hall empties into a night of watchful calm. Zhala has held a fair hearing, faced the Wardens' proposal without turning it into a war, and put a concrete path on the record—whether a negotiation mandate or a participatory commission with protection for the Quiet Ones. Tension in the spires eases, and for the first time the Council has agreed to work on the question of who counts as a Kryll rather than on how to make the Quiet Ones disappear.",
@@ -173,9 +922,56 @@
         "theory": "Strategic conflict transformation distinguishes positions (a register, a petition) from interests (certainty of belonging, recognition and safety) and seeks integrative options that meet both. A fair hearing reduces the sense of exclusion and lowers the emotional temperature, which allows the Council to deliberate rather than merely count wings. Putting an inclusive mandate on the record converts a one-off hearing into a process with accountability, and naming the Quiet Ones in the mandate ensures that participation is real rather than tokenistic."
       },
       "documentation": {
-        "bio": { "observations": ["bio_obs_sleep_disturbance", "bio_obs_low_energy"], "needs": ["bio_need_sleep_routine"], "protective": [], "risks": ["bio_risk_self_neglect"], "planned": [] },
-        "psych": { "observations": ["psy_obs_anxiety_worry", "psy_obs_hope_insight"], "needs": ["psy_need_emotional_support", "psy_need_identity_exploration"], "protective": ["psy_pro_insight", "psy_pro_values"], "risks": [], "planned": [] },
-        "social": { "observations": ["soc_obs_legal_pressure", "soc_obs_community_connection"], "needs": ["soc_need_network_building", "soc_need_advocacy"], "protective": ["soc_pro_community"], "risks": ["soc_risk_stigma"], "planned": ["soc_plan_network_meeting", "soc_plan_followup"] },
+        "bio": {
+          "observations": [
+            "bio_obs_sleep_disturbance",
+            "bio_obs_low_energy"
+          ],
+          "needs": [
+            "bio_need_sleep_routine"
+          ],
+          "protective": [],
+          "risks": [
+            "bio_risk_self_neglect"
+          ],
+          "planned": []
+        },
+        "psych": {
+          "observations": [
+            "psy_obs_anxiety_worry",
+            "psy_obs_hope_insight"
+          ],
+          "needs": [
+            "psy_need_emotional_support",
+            "psy_need_identity_exploration"
+          ],
+          "protective": [
+            "psy_pro_insight",
+            "psy_pro_values"
+          ],
+          "risks": [],
+          "planned": []
+        },
+        "social": {
+          "observations": [
+            "soc_obs_legal_pressure",
+            "soc_obs_community_connection"
+          ],
+          "needs": [
+            "soc_need_network_building",
+            "soc_need_advocacy"
+          ],
+          "protective": [
+            "soc_pro_community"
+          ],
+          "risks": [
+            "soc_risk_stigma"
+          ],
+          "planned": [
+            "soc_plan_network_meeting",
+            "soc_plan_followup"
+          ]
+        },
         "feedback": "The long hearing leaves Zhala tired and sleep-short, and her habit of skipping meals during crises makes exhaustion a genuine concern worth noting without any diagnosis. Psychologically, worry and hope coexist, and her insight and values remain protective while she needs emotional support and space to think about what her leadership stands for. Socially, legal pressure and community connection are both observations; the Quiet Ones' stigmatisation is the central social risk, and network building, advocacy for a fair process, a stakeholder network meeting and follow-up are the planned contributions."
       }
     },
@@ -184,10 +980,17 @@
       "visit": 3,
       "title": "Return: The Accord at the First Lamp",
       "kind": "political",
-      "durationMin": 90,
+      "durationMin": 60,
       "summary": "A season after the Council hearing, Speaker-Mother Zhala must choose which legal text to carry into the final session—and whether the Hive Council will recognise solitary Kryll as legal persons without breaking the Chorus.",
       "requestMessage": "A season has passed. The drafters have given me three texts: a Charter of Two Voices, a Unity Resolution that would write the Wardens' position into law, and a stripped-down proposal of simple legal personhood that leaves the Council untouched. Outside, the spires are gathering with lamp-signs—amber and jade. I need to decide what I will carry into the hall tonight, and I find I am afraid of choosing wrong. Will you sit with me once more? —Zhala",
-      "requires": { "session": "s2", "flagsAll": [], "flagsAny": [], "notFlags": [], "minTrust": null, "maxTrust": null },
+      "requires": {
+        "session": "s2",
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
       "start": "n1",
       "startVariants": [],
       "nodes": {
@@ -195,57 +998,421 @@
           "speaker": "leader",
           "text": "A season has passed since the hearing. The negotiation mandate held—Wardens and Quiet Ones at the same table, though Kesh walked out twice. The drafters have given me three texts: a Charter of Two Voices, a Unity Resolution that would write the Wardens' position into law, and a stripped-down proposal of simple legal personhood with no changes to the Council. Outside, the spires are gathering with lamp-signs. I need to decide what I will carry into the hall tonight, and I find I am afraid of choosing wrong. Will you sit with me once more?",
           "textVariants": [
-            { "when": { "flagsAll": ["zhala_warden_crackdown"] }, "text": "The spires have not trusted the Council since the hearing; Wardens and Quiet Ones hold rival lamp-signs at the foot of the Honeycomb Hall. The drafters have given me three texts: a Charter of Two Voices, a Unity Resolution that would write the Wardens' position into law, and a stripped-down proposal of simple legal personhood. I am afraid of choosing wrong—and afraid that I have already made things worse. Will you sit with me once more?" },
-            { "when": { "globalFlagsAll": ["kryllos_chorus_accord"] }, "text": "The mandate you helped me shape has held. Wardens and Quiet Ones sat at one table for a season—Kesh walked out twice, but she came back. The drafters have given me three texts: a Charter of Two Voices, a Unity Resolution that would write the Wardens' position into law, and a stripped-down proposal of simple legal personhood with no changes to the Council. Outside, the spires are gathering with lamp-signs. I need to decide what I will carry into the hall tonight. Will you sit with me once more?" }
+            {
+              "when": {
+                "flagsAll": [
+                  "zhala_warden_crackdown"
+                ]
+              },
+              "text": "The spires have not trusted the Council since the hearing; Wardens and Quiet Ones hold rival lamp-signs at the foot of the Honeycomb Hall. The drafters have given me three texts: a Charter of Two Voices, a Unity Resolution that would write the Wardens' position into law, and a stripped-down proposal of simple legal personhood. I am afraid of choosing wrong—and afraid that I have already made things worse. Will you sit with me once more?"
+            },
+            {
+              "when": {
+                "globalFlagsAll": [
+                  "kryllos_chorus_accord"
+                ]
+              },
+              "text": "The mandate you helped me shape has held. Wardens and Quiet Ones sat at one table for a season—Kesh walked out twice, but she came back. The drafters have given me three texts: a Charter of Two Voices, a Unity Resolution that would write the Wardens' position into law, and a stripped-down proposal of simple legal personhood with no changes to the Council. Outside, the spires are gathering with lamp-signs. I need to decide what I will carry into the hall tonight. Will you sit with me once more?"
+            }
           ],
           "options": [
-            { "text": "You once wanted to carry your own question into the hall, not the Wardens' or the petitioners'. What is your note now, Zhala—before we open any of the three texts?", "quality": "best", "score": 4, "method": "Returning the leader to her own stated values", "effects": { "trust": 7, "needs": 5, "risk": -2, "motivation": 5, "tension": -2 }, "when": { "flagsAll": ["zhala_own_question"] }, "feedback": "Reconnects Zhala with the question she made her own in the first meeting, which now serves as an anchor amid final pressure. Continuity across the arc shows that the earlier reflective work has become a resource for decision.", "next": "n2" },
-            { "text": "Let's read each text through one question: what does it do to the Quiet Ones, and what does it do to the Chorus's trust? Start wherever you like.", "quality": "best", "score": 4, "method": "Structured option appraisal", "effects": { "trust": 6, "needs": 5, "risk": -2, "motivation": 4, "tension": -1 }, "feedback": "Gives Zhala a two-sided test that keeps both the Quiet Ones' rights and the Chorus's trust in view without prescribing a choice. Comparing concrete texts rather than slogans makes the decision tractable and calmer.", "next": "n2" },
-            { "text": "The Unity Resolution is the only one that keeps the Chorus whole. The Quiet Ones will calm down once it passes.", "quality": "mixed", "score": 0, "method": "Reassurance that minimises the Quiet Ones' claim", "effects": { "trust": -4, "needs": -4, "risk": 3, "motivation": -3, "tension": 3 }, "feedback": "Predicts that the Quiet Ones will simply calm down, but the petition and the lamp-signs outside suggest otherwise. Treating their claim as a mood invites escalation and writes one side's position into law.", "next": "n2" },
-            { "text": "I think you should choose the stripped-down personhood proposal and make no changes to the Council. Keep it simple.", "quality": "mixed", "score": 0, "method": "Premature directive advice", "effects": { "trust": -3, "needs": -2, "risk": 1, "motivation": -3, "tension": 1 }, "feedback": "Legal personhood alone might pass, but recommending it before Zhala has weighed the texts takes the decision from her. It also ignores the Wardens' fear and could leave the Council more polarised than before.", "next": "n2" },
-            { "text": "Whatever the texts say, the spires are watching. Let's begin with what you're hearing from the lamp-signs outside.", "quality": "good", "score": 3, "method": "Grounding in political reality and constituents' voices", "effects": { "trust": 5, "needs": 4, "risk": -1, "motivation": 3, "tension": -1 }, "feedback": "Brings the concrete fears and hopes of the spires into the room, which matters for a leader deciding on behalf of a whole world. It is a useful starting point, though the texts themselves still need close reading.", "next": "n2" }
+            {
+              "text": "You once wanted to carry your own question into the hall, not the Wardens' or the petitioners'. What is your note now, Zhala—before we open any of the three texts?",
+              "quality": "best",
+              "score": 4,
+              "method": "Returning the leader to her own stated values",
+              "effects": {
+                "trust": 7,
+                "needs": 5,
+                "risk": -2,
+                "motivation": 5,
+                "tension": -2
+              },
+              "when": {
+                "flagsAll": [
+                  "zhala_own_question"
+                ]
+              },
+              "feedback": "Reconnects Zhala with the question she made her own in the first meeting, which now serves as an anchor amid final pressure. Continuity across the arc shows that the earlier reflective work has become a resource for decision.",
+              "next": "n2"
+            },
+            {
+              "text": "Let's read each text through one question: what does it do to the Quiet Ones, and what does it do to the Chorus's trust? Start wherever you like.",
+              "quality": "best",
+              "score": 4,
+              "method": "Structured option appraisal",
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "risk": -2,
+                "motivation": 4,
+                "tension": -1
+              },
+              "feedback": "Gives Zhala a two-sided test that keeps both the Quiet Ones' rights and the Chorus's trust in view without prescribing a choice. Comparing concrete texts rather than slogans makes the decision tractable and calmer.",
+              "next": "n2"
+            },
+            {
+              "text": "The Unity Resolution is the only one that keeps the Chorus whole. The Quiet Ones will calm down once it passes.",
+              "quality": "mixed",
+              "score": 0,
+              "method": "Reassurance that minimises the Quiet Ones' claim",
+              "effects": {
+                "trust": -4,
+                "needs": -4,
+                "risk": 3,
+                "motivation": -3,
+                "tension": 3
+              },
+              "feedback": "Predicts that the Quiet Ones will simply calm down, but the petition and the lamp-signs outside suggest otherwise. Treating their claim as a mood invites escalation and writes one side's position into law.",
+              "next": "n2"
+            },
+            {
+              "text": "I think you should choose the stripped-down personhood proposal and make no changes to the Council. Keep it simple.",
+              "quality": "mixed",
+              "score": 0,
+              "method": "Premature directive advice",
+              "effects": {
+                "trust": -3,
+                "needs": -2,
+                "risk": 1,
+                "motivation": -3,
+                "tension": 1
+              },
+              "feedback": "Legal personhood alone might pass, but recommending it before Zhala has weighed the texts takes the decision from her. It also ignores the Wardens' fear and could leave the Council more polarised than before.",
+              "next": "n2"
+            },
+            {
+              "text": "Whatever the texts say, the spires are watching. Let's begin with what you're hearing from the lamp-signs outside.",
+              "quality": "good",
+              "score": 3,
+              "method": "Grounding in political reality and constituents' voices",
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "risk": -1,
+                "motivation": 3,
+                "tension": -1
+              },
+              "feedback": "Brings the concrete fears and hopes of the spires into the room, which matters for a leader deciding on behalf of a whole world. It is a useful starting point, though the texts themselves still need close reading.",
+              "next": "n2"
+            }
           ]
         },
         "n2": {
           "speaker": "leader",
           "text": "The Charter of Two Voices: legal personhood for any Kryll who chooses solitude, a protected seat for Quiet Ones on the Council, and the Chorus keeps its communal lands and its field. It is the only text that makes room for both. Kesh calls it surrender; Orun calls it an open door. It could split the Council—or it could be the first law of a Kryllos that holds two songs.",
           "textVariants": [
-            { "when": { "flagsAll": ["zhala_accord_mandate"] }, "text": "Because the Council mandated this work at the hearing, the drafters could finally put the Charter of Two Voices on the table: legal personhood for any Kryll who chooses solitude, a protected seat for Quiet Ones on the Council, and the Chorus keeps its communal lands and its field. Kesh calls it surrender; Orun calls it an open door. Outside, amber and jade lamp-signs are already gathering." }
+            {
+              "when": {
+                "flagsAll": [
+                  "zhala_accord_mandate"
+                ]
+              },
+              "text": "Because the Council mandated this work at the hearing, the drafters could finally put the Charter of Two Voices on the table: legal personhood for any Kryll who chooses solitude, a protected seat for Quiet Ones on the Council, and the Chorus keeps its communal lands and its field. Kesh calls it surrender; Orun calls it an open door. Outside, amber and jade lamp-signs are already gathering."
+            }
           ],
           "options": [
-            { "text": "What would you need to add to the Charter so Wardens like Kesh hear a guarantee, not a loss—for example, protection for Chorus children and the communal field never being forced into solitary law?", "quality": "best", "score": 4, "method": "Integrative negotiation: addressing the dissenters' core concerns", "effects": { "trust": 7, "needs": 5, "risk": -3, "motivation": 5, "tension": -4, "reputation": 1 }, "setFlags": ["zhala_two_chamber"], "feedback": "Keeps the Charter's inclusive core while adding explicit guarantees that answer the Wardens' fear of loss. Integrative design turns opponents into potential signatories and makes the settlement more durable.", "next": "n3" },
-            { "text": "The Charter asks each side to give something. What has each already given this season—and what would they be giving up if the Charter passes?", "quality": "good", "score": 3, "method": "Weighing costs and contributions", "effects": { "trust": 5, "needs": 4, "risk": -1, "motivation": 3, "tension": -2 }, "feedback": "Names the reciprocal sacrifices involved and honours what both sides have already invested. It strengthens the case for the Charter as a fair compromise, though it does not address the concrete guarantees Kesh would need.", "next": "n3" },
-            { "text": "Charters are compromises that satisfy no one. You should choose whichever text the Wardens will accept and keep the Council behind you.", "quality": "mixed", "score": 0, "method": "Cynical realpolitik", "effects": { "trust": -3, "needs": -4, "risk": 2, "motivation": -3, "tension": 1 }, "feedback": "Reducing statecraft to whatever the strongest faction accepts abandons the Quiet Ones' legal claim and Zhala's own values. It may buy quiet, not legitimacy, and leaves the underlying conflict untouched.", "next": "n3" },
-            { "text": "What if you put the Charter to the Council as your own proposal—not as a Speaker's decree, but as the text you will defend, while telling the hall honestly why?", "quality": "best", "score": 4, "method": "Supporting authentic leadership and public reasoning", "effects": { "trust": 6, "needs": 5, "risk": -2, "motivation": 5, "tension": -3 }, "setFlags": ["zhala_two_chamber"], "feedback": "Invites Zhala to own the Charter publicly and give reasons, which is the opposite of a backroom deal and can persuade a divided hall. Authenticity and transparency are the strongest sources of a Speaker-Mother's authority.", "next": "n3" },
-            { "text": "You have heard Kesh's fear of losing the field itself. Does the Charter answer it—or does it leave the Wardens feeling their way of life is being legislated away?", "quality": "good", "score": 3, "method": "Reality-testing the compromise against the hardliners' fear", "effects": { "trust": 5, "needs": 4, "risk": -2, "motivation": 4, "tension": -2 }, "when": { "flagsAll": ["zhala_warden_fear_heard"] }, "feedback": "Tests the Charter against the specific fear Zhala heard from the Wardens in earlier sessions, pushing for a design that answers rather than ignores it. This kind of reality-testing is how compromises become durable.", "next": "n3" }
+            {
+              "text": "What would you need to add to the Charter so Wardens like Kesh hear a guarantee, not a loss—for example, protection for Chorus children and the communal field never being forced into solitary law?",
+              "quality": "best",
+              "score": 4,
+              "method": "Integrative negotiation: addressing the dissenters' core concerns",
+              "effects": {
+                "trust": 7,
+                "needs": 5,
+                "risk": -3,
+                "motivation": 5,
+                "tension": -4,
+                "reputation": 1
+              },
+              "setFlags": [
+                "zhala_two_chamber"
+              ],
+              "feedback": "Keeps the Charter's inclusive core while adding explicit guarantees that answer the Wardens' fear of loss. Integrative design turns opponents into potential signatories and makes the settlement more durable.",
+              "next": "n3"
+            },
+            {
+              "text": "The Charter asks each side to give something. What has each already given this season—and what would they be giving up if the Charter passes?",
+              "quality": "good",
+              "score": 3,
+              "method": "Weighing costs and contributions",
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "risk": -1,
+                "motivation": 3,
+                "tension": -2
+              },
+              "feedback": "Names the reciprocal sacrifices involved and honours what both sides have already invested. It strengthens the case for the Charter as a fair compromise, though it does not address the concrete guarantees Kesh would need.",
+              "next": "n3"
+            },
+            {
+              "text": "Charters are compromises that satisfy no one. You should choose whichever text the Wardens will accept and keep the Council behind you.",
+              "quality": "mixed",
+              "score": 0,
+              "method": "Cynical realpolitik",
+              "effects": {
+                "trust": -3,
+                "needs": -4,
+                "risk": 2,
+                "motivation": -3,
+                "tension": 1
+              },
+              "feedback": "Reducing statecraft to whatever the strongest faction accepts abandons the Quiet Ones' legal claim and Zhala's own values. It may buy quiet, not legitimacy, and leaves the underlying conflict untouched.",
+              "next": "n3"
+            },
+            {
+              "text": "What if you put the Charter to the Council as your own proposal—not as a Speaker's decree, but as the text you will defend, while telling the hall honestly why?",
+              "quality": "best",
+              "score": 4,
+              "method": "Supporting authentic leadership and public reasoning",
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "risk": -2,
+                "motivation": 5,
+                "tension": -3
+              },
+              "setFlags": [
+                "zhala_two_chamber"
+              ],
+              "feedback": "Invites Zhala to own the Charter publicly and give reasons, which is the opposite of a backroom deal and can persuade a divided hall. Authenticity and transparency are the strongest sources of a Speaker-Mother's authority.",
+              "next": "n3"
+            },
+            {
+              "text": "You have heard Kesh's fear of losing the field itself. Does the Charter answer it—or does it leave the Wardens feeling their way of life is being legislated away?",
+              "quality": "good",
+              "score": 3,
+              "method": "Reality-testing the compromise against the hardliners' fear",
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "risk": -2,
+                "motivation": 4,
+                "tension": -2
+              },
+              "when": {
+                "flagsAll": [
+                  "zhala_warden_fear_heard"
+                ]
+              },
+              "feedback": "Tests the Charter against the specific fear Zhala heard from the Wardens in earlier sessions, pushing for a design that answers rather than ignores it. This kind of reality-testing is how compromises become durable.",
+              "next": "n3"
+            }
           ]
         },
         "n3": {
           "speaker": "colleague",
           "text": "Warden Kesh: 'Speaker-Mother, if you carry that Charter, you tell every young Kryll that leaving the field is just another choice, like choosing a ribbon. The Chorus is not a club. Without it we are a thousand lonely insects in the dark. If you will not defend it, I will.'",
           "textVariants": [
-            { "when": { "flagsAll": ["zhala_symbolic_only"] }, "text": "Warden Kesh: 'Speaker-Mother, at the hearing you gave them a proclamation and called it recognition! Now you would give them a Charter too? You tell every young Kryll that leaving the field is just another choice, like choosing a ribbon. The Chorus is not a club. Without it we are a thousand lonely insects in the dark. If you will not defend it, I will.'" }
+            {
+              "when": {
+                "flagsAll": [
+                  "zhala_symbolic_only"
+                ]
+              },
+              "text": "Warden Kesh: 'Speaker-Mother, at the hearing you gave them a proclamation and called it recognition! Now you would give them a Charter too? You tell every young Kryll that leaving the field is just another choice, like choosing a ribbon. The Chorus is not a club. Without it we are a thousand lonely insects in the dark. If you will not defend it, I will.'"
+            }
           ],
           "options": [
-            { "text": "Kesh, you're describing a real fear—that the field is a lifeline, not a cage. What if the Charter protected the Chorus's right to keep its field strong and its children chosen into it freely, while never forcing a solitary Kryll back in?", "quality": "best", "score": 4, "method": "De-escalation and value-based reframing", "effects": { "trust": 6, "needs": 5, "risk": -2, "motivation": 4, "tension": -3 }, "setFlags": ["zhala_two_chamber"], "feedback": "Receives Kesh's fear as care for a lifeline and shows how the Charter can protect the Chorus without coercing anyone. Reframing around the value of a freely chosen field lowers the temperature and gives the Warden a way to stay in the conversation.", "next": "n4" },
-            { "text": "Kesh, you can oppose the Charter in the Council and still share Second-meal with those who wrote it. That is what thirty cycles of service have taught the spire.", "quality": "good", "score": 3, "method": "Appealing to shared norms and modelling principled disagreement", "effects": { "trust": 5, "needs": 4, "risk": -2, "motivation": 3, "tension": -2 }, "feedback": "Separates disagreement from enmity and reminds Kesh of the Chorus's own tradition of airing conflict and then eating together. It lowers tension and keeps the door open, though it does not answer her substantive fear.", "next": "n4" },
-            { "text": "Warden Kesh, if you threaten the Council again I will have you removed from the hall.", "quality": "poor", "score": -3, "method": "Authoritarian threat and escalation", "effects": { "trust": -6, "needs": -5, "risk": 5, "motivation": -5, "tension": 6, "reputation": -2 }, "setFlags": ["zhala_unity_enforced"], "feedback": "Threatening a senior Warden in public turns a political disagreement into a personal duel and confirms the Quiet Ones' fear that the Council tolerates only one song. Tension rises sharply and Zhala's authority looks brittle rather than strong.", "next": "n4" },
-            { "text": "Kesh, the Charter is going through with or without your blessing. The hall will see who stands where.", "quality": "mixed", "score": 0, "method": "Brinkmanship", "effects": { "trust": -2, "needs": -3, "risk": 2, "motivation": -2, "tension": 3 }, "feedback": "Daring Kesh to oppose invites her to rally Wardens around a no-vote and hardens the hall into two camps. The Charter is stronger if its opponents are given a way to stay in the conversation.", "next": "n4" },
-            { "text": "Kesh, I once spoke of Quiet Ones as a rupture. I was wrong. They are Kryll who hear a different note—and a Chorus strong enough to hold them is stronger, not weaker.", "quality": "good", "score": 3, "method": "Public accountability and reframing", "effects": { "trust": 6, "needs": 4, "risk": -2, "motivation": 4, "tension": -2, "reputation": 1 }, "when": { "flagsAll": ["zhala_rupture_frame"] }, "feedback": "Owning the earlier 'rupture' framing of the first meeting and publicly revising it is a powerful act of accountability, and it reframes the Charter as strength rather than surrender. The earlier mistake becomes the raw material for a more credible stance.", "next": "n4" }
+            {
+              "text": "Kesh, you're describing a real fear—that the field is a lifeline, not a cage. What if the Charter protected the Chorus's right to keep its field strong and its children chosen into it freely, while never forcing a solitary Kryll back in?",
+              "quality": "best",
+              "score": 4,
+              "method": "De-escalation and value-based reframing",
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "risk": -2,
+                "motivation": 4,
+                "tension": -3
+              },
+              "setFlags": [
+                "zhala_two_chamber"
+              ],
+              "feedback": "Receives Kesh's fear as care for a lifeline and shows how the Charter can protect the Chorus without coercing anyone. Reframing around the value of a freely chosen field lowers the temperature and gives the Warden a way to stay in the conversation.",
+              "next": "n4"
+            },
+            {
+              "text": "Kesh, you can oppose the Charter in the Council and still share Second-meal with those who wrote it. That is what thirty cycles of service have taught the spire.",
+              "quality": "good",
+              "score": 3,
+              "method": "Appealing to shared norms and modelling principled disagreement",
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "risk": -2,
+                "motivation": 3,
+                "tension": -2
+              },
+              "feedback": "Separates disagreement from enmity and reminds Kesh of the Chorus's own tradition of airing conflict and then eating together. It lowers tension and keeps the door open, though it does not answer her substantive fear.",
+              "next": "n4"
+            },
+            {
+              "text": "Warden Kesh, if you threaten the Council again I will have you removed from the hall.",
+              "quality": "poor",
+              "score": -3,
+              "method": "Authoritarian threat and escalation",
+              "effects": {
+                "trust": -6,
+                "needs": -5,
+                "risk": 5,
+                "motivation": -5,
+                "tension": 6,
+                "reputation": -2
+              },
+              "setFlags": [
+                "zhala_unity_enforced"
+              ],
+              "feedback": "Threatening a senior Warden in public turns a political disagreement into a personal duel and confirms the Quiet Ones' fear that the Council tolerates only one song. Tension rises sharply and Zhala's authority looks brittle rather than strong.",
+              "next": "n4"
+            },
+            {
+              "text": "Kesh, the Charter is going through with or without your blessing. The hall will see who stands where.",
+              "quality": "mixed",
+              "score": 0,
+              "method": "Brinkmanship",
+              "effects": {
+                "trust": -2,
+                "needs": -3,
+                "risk": 2,
+                "motivation": -2,
+                "tension": 3
+              },
+              "feedback": "Daring Kesh to oppose invites her to rally Wardens around a no-vote and hardens the hall into two camps. The Charter is stronger if its opponents are given a way to stay in the conversation.",
+              "next": "n4"
+            },
+            {
+              "text": "Kesh, I once spoke of Quiet Ones as a rupture. I was wrong. They are Kryll who hear a different note—and a Chorus strong enough to hold them is stronger, not weaker.",
+              "quality": "good",
+              "score": 3,
+              "method": "Public accountability and reframing",
+              "effects": {
+                "trust": 6,
+                "needs": 4,
+                "risk": -2,
+                "motivation": 4,
+                "tension": -2,
+                "reputation": 1
+              },
+              "when": {
+                "flagsAll": [
+                  "zhala_rupture_frame"
+                ]
+              },
+              "feedback": "Owning the earlier 'rupture' framing of the first meeting and publicly revising it is a powerful act of accountability, and it reframes the Charter as strength rather than surrender. The earlier mistake becomes the raw material for a more credible stance.",
+              "next": "n4"
+            }
           ]
         },
         "n4": {
           "speaker": "narrator",
           "text": "Outside the Honeycomb Hall, thousands of pollen-lamps sway in two great rivers of light—amber for the Chorus, jade for the Quiet Ones. Inside, the Council waits for the Speaker-Mother to set the text before them.",
           "options": [
-            { "text": "Put the Charter of Two Voices to the Council tonight, with the names of Quiet Ones and Wardens in its preamble alike. I'll stand beside you as you present it—and whatever the vote, the accord will be on record.", "quality": "best", "score": 4, "method": "Supporting the leader's public decision and recording the accord", "effects": { "trust": 8, "needs": 5, "risk": -5, "motivation": 6, "tension": -7, "reputation": 2, "ziki": 4 }, "setFlags": ["zhala_chorus_accord_signed", "zhala_two_chamber"], "globalFlags": ["kryllos_chorus_accord"], "feedback": "Moves from deliberation to public leadership: Zhala presents an inclusive Charter that recognises Quiet Ones as legal persons while protecting the Chorus, and the accord is recorded campaign-wide. This is the strongest path for calming the spires and leaving a legacy of recognition without rupture.", "next": "end" },
-            { "text": "Lead with what the Charter protects for the Chorus—the field, the communal lands, the children's choosing—before you name what it grants the Quiet Ones. Let the hall hear both before it votes.", "quality": "best", "score": 4, "method": "Framing for a divided chamber: reassurance before recognition", "effects": { "trust": 6, "needs": 5, "risk": -3, "motivation": 5, "tension": -4, "reputation": 1 }, "setFlags": ["zhala_two_chamber"], "feedback": "Sequences the argument so Wardens first hear that their lifeline is protected, then hear the recognition the Quiet Ones have won. This is thoughtful framing for a divided chamber, though recording the accord explicitly would make the outcome more durable.", "next": "end" },
-            { "text": "Put the Charter to a vote, but ask the Council to spend one more season consulting the spires first. Let the lamp-signs cool.", "quality": "mixed", "score": 0, "method": "Another season of consultation", "effects": { "trust": -2, "needs": -3, "risk": 2, "motivation": -3, "tension": 2 }, "feedback": "Consultation can be good faith, but after a full season of negotiation another delay tells both rivers of light that the Council cannot decide. Tension rises as patience thins on both sides.", "next": "end" },
-            { "text": "Carry the Unity Resolution instead and ask the Wardens to enforce it gently. The Quiet Ones will protest, but order will hold.", "quality": "poor", "score": -3, "method": "Choosing unity by law over recognition", "effects": { "trust": -7, "needs": -7, "risk": 6, "motivation": -6, "tension": 7, "reputation": -2 }, "setFlags": ["zhala_unity_enforced"], "feedback": "Writing one side's position into law while calling for 'gentle' enforcement is still coercion. It would confirm the Quiet Ones' exclusion, escalate the lamp-sign standoff and likely break the Council's legitimacy—and the peace it buys would be brittle.", "next": "end" },
-            { "text": "The accord from the hearing is already on record. Tonight you are not starting from nothing—you are extending a mandate the Council already gave. Name that before you name the Charter.", "quality": "good", "score": 3, "method": "Building on the existing mandate and precedent", "effects": { "trust": 5, "needs": 4, "risk": -2, "motivation": 4, "tension": -3 }, "when": { "globalFlagsAll": ["kryllos_chorus_accord"] }, "feedback": "Reminds the hall that the Council already mandated this work, which makes the Charter an extension of a decision already taken rather than a surprise. Precedent lowers resistance, though the Charter still needs to be presented and defended in its own right.", "next": "end" }
+            {
+              "text": "Put the Charter of Two Voices to the Council tonight, with the names of Quiet Ones and Wardens in its preamble alike. I'll stand beside you as you present it—and whatever the vote, the accord will be on record.",
+              "quality": "best",
+              "score": 4,
+              "method": "Supporting the leader's public decision and recording the accord",
+              "effects": {
+                "trust": 8,
+                "needs": 5,
+                "risk": -5,
+                "motivation": 6,
+                "tension": -7,
+                "reputation": 2,
+                "ziki": 4
+              },
+              "setFlags": [
+                "zhala_chorus_accord_signed",
+                "zhala_two_chamber"
+              ],
+              "globalFlags": [
+                "kryllos_chorus_accord"
+              ],
+              "feedback": "Moves from deliberation to public leadership: Zhala presents an inclusive Charter that recognises Quiet Ones as legal persons while protecting the Chorus, and the accord is recorded campaign-wide. This is the strongest path for calming the spires and leaving a legacy of recognition without rupture.",
+              "next": "end"
+            },
+            {
+              "text": "Lead with what the Charter protects for the Chorus—the field, the communal lands, the children's choosing—before you name what it grants the Quiet Ones. Let the hall hear both before it votes.",
+              "quality": "best",
+              "score": 4,
+              "method": "Framing for a divided chamber: reassurance before recognition",
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "risk": -3,
+                "motivation": 5,
+                "tension": -4,
+                "reputation": 1
+              },
+              "setFlags": [
+                "zhala_two_chamber"
+              ],
+              "feedback": "Sequences the argument so Wardens first hear that their lifeline is protected, then hear the recognition the Quiet Ones have won. This is thoughtful framing for a divided chamber, though recording the accord explicitly would make the outcome more durable.",
+              "next": "end"
+            },
+            {
+              "text": "Put the Charter to a vote, but ask the Council to spend one more season consulting the spires first. Let the lamp-signs cool.",
+              "quality": "mixed",
+              "score": 0,
+              "method": "Another season of consultation",
+              "effects": {
+                "trust": -2,
+                "needs": -3,
+                "risk": 2,
+                "motivation": -3,
+                "tension": 2
+              },
+              "feedback": "Consultation can be good faith, but after a full season of negotiation another delay tells both rivers of light that the Council cannot decide. Tension rises as patience thins on both sides.",
+              "next": "end"
+            },
+            {
+              "text": "Carry the Unity Resolution instead and ask the Wardens to enforce it gently. The Quiet Ones will protest, but order will hold.",
+              "quality": "poor",
+              "score": -3,
+              "method": "Choosing unity by law over recognition",
+              "effects": {
+                "trust": -7,
+                "needs": -7,
+                "risk": 6,
+                "motivation": -6,
+                "tension": 7,
+                "reputation": -2
+              },
+              "setFlags": [
+                "zhala_unity_enforced"
+              ],
+              "feedback": "Writing one side's position into law while calling for 'gentle' enforcement is still coercion. It would confirm the Quiet Ones' exclusion, escalate the lamp-sign standoff and likely break the Council's legitimacy—and the peace it buys would be brittle.",
+              "next": "end"
+            },
+            {
+              "text": "The accord from the hearing is already on record. Tonight you are not starting from nothing—you are extending a mandate the Council already gave. Name that before you name the Charter.",
+              "quality": "good",
+              "score": 3,
+              "method": "Building on the existing mandate and precedent",
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "risk": -2,
+                "motivation": 4,
+                "tension": -3
+              },
+              "when": {
+                "globalFlagsAll": [
+                  "kryllos_chorus_accord"
+                ]
+              },
+              "feedback": "Reminds the hall that the Council already mandated this work, which makes the Charter an extension of a decision already taken rather than a surprise. Precedent lowers resistance, though the Charter still needs to be presented and defended in its own right.",
+              "next": "end"
+            }
           ]
         },
-        "end": { "end": true, "speaker": "leader", "text": "Then let the record show two rivers of light, and one Kryllos. I will carry the Charter to the floor myself." }
+        "end": {
+          "end": true,
+          "speaker": "leader",
+          "text": "Then let the record show two rivers of light, and one Kryllos. I will carry the Charter to the floor myself."
+        }
       },
       "outcomes": {
         "strong": "Zhala walks into the Honeycomb Hall carrying the Charter of Two Voices, and the Council records an accord: solitary Kryll are recognised as legal persons, the Quiet Ones gain a protected seat at the table, and the Chorus keeps its communal lands, its field and its freely chosen way of life. Outside, the amber and jade rivers of light do not merge—but they no longer face each other as enemies. Tension eases across the spires, and the Speaker-Mother's leadership is remembered for holding two songs.",
@@ -259,9 +1426,56 @@
         "theory": "The Charter of Two Voices is an integrative, both/and solution: it protects the Chorus's communal lifeline while extending legal personhood and a Council seat to solitary Kryll, so that recognition does not require the majority to lose its world. Public reasoning—owning the proposal and giving honest reasons—is central to legitimate leadership in a divided assembly, and answering the hardliners' core concern (the field and children's belonging) is what allows them to accept a settlement they initially called surrender. Recording the accord makes the outcome accountable and durable, while public accountability for earlier 'rupture' framing can itself become a source of moral authority."
       },
       "documentation": {
-        "bio": { "observations": ["bio_obs_sleep_disturbance", "bio_obs_low_energy"], "needs": ["bio_need_sleep_routine", "bio_need_nutrition"], "protective": ["bio_pro_good_health"], "risks": [], "planned": [] },
-        "psych": { "observations": ["psy_obs_grief_loss", "psy_obs_hope_insight"], "needs": ["psy_need_emotional_support"], "protective": ["psy_pro_insight", "psy_pro_values", "psy_pro_resilience"], "risks": [], "planned": [] },
-        "social": { "observations": ["soc_obs_legal_pressure", "soc_obs_community_connection"], "needs": ["soc_need_network_building"], "protective": ["soc_pro_community"], "risks": ["soc_risk_stigma"], "planned": ["soc_plan_network_meeting", "soc_plan_followup"] },
+        "bio": {
+          "observations": [
+            "bio_obs_sleep_disturbance",
+            "bio_obs_low_energy"
+          ],
+          "needs": [
+            "bio_need_sleep_routine",
+            "bio_need_nutrition"
+          ],
+          "protective": [
+            "bio_pro_good_health"
+          ],
+          "risks": [],
+          "planned": []
+        },
+        "psych": {
+          "observations": [
+            "psy_obs_grief_loss",
+            "psy_obs_hope_insight"
+          ],
+          "needs": [
+            "psy_need_emotional_support"
+          ],
+          "protective": [
+            "psy_pro_insight",
+            "psy_pro_values",
+            "psy_pro_resilience"
+          ],
+          "risks": [],
+          "planned": []
+        },
+        "social": {
+          "observations": [
+            "soc_obs_legal_pressure",
+            "soc_obs_community_connection"
+          ],
+          "needs": [
+            "soc_need_network_building"
+          ],
+          "protective": [
+            "soc_pro_community"
+          ],
+          "risks": [
+            "soc_risk_stigma"
+          ],
+          "planned": [
+            "soc_plan_network_meeting",
+            "soc_plan_followup"
+          ]
+        },
         "feedback": "Zhala's disrupted sleep, lower energy and tendency to skip meals under constitutional pressure remain everyday wellbeing observations, while her good general health is protective and sleep and nutrition support continue as needs. Psychologically, grief for the Chorus she remembers and hope for a more inclusive Kryllos coexist; her insight, values and resilience are strengths, with emotional support as the ongoing need. Socially, legal/institutional pressure and deep community connection are both observed; the stigmatisation of Quiet Ones remains the social risk, and network building, a stakeholder network meeting and follow-up are the planned support."
       }
     }

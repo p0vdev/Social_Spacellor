@@ -1,30 +1,368 @@
 {
   "questions": [
-    {"id": "kryllos_q01", "category": "Client-centred work", "difficulty": "core", "question": "Which trio best captures Carl Rogers's core conditions for a helping relationship?", "options": ["Unconditional positive regard, accurate empathic understanding and congruence", "Advice-giving, diagnosis and a treatment plan", "Goal-setting, homework tasks and psychoeducation", "Confrontation, interpretation and challenge"], "answer": 0, "explanation": "Rogers identified unconditional positive regard (warm acceptance), accurate empathic understanding and congruence (genuineness) as the relational conditions that foster growth. The other options describe more directive, expert-driven or confrontational methods, which are not the core conditions in Rogers's person-centred approach."},
-    {"id": "kryllos_q02", "category": "Client-centred work", "difficulty": "core", "question": "According to Bordin's pantheoretical model, which three elements make up the working alliance?", "options": ["Empathy, interpretation and advice", "An emotional bond, agreement on goals and agreement on tasks", "Diagnosis, referral and follow-up", "Trust, authority and obedience"], "answer": 1, "explanation": "Bordin described the working alliance as the emotional bond between client and worker combined with agreement on the goals of the work and on the tasks each will undertake. The other options either list specific techniques such as empathy and advice or describe hierarchical compliance rather than a collaborative alliance."},
-    {"id": "kryllos_q03", "category": "Client-centred work", "difficulty": "core", "question": "In client-centred practice, what does the idea that 'the client is the expert' mean?", "options": ["The worker should not offer any professional knowledge", "The client must know the best intervention methods", "The client is the expert on their own life, values and experience, while the worker contributes professional knowledge and skills", "The client is expected to follow the worker's plan without question"], "answer": 2, "explanation": "Client expertise means the client holds unique knowledge of their own life and what matters to them, while the worker brings professional knowledge to be shared rather than imposed. The first two options go too far by either silencing the worker or making the client the technical expert, and the last option is paternalistic rather than client-centred."},
-    {"id": "kryllos_q04", "category": "Client-centred work", "difficulty": "applied", "question": "Which of the following best describes collaborative agenda setting in a first session?", "options": ["The worker sets the agenda beforehand and informs the client of it", "The client lists every problem while the worker selects the one to work on", "The institutional care plan dictates the agenda and the client signs it", "The worker and client negotiate together what to focus on today, and the client can influence or change it"], "answer": 3, "explanation": "Collaborative agenda setting means deciding together what to focus on, with the client holding real influence over the content and direction of the session. The other options place the agenda with the worker, the institution or a one-sided selection process, none of which reflects shared ownership."},
-    {"id": "kryllos_q05", "category": "Client-centred work", "difficulty": "applied", "question": "Which statement best captures congruence, or genuineness, in a helping relationship?", "options": ["The worker shares every personal feeling and problem with the client", "The worker's inner experience and outward communication are consistent, and the worker communicates honestly while keeping the focus on the client's benefit", "The worker always agrees with the client so that the client feels accepted", "The worker hides uncertainty and mistakes behind professional expertise"], "answer": 1, "explanation": "Congruence means the worker is genuine rather than hiding behind a professional facade, so what they communicate matches what they experience, without turning the session into the worker's own therapy. Sharing everything indiscriminately, automatic agreement or hiding uncertainty are not congruence; they serve the worker's needs or avoid honesty."},
-    {"id": "kryllos_q06", "category": "Client-centred work", "difficulty": "core", "question": "Which description of unconditional positive regard is most accurate?", "options": ["Warm acceptance of the client's worth and experience without conditions, even when the worker does not approve of every behaviour", "Approving of everything the client does and never expressing concern", "Remaining emotionally neutral and detached so that the client can decide alone", "Avoiding difficult topics so that the client always feels comfortable"], "answer": 0, "explanation": "Unconditional positive regard is non-possessive warmth and acceptance of the client's experience and intrinsic worth, not conditional approval of specific behaviours. It differs from blanket endorsement, cold neutrality or avoidance, and a congruent worker can still be honest about concerns."},
-    {"id": "kryllos_q07", "category": "Client-centred work", "difficulty": "applied", "question": "A client sits down and says, 'I don't know what to talk about today.' What is the most client-centred response?", "options": ["Let's fill in this checklist so I can decide what your problem is", "That's fine, I'll decide what we work on today", "Take your time—what has been on your mind lately, and what would be most useful to focus on today?", "You should talk about your childhood; that is always a good place to start"], "answer": 2, "explanation": "A client-centred worker treats the uncertainty as useful material and offers a gentle invitation to explore, while keeping the choice of focus shared. The other responses take over the agenda, impose a standardised problem list or steer the client toward the worker's preferred topic."},
-    {"id": "kryllos_q08", "category": "Client-centred work", "difficulty": "applied", "question": "Which statement best reflects the principle of self-determination in social work?", "options": ["The worker sets the goals to prevent the client from making mistakes", "The client chooses from options that the worker has already decided are acceptable", "The worker takes over decisions when the client hesitates or seems unsure", "The worker supports the client's right to make their own choices, while helping them understand consequences and available support"], "answer": 3, "explanation": "Self-determination means respecting the client's right to decide how to live their life, with the worker offering information, support and a clear discussion of consequences rather than controlling the outcome. The first three options describe subtle or overt paternalism, in which the worker's judgement replaces the client's authority."},
-    {"id": "kryllos_q09", "category": "Client-centred work", "difficulty": "challenge", "question": "What distinguishes cultural humility from a checklist approach to cultural competence?", "options": ["Cultural humility is a lifelong process of self-reflection, openness to the client's cultural meaning and attention to power imbalances, rather than a mastered body of facts about groups", "Cultural humility means memorising the customs of every cultural group before meeting clients", "Cultural humility requires workers to avoid discussing culture or identity altogether", "Cultural humility is only relevant when working with clients who have migrated"], "answer": 0, "explanation": "Cultural humility frames the worker as a learner who examines their own assumptions and the power dynamics in the relationship, not as an expert who has completed a cultural checklist. Memorising group facts, avoiding culture entirely or limiting the idea to migrants all misrepresent it."},
-    {"id": "kryllos_q10", "category": "Client-centred work", "difficulty": "applied", "question": "A client says, 'You're the expert—just tell me what to do.' What is the best client-centred response?", "options": ["All right, I'll tell you exactly what to do and you can follow my instructions", "I'll make the decision for you this once, since you asked", "I have knowledge I can share, but you're the expert on your own life—let's sort through the options and what matters to you", "I can't help you if you refuse to think for yourself"], "answer": 2, "explanation": "A client-centred worker shares professional knowledge without taking over the decision, and treats the request for direction as something to explore rather than a reason to become directive. Simply obeying the request, deciding for the client or withdrawing help all undermine the client's agency."},
-    {"id": "kryllos_q11", "category": "Client-centred work", "difficulty": "applied", "question": "Which of the following is the clearest example of a barrier to participation in a service meeting?", "options": ["The meeting is held in an accessible place with a plain-language agenda sent in advance", "The client is invited to co-chair the meeting and set the agenda", "Options are explained in advance and the client is given time to consider them", "The meeting is held at a time that suits staff, uses professional jargon, and the decision is made before the client arrives"], "answer": 3, "explanation": "Participation is limited by practical, linguistic and power barriers such as inconvenient times, jargon and pre-made decisions that leave the client with nothing real to influence. The other options describe conditions that actively support participation through access, plain language, time and shared control."},
-    {"id": "kryllos_q12", "category": "Client-centred work", "difficulty": "challenge", "question": "A client says their goal is to drop out of school, which the worker thinks is a bad idea. What is the best client-centred starting point?", "options": ["Tell the client firmly that dropping out is wrong and explain why", "Explore the meaning, hopes and worries behind the goal, share relevant information and consider alternatives together without taking over the decision", "Refuse to discuss the goal until the client chooses something more realistic", "Immediately write the goal into the plan without discussion"], "answer": 1, "explanation": "Client-centred practice neither overrides the client's goal nor abandons professional responsibility: the worker seeks to understand what the goal means and shares relevant knowledge so the client can decide with open eyes. Lecturing, refusing to discuss or adopting the goal uncritically all skip the collaborative exploration that the situation requires."},
-    {"id": "kryllos_q13", "category": "Client-centred work", "difficulty": "challenge", "question": "Which situation best illustrates a hidden institutional agenda interfering with client-centred work?", "options": ["The worker and client negotiate the agenda at the start of each session and review it together", "The worker must complete a risk form, so every conversation is steered toward 'risk behaviours' the client does not see as relevant", "The worker gives the client a copy of the notes and explains what will be recorded", "The worker asks the client what they hope to achieve by the end of the session"], "answer": 1, "explanation": "A hidden agenda occurs when the organisation's or worker's unspoken priorities quietly dictate the content of the work, crowding out the client's own concerns. Negotiating the agenda transparently, sharing records openly and asking about the client's hopes are practices that counter hidden agendas rather than examples of them."},
-    {"id": "kryllos_q14", "category": "Empowerment", "difficulty": "core", "question": "In empowerment-oriented social work, how did Barbara Solomon describe empowerment?", "options": ["A process of helping people who experience powerlessness to develop skills in exercising interpersonal influence and performing valued social roles", "Teaching clients to adapt to existing conditions without challenging them", "Providing expert advice so that clients can follow the right plan", "A single intervention that gives clients resources and then ends"], "answer": 0, "explanation": "Solomon's classic definition focuses on people who have experienced powerlessness and on helping them build the skills and influence to act in valued social roles. Adaptation without challenge, expert advice and one-off resource provision keep power where it was rather than transferring or developing it."},
-    {"id": "kryllos_q15", "category": "Empowerment", "difficulty": "core", "question": "What is the core claim of the strengths perspective?", "options": ["Workers should ignore problems and focus only on positives", "Every person, family and community has strengths, resources and capacities that can be identified and mobilised for change", "Strengths-based work is suitable only for clients who are already motivated", "The strengths perspective focuses on fixed personality traits that cannot be changed"], "answer": 1, "explanation": "The strengths perspective does not deny difficulties, but it insists that every person, family and community also holds resources and capacities that can be identified and used for change. Ignoring problems, restricting the approach to motivated clients or treating strengths as fixed traits all misstate it."},
-    {"id": "kryllos_q16", "category": "Empowerment", "difficulty": "core", "question": "Which statement best describes 'power' in empowerment-oriented practice?", "options": ["Power is only the formal authority held by officials and managers", "Power is a fixed quantity, so if a client gains some, the worker must lose some", "Power is the capacity to act and influence decisions, and it can be built and shared through power within, power to and power with", "Power is the worker's ability to decide what is best for the client"], "answer": 2, "explanation": "Empowerment theory treats power as multidimensional and generative: power within (self-worth and confidence), power to (capacity to act) and power with (collective action) can all grow together. Treating power as only official authority, as a zero-sum quantity or as the worker's prerogative over the client misses the point of empowerment."},
-    {"id": "kryllos_q17", "category": "Empowerment", "difficulty": "applied", "question": "Which is the best example of genuine user involvement in service development?", "options": ["Service users are asked to approve a plan that staff have already finalised", "One service user is invited to a launch event for a photograph", "Service users are consulted only after the budget has been spent and the plan is fixed", "Service users participate in planning, prioritising and evaluating services, and their input feeds into real decisions and resources"], "answer": 3, "explanation": "Genuine user involvement gives service users influence over planning, priorities and evaluation, and it is connected to real decisions and resources. Approval of a finished plan, a photo opportunity or late consultation after budgets are fixed are forms of tokenism rather than shared power."},
-    {"id": "kryllos_q18", "category": "Empowerment", "difficulty": "core", "question": "What does self-efficacy mean in Bandura's social cognitive theory?", "options": ["A person's belief in their capacity to organise and carry out the actions needed to reach a goal", "A person's general intelligence and academic ability", "The amount of social support a person happens to have", "The worker's confidence in the client's ability to change"], "answer": 0, "explanation": "Self-efficacy is a person's own belief in their capability to organise and execute the actions required to reach a goal, and it shapes effort, persistence and resilience. Intelligence, available support and the worker's confidence in the client may influence a situation, but they are not what Bandura meant by self-efficacy."},
-    {"id": "kryllos_q19", "category": "Empowerment", "difficulty": "applied", "question": "A client says, 'I can never do anything right.' Which response best supports the client's self-efficacy?", "options": ["Don't be so negative—you'll feel better if you stop thinking like that", "You're great at everything, honestly", "Let's look at a time you handled something difficult—what did you actually do, and how could that help with the step you're considering now?", "You should let me handle things for you until you feel more confident"], "answer": 2, "explanation": "Bandura identified mastery experiences as a powerful source of self-efficacy, so helping the client recall and analyse a real success builds a believable sense of capability. Blank reassurance, empty praise or taking over the task either dismiss the feeling or remove the very experience that would strengthen confidence."},
-    {"id": "kryllos_q20", "category": "Empowerment", "difficulty": "applied", "question": "A client is weighing a risky decision about changing work. How can the worker best support the client's sense of choice?", "options": ["Make the decision for the client so that it is safer", "Explore the client's reasons, share accurate information about risks and supports, and respect their right to decide", "Refuse to discuss the option until the client chooses something less risky", "Tell the client what the worker would do and expect them to agree"], "answer": 1, "explanation": "Empowerment means widening the client's real options and supporting their authority to choose, while ensuring they have accurate information and know what support is available. Deciding for the client, refusing to discuss the option or expecting compliance all remove choice rather than strengthen it."},
-    {"id": "kryllos_q21", "category": "Empowerment", "difficulty": "core", "question": "What does capacity building mean in empowerment-oriented practice?", "options": ["Doing things for clients so that they do not have to learn difficult tasks", "Focusing only on individual counselling and avoiding group or community work", "Giving clients information without any chance to practise or apply it", "Developing clients' knowledge, skills, confidence and collective resources over time so that they can act more effectively and independently"], "answer": 3, "explanation": "Capacity building is about strengthening what people and communities can do for themselves over the long term, through skills, confidence, relationships and resources. Doing tasks for clients, limiting practice to individuals or offering information without practice builds dependency or knowledge only, not capacity."},
-    {"id": "kryllos_q22", "category": "Empowerment", "difficulty": "applied", "question": "Which statement best describes community empowerment?", "options": ["A worker solves community problems on the residents' behalf", "Community members take collective action to influence decisions and structures affecting their lives, with workers acting as facilitators or allies", "Only elected local politicians make decisions, and residents watch", "A campaign uses residents' personal stories widely without asking for consent"], "answer": 1, "explanation": "Community empowerment involves people acting together to gain influence over the conditions and decisions that shape their lives, with workers supporting rather than replacing their leadership. Solving problems for residents, leaving decisions to politicians alone or using stories without consent are not examples of shared community power."},
-    {"id": "kryllos_q23", "category": "Empowerment", "difficulty": "applied", "question": "Which of the following is least consistent with empowerment-oriented practice?", "options": ["Advocacy and linking clients with rights information", "User involvement in shaping services", "Strengths-based work that identifies clients' resources", "Making decisions on the client's behalf to make sure they succeed"], "answer": 3, "explanation": "Empowerment practice works with and for clients to increase their power, voice and capacity, so taking over decisions usually contradicts its core values even when the intention is protective. Advocacy, user involvement and strengths-based work all aim to shift power toward service users."},
-    {"id": "kryllos_q24", "category": "Empowerment", "difficulty": "applied", "question": "A client identifies a problem with a benefits decision and asks a worker to help them appeal. With the client's consent, the worker helps prepare the appeal and writes a supporting letter. What is this best described as?", "options": ["Tokenism, because the worker is involved", "Therapy rather than social work", "Advocacy that supports the client's self-determination", "Case management that removes the need for the client to participate"], "answer": 2, "explanation": "Advocacy in empowerment practice means acting with and for the client to uphold their rights, while keeping the client's goals, consent and participation central. The worker here follows the client's lead and supports the client's own appeal, so it is neither tokenism nor a takeover."},
-    {"id": "kryllos_q25", "category": "Empowerment", "difficulty": "challenge", "question": "Which statement best distinguishes 'power over' from 'power with'?", "options": ["Power over is domination over others, while power with is collaborative influence built through alliances, participation and shared action", "Power over is acceptable as long as the professional is kind and means well", "Power with means professionals make decisions for communities because they know what is best", "Power over and power with describe the same thing in different words"], "answer": 0, "explanation": "In empowerment theory, power over is hierarchical domination that limits others' choices, whereas power with grows through collaboration, alliances and shared action. Kindness does not change the structure of power over, professional decision-making for communities is not power with, and the two concepts are not synonyms."},
-    {"id": "kryllos_q26", "category": "Empowerment", "difficulty": "challenge", "question": "A service user is invited to join a panel because they have used a service. They receive no information, preparation, payment or support, and are asked to share an 'inspiring story'. Which concept best names the problem?", "options": ["Tokenism, because the person's presence and story are used without real power, support or conditions for meaningful participation", "Empowerment, because the person is visible to decision-makers", "Strengths perspective, because the person's story counts as a strength", "Cultural humility, because the panel is listening to lived experience"], "answer": 0, "explanation": "When service users are displayed without preparation, support, payment or any share in decisions, their involvement serves the institution's image rather than their power, which is tokenism. Visibility alone is not empowerment, and neither the strengths perspective nor cultural humility is demonstrated by unsupported and unpaid storytelling."}
+    {
+      "id": "kryllos_q01",
+      "category": "Client-centred work",
+      "difficulty": "core",
+      "question": "Which trio best captures Carl Rogers's core conditions for a helping relationship?",
+      "options": [
+        "Unconditional positive regard, accurate empathic understanding and congruence",
+        "Advice-giving, diagnosis and a treatment plan",
+        "Goal-setting, homework tasks and psychoeducation",
+        "Confrontation, interpretation and challenge"
+      ],
+      "answer": 0,
+      "explanation": "Rogers identified unconditional positive regard (warm acceptance), accurate empathic understanding and congruence (genuineness) as the relational conditions that foster growth. The other options describe more directive, expert-driven or confrontational methods, which are not the core conditions in Rogers's person-centred approach."
+    },
+    {
+      "id": "kryllos_q02",
+      "category": "Client-centred work",
+      "difficulty": "core",
+      "question": "According to Bordin's pantheoretical model, which three elements make up the working alliance?",
+      "options": [
+        "Empathy, interpretation and advice",
+        "An emotional bond, agreement on goals and agreement on tasks",
+        "Diagnosis, referral and follow-up",
+        "Trust, authority and obedience"
+      ],
+      "answer": 1,
+      "explanation": "Bordin described the working alliance as the emotional bond between client and worker combined with agreement on the goals of the work and on the tasks each will undertake. The other options either list specific techniques such as empathy and advice or describe hierarchical compliance rather than a collaborative alliance."
+    },
+    {
+      "id": "kryllos_q03",
+      "category": "Client-centred work",
+      "difficulty": "core",
+      "question": "In client-centred practice, what does the idea that 'the client is the expert' mean?",
+      "options": [
+        "The worker should not offer any professional knowledge",
+        "The client must know the best intervention methods",
+        "The client is the expert on their own life, values and experience, while the worker contributes professional knowledge and skills",
+        "The client is expected to follow the worker's plan without question"
+      ],
+      "answer": 2,
+      "explanation": "Client expertise means the client holds unique knowledge of their own life and what matters to them, while the worker brings professional knowledge to be shared rather than imposed. The first two options go too far by either silencing the worker or making the client the technical expert, and the last option is paternalistic rather than client-centred."
+    },
+    {
+      "id": "kryllos_q04",
+      "category": "Client-centred work",
+      "difficulty": "applied",
+      "question": "Which of the following best describes collaborative agenda setting in a first session?",
+      "options": [
+        "The worker sets the agenda beforehand and informs the client of it",
+        "The client lists every problem while the worker selects the one to work on",
+        "The institutional care plan dictates the agenda and the client signs it",
+        "The worker and client negotiate together what to focus on today, and the client can influence or change it"
+      ],
+      "answer": 3,
+      "explanation": "Collaborative agenda setting means deciding together what to focus on, with the client holding real influence over the content and direction of the session. The other options place the agenda with the worker, the institution or a one-sided selection process, none of which reflects shared ownership."
+    },
+    {
+      "id": "kryllos_q05",
+      "category": "Client-centred work",
+      "difficulty": "applied",
+      "question": "Which statement best captures congruence, or genuineness, in a helping relationship?",
+      "options": [
+        "The worker shares every personal feeling and problem with the client",
+        "The worker's inner experience and outward communication are consistent, and the worker communicates honestly while keeping the focus on the client's benefit",
+        "The worker always agrees with the client so that the client feels accepted",
+        "The worker hides uncertainty and mistakes behind professional expertise"
+      ],
+      "answer": 1,
+      "explanation": "Congruence means the worker is genuine rather than hiding behind a professional facade, so what they communicate matches what they experience, without turning the session into the worker's own therapy. Sharing everything indiscriminately, automatic agreement or hiding uncertainty are not congruence; they serve the worker's needs or avoid honesty."
+    },
+    {
+      "id": "kryllos_q06",
+      "category": "Client-centred work",
+      "difficulty": "core",
+      "question": "Which description of unconditional positive regard is most accurate?",
+      "options": [
+        "Warm acceptance of the client's worth and experience without conditions, even when the worker does not approve of every behaviour",
+        "Approving of everything the client does and never expressing concern",
+        "Remaining emotionally neutral and detached so that the client can decide alone",
+        "Avoiding difficult topics so that the client always feels comfortable"
+      ],
+      "answer": 0,
+      "explanation": "Unconditional positive regard is non-possessive warmth and acceptance of the client's experience and intrinsic worth, not conditional approval of specific behaviours. It differs from blanket endorsement, cold neutrality or avoidance, and a congruent worker can still be honest about concerns."
+    },
+    {
+      "id": "kryllos_q07",
+      "category": "Client-centred work",
+      "difficulty": "applied",
+      "question": "A client sits down and says, 'I don't know what to talk about today.' What is the most client-centred response?",
+      "options": [
+        "Let's fill in this checklist so I can decide what your problem is",
+        "That's fine, I'll decide what we work on today",
+        "Take your time—what has been on your mind lately, and what would be most useful to focus on today?",
+        "You should talk about your childhood; that is always a good place to start"
+      ],
+      "answer": 2,
+      "explanation": "A client-centred worker treats the uncertainty as useful material and offers a gentle invitation to explore, while keeping the choice of focus shared. The other responses take over the agenda, impose a standardised problem list or steer the client toward the worker's preferred topic."
+    },
+    {
+      "id": "kryllos_q08",
+      "category": "Client-centred work",
+      "difficulty": "applied",
+      "question": "Which statement best reflects the principle of self-determination in social work?",
+      "options": [
+        "The worker sets the goals to prevent the client from making mistakes",
+        "The client chooses from options that the worker has already decided are acceptable",
+        "The worker takes over decisions when the client hesitates or seems unsure",
+        "The worker supports the client's right to make their own choices, while helping them understand consequences and available support"
+      ],
+      "answer": 3,
+      "explanation": "Self-determination means respecting the client's right to decide how to live their life, with the worker offering information, support and a clear discussion of consequences rather than controlling the outcome. The first three options describe subtle or overt paternalism, in which the worker's judgement replaces the client's authority."
+    },
+    {
+      "id": "kryllos_q09",
+      "category": "Client-centred work",
+      "difficulty": "challenge",
+      "question": "What distinguishes cultural humility from a checklist approach to cultural competence?",
+      "options": [
+        "Cultural humility is a lifelong process of self-reflection, openness to the client's cultural meaning and attention to power imbalances, rather than a mastered body of facts about groups",
+        "Cultural humility means memorising the customs of every cultural group before meeting clients",
+        "Cultural humility requires workers to avoid discussing culture or identity altogether",
+        "Cultural humility is only relevant when working with clients who have migrated"
+      ],
+      "answer": 0,
+      "explanation": "Cultural humility frames the worker as a learner who examines their own assumptions and the power dynamics in the relationship, not as an expert who has completed a cultural checklist. Memorising group facts, avoiding culture entirely or limiting the idea to migrants all misrepresent it."
+    },
+    {
+      "id": "kryllos_q10",
+      "category": "Client-centred work",
+      "difficulty": "applied",
+      "question": "A client says, 'You're the expert—just tell me what to do.' What is the best client-centred response?",
+      "options": [
+        "All right, I'll tell you exactly what to do and you can follow my instructions",
+        "I'll make the decision for you this once, since you asked",
+        "I have knowledge I can share, but you're the expert on your own life—let's sort through the options and what matters to you",
+        "I can't help you if you refuse to think for yourself"
+      ],
+      "answer": 2,
+      "explanation": "A client-centred worker shares professional knowledge without taking over the decision, and treats the request for direction as something to explore rather than a reason to become directive. Simply obeying the request, deciding for the client or withdrawing help all undermine the client's agency."
+    },
+    {
+      "id": "kryllos_q11",
+      "category": "Client-centred work",
+      "difficulty": "applied",
+      "question": "Which of the following is the clearest example of a barrier to participation in a service meeting?",
+      "options": [
+        "The meeting is held in an accessible place with a plain-language agenda sent in advance",
+        "The client is invited to co-chair the meeting and set the agenda",
+        "Options are explained in advance and the client is given time to consider them",
+        "The meeting is held at a time that suits staff, uses professional jargon, and the decision is made before the client arrives"
+      ],
+      "answer": 3,
+      "explanation": "Participation is limited by practical, linguistic and power barriers such as inconvenient times, jargon and pre-made decisions that leave the client with nothing real to influence. The other options describe conditions that actively support participation through access, plain language, time and shared control."
+    },
+    {
+      "id": "kryllos_q12",
+      "category": "Client-centred work",
+      "difficulty": "challenge",
+      "question": "A client says their goal is to drop out of school, which the worker thinks is a bad idea. What is the best client-centred starting point?",
+      "options": [
+        "Tell the client firmly that dropping out is wrong and explain why",
+        "Explore the meaning, hopes and worries behind the goal, share relevant information and consider alternatives together without taking over the decision",
+        "Refuse to discuss the goal until the client chooses something more realistic",
+        "Immediately write the goal into the plan without discussion"
+      ],
+      "answer": 1,
+      "explanation": "Client-centred practice neither overrides the client's goal nor abandons professional responsibility: the worker seeks to understand what the goal means and shares relevant knowledge so the client can decide with open eyes. Lecturing, refusing to discuss or adopting the goal uncritically all skip the collaborative exploration that the situation requires."
+    },
+    {
+      "id": "kryllos_q13",
+      "category": "Client-centred work",
+      "difficulty": "challenge",
+      "question": "Which situation best illustrates a hidden institutional agenda interfering with client-centred work?",
+      "options": [
+        "The worker and client negotiate the agenda at the start of each session and review it together",
+        "The worker must complete a risk form, so every conversation is steered toward 'risk behaviours' the client does not see as relevant",
+        "The worker gives the client a copy of the notes and explains what will be recorded",
+        "The worker asks the client what they hope to achieve by the end of the session"
+      ],
+      "answer": 1,
+      "explanation": "A hidden agenda occurs when the organisation's or worker's unspoken priorities quietly dictate the content of the work, crowding out the client's own concerns. Negotiating the agenda transparently, sharing records openly and asking about the client's hopes are practices that counter hidden agendas rather than examples of them."
+    },
+    {
+      "id": "kryllos_q14",
+      "category": "Empowerment",
+      "difficulty": "core",
+      "question": "In empowerment-oriented social work, how did Barbara Solomon describe empowerment?",
+      "options": [
+        "A process of helping people who experience powerlessness to develop skills in exercising interpersonal influence and performing valued social roles",
+        "Teaching clients to adapt to existing conditions without challenging them",
+        "Providing expert advice so that clients can follow the right plan",
+        "A single intervention that gives clients resources and then ends"
+      ],
+      "answer": 0,
+      "explanation": "Solomon's classic definition focuses on people who have experienced powerlessness and on helping them build the skills and influence to act in valued social roles. Adaptation without challenge, expert advice and one-off resource provision keep power where it was rather than transferring or developing it."
+    },
+    {
+      "id": "kryllos_q15",
+      "category": "Empowerment",
+      "difficulty": "core",
+      "question": "What is the core claim of the strengths perspective?",
+      "options": [
+        "Workers should ignore problems and focus only on positives",
+        "Every person, family and community has strengths, resources and capacities that can be identified and mobilised for change",
+        "Strengths-based work is suitable only for clients who are already motivated",
+        "The strengths perspective focuses on fixed personality traits that cannot be changed"
+      ],
+      "answer": 1,
+      "explanation": "The strengths perspective does not deny difficulties, but it insists that every person, family and community also holds resources and capacities that can be identified and used for change. Ignoring problems, restricting the approach to motivated clients or treating strengths as fixed traits all misstate it."
+    },
+    {
+      "id": "kryllos_q16",
+      "category": "Empowerment",
+      "difficulty": "core",
+      "question": "Which statement best describes 'power' in empowerment-oriented practice?",
+      "options": [
+        "Power is only the formal authority held by officials and managers",
+        "Power is a fixed quantity, so if a client gains some, the worker must lose some",
+        "Power is the capacity to act and influence decisions, and it can be built and shared through power within, power to and power with",
+        "Power is the worker's ability to decide what is best for the client"
+      ],
+      "answer": 2,
+      "explanation": "Empowerment theory treats power as multidimensional and generative: power within (self-worth and confidence), power to (capacity to act) and power with (collective action) can all grow together. Treating power as only official authority, as a zero-sum quantity or as the worker's prerogative over the client misses the point of empowerment."
+    },
+    {
+      "id": "kryllos_q17",
+      "category": "Empowerment",
+      "difficulty": "applied",
+      "question": "Which is the best example of genuine user involvement in service development?",
+      "options": [
+        "Service users are asked to approve a plan that staff have already finalised",
+        "One service user is invited to a launch event for a photograph",
+        "Service users are consulted only after the budget has been spent and the plan is fixed",
+        "Service users participate in planning, prioritising and evaluating services, and their input feeds into real decisions and resources"
+      ],
+      "answer": 3,
+      "explanation": "Genuine user involvement gives service users influence over planning, priorities and evaluation, and it is connected to real decisions and resources. Approval of a finished plan, a photo opportunity or late consultation after budgets are fixed are forms of tokenism rather than shared power."
+    },
+    {
+      "id": "kryllos_q18",
+      "category": "Empowerment",
+      "difficulty": "core",
+      "question": "What does self-efficacy mean in Bandura's social cognitive theory?",
+      "options": [
+        "A person's belief in their capacity to organise and carry out the actions needed to reach a goal",
+        "A person's general intelligence and academic ability",
+        "The amount of social support a person happens to have",
+        "The worker's confidence in the client's ability to change"
+      ],
+      "answer": 0,
+      "explanation": "Self-efficacy is a person's own belief in their capability to organise and execute the actions required to reach a goal, and it shapes effort, persistence and resilience. Intelligence, available support and the worker's confidence in the client may influence a situation, but they are not what Bandura meant by self-efficacy."
+    },
+    {
+      "id": "kryllos_q19",
+      "category": "Empowerment",
+      "difficulty": "applied",
+      "question": "A client says, 'I can never do anything right.' Which response best supports the client's self-efficacy?",
+      "options": [
+        "Don't be so negative—you'll feel better if you stop thinking like that",
+        "You're great at everything, honestly",
+        "Let's look at a time you handled something difficult—what did you actually do, and how could that help with the step you're considering now?",
+        "You should let me handle things for you until you feel more confident"
+      ],
+      "answer": 2,
+      "explanation": "Bandura identified mastery experiences as a powerful source of self-efficacy, so helping the client recall and analyse a real success builds a believable sense of capability. Blank reassurance, empty praise or taking over the task either dismiss the feeling or remove the very experience that would strengthen confidence."
+    },
+    {
+      "id": "kryllos_q20",
+      "category": "Empowerment",
+      "difficulty": "applied",
+      "question": "A client is weighing a risky decision about changing work. How can the worker best support the client's sense of choice?",
+      "options": [
+        "Make the decision for the client so that it is safer",
+        "Explore the client's reasons, share accurate information about risks and supports, and respect their right to decide",
+        "Refuse to discuss the option until the client chooses something less risky",
+        "Tell the client what the worker would do and expect them to agree"
+      ],
+      "answer": 1,
+      "explanation": "Empowerment means widening the client's real options and supporting their authority to choose, while ensuring they have accurate information and know what support is available. Deciding for the client, refusing to discuss the option or expecting compliance all remove choice rather than strengthen it."
+    },
+    {
+      "id": "kryllos_q21",
+      "category": "Empowerment",
+      "difficulty": "core",
+      "question": "What does capacity building mean in empowerment-oriented practice?",
+      "options": [
+        "Doing things for clients so that they do not have to learn difficult tasks",
+        "Focusing only on individual counselling and avoiding group or community work",
+        "Giving clients information without any chance to practise or apply it",
+        "Developing clients' knowledge, skills, confidence and collective resources over time so that they can act more effectively and independently"
+      ],
+      "answer": 3,
+      "explanation": "Capacity building is about strengthening what people and communities can do for themselves over the long term, through skills, confidence, relationships and resources. Doing tasks for clients, limiting practice to individuals or offering information without practice builds dependency or knowledge only, not capacity."
+    },
+    {
+      "id": "kryllos_q22",
+      "category": "Empowerment",
+      "difficulty": "applied",
+      "question": "Which statement best describes community empowerment?",
+      "options": [
+        "A worker solves community problems on the residents' behalf",
+        "Community members take collective action to influence decisions and structures affecting their lives, with workers acting as facilitators or allies",
+        "Only elected local politicians make decisions, and residents watch",
+        "A campaign uses residents' personal stories widely without asking for consent"
+      ],
+      "answer": 1,
+      "explanation": "Community empowerment involves people acting together to gain influence over the conditions and decisions that shape their lives, with workers supporting rather than replacing their leadership. Solving problems for residents, leaving decisions to politicians alone or using stories without consent are not examples of shared community power."
+    },
+    {
+      "id": "kryllos_q23",
+      "category": "Empowerment",
+      "difficulty": "applied",
+      "question": "Which of the following is least consistent with empowerment-oriented practice?",
+      "options": [
+        "Advocacy and linking clients with rights information",
+        "User involvement in shaping services",
+        "Strengths-based work that identifies clients' resources",
+        "Making decisions on the client's behalf to make sure they succeed"
+      ],
+      "answer": 3,
+      "explanation": "Empowerment practice works with and for clients to increase their power, voice and capacity, so taking over decisions usually contradicts its core values even when the intention is protective. Advocacy, user involvement and strengths-based work all aim to shift power toward service users."
+    },
+    {
+      "id": "kryllos_q24",
+      "category": "Empowerment",
+      "difficulty": "applied",
+      "question": "A client identifies a problem with a benefits decision and asks a worker to help them appeal. With the client's consent, the worker helps prepare the appeal and writes a supporting letter. What is this best described as?",
+      "options": [
+        "Tokenism, because the worker is involved",
+        "Therapy rather than social work",
+        "Advocacy that supports the client's self-determination",
+        "Case management that removes the need for the client to participate"
+      ],
+      "answer": 2,
+      "explanation": "Advocacy in empowerment practice means acting with and for the client to uphold their rights, while keeping the client's goals, consent and participation central. The worker here follows the client's lead and supports the client's own appeal, so it is neither tokenism nor a takeover."
+    },
+    {
+      "id": "kryllos_q25",
+      "category": "Empowerment",
+      "difficulty": "challenge",
+      "question": "Which statement best distinguishes 'power over' from 'power with'?",
+      "options": [
+        "Power over is domination over others, while power with is collaborative influence built through alliances, participation and shared action",
+        "Power over is acceptable as long as the professional is kind and means well",
+        "Power with means professionals make decisions for communities because they know what is best",
+        "Power over and power with describe the same thing in different words"
+      ],
+      "answer": 0,
+      "explanation": "In empowerment theory, power over is hierarchical domination that limits others' choices, whereas power with grows through collaboration, alliances and shared action. Kindness does not change the structure of power over, professional decision-making for communities is not power with, and the two concepts are not synonyms."
+    },
+    {
+      "id": "kryllos_q26",
+      "category": "Empowerment",
+      "difficulty": "challenge",
+      "question": "A service user is invited to join a panel because they have used a service. They receive no information, preparation, payment or support, and are asked to share an 'inspiring story'. Which concept best names the problem?",
+      "options": [
+        "Tokenism, because the person's presence and story are used without real power, support or conditions for meaningful participation",
+        "Empowerment, because the person is visible to decision-makers",
+        "Strengths perspective, because the person's story counts as a strength",
+        "Cultural humility, because the panel is listening to lived experience"
+      ],
+      "answer": 0,
+      "explanation": "When service users are displayed without preparation, support, payment or any share in decisions, their involvement serves the institution's image rather than their power, which is tokenism. Visibility alone is not empowerment, and neither the strengths perspective nor cultural humility is demonstrated by unsupported and unpaid storytelling."
+    }
   ]
 }

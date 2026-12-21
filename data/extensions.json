@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "modules": [
+    {
+      "id": "ext_checkin",
+      "text": "Before we go further, I want to check in: we have been talking about {need}. What feels most important to you right now?",
+      "options": [
+        { "text": "It sounds like several things matter at once. Which one would you most like to make room for today?", "quality": "best", "score": 4, "method": "Focusing and agenda setting", "effects": { "trust": 4, "needs": 3, "motivation": 2, "risk": -1 }, "feedback": "Checking in and letting the client set the focus keeps the work collaborative and relevant." },
+        { "text": "Let us take them one at a time, starting where you feel ready.", "quality": "good", "score": 2, "method": "Structuring the conversation", "effects": { "trust": 2, "needs": 1, "motivation": 1 }, "feedback": "A calm structure helps, as long as the client stays in charge of the order." },
+        { "text": "I think we should focus on what the services need from you first.", "quality": "mixed", "score": 0, "method": "System-led agenda", "effects": { "trust": -2, "needs": -1, "motivation": -1 }, "feedback": "System needs can matter, but starting there can push the client's own priorities aside." },
+        { "text": "We are almost out of time for that — let us move on to my questions.", "quality": "poor", "score": -2, "method": "Dismissing the client's agenda", "effects": { "trust": -5, "motivation": -3, "risk": 2 }, "feedback": "Closing down the client's concern signals that the worker's agenda matters more." }
+      ]
+    },
+    {
+      "id": "ext_scaling",
+      "text": "On a scale from 0 to 10 — where 0 is 'nothing has changed' and 10 is '{wish}' feeling possible — where are you today?",
+      "options": [
+        { "text": "Thank you for placing yourself honestly. What would half a step higher look like?", "quality": "best", "score": 4, "method": "Scaling question", "effects": { "trust": 3, "motivation": 4, "needs": 2, "resources": 1 }, "feedback": "Scaling makes progress visible and turns a vague wish into a concrete next step." },
+        { "text": "That is a good place to be. What has helped you get this far?", "quality": "good", "score": 3, "method": "Exception and coping question", "effects": { "trust": 3, "motivation": 2, "resources": 2 }, "feedback": "Asking what has already helped builds on the client's own resources." },
+        { "text": "I would put you higher than that. You are doing better than you think.", "quality": "mixed", "score": 0, "method": "Cheerleading", "effects": { "trust": -1, "motivation": 0 }, "feedback": "Reassurance may be well meant, but it replaces the client's assessment with the worker's." },
+        { "text": "Let us not get stuck on numbers — just tell me what the problem is.", "quality": "poor", "score": -2, "method": "Dismissing the tool", "effects": { "trust": -3, "motivation": -2, "needs": -1 }, "feedback": "Dropping the client's own image of progress can feel like being corrected." }
+      ]
+    },
+    {
+      "id": "ext_exceptions",
+      "text": "I keep thinking about {strength}. There must be moments when things go even a little better. What is different then?",
+      "options": [
+        { "text": "That sounds like something you already do well. How could we make more room for it?", "quality": "best", "score": 4, "method": "Exception question and strengths work", "effects": { "trust": 4, "resources": 3, "motivation": 2, "risk": -1 }, "feedback": "Building on exceptions turns existing successes into a plan the client owns." },
+        { "text": "So those good moments are real. What do you make of them?", "quality": "good", "score": 3, "method": "Curious reflection", "effects": { "trust": 2, "resources": 2, "motivation": 1 }, "feedback": "Staying curious lets the client draw the meaning from their own experience." },
+        { "text": "Those moments are probably just luck — the main thing is the risk.", "quality": "poor", "score": -2, "method": "Deficit focus", "effects": { "trust": -4, "motivation": -3, "risk": 2 }, "feedback": "Calling the client's successes luck erases the strengths they just named." },
+        { "text": "Everyone has good days sometimes. It does not change the problem.", "quality": "mixed", "score": 0, "method": "Normalising without exploring", "effects": { "trust": -1, "resources": -1 }, "feedback": "Normalising can reduce shame, but here it closes down a useful exception." }
+      ]
+    },
+    {
+      "id": "ext_network",
+      "text": "You mentioned {resource}. Who else could be part of this, if you want them to be?",
+      "options": [
+        { "text": "Would it help to draw a map of who is in your corner — and what you want each of them to know?", "quality": "best", "score": 4, "method": "Network mapping with consent", "effects": { "trust": 4, "resources": 3, "needs": 2, "risk": -1 }, "feedback": "A network map makes support visible while keeping the client in control of who is involved." },
+        { "text": "You do not have to involve anyone you do not trust. Who feels safe to ask?", "quality": "good", "score": 3, "method": "Respecting boundaries", "effects": { "trust": 3, "resources": 2, "needs": 1 }, "feedback": "Consent and safety come first when thinking about the support network." },
+        { "text": "I will contact everyone around you so we can all agree on a plan.", "quality": "poor", "score": -2, "method": "Overriding consent", "effects": { "trust": -6, "risk": 3, "resources": -1 }, "feedback": "Sharing or contacting the network without consent breaks trust and the client's right to decide." },
+        { "text": "Support is mostly up to you to organise — we do not get involved in networks.", "quality": "mixed", "score": 0, "method": "Individualising the problem", "effects": { "trust": -2, "resources": -2 }, "feedback": "Leaving the client alone with network tasks ignores the social side of the situation." }
+      ]
+    },
+    {
+      "id": "ext_risk",
+      "text": "I also want to make room for {risk}. How do you see that affecting your everyday life right now?",
+      "options": [
+        { "text": "Thank you for naming that. What has helped before when this risk felt close — and what would make you safer this week?", "quality": "best", "score": 4, "method": "Collaborative risk and safety planning", "effects": { "trust": 4, "risk": -4, "needs": 2, "motivation": 2 }, "feedback": "Naming risk openly and linking it to existing coping and a concrete safety step is both respectful and protective." },
+        { "text": "That sounds worrying. Would it be okay to think together about one protective step?", "quality": "good", "score": 3, "method": "Inviting safety planning", "effects": { "trust": 2, "risk": -2, "needs": 1 }, "feedback": "An invitation keeps the client actively involved while taking the concern seriously." },
+        { "text": "That is not something we need to talk about unless it becomes an emergency.", "quality": "poor", "score": -3, "method": "Ignoring risk", "effects": { "trust": -3, "risk": 5, "needs": -2 }, "feedback": "Leaving a named risk unexamined can allow a serious situation to escalate." },
+        { "text": "You must promise me you will stop doing that immediately.", "quality": "mixed", "score": 0, "method": "Demanding a promise", "effects": { "trust": -2, "risk": 1, "motivation": -1 }, "feedback": "Extracted promises rarely hold and can make the client hide slip-ups." }
+      ]
+    },
+    {
+      "id": "ext_step",
+      "text": "If we leave today with one small step, what would be realistic before we meet again?",
+      "options": [
+        { "text": "That sounds doable. What might get in the way, and how would you handle it?", "quality": "best", "score": 4, "method": "Action planning and if–then coping", "effects": { "trust": 3, "motivation": 4, "resources": 2, "needs": 1 }, "feedback": "Linking a small step to a likely obstacle turns a good intention into a workable plan." },
+        { "text": "Let us write it down together so you can see it during the week.", "quality": "good", "score": 3, "method": "Collaborative goal setting", "effects": { "trust": 2, "motivation": 2, "resources": 2 }, "feedback": "Writing the plan together makes it concrete and keeps ownership with the client." },
+        { "text": "That is too small. You should aim for something more ambitious.", "quality": "mixed", "score": 0, "method": "Overriding the client's pace", "effects": { "trust": -2, "motivation": -2 }, "feedback": "Small steps build confidence; raising the bar can undercut the client's own plan." },
+        { "text": "I will choose a step for you so that you do not have to worry about it.", "quality": "poor", "score": -2, "method": "Taking over", "effects": { "trust": -3, "motivation": -3, "needs": -1 }, "feedback": "Choosing for the client weakens motivation and self-efficacy." }
+      ]
+    },
+    {
+      "id": "ext_fit",
+      "text": "How has this conversation felt for you so far? Is there something I have misunderstood?",
+      "options": [
+        { "text": "Thank you for telling me. Let me check: what would be a more accurate way for me to understand it?", "quality": "best", "score": 4, "method": "Feedback-informed practice and repair", "effects": { "trust": 5, "needs": 3, "motivation": 2 }, "feedback": "Welcoming correction and checking understanding repairs the alliance and makes the work more accurate." },
+        { "text": "I am glad you said that. Would you like us to adjust how we are talking?", "quality": "good", "score": 3, "method": "Inviting collaboration", "effects": { "trust": 3, "needs": 2, "motivation": 1 }, "feedback": "Offering to adjust keeps the client in charge of how the conversation works." },
+        { "text": "I am the professional here — this way of talking is what helps people.", "quality": "poor", "score": -3, "method": "Defending expertise", "effects": { "trust": -6, "motivation": -2, "risk": 2 }, "feedback": "Using professional status to dismiss feedback undermines trust and participation." },
+        { "text": "You are doing fine, do not worry about it. Let us keep going.", "quality": "mixed", "score": 0, "method": "Avoiding feedback", "effects": { "trust": -1, "needs": -1 }, "feedback": "Reassurance skips the useful information the client was offering." }
+      ]
+    },
+    {
+      "id": "ext_belonging",
+      "text": "You are carrying {stage}. What helps you feel connected to other people and to your own community right now?",
+      "options": [
+        { "text": "That connection sounds important. What would make it easier for you to take part in a way that feels right?", "quality": "best", "score": 4, "method": "Community and cultural strengths exploration", "effects": { "trust": 3, "resources": 3, "needs": 2, "motivation": 2 }, "feedback": "Exploring belonging from the client's own culture and preferences opens doors to participation on their terms." },
+        { "text": "Would you like me to help you find a low-threshold place or activity nearby?", "quality": "good", "score": 3, "method": "Service guidance and brokerage", "effects": { "trust": 2, "resources": 2, "needs": 1 }, "feedback": "Offering practical guidance can help, as long as the client chooses whether and where." },
+        { "text": "If you feel lonely, the solution is simple: join a group and stop isolating yourself.", "quality": "mixed", "score": 0, "method": "Advice giving", "effects": { "trust": -2, "resources": -1 }, "feedback": "Quick advice overlooks barriers such as energy, shame, money or past experiences." },
+        { "text": "That is not really a social work issue — perhaps you just need a hobby.", "quality": "poor", "score": -2, "method": "Dismissing social needs", "effects": { "trust": -4, "needs": -2, "resources": -1 }, "feedback": "Dismissing belonging as a hobby ignores the social and structural side of wellbeing." }
+      ]
+    },
+    {
+      "id": "ext_summary",
+      "text": "If you had to sum up what we have talked about in one sentence, what would you say?",
+      "options": [
+        { "text": "That is a clear summary. Is there anything you would add or correct?", "quality": "best", "score": 4, "method": "Client-led summary and checking", "effects": { "trust": 4, "needs": 2, "motivation": 2 }, "feedback": "Having the client summarise and then checking it strengthens ownership and accuracy." },
+        { "text": "I will write down your summary as a shared conclusion and read it back to you.", "quality": "good", "score": 3, "method": "Shared recording", "effects": { "trust": 2, "needs": 2 }, "feedback": "Making the client's own words visible supports participation in the record." },
+        { "text": "Let me give you the official summary instead — it is clearer.", "quality": "mixed", "score": 0, "method": "Worker-led summary", "effects": { "trust": -1, "needs": 0 }, "feedback": "A worker summary can be useful, but replacing the client's version loses their perspective." },
+        { "text": "I will write the summary later from my notes; you do not need to think about it.", "quality": "poor", "score": -2, "method": "Excluding the client from the record", "effects": { "trust": -3, "needs": -2 }, "feedback": "Leaving the client out of the summary makes the record less accurate and less theirs." }
+      ]
+    },
+    {
+      "id": "ext_next",
+      "text": "What would make you feel that coming here today was worthwhile?",
+      "options": [
+        { "text": "That gives us a direction. What is one thing you could do, and one thing I could do, before we next meet?", "quality": "best", "score": 4, "method": "Mutual role agreement and follow-up", "effects": { "trust": 4, "motivation": 3, "resources": 2, "needs": 1 }, "feedback": "Clear, shared next steps and follow-up make a meeting feel useful and accountable." },
+        { "text": "Let us make sure we check that next time. I have noted what you just said.", "quality": "good", "score": 3, "method": "Summarising the client's goal", "effects": { "trust": 2, "needs": 2, "motivation": 1 }, "feedback": "Noting the client's own success criteria helps the follow-up stay focused on what matters to them." },
+        { "text": "You should feel lucky we could fit you in at all.", "quality": "poor", "score": -2, "method": "Conditional regard", "effects": { "trust": -5, "motivation": -2, "risk": 1 }, "feedback": "Making the client feel like a burden damages trust and can stop them seeking help again." },
+        { "text": "Do not worry, I am sure everything will be completely fine soon.", "quality": "mixed", "score": 0, "method": "Empty reassurance", "effects": { "trust": -1, "motivation": 0 }, "feedback": "Unrealistic reassurance may sound kind but offers no concrete hope or plan." }
+      ]
+    }
+  ]
+}

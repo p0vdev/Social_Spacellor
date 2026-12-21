@@ -1,11 +1,12 @@
-// Boot, routing between title / creator / game, and shared context wiring.
+// Boot, routing between title / creator / game, language toggle, and shared context wiring.
 
 import { loadGameData } from './data.js';
 import {
   startMeeting,
   getRequest,
   canStartSession,
-  initGameState
+  initGameState,
+  formatDuration
 } from './core.js';
 import {
   createNewSave,
@@ -20,32 +21,54 @@ import { installAudioUnlock, applyVolumes, startAmbient, sfx } from './audio.js'
 import { renderTitle, destroyTitleBackground, setTitleReducedMotion } from './title.js';
 import { renderCreator } from './creator.js';
 import { renderShell, cleanupShell } from './shell.js';
-import { openDevice, closeDevice, isDeviceOpen } from './device.js';
-import { openSettings } from './settings.js';
-import { openStudyOverlay } from './study.js';
+import { openDevice, closeDevice, isDeviceOpen, refreshDeviceLanguage } from './device.js';
+import { openSettings, closeSettingsOverlay } from './settings.js';
+import { openStudyOverlay, closeStudyOverlay } from './study.js';
 import { openMeeting } from './casework.js';
+import { openClientFeedback } from './feedback.js';
 import { openDocumentation } from './documentation.js';
 import { openSummit, runCampaignFlow } from './campaign.js';
 import { toast, openModal, clearNode } from './ui.js';
 import { esc } from './art.js';
+import {
+  initI18n,
+  getLang,
+  setI18nLang,
+  normalizeLang,
+  storedLang,
+  storeLang,
+  t
+} from './i18n.js';
 
 const ctx = {
+  bundle: null,
   data: null,
-  state: null,
   loadedSave: null,
   titleSettings: null,
   screen: 'title',
   view: 'planet',
   selectedPlanetId: null,
   guestMode: false,
-  root: null
+  root: null,
+  creatorDraft: null,
+  pendingLang: null,
+  _settingsInGame: false,
+  _studyTab: 'quiz'
 };
+
+const BLOCKING_OVERLAY_SELECTOR = '.borzoi-layer, .meeting-layer, .doc-layer, .feedback-layer, .debrief-layer, .dispatch-layer, .war-layer, .summit-layer, .ending-layer';
+
+function hasBlockingOverlay() {
+  return Boolean(document.querySelector(BLOCKING_OVERLAY_SELECTOR));
+}
 
 function rootEl() {
   return document.querySelector('#app');
 }
 
 function closeAllOverlays() {
+  closeSettingsOverlay();
+  closeStudyOverlay();
   if (isDeviceOpen()) closeDevice({ refresh: false });
   for (const id of ['#overlay-root', '#device-root', '#campaign-root', '#meeting-root']) {
     const el = document.querySelector(id);
@@ -58,6 +81,95 @@ function applyMotionClass(reduced) {
 }
 
 // ---------------------------------------------------------------------------
+// Language toggle (persistent, fixed top-right) & switching
+// ---------------------------------------------------------------------------
+
+function setupLanguageToggle() {
+  if (document.querySelector('#lang-toggle-root')) return;
+  const el = document.createElement('div');
+  el.id = 'lang-toggle-root';
+  el.className = 'lang-toggle';
+  el.setAttribute('role', 'group');
+  el.setAttribute('aria-label', 'Language / Kieli');
+  el.innerHTML = `
+    <button type="button" data-lang="fi" title="Suomi">FI</button>
+    <button type="button" data-lang="en" title="English">EN</button>`;
+  el.addEventListener('click', (e) => {
+    const btn = e.target.closest('button[data-lang]');
+    if (!btn) return;
+    ctx.setLanguage(btn.dataset.lang);
+  });
+  document.body.appendChild(el);
+}
+
+function updateLanguageToggle(selectedLang = ctx.pendingLang || getLang()) {
+  const root = document.querySelector('#lang-toggle-root');
+  if (!root) return;
+  root.querySelectorAll('button[data-lang]').forEach((b) => {
+    const on = b.dataset.lang === selectedLang;
+    b.classList.toggle('active', on);
+    b.setAttribute('aria-pressed', String(on));
+  });
+}
+
+/** Apply a language immediately: swap localised data, translate i18n, and re-render the current screen. */
+function applyLanguageNow(lang) {
+  const target = normalizeLang(lang);
+  setI18nLang(target);
+  if (ctx.bundle) Object.assign(ctx.data, ctx.bundle[target]);
+  ctx.pendingLang = null;
+  updateLanguageToggle(target);
+  if (ctx.screen === 'title') {
+    const settingsOpen = Boolean(document.querySelector('.settings-layer'));
+    const studyOpen = Boolean(document.querySelector('.study-layer'));
+    if (settingsOpen) closeSettingsOverlay();
+    if (studyOpen) closeStudyOverlay();
+    renderTitleScreen();
+    if (settingsOpen) openSettings(ctx, { inGame: false, onClose: () => {} });
+    if (studyOpen) openStudyOverlay(ctx, { tab: ctx._studyTab || 'quiz', onClose: () => {} });
+    return;
+  }
+  if (ctx.screen === 'creator') {
+    openCreatorScreen({ keepDraft: true });
+    return;
+  }
+  if (ctx.screen === 'game') {
+    if (hasBlockingOverlay()) return;
+    const settingsOpen = Boolean(document.querySelector('.settings-layer'));
+    const studyOpen = Boolean(document.querySelector('.study-layer'));
+    if (settingsOpen) closeSettingsOverlay();
+    if (studyOpen) closeStudyOverlay();
+    ctx.refresh();
+    if (isDeviceOpen()) refreshDeviceLanguage();
+    if (settingsOpen) openSettings(ctx, { inGame: Boolean(ctx._settingsInGame), onClose: () => {} });
+    if (studyOpen) openStudyOverlay(ctx, { tab: ctx._studyTab || 'quiz', onClose: () => {} });
+  }
+}
+
+/** If the player picked a language while a blocking task screen was open, apply it as soon as we are back in free play. */
+function flushPendingLanguage() {
+  if (!ctx.pendingLang || hasBlockingOverlay()) return false;
+  const lang = ctx.pendingLang;
+  applyLanguageNow(lang);
+  return true;
+}
+
+ctx.setLanguage = function setLanguage(lang) {
+  const target = normalizeLang(lang);
+  storeLang(target);
+  updateLanguageToggle(target);
+  if (hasBlockingOverlay()) {
+    ctx.pendingLang = target;
+    sfx('click');
+    toast(t('Language will switch after this screen.'), { type: 'info', duration: 3200 });
+    return;
+  }
+  ctx.pendingLang = null;
+  applyLanguageNow(target);
+  sfx('click');
+};
+
+// ---------------------------------------------------------------------------
 // Persistence / context methods
 // ---------------------------------------------------------------------------
 
@@ -67,7 +179,10 @@ ctx.save = function save() {
 };
 
 ctx.refresh = function refresh() {
-  if (ctx.screen === 'game' && ctx.state && ctx.data) renderShell(ctx);
+  if (ctx.screen === 'game') {
+    if (flushPendingLanguage()) return;
+    if (ctx.state && ctx.data) renderShell(ctx);
+  }
 };
 
 ctx.persistTitleSettings = function persistTitleSettings(newSettings) {
@@ -90,11 +205,13 @@ ctx.setMotionPreference = function setMotionPreference(reduced) {
 };
 
 ctx.openSettings = function openSettingsFromCtx(inGame = false) {
+  ctx._settingsInGame = Boolean(inGame);
   openSettings(ctx, { inGame, onClose: () => {} });
 };
 
 ctx.openStudy = function openStudy(tab = 'quiz') {
-  openStudyOverlay(ctx, { tab, onClose: () => {} });
+  ctx._studyTab = tab === 'glossary' ? 'glossary' : 'quiz';
+  openStudyOverlay(ctx, { tab: ctx._studyTab, onClose: () => {} });
 };
 
 ctx.openDevice = function openDeviceFromCtx(tab = 'home') {
@@ -118,6 +235,7 @@ ctx.goTitle = function goTitle() {
   destroyTitleBackground();
   ctx.state = null;
   ctx.guestMode = false;
+  ctx.creatorDraft = null;
   ctx.screen = 'title';
   ctx.view = 'planet';
   if (ctx.data) {
@@ -127,14 +245,28 @@ ctx.goTitle = function goTitle() {
       applyVolumes(ctx.titleSettings);
       applyMotionClass(ctx.titleSettings.reducedMotion);
     }
+    if (ctx.pendingLang) {
+      const lang = ctx.pendingLang;
+      ctx.pendingLang = null;
+      applyLanguageNow(lang);
+      return;
+    }
     renderTitleScreen();
   }
 };
 
 ctx.afterDebrief = function afterDebrief() {
   ctx.save();
+  if (flushPendingLanguage()) {
+    runCampaignFlow(ctx);
+    return;
+  }
   if (ctx.screen === 'game') renderShell(ctx);
   runCampaignFlow(ctx);
+};
+
+ctx.afterLanguageRefresh = function afterLanguageRefresh() {
+  // called by overlays after they re-render their own content
 };
 
 ctx.importSaveText = function importSaveText(text, { fromSettings = false } = {}) {
@@ -149,12 +281,12 @@ ctx.importSaveText = function importSaveText(text, { fromSettings = false } = {}
     saveToStorage(imported, ctx.data.config);
     ctx.guestMode = false;
     sfx('success');
-    toast(`Save imported. Welcome back, ${esc(imported.player.name)}.`, { type: 'success' });
+    toast(t('Save imported. Welcome back, {name}.', { name: esc(imported.player.name) }), { type: 'success' });
     enterGame(imported);
     return true;
   } catch (err) {
     sfx('error');
-    toast(err.message || 'Could not import that save.', { type: 'warn', duration: 5200 });
+    toast(err.message ? t(err.message) : t('Could not import that save.'), { type: 'warn', duration: 5200 });
     return false;
   }
 };
@@ -176,7 +308,7 @@ ctx.continueGame = function continueGame() {
   const save = loadFromStorage(ctx.data.config);
   if (!save) {
     ctx.loadedSave = null;
-    toast('No saved commission was found in this browser.', { type: 'info' });
+    toast(t('No saved commission was found in this browser.'), { type: 'info' });
     renderTitleScreen();
     return;
   }
@@ -189,12 +321,12 @@ ctx.startNewGame = function startNewGame() {
   const begin = () => openCreatorScreen();
   if (ctx.loadedSave) {
     openModal({
-      title: 'Start a new commission?',
+      title: t('Start a new commission?'),
       icon: 'star',
-      html: `<p>You already have a saved commission for <strong>${esc(ctx.loadedSave.player.name)}</strong> (Day ${ctx.loadedSave.clock.day}). Starting a new one will replace it in this browser when you finish the creator.</p><p class="muted">Want to keep the old one? Cancel and export it from Options first — or from the title screen.</p>`,
+      html: `<p>${t('You already have a saved commission for {name} (Day {day}). Starting a new one will replace it in this browser when you finish the creator.', { name: `<strong>${esc(ctx.loadedSave.player.name)}</strong>`, day: ctx.loadedSave.clock.day })}</p><p class="muted">${t('Want to keep the old one? Cancel and export it from Options first — or from the title screen.')}</p>`,
       buttons: [
-        { text: 'Cancel', kind: 'btn-ghost' },
-        { text: 'Create a new spacellor', kind: 'btn-primary', onClick: begin }
+        { text: t('Cancel'), kind: 'btn-ghost' },
+        { text: t('Create a new spacellor'), kind: 'btn-primary', onClick: begin }
       ]
     });
   } else {
@@ -202,25 +334,29 @@ ctx.startNewGame = function startNewGame() {
   }
 };
 
-function openCreatorScreen() {
+function openCreatorScreen({ keepDraft = false } = {}) {
   ctx.screen = 'creator';
   destroyTitleBackground();
   cleanupShell();
   closeAllOverlays();
-  ctx.root.innerHTML = '';
-  const initial = {
+  const draft = keepDraft && ctx.creatorDraft ? ctx.creatorDraft : null;
+  const initial = draft || {
     name: '',
     speciesName: '',
     creature: { ...DEFAULT_CREATURE, body: 'pear', eyes: 'lantern', pattern: 'stripes', clothes: 'scarf', primary: '#8fd3ff', secondary: '#7c5cff', accent: '#ffd166' },
     ship: { ...DEFAULT_SHIP, paint: 'aurora', part: 'dish' },
     settings: { roles: ctx.titleSettings ? ctx.titleSettings.roles : [] }
   };
+  ctx.creatorDraft = initial;
+  ctx.root.innerHTML = '';
   renderCreator(ctx.root, ctx, {
     initial,
     owned: [],
     mode: 'new',
+    onDraftChange: (d) => { ctx.creatorDraft = d; },
     onDone: handleCreatorDone,
     onCancel: () => {
+      ctx.creatorDraft = null;
       ctx.screen = 'title';
       renderTitleScreen();
     }
@@ -229,6 +365,7 @@ function openCreatorScreen() {
 
 function handleCreatorDone({ player, settings }) {
   if (!ctx.data) return;
+  ctx.creatorDraft = null;
   const mergedSettings = {
     ...defaultSettings(ctx.data.config),
     ...(ctx.titleSettings || {}),
@@ -256,8 +393,7 @@ function handleCreatorDone({ player, settings }) {
   startAmbient();
   renderShell(ctx);
   sfx('start');
-  toast(`Welcome aboard, ${state.player.name}. Your first clients have sent appointment requests to your smart device.`, { type: 'success', duration: 5200 });
-  // Give the player a helpful nudge into the device on a brand-new commission.
+  toast(t('Welcome aboard, {name}. Your first clients have sent appointment requests to your smart device.', { name: state.player.name }), { type: 'success', duration: 5200 });
   setTimeout(() => {
     if (ctx.screen === 'game' && ctx.state === state && !ctx.state.activeSession && !isDeviceOpen()) {
       sfx('message');
@@ -278,7 +414,6 @@ function enterGame(state) {
   startAmbient();
   renderShell(ctx);
   if (resumeActiveSession()) return;
-  // If a dispatch was waiting when the player saved and quit, show it now.
   setTimeout(() => {
     if (ctx.screen === 'game' && ctx.state === state && !ctx.state.activeSession && !isDeviceOpen()) runCampaignFlow(ctx);
   }, 500);
@@ -296,7 +431,8 @@ function resumeActiveSession() {
     ctx.refresh();
     return false;
   }
-  if (act.pendingDoc) openDocumentation(ctx, client, session);
+  if (act.feedbackPending) openClientFeedback(ctx, client, session, { borzoiMode: Boolean(act.skipped) });
+  else if (act.pendingDoc) openDocumentation(ctx, client, session);
   else openMeeting(ctx, client, session);
   return true;
 }
@@ -319,27 +455,27 @@ ctx.startSessionFromClient = function startSessionFromClient(client) {
   });
   if (!booked.length) {
     sfx('error');
-    toast(`No booked appointment with ${client.name} right now. Book a time first on Home.`, { type: 'info' });
+    toast(t('No booked appointment with {name} right now. Book a time first on Home.', { name: client.name }), { type: 'info' });
     ctx.refresh();
     return;
   }
   const session = booked.find((s) => canStartSession(state, client, s, data.config).ok) || booked[0];
-  const res = startMeeting(state, client, session, { clients: data.clients, config: data.config });
+  const res = startMeeting(state, client, session, { clients: data.clients, config: data.config, extensions: data.extensions });
   if (!res.ok) {
     sfx('error');
-    toast(res.message || 'You cannot start that meeting yet.', { type: 'warn', duration: 4500 });
+    toast(res.message ? t(res.message) : t('You cannot start that meeting yet.'), { type: 'warn', duration: 4500 });
     ctx.refresh();
     return;
   }
   if (res.doubleBooked && res.doubleBooked.length) {
     sfx('missed');
-    const names = res.doubleBooked.map((m) => data.clientById.get(m.clientId)?.name || 'a client');
-    toast(`Double-booked! You chose ${client.name}, so ${names.join(' and ')} waited alone. Marked as missed — trust, risk and reputation have shifted.`, { type: 'warn', duration: 6200 });
+    const names = res.doubleBooked.map((m) => data.clientById.get(m.clientId)?.name || t('a client'));
+    toast(t('Double-booked! You chose {client}, so {names} waited alone. Marked as missed — trust, risk and reputation have shifted.', { client: client.name, names: names.join(t(' and ')) }), { type: 'warn', duration: 6200 });
   } else {
     sfx('start');
   }
   ctx.save();
-  renderShell(ctx);
+  ctx.refresh();
   openMeeting(ctx, client, session);
 };
 
@@ -354,11 +490,11 @@ function showBootError(err) {
     <div class="boot-error">
       <div class="boot-error-card glass-panel">
         <span class="eyebrow">Social Spacellor</span>
-        <h1>${isFile ? 'Please open the game through a tiny local server.' : 'The game data could not be loaded.'}</h1>
-        ${isFile ? `<p>Browsers block ES modules and local JSON when a page is opened directly from <code>file://</code>. No build step is needed — just serve this folder:</p>
+        <h1>${isFile ? t('Please open the game through a tiny local server.') : t('The game data could not be loaded.')}</h1>
+        ${isFile ? `<p>${t('Browsers block ES modules and local JSON when a page is opened directly from {scheme}. No build step is needed — just serve this folder:', { scheme: '<code>file://</code>' })}</p>
           <pre>python -m http.server 8080\n# then open http://localhost:8080</pre>
           <pre>node scripts/serve.mjs\n# then open http://localhost:8080</pre>
-          <p>On Windows you can also double-click <code>start-game.bat</code>. See <code>README.md</code> for details.</p>` : `<p>${esc(err && err.message ? err.message : 'Unknown error')}</p><p>Check that the <code>data/</code> folder exists and that you are serving the project root over HTTP.</p>`}
+          <p>${t('On Windows you can also double-click {file}. See {readme} for details.', { file: '<code>start-game.bat</code>', readme: '<code>README.md</code>' })}</p>` : `<p>${esc(err && err.message ? err.message : t('Unknown error'))}</p><p>${t('Check that the {folder} folder exists and that you are serving the project root over HTTP.', { folder: '<code>data/</code>' })}</p>`}
       </div>
     </div>`;
 }
@@ -368,12 +504,19 @@ async function boot() {
   if (!ctx.root) return;
   installAudioUnlock();
   try {
-    ctx.data = await loadGameData();
+    ctx.bundle = await loadGameData();
   } catch (err) {
     console.error('Boot failed', err);
     showBootError(err);
     return;
   }
+  const lang = storedLang();
+  initI18n(ctx.bundle.uiFi, lang);
+  ctx.data = {};
+  Object.assign(ctx.data, ctx.bundle[lang]);
+  setupLanguageToggle();
+  updateLanguageToggle(lang);
+
   ctx.titleSettings = defaultSettings(ctx.data.config);
   ctx.loadedSave = loadFromStorage(ctx.data.config);
   if (ctx.loadedSave) {

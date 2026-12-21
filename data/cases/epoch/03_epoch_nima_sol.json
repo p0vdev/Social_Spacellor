@@ -21,7 +21,7 @@
   "situation": {
     "developmentalStage": "Adolescence: identity, peer belonging and school engagement",
     "serviceNeeds": [
-      "school counselling (kuraattori)",
+      "school counselling (school counsellor)",
       "predictable routines",
       "peer belonging and anti-teasing support",
       "study support",
@@ -50,7 +50,7 @@
       "An engaged class teacher who wants to help",
       "Nima's own insight into when slips happen",
       "Interest in the school's orrery (model-planet) club",
-      "Willingness to talk to the kuraattori"
+      "Willingness to talk to the school counsellor"
     ],
     "strengths": [
       "Observant and thoughtful",
@@ -60,8 +60,21 @@
       "Dry sense of humour"
     ]
   },
-  "hidden": { "trust": 30, "needs": 32, "risk": 50, "motivation": 54, "resources": 46 },
-  "methods": ["school counselling (kuraattori)", "solution-focused conversations", "pupil welfare cooperation", "belonging-building", "safety planning", "psychoeducation"],
+  "hidden": {
+    "trust": 30,
+    "needs": 32,
+    "risk": 50,
+    "motivation": 54,
+    "resources": 46
+  },
+  "methods": [
+    "school counselling (school counsellor)",
+    "solution-focused conversations",
+    "pupil welfare cooperation",
+    "belonging-building",
+    "safety planning",
+    "psychoeducation"
+  ],
   "political": {
     "isLeader": false,
     "stakes": "Nima's right to stay in their class and be safe at school mirrors Epoch's wider question of whether time-slipping pupils are supported or set aside."
@@ -72,10 +85,17 @@
       "visit": 1,
       "title": "First meeting: Unmoored",
       "kind": "initial",
-      "durationMin": 45,
+      "durationMin": 30,
       "summary": "Nima was referred by their class teacher after lessons began slipping away; they talk about being 'unmoored', the teasing that follows them and what actually helps.",
       "requestMessage": "Master Quint said I should come and see you because I keep missing lessons. I'm not skipping. I just... end up in yesterday's classroom, or tomorrow's test, and then the bell has already gone. Please don't tell me I'm just lazy. — Nima",
-      "requires": { "session": null, "flagsAll": [], "flagsAny": [], "notFlags": [], "minTrust": null, "maxTrust": null },
+      "requires": {
+        "session": null,
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
       "start": "n1",
       "nodes": {
         "n1": {
@@ -87,8 +107,13 @@
               "quality": "best",
               "score": 4,
               "method": "Validation, non-judgemental framing and open invitation",
-              "effects": { "trust": 8, "needs": 5, "motivation": 4, "risk": -2 },
-              "feedback": "Absolves Nima of blame, separates the kuraattori's role from discipline and opens curiosity about their own experience — the foundation for the work ahead.",
+              "effects": {
+                "trust": 8,
+                "needs": 5,
+                "motivation": 4,
+                "risk": -2
+              },
+              "feedback": "Absolves Nima of blame, separates the school counsellor's role from discipline and opens curiosity about their own experience — the foundation for the work ahead.",
               "next": "n2"
             },
             {
@@ -96,17 +121,25 @@
               "quality": "good",
               "score": 3,
               "method": "Reflecting feeling and exploring the label's impact",
-              "effects": { "trust": 6, "needs": 4, "motivation": 3 },
+              "effects": {
+                "trust": 6,
+                "needs": 4,
+                "motivation": 3
+              },
               "feedback": "Names the weight of the teasing and treats 'Unmoored' as a label put on Nima, not a truth about them.",
               "next": "n2"
             },
             {
-              "text": "I'm the school counsellor — kuraattori. I don't decide punishments or grades, and what we talk about is confidential, with some safety limits I'll explain. Would you like to tell me what a slipping lesson is like?",
+              "text": "I'm the school counsellor — school counsellor. I don't decide punishments or grades, and what we talk about is confidential, with some safety limits I'll explain. Would you like to tell me what a slipping lesson is like?",
               "quality": "good",
               "score": 3,
               "method": "Role clarification and informed consent",
-              "effects": { "trust": 5, "needs": 4, "motivation": 2 },
-              "feedback": "Clear, honest framing of the kuraattori's role and confidentiality builds safety and trust.",
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 2
+              },
+              "feedback": "Clear, honest framing of the school counsellor's role and confidentiality builds safety and trust.",
               "next": "n2"
             },
             {
@@ -114,7 +147,11 @@
               "quality": "good",
               "score": 2,
               "method": "Reflecting and clarifying the experience",
-              "effects": { "trust": 5, "needs": 4, "motivation": 2 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 2
+              },
               "feedback": "Gently reflects Nima's own language, showing careful listening and building shared understanding.",
               "next": "n2"
             },
@@ -123,7 +160,12 @@
               "quality": "poor",
               "score": -2,
               "method": "Minimising and lecturing (non-recommended)",
-              "effects": { "trust": -5, "needs": -3, "motivation": -2, "risk": 1 },
+              "effects": {
+                "trust": -5,
+                "needs": -3,
+                "motivation": -2,
+                "risk": 1
+              },
               "feedback": "Minimising the slips as ordinary daydreaming and turning them into an effort problem leaves Nima feeling unseen and blamed — exactly what they came in fearing.",
               "next": "n2"
             }
@@ -138,8 +180,17 @@
               "quality": "best",
               "score": 5,
               "method": "Collaborative formulation (slip-map) and psychoeducation",
-              "effects": { "trust": 7, "needs": 6, "risk": -2, "motivation": 5, "resources": 4, "ziki": 3 },
-              "setFlags": ["nima_slip_map"],
+              "effects": {
+                "trust": 7,
+                "needs": 6,
+                "risk": -2,
+                "motivation": 5,
+                "resources": 4,
+                "ziki": 3
+              },
+              "setFlags": [
+                "nima_slip_map"
+              ],
               "feedback": "Nima's own drawing becomes a shared map of triggers and exceptions; co-authoring it respects their expertise and builds coping awareness.",
               "next": "n3"
             },
@@ -148,7 +199,11 @@
               "quality": "good",
               "score": 4,
               "method": "Exploring existing coping strategies and exceptions",
-              "effects": { "trust": 5, "needs": 5, "motivation": 3 },
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "motivation": 3
+              },
               "feedback": "Builds on Nima's own metaphor and searches for anchors that already work.",
               "next": "n3"
             },
@@ -157,7 +212,11 @@
               "quality": "good",
               "score": 3,
               "method": "Externalising the slips and giving them names",
-              "effects": { "trust": 5, "needs": 4, "motivation": 3 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 3
+              },
               "feedback": "Separates the slips from Nima and makes them describable rather than shameful.",
               "next": "n3"
             },
@@ -166,7 +225,11 @@
               "quality": "mixed",
               "score": 1,
               "method": "Monitoring log without collaboration",
-              "effects": { "trust": 2, "needs": 1, "risk": 1 },
+              "effects": {
+                "trust": 2,
+                "needs": 1,
+                "risk": 1
+              },
               "feedback": "Tracking can be useful, but a tick-sheet imposed on Nima turns an already embarrassing experience into surveillance; making the map theirs works better.",
               "next": "n3"
             },
@@ -175,7 +238,12 @@
               "quality": "mixed",
               "score": 0,
               "method": "Environmental suggestion without consultation",
-              "effects": { "trust": 1, "needs": 0, "motivation": -1, "risk": 1 },
+              "effects": {
+                "trust": 1,
+                "needs": 0,
+                "motivation": -1,
+                "risk": 1
+              },
               "feedback": "A practical idea, but decided before checking what Nima wants; being watched closely can also feel like punishment.",
               "next": "n3"
             }
@@ -190,8 +258,16 @@
               "quality": "best",
               "score": 5,
               "method": "Transparent confidentiality and consent-based information sharing",
-              "effects": { "trust": 8, "needs": 6, "risk": -3, "motivation": 4, "resources": 3 },
-              "setFlags": ["nima_shared_agreed"],
+              "effects": {
+                "trust": 8,
+                "needs": 6,
+                "risk": -3,
+                "motivation": 4,
+                "resources": 3
+              },
+              "setFlags": [
+                "nima_shared_agreed"
+              ],
               "feedback": "Honest about limits, puts Nima in charge of the sharing plan and models the participation they are being denied elsewhere. Trust grows from accurate boundaries, not impossible promises.",
               "next": "n4"
             },
@@ -200,8 +276,15 @@
               "quality": "good",
               "score": 4,
               "method": "Consent-based sharing plan",
-              "effects": { "trust": 6, "needs": 5, "motivation": 4, "resources": 3 },
-              "setFlags": ["nima_shared_agreed"],
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "motivation": 4,
+                "resources": 3
+              },
+              "setFlags": [
+                "nima_shared_agreed"
+              ],
               "feedback": "Offers a concrete way to share useful information while keeping Nima as the author of their own story.",
               "next": "n4"
             },
@@ -210,7 +293,11 @@
               "quality": "good",
               "score": 3,
               "method": "Empowerment and family communication support",
-              "effects": { "trust": 5, "needs": 4, "motivation": 3 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 3
+              },
               "feedback": "Supports Nima's voice in family communication instead of letting adults speak past them.",
               "next": "n4"
             },
@@ -219,7 +306,12 @@
               "quality": "mixed",
               "score": 1,
               "method": "Worker takes over communication",
-              "effects": { "trust": 2, "needs": -2, "motivation": -2, "resources": 1 },
+              "effects": {
+                "trust": 2,
+                "needs": -2,
+                "motivation": -2,
+                "resources": 1
+              },
               "feedback": "Trying to spare Nima repeats the pattern they dislike — adults talking about them before talking with them.",
               "next": "n4"
             },
@@ -228,8 +320,15 @@
               "quality": "poor",
               "score": -2,
               "method": "Overpromising confidentiality (non-recommended)",
-              "effects": { "trust": 3, "needs": -2, "risk": 3, "resources": -1 },
-              "setFlags": ["nima_secrecy_promised"],
+              "effects": {
+                "trust": 3,
+                "needs": -2,
+                "risk": 3,
+                "resources": -1
+              },
+              "setFlags": [
+                "nima_secrecy_promised"
+              ],
               "feedback": "Promising absolute secrecy is false and unsafe: school welfare staff must act if a pupil's safety is at risk. Nima will remember the promise when you have to break it. Honest limits build more durable trust.",
               "next": "n4"
             }
@@ -244,7 +343,14 @@
               "quality": "best",
               "score": 4,
               "method": "Collaborative first-step planning (solution-focused)",
-              "effects": { "trust": 6, "needs": 5, "risk": -2, "motivation": 4, "resources": 4, "ziki": 3 },
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "risk": -2,
+                "motivation": 4,
+                "resources": 4,
+                "ziki": 3
+              },
               "feedback": "Keeps Nima in their class, leaves the choice of first step with them and reduces shame by offering a low-verbal signal.",
               "next": "end"
             },
@@ -253,7 +359,12 @@
               "quality": "good",
               "score": 3,
               "method": "Safe base and availability agreement",
-              "effects": { "trust": 5, "needs": 4, "risk": -2, "motivation": 3 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "risk": -2,
+                "motivation": 3
+              },
               "feedback": "Provides a reliably available adult and a safe base, which supports school belonging.",
               "next": "end"
             },
@@ -262,7 +373,12 @@
               "quality": "good",
               "score": 3,
               "method": "Pupil-centred cooperation with the teacher",
-              "effects": { "trust": 5, "needs": 4, "motivation": 3, "resources": 2 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 3,
+                "resources": 2
+              },
               "feedback": "Models that Nima's voice belongs in the plan and starts home–school cooperation on the right footing.",
               "next": "end"
             },
@@ -271,7 +387,11 @@
               "quality": "good",
               "score": 2,
               "method": "Looking for daily anchors and strengths",
-              "effects": { "trust": 4, "needs": 4, "motivation": 3 },
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "motivation": 3
+              },
               "feedback": "Connects to daily structure and a meaningful activity Nima enjoys.",
               "next": "end"
             },
@@ -280,13 +400,22 @@
               "quality": "mixed",
               "score": 0,
               "method": "Reassurance without a plan",
-              "effects": { "trust": 0, "needs": 0, "motivation": -1, "risk": 0 },
+              "effects": {
+                "trust": 0,
+                "needs": 0,
+                "motivation": -1,
+                "risk": 0
+              },
               "feedback": "Kindly meant, but empty reassurance offers no shared steps and leaves Nima feeling their effort is the only missing ingredient.",
               "next": "end"
             }
           ]
         },
-        "end": { "end": true, "speaker": "client", "text": "Nima folds the start of the slip-map into their notebook. 'Okay. Maybe I'll try the card thing. Don't tell anyone about the fish tank yet, though.'" }
+        "end": {
+          "end": true,
+          "speaker": "client",
+          "text": "Nima folds the start of the slip-map into their notebook. 'Okay. Maybe I'll try the card thing. Don't tell anyone about the fish tank yet, though.'"
+        }
       },
       "outcomes": {
         "strong": "Nima leaves with the first corner of a slip-map in their own hand and a small first step they chose themselves. They are still 'Unmoored' in the corridor, but here at least the word has stopped being a verdict. They agree to come back next week.",
@@ -297,29 +426,59 @@
         "method": "Validation, non-judgemental reframing, a collaboratively drawn slip-map, transparent confidentiality and consent-based sharing",
         "whatWentWell": "Taking Nima's experience seriously, giving the slips a shared shape in the slip-map, and explaining confidentiality honestly with its safety limits rather than promising absolute secrecy.",
         "alternatives": "If Nima is reluctant to draw, map the slips verbally on paper together. If they fear parents being told, spend more time on the sharing plan and rehearse how Nima could tell their mother themselves.",
-        "theory": "Kuraattori work is pupil welfare within the school community: it addresses the interaction between the pupil's situation, relationships and learning environment. Solution-focused and participatory approaches let the pupil define goals and exceptions. Honest confidentiality boundaries are an ethical duty and a precondition of trust with minors."
+        "theory": "School counsellor work is pupil welfare within the school community: it addresses the interaction between the pupil's situation, relationships and learning environment. Solution-focused and participatory approaches let the pupil define goals and exceptions. Honest confidentiality boundaries are an ethical duty and a precondition of trust with minors."
       },
       "documentation": {
         "bio": {
-          "observations": ["bio_obs_hyperarousal", "bio_obs_sleep_disturbance"],
-          "needs": ["bio_need_sensory_regulation"],
+          "observations": [
+            "bio_obs_hyperarousal",
+            "bio_obs_sleep_disturbance"
+          ],
+          "needs": [
+            "bio_need_sensory_regulation"
+          ],
           "protective": [],
-          "risks": ["bio_risk_sensory_overload"],
+          "risks": [
+            "bio_risk_sensory_overload"
+          ],
           "planned": []
         },
         "psych": {
-          "observations": ["psy_obs_anxiety_worry", "psy_obs_confusion_disorientation"],
-          "needs": ["psy_need_coping_skills", "psy_need_empowerment"],
-          "protective": ["psy_pro_insight"],
+          "observations": [
+            "psy_obs_anxiety_worry",
+            "psy_obs_confusion_disorientation"
+          ],
+          "needs": [
+            "psy_need_coping_skills",
+            "psy_need_empowerment"
+          ],
+          "protective": [
+            "psy_pro_insight"
+          ],
           "risks": [],
-          "planned": ["psy_plan_coping_strategies"]
+          "planned": [
+            "psy_plan_coping_strategies"
+          ]
         },
         "social": {
-          "observations": ["soc_obs_school_attendance"],
-          "needs": ["soc_need_school_support", "soc_need_community_belonging"],
-          "protective": ["soc_pro_friends", "soc_pro_family_support"],
-          "risks": ["soc_risk_school_dropout", "soc_risk_stigma"],
-          "planned": ["soc_plan_school_meeting"]
+          "observations": [
+            "soc_obs_school_attendance"
+          ],
+          "needs": [
+            "soc_need_school_support",
+            "soc_need_community_belonging"
+          ],
+          "protective": [
+            "soc_pro_friends",
+            "soc_pro_family_support"
+          ],
+          "risks": [
+            "soc_risk_school_dropout",
+            "soc_risk_stigma"
+          ],
+          "planned": [
+            "soc_plan_school_meeting"
+          ]
         },
         "feedback": "The entry documents sensory overload at the bell and corridor, uneven sleep before tests, anxiety and disorientation with Nima's insight and wish to cope. Socially it records attendance concerns, teasing and stigma, the protective friendships and family support, and the planned school meeting and classroom support."
       }
@@ -329,10 +488,17 @@
       "visit": 2,
       "title": "Second meeting: Lessons in the wrong year",
       "kind": "return",
-      "durationMin": 45,
+      "durationMin": 30,
       "summary": "Teasing has grown louder and Nima has been seated alone 'so they don't disturb others'; the session focuses on peer belonging, study support and who gets to know what.",
       "requestMessage": "It happened again in the corridor, and some of them have started a thing: 'Unmoored, Unmoored'. Master Quint moved my seat to the back by myself because I 'disturb the lesson'. I don't want to go in tomorrow. Can I see you before class? — Nima",
-      "requires": { "session": "s1", "flagsAll": [], "flagsAny": [], "notFlags": [], "minTrust": null, "maxTrust": null },
+      "requires": {
+        "session": "s1",
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
       "start": "n1",
       "nodes": {
         "n1": {
@@ -340,11 +506,19 @@
           "text": "Nima's eyes are red at the rims. 'Some of them chant it now — Unmoored, Unmoored — whenever I walk into the corridor. Today Master Quint moved my seat to the back, alone, so I don't disturb the lesson. And tomorrow is the test. I can feel myself sliding towards tomorrow already.'",
           "textVariants": [
             {
-              "when": { "flagsAll": ["nima_shared_agreed"] },
+              "when": {
+                "flagsAll": [
+                  "nima_shared_agreed"
+                ]
+              },
               "text": "Nima slides onto the chair. 'You said we'd decide together what to share. Well, Master Quint has moved my seat to the back, alone, so I don't disturb the lesson, and some of them chant Unmoored in the corridor. Tomorrow is the test, and I can feel myself sliding towards it already.'"
             },
             {
-              "when": { "flagsAll": ["nima_secrecy_promised"] },
+              "when": {
+                "flagsAll": [
+                  "nima_secrecy_promised"
+                ]
+              },
               "text": "Nima looks at the door and then at you. 'You said you wouldn't tell anyone. But you're the only one who knows how bad it is. Some of them chant Unmoored in the corridor now, and Master Quint moved me to the back, alone.'"
             }
           ],
@@ -354,7 +528,14 @@
               "quality": "best",
               "score": 5,
               "method": "Validation, externalising blame and exploring wishes",
-              "effects": { "trust": 7, "needs": 6, "risk": -3, "motivation": 5, "resources": 3, "ziki": 3 },
+              "effects": {
+                "trust": 7,
+                "needs": 6,
+                "risk": -3,
+                "motivation": 5,
+                "resources": 3,
+                "ziki": 3
+              },
               "feedback": "Names the teasing and the exclusion as wrong without blaming Nima, and the question about wishes returns agency.",
               "next": "n2"
             },
@@ -363,7 +544,11 @@
               "quality": "good",
               "score": 3,
               "method": "Empathic reflection and validation",
-              "effects": { "trust": 5, "needs": 4, "motivation": 3 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 3
+              },
               "feedback": "Leads with empathy and reinforces help-seeking.",
               "next": "n2"
             },
@@ -372,7 +557,12 @@
               "quality": "good",
               "score": 3,
               "method": "Anxiety containment and practical planning",
-              "effects": { "trust": 5, "needs": 4, "risk": -1, "motivation": 3 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "risk": -1,
+                "motivation": 3
+              },
               "feedback": "Addresses the immediate worry of the test, though it slightly delays the belonging issue; a reasonable choice if Nima needs steadiness first.",
               "next": "n2"
             },
@@ -381,7 +571,12 @@
               "quality": "good",
               "score": 2,
               "method": "Assessment of stressors",
-              "effects": { "trust": 4, "needs": 4, "motivation": 2, "risk": -1 },
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "motivation": 2,
+                "risk": -1
+              },
               "feedback": "Opens space for other pressures without assuming a cause.",
               "next": "n2"
             },
@@ -390,8 +585,15 @@
               "quality": "mixed",
               "score": 0,
               "method": "Downplaying peer teasing",
-              "effects": { "trust": 0, "needs": -1, "motivation": 1, "risk": 0 },
-              "setFlags": ["nima_teasing_minimised"],
+              "effects": {
+                "trust": 0,
+                "needs": -1,
+                "motivation": 1,
+                "risk": 0
+              },
+              "setFlags": [
+                "nima_teasing_minimised"
+              ],
               "feedback": "Minimising the chant as harmless ignores the exclusion it feeds, especially when a teacher has also singled Nima out. That is how the teasing stays unchallenged.",
               "next": "n2"
             }
@@ -402,7 +604,11 @@
           "text": "Nima shrugs. 'I don't want you to march into the class and tell them off. That would make it a hundred times worse. Joss is the only one who doesn't say it. Joss doesn't even laugh.'",
           "textVariants": [
             {
-              "when": { "flagsAll": ["nima_slip_map"] },
+              "when": {
+                "flagsAll": [
+                  "nima_slip_map"
+                ]
+              },
               "text": "Nima unfolds the slip-map from last time. 'I don't want you to march into the class and tell them off — that would make it worse. Joss is the only one who doesn't say it. Look, the corridor is here on the map, right after the bell.'"
             }
           ],
@@ -412,9 +618,22 @@
               "quality": "best",
               "score": 5,
               "method": "Solution-focused peer planning and universal class-level intervention",
-              "effects": { "trust": 6, "needs": 6, "risk": -3, "motivation": 5, "resources": 4, "ziki": 4 },
-              "setFlags": ["nima_peer_buddy"],
-              "when": { "flagsAll": ["nima_slip_map"] },
+              "effects": {
+                "trust": 6,
+                "needs": 6,
+                "risk": -3,
+                "motivation": 5,
+                "resources": 4,
+                "ziki": 4
+              },
+              "setFlags": [
+                "nima_peer_buddy"
+              ],
+              "when": {
+                "flagsAll": [
+                  "nima_slip_map"
+                ]
+              },
               "feedback": "Builds directly on the slip-map from the first meeting: the corridor hot spot gets a peer plan and the class lesson addresses group norms for everyone, so Nima is not exposed as the problem.",
               "next": "n3"
             },
@@ -423,8 +642,17 @@
               "quality": "best",
               "score": 4,
               "method": "Strengths-based peer support and class-level anti-stigma intervention",
-              "effects": { "trust": 6, "needs": 5, "risk": -3, "motivation": 4, "resources": 4, "ziki": 3 },
-              "setFlags": ["nima_peer_buddy"],
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "risk": -3,
+                "motivation": 4,
+                "resources": 4,
+                "ziki": 3
+              },
+              "setFlags": [
+                "nima_peer_buddy"
+              ],
               "feedback": "Builds on the one safe friendship and addresses the class climate universally — changing the group norm without exposing Nima.",
               "next": "n3"
             },
@@ -433,8 +661,15 @@
               "quality": "good",
               "score": 4,
               "method": "Peer support planning with consent",
-              "effects": { "trust": 5, "needs": 4, "motivation": 4, "resources": 3 },
-              "setFlags": ["nima_peer_buddy"],
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 4,
+                "resources": 3
+              },
+              "setFlags": [
+                "nima_peer_buddy"
+              ],
               "feedback": "Mobilises the existing friendship while asking Nima and Joss to shape what it looks like.",
               "next": "n3"
             },
@@ -443,7 +678,12 @@
               "quality": "good",
               "score": 3,
               "method": "Teacher consultation and environmental change",
-              "effects": { "trust": 5, "needs": 4, "resources": 3, "risk": -2 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "resources": 3,
+                "risk": -2
+              },
               "feedback": "Addresses the unhelpful seating sensitively and with Nima's input, though it does not yet address the corridor or the class norm.",
               "next": "n3"
             },
@@ -452,7 +692,12 @@
               "quality": "mixed",
               "score": 0,
               "method": "Public confrontation without pupil consent",
-              "effects": { "trust": -2, "needs": -1, "risk": 1, "motivation": -1 },
+              "effects": {
+                "trust": -2,
+                "needs": -1,
+                "risk": 1,
+                "motivation": -1
+              },
               "feedback": "Well-meant protection, but a public intervention without Nima's agreement risks exposure and retaliation and makes Nima the centre of the very thing they want to disappear. Nima has just said this would make it worse.",
               "next": "n3"
             }
@@ -463,7 +708,11 @@
           "text": "'I've missed six lessons this month. Master Quint says I'll fall behind. I don't want to be moved down a class, or to stay behind at weekends.'",
           "textVariants": [
             {
-              "when": { "flagsAll": ["nima_shared_agreed"] },
+              "when": {
+                "flagsAll": [
+                  "nima_shared_agreed"
+                ]
+              },
               "text": "'You said we'd decide what Master Quint gets told,' Nima says. 'I want them to know I'm not skipping — but not the rest. I've missed six lessons this month and I don't want to be moved down a class or kept behind at weekends.'"
             }
           ],
@@ -473,8 +722,17 @@
               "quality": "best",
               "score": 5,
               "method": "Differentiated study support and solution-focused planning",
-              "effects": { "trust": 6, "needs": 6, "risk": -3, "motivation": 5, "resources": 4, "ziki": 4 },
-              "setFlags": ["nima_study_support"],
+              "effects": {
+                "trust": 6,
+                "needs": 6,
+                "risk": -3,
+                "motivation": 5,
+                "resources": 4,
+                "ziki": 4
+              },
+              "setFlags": [
+                "nima_study_support"
+              ],
               "feedback": "Concrete, inclusive study support that avoids public shaming and demotion, and lets Nima choose the pieces they can commit to.",
               "next": "n4"
             },
@@ -483,7 +741,11 @@
               "quality": "good",
               "score": 4,
               "method": "Exception finding",
-              "effects": { "trust": 5, "needs": 4, "motivation": 3 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 3
+              },
               "feedback": "Looks for what already works for Nima rather than importing an outside fix.",
               "next": "n4"
             },
@@ -492,7 +754,12 @@
               "quality": "good",
               "score": 3,
               "method": "Resource suggestion with check-in",
-              "effects": { "trust": 4, "needs": 4, "resources": 3, "risk": -1 },
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "resources": 3,
+                "risk": -1
+              },
               "feedback": "Practical and checks that it does not cost Nima their peer time.",
               "next": "n4"
             },
@@ -501,7 +768,12 @@
               "quality": "mixed",
               "score": 0,
               "method": "Administering support without the pupil",
-              "effects": { "trust": 0, "needs": -1, "motivation": -2, "resources": 1 },
+              "effects": {
+                "trust": 0,
+                "needs": -1,
+                "motivation": -2,
+                "resources": 1
+              },
               "feedback": "Efficient, but leaves Nima out of the plan for their own learning and repeats the pattern of adults deciding.",
               "next": "n4"
             },
@@ -510,7 +782,12 @@
               "quality": "poor",
               "score": -2,
               "method": "School avoidance advice (non-recommended)",
-              "effects": { "trust": -2, "needs": -3, "risk": 3, "motivation": -2 },
+              "effects": {
+                "trust": -2,
+                "needs": -3,
+                "risk": 3,
+                "motivation": -2
+              },
               "feedback": "Suggesting a pupil stay home on test days undermines their right to education, increases dropout risk and reinforces avoidance. The task is to make school more survivable, not less attended.",
               "next": "n4"
             }
@@ -525,8 +802,17 @@
               "quality": "best",
               "score": 4,
               "method": "Co-created slip safety plan and consent-based family–school meeting",
-              "effects": { "trust": 6, "needs": 6, "risk": -3, "motivation": 4, "resources": 4, "ziki": 3 },
-              "setFlags": ["nima_family_meeting_agreed"],
+              "effects": {
+                "trust": 6,
+                "needs": 6,
+                "risk": -3,
+                "motivation": 4,
+                "resources": 4,
+                "ziki": 3
+              },
+              "setFlags": [
+                "nima_family_meeting_agreed"
+              ],
               "feedback": "Offers safety and predictability first, and makes the family–school meeting conditional on Nima's consent and preparation.",
               "next": "end"
             },
@@ -535,7 +821,13 @@
               "quality": "good",
               "score": 4,
               "method": "Coping card / safety plan with the pupil",
-              "effects": { "trust": 5, "needs": 5, "risk": -2, "motivation": 4, "resources": 3 },
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "risk": -2,
+                "motivation": 4,
+                "resources": 3
+              },
               "feedback": "A concrete self-management tool designed by Nima, which could be shared with adults later, with consent.",
               "next": "end"
             },
@@ -544,7 +836,11 @@
               "quality": "good",
               "score": 3,
               "method": "Supported family communication",
-              "effects": { "trust": 5, "needs": 4, "motivation": 3 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 3
+              },
               "feedback": "Gives Nima voice and rehearsal before a family conversation.",
               "next": "end"
             },
@@ -553,7 +849,11 @@
               "quality": "good",
               "score": 3,
               "method": "Family psychoeducation with the pupil present",
-              "effects": { "trust": 5, "needs": 4, "resources": 2 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "resources": 2
+              },
               "feedback": "Prepares the family meeting on Nima's terms; a good first step even if a full meeting is not yet agreed.",
               "next": "end"
             },
@@ -562,13 +862,23 @@
               "quality": "poor",
               "score": -1,
               "method": "Unilateral information sharing with a parent (non-recommended)",
-              "effects": { "trust": -4, "needs": -1, "motivation": -2, "risk": 1, "resources": 1 },
+              "effects": {
+                "trust": -4,
+                "needs": -1,
+                "motivation": -2,
+                "risk": 1,
+                "resources": 1
+              },
               "feedback": "Keeping parents informed matters, especially for a pupil this young, but Nima is entitled to know first and to shape how it is told; calling without checking repeats the pattern they fear most.",
               "next": "end"
             }
           ]
         },
-        "end": { "end": true, "speaker": "client", "text": "Nima tucks the slip card draft into their pocket. 'If Joss says yes... maybe the corridor won't be so bad tomorrow.'" }
+        "end": {
+          "end": true,
+          "speaker": "client",
+          "text": "Nima tucks the slip card draft into their pocket. 'If Joss says yes... maybe the corridor won't be so bad tomorrow.'"
+        }
       },
       "outcomes": {
         "strong": "Nima walks back towards class with a slip card in their pocket and a plan for the corridor that involves Joss rather than exposing them. The class will hear about time-experience as a lesson for everyone, and a family–school meeting is on the table on Nima's terms.",
@@ -583,25 +893,56 @@
       },
       "documentation": {
         "bio": {
-          "observations": ["bio_obs_sleep_disturbance", "bio_obs_hyperarousal"],
-          "needs": ["bio_need_sleep_routine"],
+          "observations": [
+            "bio_obs_sleep_disturbance",
+            "bio_obs_hyperarousal"
+          ],
+          "needs": [
+            "bio_need_sleep_routine"
+          ],
           "protective": [],
-          "risks": ["bio_risk_sensory_overload"],
+          "risks": [
+            "bio_risk_sensory_overload"
+          ],
           "planned": []
         },
         "psych": {
-          "observations": ["psy_obs_anxiety_worry", "psy_obs_shame_self_blame"],
-          "needs": ["psy_need_emotional_support"],
-          "protective": ["psy_pro_help_seeking"],
-          "risks": ["psy_risk_emotional_overwhelm"],
-          "planned": ["psy_plan_coping_strategies"]
+          "observations": [
+            "psy_obs_anxiety_worry",
+            "psy_obs_shame_self_blame"
+          ],
+          "needs": [
+            "psy_need_emotional_support"
+          ],
+          "protective": [
+            "psy_pro_help_seeking"
+          ],
+          "risks": [
+            "psy_risk_emotional_overwhelm"
+          ],
+          "planned": [
+            "psy_plan_coping_strategies"
+          ]
         },
         "social": {
-          "observations": ["soc_obs_school_attendance", "soc_obs_social_isolation"],
-          "needs": ["soc_need_school_support", "soc_need_community_belonging"],
-          "protective": ["soc_pro_friends"],
-          "risks": ["soc_risk_school_dropout", "soc_risk_stigma"],
-          "planned": ["soc_plan_school_meeting"]
+          "observations": [
+            "soc_obs_school_attendance",
+            "soc_obs_social_isolation"
+          ],
+          "needs": [
+            "soc_need_school_support",
+            "soc_need_community_belonging"
+          ],
+          "protective": [
+            "soc_pro_friends"
+          ],
+          "risks": [
+            "soc_risk_school_dropout",
+            "soc_risk_stigma"
+          ],
+          "planned": [
+            "soc_plan_school_meeting"
+          ]
         },
         "feedback": "The record notes disturbed sleep and sensory overload around the bell and corridor, anxiety and self-blame on the rise, while recording Nima's help-seeking as a strength. It documents attendance concerns and peer isolation alongside teasing and stigmatisation, Joss as a protective friend, and the planned school meeting, safety network, emotional support and coping strategies."
       }
@@ -611,10 +952,17 @@
       "visit": 3,
       "title": "Third meeting: Anchored in the present",
       "kind": "return",
-      "durationMin": 60,
-      "summary": "A pupil welfare meeting brings Nima, their parent, the class teacher and the kuraattori around one table to anchor routines, belonging and study support — with Nima leading.",
+      "durationMin": 30,
+      "summary": "A pupil welfare meeting brings Nima, their parent, the class teacher and the school counsellor around one table to anchor routines, belonging and study support — with Nima leading.",
       "requestMessage": "Mum said she'll come to the meeting if I want her to. I do. Master Quint is coming too. I've written something I want to say first — can we practise it before everyone arrives? — Nima",
-      "requires": { "session": "s2", "flagsAll": [], "flagsAny": [], "notFlags": [], "minTrust": null, "maxTrust": null },
+      "requires": {
+        "session": "s2",
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
       "start": "n1",
       "nodes": {
         "n1": {
@@ -622,11 +970,19 @@
           "text": "The pupil welfare meeting is gathered around a low table in the quiet room: Nima, their mother Maren, class teacher Master Harel Quint, and you. Nima's notebook lies closed under their hand. 'Can I say my bit first?' Nima asks.",
           "textVariants": [
             {
-              "when": { "flagsAll": ["nima_family_meeting_agreed"] },
+              "when": {
+                "flagsAll": [
+                  "nima_family_meeting_agreed"
+                ]
+              },
               "text": "Nima, their mother Maren, class teacher Master Harel Quint and you are gathered around a low table in the quiet room. Nima has a slip-plan sheet and a short note for the adults. 'Can I say my bit first?' Nima asks. Maren nods."
             },
             {
-              "when": { "flagsAll": ["nima_teasing_minimised"] },
+              "when": {
+                "flagsAll": [
+                  "nima_teasing_minimised"
+                ]
+              },
               "text": "Nima, their mother Maren, class teacher Master Harel Quint and you sit around a low table. Nima's notebook lies closed under their hand. The chanting still drifts down the corridor some days, though Nima has not told the adults here how often. 'Can I say my bit first?' Nima asks."
             }
           ],
@@ -636,8 +992,17 @@
               "quality": "best",
               "score": 5,
               "method": "Facilitating pupil participation in the pupil welfare meeting",
-              "effects": { "trust": 7, "needs": 6, "risk": -2, "motivation": 5, "resources": 4, "ziki": 4 },
-              "setFlags": ["nima_led_meeting"],
+              "effects": {
+                "trust": 7,
+                "needs": 6,
+                "risk": -2,
+                "motivation": 5,
+                "resources": 4,
+                "ziki": 4
+              },
+              "setFlags": [
+                "nima_led_meeting"
+              ],
               "feedback": "Making space for Nima to open the meeting shifts the adults from talking about them to listening to them, which is the foundation of participation and self-advocacy.",
               "next": "n2"
             },
@@ -646,7 +1011,12 @@
               "quality": "good",
               "score": 3,
               "method": "Setting ground rules and confidentiality agreement",
-              "effects": { "trust": 6, "needs": 5, "motivation": 4, "resources": 2 },
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "motivation": 4,
+                "resources": 2
+              },
               "feedback": "Clear ground rules make the meeting predictable and safe for a pupil who has had little control over what adults say about them.",
               "next": "n2"
             },
@@ -655,7 +1025,12 @@
               "quality": "good",
               "score": 3,
               "method": "Chairing for pupil voice",
-              "effects": { "trust": 5, "needs": 4, "motivation": 4, "resources": 2 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 4,
+                "resources": 2
+              },
               "feedback": "Active chairing protects Nima's space to speak without having to compete with adults.",
               "next": "n2"
             },
@@ -664,7 +1039,12 @@
               "quality": "good",
               "score": 2,
               "method": "Chair-led overview",
-              "effects": { "trust": 2, "needs": 2, "motivation": 1, "resources": 0 },
+              "effects": {
+                "trust": 2,
+                "needs": 2,
+                "motivation": 1,
+                "resources": 0
+              },
               "feedback": "Helpful for framing, but speaking first yourself sets the tone that adults lead. With Nima asking to speak, it is better to let them.",
               "next": "n2"
             },
@@ -673,7 +1053,12 @@
               "quality": "poor",
               "score": -2,
               "method": "Excluding the pupil from their own meeting (non-recommended)",
-              "effects": { "trust": -6, "needs": -5, "risk": 2, "motivation": -4 },
+              "effects": {
+                "trust": -6,
+                "needs": -5,
+                "risk": 2,
+                "motivation": -4
+              },
               "feedback": "Talking about a pupil while they wait outside excludes them from decisions about their own life, deepens the 'problem child' story and breaks the trust built in earlier sessions.",
               "next": "n2"
             }
@@ -684,7 +1069,11 @@
           "text": "Maren, Nima's mum, folds her hands on the table. 'At home it's the mornings mostly. Nima is up at dawn, worried about tomorrow's lessons. I tell them it will be fine, but I'm not sure they believe me — and then we rush and the day starts wrong. What can we actually do?'",
           "textVariants": [
             {
-              "when": { "flagsAll": ["nima_slip_map"] },
+              "when": {
+                "flagsAll": [
+                  "nima_slip_map"
+                ]
+              },
               "text": "Maren folds her hands on the table. 'At home it's the mornings mostly — Nima is up at dawn, worried about tomorrow's lessons, and then we rush and the day starts wrong. Nima says the slip-map helps. What can we actually do?'"
             }
           ],
@@ -694,8 +1083,17 @@
               "quality": "best",
               "score": 5,
               "method": "Home–school routine planning (shared anchors)",
-              "effects": { "trust": 6, "needs": 6, "risk": -3, "motivation": 5, "resources": 4, "ziki": 4 },
-              "setFlags": ["nima_routine_agreed"],
+              "effects": {
+                "trust": 6,
+                "needs": 6,
+                "risk": -3,
+                "motivation": 5,
+                "resources": 4,
+                "ziki": 4
+              },
+              "setFlags": [
+                "nima_routine_agreed"
+              ],
               "feedback": "Predictable routines at home and school, co-designed and quiet, give Nima repeated signals that this day is real and manageable — the core of grounding for a pupil who slips between days.",
               "next": "n3"
             },
@@ -704,9 +1102,22 @@
               "quality": "best",
               "score": 5,
               "method": "Home–school routine planning and solution-focused scaling",
-              "effects": { "trust": 6, "needs": 6, "risk": -3, "motivation": 5, "resources": 4, "ziki": 4 },
-              "setFlags": ["nima_routine_agreed"],
-              "when": { "flagsAll": ["nima_family_meeting_agreed"] },
+              "effects": {
+                "trust": 6,
+                "needs": 6,
+                "risk": -3,
+                "motivation": 5,
+                "resources": 4,
+                "ziki": 4
+              },
+              "setFlags": [
+                "nima_routine_agreed"
+              ],
+              "when": {
+                "flagsAll": [
+                  "nima_family_meeting_agreed"
+                ]
+              },
               "feedback": "A predictable, shared morning routine directly targets the anxiety trigger, and putting Nima in charge of the wording makes it a shared family habit rather than a rule imposed on them.",
               "next": "n3"
             },
@@ -715,8 +1126,15 @@
               "quality": "good",
               "score": 4,
               "method": "Shared cue across home and school",
-              "effects": { "trust": 5, "needs": 4, "motivation": 4, "resources": 3 },
-              "setFlags": ["nima_routine_agreed"],
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 4,
+                "resources": 3
+              },
+              "setFlags": [
+                "nima_routine_agreed"
+              ],
               "feedback": "A simple shared cue gives consistency across the two places where Nima spends their day, without singling them out.",
               "next": "n3"
             },
@@ -725,7 +1143,12 @@
               "quality": "good",
               "score": 3,
               "method": "Solution-focused 'good day' question",
-              "effects": { "trust": 4, "needs": 4, "motivation": 3, "resources": 2 },
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "motivation": 3,
+                "resources": 2
+              },
               "feedback": "Keeps the plan constructive and lets the family and teacher generate their own solutions.",
               "next": "n3"
             },
@@ -734,7 +1157,12 @@
               "quality": "mixed",
               "score": 1,
               "method": "Instruction to the parent",
-              "effects": { "trust": 0, "needs": 0, "motivation": -1, "resources": 1 },
+              "effects": {
+                "trust": 0,
+                "needs": 0,
+                "motivation": -1,
+                "resources": 1
+              },
               "feedback": "Attendance matters, but a monitoring-and-control plan overlooks the morning anxiety that is driving the problem.",
               "next": "n3"
             }
@@ -745,11 +1173,19 @@
           "text": "Nima looks at the adults. 'I want to know what happens about the Unmoored thing. And the lessons I missed. I don't want other people deciding for me again.'",
           "textVariants": [
             {
-              "when": { "flagsAll": ["nima_study_support"] },
+              "when": {
+                "flagsAll": [
+                  "nima_study_support"
+                ]
+              },
               "text": "Nima looks around the table. 'The catch-up plan is helping a bit. But what happens about the Unmoored thing? And I don't want other people deciding for me again.'"
             },
             {
-              "when": { "flagsAll": ["nima_peer_buddy"] },
+              "when": {
+                "flagsAll": [
+                  "nima_peer_buddy"
+                ]
+              },
               "text": "Nima sits up. 'Joss has been walking the corridor with me since we planned it. But what happens about the Unmoored thing — and the lessons I missed? I don't want other people deciding for me again.'"
             }
           ],
@@ -759,8 +1195,19 @@
               "quality": "best",
               "score": 5,
               "method": "Review of peer-belonging plan and universal class lesson",
-              "effects": { "trust": 6, "needs": 6, "risk": -3, "motivation": 5, "resources": 4, "ziki": 4 },
-              "when": { "flagsAll": ["nima_peer_buddy"] },
+              "effects": {
+                "trust": 6,
+                "needs": 6,
+                "risk": -3,
+                "motivation": 5,
+                "resources": 4,
+                "ziki": 4
+              },
+              "when": {
+                "flagsAll": [
+                  "nima_peer_buddy"
+                ]
+              },
               "feedback": "Celebrates the peer plan already in motion and lets Nima decide what continues; the class lesson frames time-experience as universal, so nobody is singled out.",
               "next": "n4"
             },
@@ -769,7 +1216,14 @@
               "quality": "best",
               "score": 4,
               "method": "Universal class-level intervention and peer support",
-              "effects": { "trust": 6, "needs": 5, "risk": -3, "motivation": 4, "resources": 4, "ziki": 3 },
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "risk": -3,
+                "motivation": 4,
+                "resources": 4,
+                "ziki": 3
+              },
               "feedback": "Shifts from fixing Nima to changing the class climate, while giving Nima a chosen ally.",
               "next": "n4"
             },
@@ -778,7 +1232,13 @@
               "quality": "good",
               "score": 4,
               "method": "Differentiated study support planning",
-              "effects": { "trust": 5, "needs": 5, "risk": -2, "motivation": 4, "resources": 3 },
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "risk": -2,
+                "motivation": 4,
+                "resources": 3
+              },
               "feedback": "Small, realistic and keeps Nima in their own class without weekend detentions or demotion.",
               "next": "n4"
             },
@@ -787,7 +1247,11 @@
               "quality": "good",
               "score": 3,
               "method": "Self-determination in anti-teasing responses",
-              "effects": { "trust": 5, "needs": 4, "motivation": 4 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 4
+              },
               "feedback": "Keeps Nima as the expert on what feels safe; adults should not choose anti-bullying tactics without them.",
               "next": "n4"
             },
@@ -796,7 +1260,12 @@
               "quality": "mixed",
               "score": 0,
               "method": "Top-down protection without pupil planning",
-              "effects": { "trust": 0, "needs": 0, "motivation": -1, "risk": 1 },
+              "effects": {
+                "trust": 0,
+                "needs": 0,
+                "motivation": -1,
+                "risk": 1
+              },
               "feedback": "An adult-issued protection order can reassure adults, but may expose Nima and deepen the 'different' label; working through class norms and Nima's own voice is safer.",
               "next": "n4"
             }
@@ -807,7 +1276,11 @@
           "text": "Nima turns the page in their notebook. 'So what do we do next time it happens — when I slip, or when someone says Unmoored? And do I have to keep coming here forever?'",
           "textVariants": [
             {
-              "when": { "flagsAll": ["nima_secrecy_promised"] },
+              "when": {
+                "flagsAll": [
+                  "nima_secrecy_promised"
+                ]
+              },
               "text": "Nima turns the page in their notebook. 'You kept my secret like you said — and then we decided together what to share. So what do we do next time it happens, and do I have to keep coming here forever?'"
             }
           ],
@@ -817,8 +1290,17 @@
               "quality": "best",
               "score": 5,
               "method": "Reviewing and agreeing the safety/coping plan and follow-up",
-              "effects": { "trust": 7, "needs": 6, "risk": -4, "motivation": 5, "resources": 5, "ziki": 4 },
-              "setFlags": ["nima_slip_plan_reviewed"],
+              "effects": {
+                "trust": 7,
+                "needs": 6,
+                "risk": -4,
+                "motivation": 5,
+                "resources": 5,
+                "ziki": 4
+              },
+              "setFlags": [
+                "nima_slip_plan_reviewed"
+              ],
               "feedback": "A concrete, rehearsed plan owned by Nima, with the teacher informed only of the code, reduces shame and makes the corridor predictable; follow-up is clear and reviewable.",
               "next": "end"
             },
@@ -827,9 +1309,22 @@
               "quality": "best",
               "score": 4,
               "method": "Pupil-led summary and self-advocacy",
-              "effects": { "trust": 6, "needs": 5, "risk": -3, "motivation": 5, "resources": 4, "ziki": 3 },
-              "setFlags": ["nima_slip_plan_reviewed"],
-              "when": { "flagsAll": ["nima_led_meeting"] },
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "risk": -3,
+                "motivation": 5,
+                "resources": 4,
+                "ziki": 3
+              },
+              "setFlags": [
+                "nima_slip_plan_reviewed"
+              ],
+              "when": {
+                "flagsAll": [
+                  "nima_led_meeting"
+                ]
+              },
               "feedback": "Having Nima summarise commitments in their own words turns a professional plan into an agreement they own and makes their voice the centre of the meeting.",
               "next": "end"
             },
@@ -838,7 +1333,13 @@
               "quality": "good",
               "score": 4,
               "method": "Coping plan and review timeline",
-              "effects": { "trust": 5, "needs": 5, "risk": -3, "motivation": 4, "resources": 3 },
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "risk": -3,
+                "motivation": 4,
+                "resources": 3
+              },
               "feedback": "Clear steps and a review point keep support predictable without leaving Nima anxious about 'forever'.",
               "next": "end"
             },
@@ -847,7 +1348,11 @@
               "quality": "good",
               "score": 3,
               "method": "Closing round and mutual commitments",
-              "effects": { "trust": 5, "needs": 4, "motivation": 3 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 3
+              },
               "feedback": "A closing round makes agreements explicit and shared among all the participants.",
               "next": "end"
             },
@@ -856,14 +1361,25 @@
               "quality": "poor",
               "score": -1,
               "method": "Premature closure (non-recommended)",
-              "effects": { "trust": -4, "needs": -3, "risk": 3, "motivation": -2 },
-              "setFlags": ["nima_support_ended_abruptly"],
+              "effects": {
+                "trust": -4,
+                "needs": -3,
+                "risk": 3,
+                "motivation": -2
+              },
+              "setFlags": [
+                "nima_support_ended_abruptly"
+              ],
               "feedback": "Abrupt closure removes the safe base just as Nima is beginning to use it, and 'unless it gets really bad' teaches them to wait until crisis. Support should taper with a review, not vanish.",
               "next": "end"
             }
           ]
         },
-        "end": { "end": true, "speaker": "narrator", "text": "The meeting breaks up with a morning card taped inside Nima's locker, a slip card in their pocket and Master Quint already rewriting the seating plan." }
+        "end": {
+          "end": true,
+          "speaker": "narrator",
+          "text": "The meeting breaks up with a morning card taped inside Nima's locker, a slip card in their pocket and Master Quint already rewriting the seating plan."
+        }
       },
       "outcomes": {
         "strong": "Nima opens the meeting, the adults listen, and the morning card, corridor plan and catch-up support are agreed in Nima's own words. The chanting has not vanished overnight, but the class is now learning about different experiences of time, and Nima has a place to go when the slide begins. Weekly check-ins continue, with a review Nima controls.",
@@ -873,30 +1389,61 @@
       "debrief": {
         "method": "Pupil welfare meeting facilitation, pupil-led participation, home–school routine planning with shared anchors, universal class-level belonging work and a reviewed slip plan with follow-up",
         "whatWentWell": "Letting Nima open the meeting, agreeing shared morning anchors across home and school, addressing the corridor and the 'Unmoored' name at class level as well as with Nima, and planning follow-up with a review rather than abrupt closure.",
-        "alternatives": "If Nima is too anxious to speak first, agree a signal for the kuraattori to read their note. If the teacher cannot run a class lesson soon, start with the corridor buddy plan and a quiet seat change. If parents press for stronger controls, reflect the anxiety driving that wish and return to shared anchors.",
+        "alternatives": "If Nima is too anxious to speak first, agree a signal for the school counsellor to read their note. If the teacher cannot run a class lesson soon, start with the corridor buddy plan and a quiet seat change. If parents press for stronger controls, reflect the anxiety driving that wish and return to shared anchors.",
         "theory": "Pupil welfare work (oppilashuolto) is multidisciplinary and pupil-centred: the pupil's own participation is both an ethical requirement and a protective factor. Predictable routines across home and school act as shared anchors for a pupil whose attention slips between days, while universal class-level work changes bystander norms without exposing the individual."
       },
       "documentation": {
         "bio": {
-          "observations": ["bio_obs_hyperarousal"],
-          "needs": ["bio_need_sensory_regulation"],
-          "protective": ["bio_pro_sensory_strategies"],
-          "risks": ["bio_risk_sensory_overload"],
-          "planned": ["bio_plan_sensory_plan"]
+          "observations": [
+            "bio_obs_hyperarousal"
+          ],
+          "needs": [
+            "bio_need_sensory_regulation"
+          ],
+          "protective": [
+            "bio_pro_sensory_strategies"
+          ],
+          "risks": [
+            "bio_risk_sensory_overload"
+          ],
+          "planned": [
+            "bio_plan_sensory_plan"
+          ]
         },
         "psych": {
-          "observations": ["psy_obs_anxiety_worry", "psy_obs_hope_insight"],
-          "needs": ["psy_need_empowerment"],
-          "protective": ["psy_pro_hope"],
+          "observations": [
+            "psy_obs_anxiety_worry",
+            "psy_obs_hope_insight"
+          ],
+          "needs": [
+            "psy_need_empowerment"
+          ],
+          "protective": [
+            "psy_pro_hope"
+          ],
           "risks": [],
-          "planned": ["psy_plan_coping_strategies"]
+          "planned": [
+            "psy_plan_coping_strategies"
+          ]
         },
         "social": {
-          "observations": ["soc_obs_school_attendance", "soc_obs_support_network"],
-          "needs": ["soc_need_school_support", "soc_need_community_belonging"],
-          "protective": ["soc_pro_family_support", "soc_pro_friends"],
+          "observations": [
+            "soc_obs_school_attendance",
+            "soc_obs_support_network"
+          ],
+          "needs": [
+            "soc_need_school_support",
+            "soc_need_community_belonging"
+          ],
+          "protective": [
+            "soc_pro_family_support",
+            "soc_pro_friends"
+          ],
           "risks": [],
-          "planned": ["soc_plan_school_meeting", "soc_plan_followup"]
+          "planned": [
+            "soc_plan_school_meeting",
+            "soc_plan_followup"
+          ]
         },
         "feedback": "The final meeting record shows sensory and sleep needs now met with a plan and existing sensory strategies, alongside anxiety and emerging hope and insight. It captures a widening support network, family and peer protective factors, and the shared school-meeting, routine, slip-plan and follow-up measures agreed with Nima."
       }

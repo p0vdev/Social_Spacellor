@@ -20,7 +20,11 @@
   },
   "situation": {
     "developmentalStage": "Late adulthood; long-term partnership with a two-generation caregiving load",
-    "serviceNeeds": ["Couples counselling", "Carer support and respite planning", "Negotiation of caregiving responsibilities"],
+    "serviceNeeds": [
+      "Couples counselling",
+      "Carer support and respite planning",
+      "Negotiation of caregiving responsibilities"
+    ],
     "preventionLevel": "selective",
     "wishes": [
       "To stop having the same argument every evening",
@@ -50,8 +54,20 @@
       "Deep love for their family"
     ]
   },
-  "hidden": { "trust": 40, "needs": 55, "risk": 50, "motivation": 60, "resources": 50 },
-  "methods": ["Couples counselling", "Emotionally focused listening", "Negotiation of needs", "Relational reframing", "Carer respite planning"],
+  "hidden": {
+    "trust": 40,
+    "needs": 55,
+    "risk": 50,
+    "motivation": 60,
+    "resources": 50
+  },
+  "methods": [
+    "Couples counselling",
+    "Emotionally focused listening",
+    "Negotiation of needs",
+    "Relational reframing",
+    "Carer respite planning"
+  ],
   "political": {
     "isLeader": false,
     "stakes": "If the Wellbeing Guarantee's carer respite and family services never reach this household, the Saaris will carry alone what a caring republic promised to share."
@@ -62,10 +78,17 @@
       "visit": 1,
       "title": "First meeting: The quiet house",
       "kind": "initial",
-      "durationMin": 60,
+      "durationMin": 30,
       "summary": "Pekka and Leena come together: forty-two years of marriage, a grandson and an ageing mother in the house, and an evening argument that keeps repeating while neither knows how to reach the other.",
       "requestMessage": "We'd like to book a joint time, if possible. We've been married forty-two years and lately we can't seem to talk about anything without it turning into an argument — or a silence. We're not sure we need 'counselling', but we'd like to try. — Pekka and Leena",
-      "requires": { "session": null, "flagsAll": [], "flagsAny": [], "notFlags": [], "minTrust": null, "maxTrust": null },
+      "requires": {
+        "session": null,
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
       "start": "n1",
       "startVariants": [],
       "nodes": {
@@ -78,8 +101,15 @@
               "quality": "best",
               "score": 4,
               "method": "Couples contracting: neutrality, ground rules and shared goals",
-              "effects": { "trust": 7, "needs": 5, "risk": -3, "motivation": 4 },
-              "setFlags": ["saari_frame_set"],
+              "effects": {
+                "trust": 7,
+                "needs": 5,
+                "risk": -3,
+                "motivation": 4
+              },
+              "setFlags": [
+                "saari_frame_set"
+              ],
               "feedback": "Reframing the argument as a shared problem and setting clear rules — each speaks for themselves, both are heard, confidentiality holds — creates the safety two anxious partners need before they can be honest.",
               "next": "n2"
             },
@@ -88,7 +118,11 @@
               "quality": "good",
               "score": 3,
               "method": "Relationship history and strengths-based opening",
-              "effects": { "trust": 5, "needs": 3, "motivation": 3 },
+              "effects": {
+                "trust": 5,
+                "needs": 3,
+                "motivation": 3
+              },
               "feedback": "Starting with the story of their bond reminds the couple of what exists beneath the conflict, and lowers the tension in the room.",
               "next": "n2"
             },
@@ -97,7 +131,11 @@
               "quality": "good",
               "score": 3,
               "method": "Goal-setting with a no cross-talk rule",
-              "effects": { "trust": 4, "needs": 4, "motivation": 3 },
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "motivation": 3
+              },
               "feedback": "A clear 'no speaking for the other' rule interrupts the familiar argument pattern from the first minute and turns the hour toward shared goals.",
               "next": "n2"
             },
@@ -106,7 +144,12 @@
               "quality": "mixed",
               "score": 1,
               "method": "Blame-splitting challenge",
-              "effects": { "trust": -2, "needs": -1, "motivation": -1, "risk": 1 },
+              "effects": {
+                "trust": -2,
+                "needs": -1,
+                "motivation": -1,
+                "risk": 1
+              },
               "feedback": "There is truth in the idea that both partners contribute to the pattern, but saying it as an accusation in the first minute puts both on the defensive before anyone feels understood.",
               "next": "n2"
             },
@@ -115,7 +158,12 @@
               "quality": "harmful",
               "score": -3,
               "method": "Premature taking sides",
-              "effects": { "trust": -8, "needs": -4, "risk": 4, "motivation": -4 },
+              "effects": {
+                "trust": -8,
+                "needs": -4,
+                "risk": 4,
+                "motivation": -4
+              },
               "feedback": "Taking sides within minutes breaks the impartiality couples counselling depends on. The partner who feels judged disengages — in this case, Pekka retreats further — and the other gains a false ally instead of a partner.",
               "next": "n2"
             }
@@ -130,8 +178,15 @@
               "quality": "best",
               "score": 4,
               "method": "Relational reframing of the pursue–withdraw cycle",
-              "effects": { "trust": 7, "needs": 6, "risk": -4, "motivation": 5 },
-              "setFlags": ["saari_cycle_named"],
+              "effects": {
+                "trust": 7,
+                "needs": 6,
+                "risk": -4,
+                "motivation": 5
+              },
+              "setFlags": [
+                "saari_cycle_named"
+              ],
               "feedback": "Naming the cycle as a pattern that traps both of them — not a flaw in either — is the core move of emotionally focused couple work. It turns two adversaries into two people facing the same dance.",
               "next": "n3"
             },
@@ -140,7 +195,12 @@
               "quality": "good",
               "score": 3,
               "method": "Empathic exploration of the partner's experience",
-              "effects": { "trust": 5, "needs": 4, "risk": -2, "motivation": 3 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "risk": -2,
+                "motivation": 3
+              },
               "feedback": "Taking Pekka's experience seriously without excusing the withdrawal helps him feel understood and lets him speak about his fear instead of defending his schedule.",
               "next": "n3"
             },
@@ -149,7 +209,11 @@
               "quality": "good",
               "score": 3,
               "method": "Making hidden labour visible and inviting the other partner's response",
-              "effects": { "trust": 5, "needs": 4, "motivation": 3 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 3
+              },
               "feedback": "Bringing Pekka's invisible contributions into the room widens Leena's picture of the load and slows the escalation.",
               "next": "n3"
             },
@@ -158,7 +222,12 @@
               "quality": "mixed",
               "score": 1,
               "method": "Siding with the withdrawing partner",
-              "effects": { "trust": -3, "needs": -2, "motivation": -2, "risk": 1 },
+              "effects": {
+                "trust": -3,
+                "needs": -2,
+                "motivation": -2,
+                "risk": 1
+              },
               "feedback": "Pekka's perception is worth exploring, but delivering it as a verdict on Leena's way of speaking allies you with one partner and leaves the other feeling blamed for the whole pattern.",
               "next": "n3"
             },
@@ -167,7 +236,11 @@
               "quality": "good",
               "score": 3,
               "method": "Evoking attachment longing beneath defensiveness",
-              "effects": { "trust": 5, "needs": 4, "motivation": 3 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 3
+              },
               "feedback": "Asking what he longs for moves Pekka from defending himself to naming what he wants — the softer emotion that keeps partners connected.",
               "next": "n3"
             }
@@ -182,8 +255,15 @@
               "quality": "best",
               "score": 4,
               "method": "Emotionally focused reflection of longing and grief beneath anger",
-              "effects": { "trust": 8, "needs": 6, "risk": -5, "motivation": 5 },
-              "setFlags": ["saari_grief_shared"],
+              "effects": {
+                "trust": 8,
+                "needs": 6,
+                "risk": -5,
+                "motivation": 5
+              },
+              "setFlags": [
+                "saari_grief_shared"
+              ],
               "feedback": "Catching the tender disclosure hidden under the anger — 'I miss us' — and turning to Pekka for his response creates the moment of mutual emotional reaching that reopens the bond.",
               "next": "n4"
             },
@@ -192,7 +272,12 @@
               "quality": "good",
               "score": 3,
               "method": "Normalising grief for a lost shared future",
-              "effects": { "trust": 6, "needs": 5, "risk": -3, "motivation": 3 },
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "risk": -3,
+                "motivation": 3
+              },
               "feedback": "Naming the lost future as a legitimate grief gives both partners permission to mourn together rather than blame each other for the loss.",
               "next": "n4"
             },
@@ -201,7 +286,11 @@
               "quality": "good",
               "score": 3,
               "method": "Naming the mental load and inviting understanding",
-              "effects": { "trust": 5, "needs": 5, "motivation": 3 },
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "motivation": 3
+              },
               "feedback": "Articulating the mental load validates Leena and gives Pekka a concrete window into her exhaustion, which can shift him from defence to concern.",
               "next": "n4"
             },
@@ -210,7 +299,11 @@
               "quality": "good",
               "score": 3,
               "method": "Deepening disclosure of secondary emotion",
-              "effects": { "trust": 5, "needs": 4, "motivation": 3 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 3
+              },
               "feedback": "Helping Leena differentiate her anger from her longing lets Pekka hear the hurt and the love that sit underneath the complaints.",
               "next": "n4"
             },
@@ -219,7 +312,12 @@
               "quality": "poor",
               "score": -2,
               "method": "Premature problem-solving that bypasses emotion",
-              "effects": { "trust": -4, "needs": -3, "risk": 2, "motivation": -2 },
+              "effects": {
+                "trust": -4,
+                "needs": -3,
+                "risk": 2,
+                "motivation": -2
+              },
               "feedback": "The rota matters, but reaching for logistics at the moment of deepest disclosure tells the couple their grief is a scheduling problem. Without reconnecting emotionally, any rota is likely to be experienced as another chore list.",
               "next": "n4"
             }
@@ -234,8 +332,18 @@
               "quality": "best",
               "score": 4,
               "method": "Concrete behavioural agreements plus carer respite planning",
-              "effects": { "trust": 7, "needs": 6, "risk": -5, "motivation": 5, "resources": 6, "reputation": 1, "ziki": 4 },
-              "setFlags": ["saari_carer_ask"],
+              "effects": {
+                "trust": 7,
+                "needs": 6,
+                "risk": -5,
+                "motivation": 5,
+                "resources": 6,
+                "reputation": 1,
+                "ziki": 4
+              },
+              "setFlags": [
+                "saari_carer_ask"
+              ],
               "feedback": "Pairing a small, symbolic act of reconnection (a weekly evening) with a practical route to formal support turns a moving conversation into commitments that protect the relationship and reduce caregiver burnout.",
               "next": "end"
             },
@@ -244,7 +352,13 @@
               "quality": "good",
               "score": 3,
               "method": "Pacing: a single protected ritual before bigger logistics",
-              "effects": { "trust": 5, "needs": 4, "risk": -3, "motivation": 4, "resources": 2 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "risk": -3,
+                "motivation": 4,
+                "resources": 2
+              },
               "feedback": "Starting with one protected ritual gives the couple an early experience of success together, though delaying respite planning leaves the burnout risk untouched for now.",
               "next": "end"
             },
@@ -253,7 +367,13 @@
               "quality": "good",
               "score": 3,
               "method": "Psychoeducation about carer support and rights",
-              "effects": { "trust": 5, "needs": 5, "risk": -3, "motivation": 3, "resources": 4 },
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "risk": -3,
+                "motivation": 3,
+                "resources": 4
+              },
               "feedback": "Accurate information about what respite can look like addresses Pekka's fear of abandoning Sylvi and frames formal support as a right rather than a last resort.",
               "next": "end"
             },
@@ -262,7 +382,11 @@
               "quality": "good",
               "score": 3,
               "method": "Small acts of reconnection",
-              "effects": { "trust": 5, "needs": 4, "motivation": 4 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 4
+              },
               "feedback": "Small, deliberate gestures aimed at the partner rather than the household rebuild the sense of being seen and valued as a couple.",
               "next": "end"
             },
@@ -271,7 +395,12 @@
               "quality": "good",
               "score": 3,
               "method": "Extending the network without blame",
-              "effects": { "trust": 4, "needs": 4, "motivation": 2, "resources": 3 },
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "motivation": 2,
+                "resources": 3
+              },
               "feedback": "Opening the question of the wider family network acknowledges that two people cannot carry this alone, while leaving the decision about what Iiris hears in their hands.",
               "next": "end"
             }
@@ -296,25 +425,55 @@
       },
       "documentation": {
         "bio": {
-          "observations": ["bio_obs_sleep_disturbance", "bio_obs_pain_discomfort"],
-          "needs": ["bio_need_sleep_routine"],
+          "observations": [
+            "bio_obs_sleep_disturbance",
+            "bio_obs_pain_discomfort"
+          ],
+          "needs": [
+            "bio_need_sleep_routine"
+          ],
           "protective": [],
-          "risks": ["bio_risk_sleep_problems", "bio_risk_pain_untreated"],
+          "risks": [
+            "bio_risk_sleep_problems",
+            "bio_risk_pain_untreated"
+          ],
           "planned": []
         },
         "psych": {
-          "observations": ["psy_obs_grief_loss", "psy_obs_anger_irritability"],
-          "needs": ["psy_need_grief_support"],
-          "protective": ["psy_pro_hope", "psy_pro_insight"],
-          "risks": ["psy_risk_withdrawal_isolation"],
+          "observations": [
+            "psy_obs_grief_loss",
+            "psy_obs_anger_irritability"
+          ],
+          "needs": [
+            "psy_need_grief_support"
+          ],
+          "protective": [
+            "psy_pro_hope",
+            "psy_pro_insight"
+          ],
+          "risks": [
+            "psy_risk_withdrawal_isolation"
+          ],
           "planned": []
         },
         "social": {
-          "observations": ["soc_obs_caring_burden", "soc_obs_family_conflict"],
-          "needs": ["soc_need_carer_support"],
-          "protective": ["soc_pro_family_support"],
-          "risks": ["soc_risk_caregiver_burnout", "soc_risk_family_breakdown"],
-          "planned": ["soc_plan_followup"]
+          "observations": [
+            "soc_obs_caring_burden",
+            "soc_obs_family_conflict"
+          ],
+          "needs": [
+            "soc_need_carer_support"
+          ],
+          "protective": [
+            "soc_pro_family_support"
+          ],
+          "risks": [
+            "soc_risk_caregiver_burnout",
+            "soc_risk_family_breakdown"
+          ],
+          "planned": [
+            "soc_plan_followup"
+          ]
         },
         "feedback": "Biologically, both partners' disrupted sleep and Pekka's ignored back pain are observations, with a sleep-routine need and risks of ongoing sleep problems and untreated pain — no diagnoses. Psychologically, grief and anger/irritability sit alongside a grief-support need, while hope and insight and the risk of withdrawal/isolation capture the shift in the room. Socially, the caring burden and family strain are paired with the carer-support need, the family as a protective factor, the risks of caregiver burnout and family breakdown, and a follow-up plan."
       }
@@ -324,10 +483,17 @@
       "visit": 2,
       "title": "Second meeting: Who holds the lamp?",
       "kind": "return",
-      "durationMin": 60,
+      "durationMin": 30,
       "summary": "Pekka and Leena return after two weeks: a protected evening, a hard night with Sylvi, the carer's form still on the fridge, and the question of who carries which part of the care finally on the table.",
       "requestMessage": "Hello. We'd like to come again. We did some of what we agreed — not all of it. Sylvi had a difficult night on Tuesday, and we'd like to talk about how the caring is split. We still haven't rung the carer centre. — Leena & Pekka",
-      "requires": { "session": "s1", "flagsAll": [], "flagsAny": [], "notFlags": [], "minTrust": null, "maxTrust": null },
+      "requires": {
+        "session": "s1",
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
       "start": "n1",
       "startVariants": [],
       "nodes": {
@@ -336,15 +502,34 @@
           "text": "Two weeks. We tried one evening together, but then Sylvi had a bad night on Tuesday, and by Wednesday we were back to snapping. And we still haven't called the carer centre. The form is on the fridge and I keep walking past it.",
           "textVariants": [
             {
-              "when": { "flagsAll": ["saari_carer_ask", "saari_grief_shared"] },
+              "when": {
+                "flagsAll": [
+                  "saari_carer_ask",
+                  "saari_grief_shared"
+                ]
+              },
               "text": "Two weeks. We kept one sauna evening — the first in months — and I actually rang the carer centre, though I hung up before anyone answered. Then Sylvi had a bad night on Tuesday, and Pekka sat with her until four. By Wednesday we were tired and snappy, but we didn't do the old dance. Both of us kept hearing 'I miss us' underneath."
             },
             {
-              "when": { "flagsAll": ["saari_carer_ask"], "notFlags": ["saari_grief_shared"] },
+              "when": {
+                "flagsAll": [
+                  "saari_carer_ask"
+                ],
+                "notFlags": [
+                  "saari_grief_shared"
+                ]
+              },
               "text": "Two weeks. We kept our sauna evening, and I rang the carer centre — but hung up before anyone answered. Then Sylvi had a bad night on Tuesday, and by Wednesday we were snapping again. At least I told Pekka I was struggling instead of just slamming the cupboard door."
             },
             {
-              "when": { "flagsAll": ["saari_grief_shared"], "notFlags": ["saari_carer_ask"] },
+              "when": {
+                "flagsAll": [
+                  "saari_grief_shared"
+                ],
+                "notFlags": [
+                  "saari_carer_ask"
+                ]
+              },
               "text": "Two weeks. We had one sauna evening together — the first in months. We still haven't called the carer centre; the form is still on the fridge. Then Sylvi had a bad night on Tuesday, and by Wednesday we were snapping. But somehow 'I miss us' stayed in the room."
             }
           ],
@@ -354,8 +539,15 @@
               "quality": "best",
               "score": 4,
               "method": "Affirming partial success and exception finding",
-              "effects": { "trust": 6, "needs": 5, "risk": -3, "motivation": 4 },
-              "setFlags": ["saari_ritual_kept"],
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "risk": -3,
+                "motivation": 4
+              },
+              "setFlags": [
+                "saari_ritual_kept"
+              ],
               "feedback": "Treating partial steps as real progress keeps hope alive, and asking what they did differently the morning after turns a hard night into evidence of change rather than proof of failure.",
               "next": "n2"
             },
@@ -364,7 +556,11 @@
               "quality": "good",
               "score": 3,
               "method": "Positive reframing and appreciation exchange",
-              "effects": { "trust": 5, "needs": 4, "motivation": 3 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 3
+              },
               "feedback": "An appreciation round interrupts the negative spiral and helps each partner notice efforts that exhaustion has made invisible.",
               "next": "n2"
             },
@@ -373,7 +569,11 @@
               "quality": "good",
               "score": 3,
               "method": "Curious exploration of avoidance and shared meaning",
-              "effects": { "trust": 4, "needs": 4, "motivation": 2 },
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "motivation": 2
+              },
               "feedback": "Exploring what the form means to each of them surfaces the shame and fear underneath the procrastination, which is more useful than nagging them to send it.",
               "next": "n2"
             },
@@ -382,7 +582,11 @@
               "quality": "mixed",
               "score": 1,
               "method": "Problem-saturated focus",
-              "effects": { "trust": -2, "needs": -1, "motivation": -2 },
+              "effects": {
+                "trust": -2,
+                "needs": -1,
+                "motivation": -2
+              },
               "feedback": "Entering a difficult night is important, but framing Tuesday as proof that nothing changed demoralises a couple who have already made two brave attempts.",
               "next": "n2"
             },
@@ -391,8 +595,16 @@
               "quality": "good",
               "score": 3,
               "method": "Reinforcing the agreed therapeutic contract",
-              "effects": { "trust": 5, "needs": 3, "motivation": 2 },
-              "when": { "flagsAll": ["saari_frame_set"] },
+              "effects": {
+                "trust": 5,
+                "needs": 3,
+                "motivation": 2
+              },
+              "when": {
+                "flagsAll": [
+                  "saari_frame_set"
+                ]
+              },
               "feedback": "Returning to the ground rules they set together last time makes them a shared resource and keeps a difficult night from turning into a trial of one partner.",
               "next": "n2"
             }
@@ -403,7 +615,11 @@
           "text": "On Tuesday I came home and Leena had had a day of it — Sylvi up since five, Eemeli in tears over his homework. She said 'you're finally here', and I felt the old pull to go and check the boat's engine. But I stayed. I sat with Sylvi until four, and I made Eemeli's packed lunch for the morning. I don't think she noticed.",
           "textVariants": [
             {
-              "when": { "flagsAll": ["saari_cycle_named"] },
+              "when": {
+                "flagsAll": [
+                  "saari_cycle_named"
+                ]
+              },
               "text": "On Tuesday I came home and Leena had had a day of it — Sylvi up since five, Eemeli in tears over his homework. She said 'you're finally here', and I felt the old pull to go and check the boat's engine. But remember the dance you named — she brings the worry, I step back? I didn't step back. I sat with Sylvi until four and made Eemeli's lunch. I don't think she noticed."
             }
           ],
@@ -413,8 +629,15 @@
               "quality": "best",
               "score": 4,
               "method": "Making invisible care visible and exploring unseen effort",
-              "effects": { "trust": 6, "needs": 6, "risk": -4, "motivation": 4 },
-              "setFlags": ["saari_burden_named"],
+              "effects": {
+                "trust": 6,
+                "needs": 6,
+                "risk": -4,
+                "motivation": 4
+              },
+              "setFlags": [
+                "saari_burden_named"
+              ],
               "feedback": "Both partners are giving more than the other sees. Naming that mutual invisibility turns resentment into something shared and gives Leena a chance to respond to what Pekka did.",
               "next": "n3"
             },
@@ -423,7 +646,11 @@
               "quality": "good",
               "score": 3,
               "method": "Facilitating direct dialogue between partners",
-              "effects": { "trust": 5, "needs": 4, "motivation": 3 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 3
+              },
               "feedback": "Direct dialogue about the moment of unseen effort lets the couple repair it with each other, not only through you.",
               "next": "n3"
             },
@@ -432,8 +659,16 @@
               "quality": "good",
               "score": 3,
               "method": "Care-load inventory and negotiation of responsibilities",
-              "effects": { "trust": 6, "needs": 6, "risk": -4, "motivation": 4, "resources": 4 },
-              "setFlags": ["saari_burden_named"],
+              "effects": {
+                "trust": 6,
+                "needs": 6,
+                "risk": -4,
+                "motivation": 4,
+                "resources": 4
+              },
+              "setFlags": [
+                "saari_burden_named"
+              ],
               "feedback": "Putting the full workload on the table — visible and invisible, paid and unpaid — makes the division of care negotiable and fairer, and it validates both partners' contribution.",
               "next": "n3"
             },
@@ -442,7 +677,12 @@
               "quality": "mixed",
               "score": 1,
               "method": "Correcting the comparison and shaming the partner",
-              "effects": { "trust": -3, "needs": -2, "motivation": -2, "risk": 1 },
+              "effects": {
+                "trust": -3,
+                "needs": -2,
+                "motivation": -2,
+                "risk": 1
+              },
               "feedback": "Keeping the comparison honest matters, but dismissing Pekka's first real step as 'the basics' punishes the very behaviour Leena has been asking for and drives him back to the boatyard.",
               "next": "n3"
             },
@@ -451,7 +691,12 @@
               "quality": "good",
               "score": 3,
               "method": "Functional analysis of a crisis night and respite planning",
-              "effects": { "trust": 4, "needs": 4, "motivation": 2, "resources": 2 },
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "motivation": 2,
+                "resources": 2
+              },
               "feedback": "Treating Tuesday night as a design problem rather than a failure turns a crisis into planning material and opens the door to outside support.",
               "next": "n3"
             }
@@ -466,8 +711,18 @@
               "quality": "best",
               "score": 4,
               "method": "Psychoeducation about carer support, joint activation and respite planning",
-              "effects": { "trust": 7, "needs": 6, "risk": -5, "motivation": 5, "resources": 6, "reputation": 1, "ziki": 4 },
-              "setFlags": ["saari_respite_asked"],
+              "effects": {
+                "trust": 7,
+                "needs": 6,
+                "risk": -5,
+                "motivation": 5,
+                "resources": 6,
+                "reputation": 1,
+                "ziki": 4
+              },
+              "setFlags": [
+                "saari_respite_asked"
+              ],
               "feedback": "This normalises formal support as a shared social responsibility rather than personal failure, and turns the dreaded form into a joint, concrete step — with a named source of help.",
               "next": "n4"
             },
@@ -476,7 +731,13 @@
               "quality": "good",
               "score": 3,
               "method": "Shaping respite to the carer's values and pace",
-              "effects": { "trust": 6, "needs": 5, "risk": -3, "motivation": 4, "resources": 4 },
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "risk": -3,
+                "motivation": 4,
+                "resources": 4
+              },
               "feedback": "Shaping respite around her expertise and her fear of losing control makes the idea less threatening, though it stops short of agreeing the concrete call.",
               "next": "n4"
             },
@@ -485,7 +746,11 @@
               "quality": "good",
               "score": 3,
               "method": "Self-compassion and identity work around caregiving",
-              "effects": { "trust": 5, "needs": 4, "motivation": 3 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 3
+              },
               "feedback": "Untangling self-worth from perfect caregiving loosens the shame that keeps Leena from asking for help and restores room for her other roles.",
               "next": "n4"
             },
@@ -494,7 +759,13 @@
               "quality": "good",
               "score": 3,
               "method": "Negotiating redistribution of care and knowledge within the couple",
-              "effects": { "trust": 5, "needs": 5, "risk": -3, "motivation": 4, "resources": 4 },
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "risk": -3,
+                "motivation": 4,
+                "resources": 4
+              },
               "feedback": "Redistributing the knowledge and administration of care as well as the tasks reduces Leena's mental load and gives Pekka a real role instead of the status of helper.",
               "next": "n4"
             },
@@ -503,7 +774,12 @@
               "quality": "poor",
               "score": -2,
               "method": "Normalising overload and discouraging help-seeking",
-              "effects": { "trust": -4, "needs": -3, "risk": 3, "motivation": -3 },
+              "effects": {
+                "trust": -4,
+                "needs": -3,
+                "risk": 3,
+                "motivation": -3
+              },
               "feedback": "'This is a busy season' minimises a real burnout risk and reinforces the belief that asking for support is a failure, leaving the couple alone with an unsustainable load.",
               "next": "n4"
             }
@@ -518,8 +794,18 @@
               "quality": "best",
               "score": 4,
               "method": "Family meeting planning: honesty, the adult daughter's autonomy and the grandchild's participation",
-              "effects": { "trust": 7, "needs": 6, "risk": -4, "motivation": 4, "resources": 5, "reputation": 1, "ziki": 4 },
-              "setFlags": ["saari_daughter_talk"],
+              "effects": {
+                "trust": 7,
+                "needs": 6,
+                "risk": -4,
+                "motivation": 4,
+                "resources": 5,
+                "reputation": 1,
+                "ziki": 4
+              },
+              "setFlags": [
+                "saari_daughter_talk"
+              ],
               "feedback": "Telling Iiris honestly while treating her as an adult who can negotiate her own part respects her autonomy, and including Eemeli as a person with views protects him from becoming the family's forgotten third carer.",
               "next": "end"
             },
@@ -528,8 +814,16 @@
               "quality": "good",
               "score": 3,
               "method": "Honest disclosure and mutual negotiation with the adult daughter",
-              "effects": { "trust": 5, "needs": 4, "risk": -2, "motivation": 3, "resources": 2 },
-              "setFlags": ["saari_daughter_talk"],
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "risk": -2,
+                "motivation": 3,
+                "resources": 2
+              },
+              "setFlags": [
+                "saari_daughter_talk"
+              ],
               "feedback": "A first honest message, paired with a genuine question rather than a demand or a rescue, opens the conversation with Iiris without deciding for her.",
               "next": "end"
             },
@@ -538,7 +832,12 @@
               "quality": "good",
               "score": 3,
               "method": "Pacing extended-family involvement and consolidating the couple's agreement",
-              "effects": { "trust": 4, "needs": 4, "risk": -2, "motivation": 3 },
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "risk": -2,
+                "motivation": 3
+              },
               "feedback": "Getting the couple's own arrangement solid before involving Iiris is a legitimate pace, though it leaves the wider network waiting a little longer.",
               "next": "end"
             },
@@ -547,7 +846,12 @@
               "quality": "good",
               "score": 3,
               "method": "Protecting the grandchild's position and giving him a voice",
-              "effects": { "trust": 5, "needs": 4, "risk": -3, "motivation": 3 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "risk": -3,
+                "motivation": 3
+              },
               "feedback": "Checking in with Eemeli and protecting his right to be a child counteracts the risk of parentified caregiving and gives the family a chance to hear him.",
               "next": "end"
             },
@@ -556,7 +860,12 @@
               "quality": "harmful",
               "score": -3,
               "method": "Secret-keeping and shaming the request for help",
-              "effects": { "trust": -6, "needs": -4, "risk": 4, "motivation": -4 },
+              "effects": {
+                "trust": -6,
+                "needs": -4,
+                "risk": 4,
+                "motivation": -4
+              },
               "feedback": "Keeping Iiris in the dark isolates the couple further, treats the care burden as a private duty, and shames respite. It also deprives Iiris of the chance to share the load in ways that fit her life.",
               "next": "end"
             }
@@ -581,25 +890,54 @@
       },
       "documentation": {
         "bio": {
-          "observations": ["bio_obs_sleep_disturbance", "bio_obs_low_energy"],
-          "needs": ["bio_need_sleep_routine"],
+          "observations": [
+            "bio_obs_sleep_disturbance",
+            "bio_obs_low_energy"
+          ],
+          "needs": [
+            "bio_need_sleep_routine"
+          ],
           "protective": [],
-          "risks": ["bio_risk_sleep_problems"],
+          "risks": [
+            "bio_risk_sleep_problems"
+          ],
           "planned": []
         },
         "psych": {
-          "observations": ["psy_obs_shame_self_blame"],
-          "needs": ["psy_need_self_compassion"],
-          "protective": ["psy_pro_motivation", "psy_pro_insight"],
+          "observations": [
+            "psy_obs_shame_self_blame"
+          ],
+          "needs": [
+            "psy_need_self_compassion"
+          ],
+          "protective": [
+            "psy_pro_motivation",
+            "psy_pro_insight"
+          ],
           "risks": [],
-          "planned": ["psy_plan_psychoeducation"]
+          "planned": [
+            "psy_plan_psychoeducation"
+          ]
         },
         "social": {
-          "observations": ["soc_obs_caring_burden"],
-          "needs": ["soc_need_carer_support", "soc_need_network_building"],
-          "protective": ["soc_pro_family_support"],
-          "risks": ["soc_risk_caregiver_burnout", "soc_risk_family_breakdown"],
-          "planned": ["soc_plan_network_meeting", "soc_plan_followup"]
+          "observations": [
+            "soc_obs_caring_burden"
+          ],
+          "needs": [
+            "soc_need_carer_support",
+            "soc_need_network_building"
+          ],
+          "protective": [
+            "soc_pro_family_support"
+          ],
+          "risks": [
+            "soc_risk_caregiver_burnout",
+            "soc_risk_family_breakdown"
+          ],
+          "planned": [
+            "soc_plan_network_meeting",
+            "soc_plan_followup"
+          ]
         },
         "feedback": "Disrupted sleep and low energy remain the biological observations, with the sleep-routine need and sleep-problem risk still active and no new biological plan yet. Psychologically, Leena's shame about 'being a failure' is met with a self-compassion need, while the couple's motivation and insight are visible protective factors and psychoeducation about carer support is planned. Socially, the caring burden continues, with carer support and network building as needs, burnout and family breakdown as risks, and a planned family network meeting and follow-up."
       }
@@ -609,10 +947,17 @@
       "visit": 3,
       "title": "Third meeting: A table for two",
       "kind": "return",
-      "durationMin": 60,
+      "durationMin": 30,
       "summary": "Three weeks on, the Saaris review what has shifted — support hours, a shared list, a planned family weekend with Iiris and Eemeli — and design a plan that will survive tired weeks.",
       "requestMessage": "Hello — Leena and Pekka again. Since we saw you, some things have changed: there's a carer's assessment and Iiris is coming home at the end of the month. We'd like to think about how to keep going when the novelty wears off, and how to talk to Iiris and Eemeli. — Leena & Pekka",
-      "requires": { "session": "s2", "flagsAll": [], "flagsAny": [], "notFlags": [], "minTrust": null, "maxTrust": null },
+      "requires": {
+        "session": "s2",
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
       "start": "n1",
       "startVariants": [],
       "nodes": {
@@ -621,35 +966,86 @@
           "text": "Three weeks on, the sofa doesn't feel quite so wide. Leena and Pekka sit closer, a folder and a calendar between them, and both look at the counsellor as if to ask: 'Is this allowed to be going well?'",
           "textVariants": [
             {
-              "when": { "flagsAll": ["saari_respite_asked", "saari_ritual_kept", "saari_daughter_talk"] },
+              "when": {
+                "flagsAll": [
+                  "saari_respite_asked",
+                  "saari_ritual_kept",
+                  "saari_daughter_talk"
+                ]
+              },
               "text": "Three weeks on, they sit closer on the sofa. Leena has a folder with the carer's assessment letter — a support worker visits on Tuesdays and Thursdays — and Pekka has Iiris's reply about the end-of-month weekend. They kept their Thursday sauna, even the week Sylvi had a bad night. 'We've had one proper row,' Leena says, 'but we finished it the same evening.'"
             },
             {
-              "when": { "flagsAll": ["saari_respite_asked", "saari_ritual_kept"] },
+              "when": {
+                "flagsAll": [
+                  "saari_respite_asked",
+                  "saari_ritual_kept"
+                ]
+              },
               "text": "Three weeks on, they sit closer. Leena has a folder with the carer's assessment letter — a support worker starts next week — and Pekka has kept the Thursday sauna on the calendar. They haven't talked to Iiris yet; the letter to her is still a draft on the kitchen table."
             },
             {
-              "when": { "flagsAll": ["saari_respite_asked", "saari_daughter_talk"] },
+              "when": {
+                "flagsAll": [
+                  "saari_respite_asked",
+                  "saari_daughter_talk"
+                ]
+              },
               "text": "Three weeks on, Leena has a folder with the carer's assessment letter and Pekka has Iiris's reply about the weekend at the end of the month. They haven't kept a single Thursday sauna since we last met — something always came up — but they're talking to each other, and to Iiris."
             },
             {
-              "when": { "flagsAll": ["saari_ritual_kept", "saari_daughter_talk"] },
+              "when": {
+                "flagsAll": [
+                  "saari_ritual_kept",
+                  "saari_daughter_talk"
+                ]
+              },
               "text": "Three weeks on, they kept their Thursday sauna and they've told Iiris the truth about the load. But the carer centre is still on the 'someday' list, and Leena's folder is still empty — they're doing it all alone, only more kindly."
             },
             {
-              "when": { "flagsAll": ["saari_respite_asked"], "notFlags": ["saari_ritual_kept", "saari_daughter_talk"] },
+              "when": {
+                "flagsAll": [
+                  "saari_respite_asked"
+                ],
+                "notFlags": [
+                  "saari_ritual_kept",
+                  "saari_daughter_talk"
+                ]
+              },
               "text": "Three weeks on, there's a folder on Leena's knee with the carer's assessment letter in it. The sauna evenings fell away again, and Iiris still doesn't know how things stand."
             },
             {
-              "when": { "flagsAll": ["saari_ritual_kept"], "notFlags": ["saari_respite_asked", "saari_daughter_talk"] },
+              "when": {
+                "flagsAll": [
+                  "saari_ritual_kept"
+                ],
+                "notFlags": [
+                  "saari_respite_asked",
+                  "saari_daughter_talk"
+                ]
+              },
               "text": "Three weeks on, they've kept their Thursday sauna — two evenings that belonged to them. But the carer centre is still on the 'someday' list, and Iiris doesn't know how things stand."
             },
             {
-              "when": { "flagsAll": ["saari_daughter_talk"], "notFlags": ["saari_respite_asked", "saari_ritual_kept"] },
+              "when": {
+                "flagsAll": [
+                  "saari_daughter_talk"
+                ],
+                "notFlags": [
+                  "saari_respite_asked",
+                  "saari_ritual_kept"
+                ]
+              },
               "text": "Three weeks on, Iiris knows the truth and is coming for the end of the month. But there's no carer support in place, and the Thursday sauna slipped off the calendar again."
             },
             {
-              "when": { "notFlags": ["saari_respite_asked", "saari_ritual_kept", "saari_daughter_talk"] },
+              "when": {
+                "notFlags": [
+                  "saari_respite_asked",
+                  "saari_ritual_kept",
+                  "saari_daughter_talk"
+                ]
+              },
               "text": "Three weeks on, they are here, sitting a little closer than before. But nothing outside this room has changed yet: no carer support, no sauna evening kept, and Iiris still doesn't know how things stand."
             }
           ],
@@ -659,7 +1055,12 @@
               "quality": "best",
               "score": 4,
               "method": "Affirming change and consolidating the couple's own solutions",
-              "effects": { "trust": 6, "needs": 5, "risk": -3, "motivation": 4 },
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "risk": -3,
+                "motivation": 4
+              },
               "feedback": "Attributing progress to the couple's own actions strengthens their sense of competence and names the specific ingredients they need to keep using.",
               "next": "n2"
             },
@@ -668,7 +1069,11 @@
               "quality": "good",
               "score": 3,
               "method": "Exception finding around repair",
-              "effects": { "trust": 5, "needs": 4, "motivation": 3 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 3
+              },
               "feedback": "Focusing on how they repaired a rupture rather than whether a rupture happened builds confidence in their own conflict-repair skills.",
               "next": "n2"
             },
@@ -677,7 +1082,11 @@
               "quality": "good",
               "score": 3,
               "method": "Emotional anchoring of progress",
-              "effects": { "trust": 4, "needs": 3, "motivation": 3 },
+              "effects": {
+                "trust": 4,
+                "needs": 3,
+                "motivation": 3
+              },
               "feedback": "Helping the couple notice and name the felt sense of shared load makes it easier for them to recognise and return to it during difficult weeks.",
               "next": "n2"
             },
@@ -686,7 +1095,11 @@
               "quality": "mixed",
               "score": 1,
               "method": "Deficit-focused review",
-              "effects": { "trust": -2, "needs": -1, "motivation": -2 },
+              "effects": {
+                "trust": -2,
+                "needs": -1,
+                "motivation": -2
+              },
               "feedback": "Honest attention to gaps is useful, but opening with a list of deficits dampens the pride and momentum that the couple's efforts have earned.",
               "next": "n2"
             },
@@ -695,7 +1108,11 @@
               "quality": "good",
               "score": 3,
               "method": "Goal re-negotiation",
-              "effects": { "trust": 4, "needs": 3, "motivation": 2 },
+              "effects": {
+                "trust": 4,
+                "needs": 3,
+                "motivation": 2
+              },
               "feedback": "Asking the couple to name their own goals for the next month keeps the focus on their relationship as well as the household's needs.",
               "next": "n2"
             }
@@ -706,7 +1123,11 @@
           "text": "The thing that's working is the list. We wrote down every job — not just the cooking and the doctor's appointments, the noticing too. The night waking, Eemeli's school bag, Sylvi's buttons. We split it more or less down the middle. I had no idea how much of it was invisible until it was on paper.",
           "textVariants": [
             {
-              "when": { "flagsAll": ["saari_burden_named"] },
+              "when": {
+                "flagsAll": [
+                  "saari_burden_named"
+                ]
+              },
               "text": "The thing that's working is the list, the one we made after you asked who carries what. Every job on paper — not just the cooking and appointments, the noticing too. The night waking, Eemeli's school bag, Sylvi's buttons. We split it more or less down the middle. I had no idea how much of it was invisible."
             }
           ],
@@ -716,7 +1137,14 @@
               "quality": "best",
               "score": 4,
               "method": "Validating the shared mental load and relapse-proofing the division of care",
-              "effects": { "trust": 6, "needs": 6, "risk": -4, "motivation": 4, "resources": 5, "ziki": 3 },
+              "effects": {
+                "trust": 6,
+                "needs": 6,
+                "risk": -4,
+                "motivation": 4,
+                "resources": 5,
+                "ziki": 3
+              },
               "feedback": "Affirming the shift from 'helping' to jointly owning the mental load, then asking about the exceptions, turns the list from a static rota into a flexible shared agreement.",
               "next": "n3"
             },
@@ -725,7 +1153,12 @@
               "quality": "good",
               "score": 3,
               "method": "Planning for exceptions and role flexibility",
-              "effects": { "trust": 5, "needs": 4, "risk": -3, "motivation": 3 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "risk": -3,
+                "motivation": 3
+              },
               "feedback": "Agreeing in advance how they will cover for each other when illness or tiredness strikes keeps the list from becoming rigid or legalistic.",
               "next": "n3"
             },
@@ -734,7 +1167,11 @@
               "quality": "good",
               "score": 3,
               "method": "Exploring identity, control and trust in the delegation of care",
-              "effects": { "trust": 5, "needs": 5, "motivation": 3 },
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "motivation": 3
+              },
               "feedback": "Exploring how it feels to share the role of 'the one who knows' surfaces the identity loss that can quietly undermine even a fair rota.",
               "next": "n3"
             },
@@ -743,7 +1180,11 @@
               "quality": "good",
               "score": 3,
               "method": "Linking the care plan to the grandchild's wellbeing",
-              "effects": { "trust": 4, "needs": 4, "motivation": 2 },
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "motivation": 2
+              },
               "feedback": "Involving Eemeli's perspective protects him from absorbing adult responsibilities and reminds the couple that he is part of the family team, not the workforce.",
               "next": "n3"
             },
@@ -752,7 +1193,11 @@
               "quality": "mixed",
               "score": 1,
               "method": "Sceptical dampening of progress",
-              "effects": { "trust": -2, "needs": -1, "motivation": -2 },
+              "effects": {
+                "trust": -2,
+                "needs": -1,
+                "motivation": -2
+              },
               "feedback": "Predicting failure may feel realistic, but it undermines the couple's newly won confidence and offers no plan for the hard weeks it claims to anticipate.",
               "next": "n3"
             }
@@ -763,7 +1208,11 @@
           "text": "Iiris called last night. I told her about the list and that we're getting some help — and she got upset. Not at us. She said she'd been so scared of asking how we were that she'd stopped calling properly. She's coming home at the end of the month, and she wants to think about whether Eemeli should still be with us next year. And Eemeli asked me the other day if it was his fault Granny is getting worse.",
           "textVariants": [
             {
-              "when": { "flagsAll": ["saari_daughter_talk"] },
+              "when": {
+                "flagsAll": [
+                  "saari_daughter_talk"
+                ]
+              },
               "text": "Iiris called last night — we'd already told her the truth, but she wanted to talk properly. She said she'd been so scared of asking how we were that she'd stopped calling. She's coming home at the end of the month to think with us about next year. And Eemeli asked me if it was his fault Granny is getting worse."
             }
           ],
@@ -773,8 +1222,18 @@
               "quality": "best",
               "score": 4,
               "method": "Planning a strengths-based family meeting with the child's voice protected",
-              "effects": { "trust": 7, "needs": 6, "risk": -5, "motivation": 4, "resources": 5, "reputation": 1, "ziki": 4 },
-              "setFlags": ["saari_family_meeting"],
+              "effects": {
+                "trust": 7,
+                "needs": 6,
+                "risk": -5,
+                "motivation": 4,
+                "resources": 5,
+                "reputation": 1,
+                "ziki": 4
+              },
+              "setFlags": [
+                "saari_family_meeting"
+              ],
               "feedback": "Reframing Iiris's visit from an inspection into a family meeting and centring Eemeli's need to belong turns anxiety into a shared, strengths-based conversation in which his voice counts.",
               "next": "n4"
             },
@@ -783,8 +1242,16 @@
               "quality": "good",
               "score": 3,
               "method": "Reframing the daughter's concern and preparing honest disclosure",
-              "effects": { "trust": 5, "needs": 4, "risk": -2, "motivation": 3, "resources": 2 },
-              "setFlags": ["saari_family_meeting"],
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "risk": -2,
+                "motivation": 3,
+                "resources": 2
+              },
+              "setFlags": [
+                "saari_family_meeting"
+              ],
               "feedback": "Preparing honest, non-complaining descriptions of a week helps Iiris understand the reality and join the planning as a partner rather than a judge.",
               "next": "n4"
             },
@@ -793,7 +1260,13 @@
               "quality": "good",
               "score": 3,
               "method": "Age-appropriate psychoeducation and support for the grandchild",
-              "effects": { "trust": 6, "needs": 5, "risk": -4, "motivation": 3, "resources": 3 },
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "risk": -4,
+                "motivation": 3,
+                "resources": 3
+              },
               "feedback": "Clear, age-appropriate explanation that Sylvi's memory changes are not Eemeli's fault, plus a named adult outside the household, relieves a burden no child should carry.",
               "next": "n4"
             },
@@ -802,7 +1275,12 @@
               "quality": "good",
               "score": 3,
               "method": "Preparing a negotiated family meeting with clear boundaries",
-              "effects": { "trust": 4, "needs": 4, "risk": -2, "motivation": 3 },
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "risk": -2,
+                "motivation": 3
+              },
               "feedback": "Clarifying what is negotiable and what needs Eemeli's own voice protects against both an adult decision made over his head and a guilt-driven rescue.",
               "next": "n4"
             },
@@ -811,7 +1289,12 @@
               "quality": "poor",
               "score": -2,
               "method": "Protecting adults by excluding the child and deciding for the daughter",
-              "effects": { "trust": -4, "needs": -3, "risk": 3, "motivation": -2 },
+              "effects": {
+                "trust": -4,
+                "needs": -3,
+                "risk": 3,
+                "motivation": -2
+              },
               "feedback": "Shielding by silence leaves Eemeli alone with his self-blame, and deciding for Iiris repeats the pattern of keeping her outside the family's support. Participation matters at nine, and the daughter can decide her own part.",
               "next": "n4"
             }
@@ -822,7 +1305,11 @@
           "text": "So what happens now? I want to keep our Thursday sauna, and I don't want the help we've got to be a one-off. How do we make sure this doesn't all slide when we're tired again — and what do we tell ourselves when it does?",
           "textVariants": [
             {
-              "when": { "flagsAll": ["saari_respite_asked"] },
+              "when": {
+                "flagsAll": [
+                  "saari_respite_asked"
+                ]
+              },
               "text": "So what happens now? The carer's assessment is done — they've offered two afternoons of support a week and invited me to a carers' group at the sauna-house on Thursdays. I want to keep our own sauna evening too. How do we make sure this doesn't all slide when we're tired again — and what do we tell ourselves when it does?"
             }
           ],
@@ -832,8 +1319,19 @@
               "quality": "best",
               "score": 4,
               "method": "Written maintenance and relapse-prevention plan with concrete respite and follow-up",
-              "effects": { "trust": 8, "needs": 6, "risk": -5, "motivation": 5, "resources": 6, "reputation": 2, "ziki": 5 },
-              "setFlags": ["saari_respite_arranged", "saari_plan_maintained"],
+              "effects": {
+                "trust": 8,
+                "needs": 6,
+                "risk": -5,
+                "motivation": 5,
+                "resources": 6,
+                "reputation": 2,
+                "ziki": 5
+              },
+              "setFlags": [
+                "saari_respite_arranged",
+                "saari_plan_maintained"
+              ],
               "feedback": "A written plan that names the concrete support hours, treats the sauna evening as a standing commitment, prepares for bad weeks in advance and books a follow-up turns three weeks of progress into a sustainable structure.",
               "next": "end"
             },
@@ -842,8 +1340,16 @@
               "quality": "good",
               "score": 3,
               "method": "Visual schedule and external support mapping",
-              "effects": { "trust": 6, "needs": 5, "risk": -4, "motivation": 4, "resources": 5 },
-              "setFlags": ["saari_plan_maintained"],
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "risk": -4,
+                "motivation": 4,
+                "resources": 5
+              },
+              "setFlags": [
+                "saari_plan_maintained"
+              ],
               "feedback": "Making the plan visible and giving each partner their own outside source of support ensures the couple isn't each other's only lifeline when stress rises.",
               "next": "end"
             },
@@ -852,8 +1358,16 @@
               "quality": "good",
               "score": 3,
               "method": "Ownership of support and early warning signs",
-              "effects": { "trust": 5, "needs": 4, "risk": -3, "motivation": 3, "resources": 3 },
-              "setFlags": ["saari_plan_maintained"],
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "risk": -3,
+                "motivation": 3,
+                "resources": 3
+              },
+              "setFlags": [
+                "saari_plan_maintained"
+              ],
               "feedback": "Framing support as something the couple owns, and agreeing early warning signs, builds the self-monitoring that sustains change after counselling ends.",
               "next": "end"
             },
@@ -862,7 +1376,11 @@
               "quality": "good",
               "score": 3,
               "method": "Appreciation ritual and closing the session",
-              "effects": { "trust": 5, "needs": 3, "motivation": 2 },
+              "effects": {
+                "trust": 5,
+                "needs": 3,
+                "motivation": 2
+              },
               "feedback": "A deliberate appreciation ritual leaves the couple with a positive relational experience they can repeat at home, reinforcing the bond that motivated the change.",
               "next": "end"
             },
@@ -871,7 +1389,12 @@
               "quality": "harmful",
               "score": -3,
               "method": "Undermining progress and framing respite as a threat to the relationship",
-              "effects": { "trust": -7, "needs": -3, "risk": 4, "motivation": -4 },
+              "effects": {
+                "trust": -7,
+                "needs": -3,
+                "risk": 4,
+                "motivation": -4
+              },
               "feedback": "Warning them to lower their expectations and suggesting that support will crowd out their relationship turns a hopeful ending into a threat. It risks the couple dropping both respite and the sauna ritual just as they are beginning to hold.",
               "next": "end"
             }
@@ -896,25 +1419,53 @@
       },
       "documentation": {
         "bio": {
-          "observations": ["bio_obs_sleep_disturbance"],
-          "needs": ["bio_need_sleep_routine"],
+          "observations": [
+            "bio_obs_sleep_disturbance"
+          ],
+          "needs": [
+            "bio_need_sleep_routine"
+          ],
           "protective": [],
-          "risks": ["bio_risk_sleep_problems"],
+          "risks": [
+            "bio_risk_sleep_problems"
+          ],
           "planned": []
         },
         "psych": {
-          "observations": ["psy_obs_hope_insight"],
-          "needs": ["psy_need_empowerment"],
-          "protective": ["psy_pro_hope", "psy_pro_motivation", "psy_pro_coping"],
+          "observations": [
+            "psy_obs_hope_insight"
+          ],
+          "needs": [
+            "psy_need_empowerment"
+          ],
+          "protective": [
+            "psy_pro_hope",
+            "psy_pro_motivation",
+            "psy_pro_coping"
+          ],
           "risks": [],
-          "planned": ["psy_plan_empowerment_plan"]
+          "planned": [
+            "psy_plan_empowerment_plan"
+          ]
         },
         "social": {
-          "observations": ["soc_obs_support_network"],
-          "needs": ["soc_need_service_coordination", "soc_need_network_building"],
-          "protective": ["soc_pro_family_support"],
-          "risks": ["soc_risk_caregiver_burnout"],
-          "planned": ["soc_plan_network_meeting", "soc_plan_followup"]
+          "observations": [
+            "soc_obs_support_network"
+          ],
+          "needs": [
+            "soc_need_service_coordination",
+            "soc_need_network_building"
+          ],
+          "protective": [
+            "soc_pro_family_support"
+          ],
+          "risks": [
+            "soc_risk_caregiver_burnout"
+          ],
+          "planned": [
+            "soc_plan_network_meeting",
+            "soc_plan_followup"
+          ]
         },
         "feedback": "Sleep disruption and the sleep-routine need remain the biological thread, with ongoing sleep problems still a risk as night waking continues to be shared. Psychologically, hope and insight are now the key observations, with empowerment as the need, hope, motivation and existing coping strategies (the list and protocol) as protective factors, and a strengths-based action plan agreed. Socially, the emerging support network — carer support, the carers' group, Iiris and Eemeli — is the central observation, with service coordination and network building as needs, family support as protective, caregiver burnout still guarded against, and a family network meeting plus follow-up as the plan."
       }

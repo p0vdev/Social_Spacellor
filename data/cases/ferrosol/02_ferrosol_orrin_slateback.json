@@ -59,19 +59,44 @@
       "Honest about his limits once he trusts the person he is talking to"
     ]
   },
-  "hidden": { "trust": 35, "needs": 60, "risk": 52, "motivation": 50, "resources": 52 },
-  "methods": ["Motivational interviewing", "Pacing and activity planning", "Functional assessment", "Grief and identity work", "Behavioural activation", "Accessibility and work-adjustment advocacy", "Benefits guidance", "Peer support linking"],
-  "political": { "isLeader": false, "stakes": "Orrin's case sits inside the Foundry Safety Pact debate: whether guild safety rules, work adjustment and injury provisions should be binding and funded, or left to guild discretion." },
+  "hidden": {
+    "trust": 35,
+    "needs": 60,
+    "risk": 52,
+    "motivation": 50,
+    "resources": 52
+  },
+  "methods": [
+    "Motivational interviewing",
+    "Pacing and activity planning",
+    "Functional assessment",
+    "Grief and identity work",
+    "Behavioural activation",
+    "Accessibility and work-adjustment advocacy",
+    "Benefits guidance",
+    "Peer support linking"
+  ],
+  "political": {
+    "isLeader": false,
+    "stakes": "Orrin's case sits inside the Foundry Safety Pact debate: whether guild safety rules, work adjustment and injury provisions should be binding and funded, or left to guild discretion."
+  },
   "sessions": [
     {
       "id": "s1",
       "visit": 1,
       "title": "First meeting: The man who used to carry the door",
       "kind": "initial",
-      "durationMin": 60,
+      "durationMin": 30,
       "summary": "Orrin comes reluctantly at Yda's urging and tests whether this is just another person telling him to be positive.",
       "requestMessage": "My partner Yda booked this for me, so I'm here. I used to carry door frames up three flights at the foundry. Seven months ago a ladle carriage shifted and now I need a walking pole to get down my own front steps. If you can't give me my old leg back, I'm not sure what talking will change. — Orrin Slateback",
-      "requires": { "session": null, "flagsAll": [], "flagsAny": [], "notFlags": [], "minTrust": null, "maxTrust": null },
+      "requires": {
+        "session": null,
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
       "start": "n1",
       "nodes": {
         "n1": {
@@ -83,8 +108,14 @@
               "quality": "best",
               "score": 5,
               "method": "Validation of loss and honest contracting",
-              "effects": { "trust": 7, "needs": 4, "motivation": 4 },
-              "setFlags": ["named_grief"],
+              "effects": {
+                "trust": 7,
+                "needs": 4,
+                "motivation": 4
+              },
+              "setFlags": [
+                "named_grief"
+              ],
               "feedback": "Honest contracting builds trust with a sceptical client. Naming the loss without false promises, and offering a collaborative direction, respects Orrin's self-determination.",
               "next": "n2"
             },
@@ -93,7 +124,11 @@
               "quality": "good",
               "score": 4,
               "method": "Strengths-based questioning",
-              "effects": { "trust": 4, "motivation": 4, "needs": 3 },
+              "effects": {
+                "trust": 4,
+                "motivation": 4,
+                "needs": 3
+              },
               "feedback": "Tapping into his know-how and persistence shows respect for his competence rather than only his injury; it can feel a little fast if grief is unheard.",
               "next": "n2"
             },
@@ -102,7 +137,11 @@
               "quality": "best",
               "score": 4,
               "method": "Functional assessment / daily routine mapping",
-              "effects": { "trust": 3, "needs": 6, "resources": 3 },
+              "effects": {
+                "trust": 3,
+                "needs": 6,
+                "resources": 3
+              },
               "feedback": "A concrete functional assessment gives Orrin an experience of being taken seriously and lays the groundwork for pacing and practical support.",
               "next": "n2"
             },
@@ -111,7 +150,11 @@
               "quality": "good",
               "score": 3,
               "method": "Family perspective and goal clarification",
-              "effects": { "trust": 3, "needs": 4, "motivation": 3 },
+              "effects": {
+                "trust": 3,
+                "needs": 4,
+                "motivation": 3
+              },
               "feedback": "Exploring both Yda's concern and Orrin's own goals helps separate his wishes from hers, which is essential for self-determination.",
               "next": "n2"
             },
@@ -120,7 +163,12 @@
               "quality": "harmful",
               "score": -3,
               "method": "Toxic positivity / minimising grief",
-              "effects": { "trust": -6, "needs": -4, "risk": 3, "motivation": -2 },
+              "effects": {
+                "trust": -6,
+                "needs": -4,
+                "risk": 3,
+                "motivation": -2
+              },
               "feedback": "Jumping to cheerfulness dismisses real loss and tells Orrin that his grief is not welcome here. Validation of loss comes before building hope.",
               "next": "n2"
             }
@@ -135,7 +183,11 @@
               "quality": "good",
               "score": 4,
               "method": "Reflecting and summarising",
-              "effects": { "trust": 5, "needs": 4, "motivation": 2 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 2
+              },
               "feedback": "Summarising the day's rhythm helps Orrin feel understood and shows the pattern without judgement; it can be paired with exploring what to change.",
               "next": "n3"
             },
@@ -144,8 +196,15 @@
               "quality": "best",
               "score": 5,
               "method": "Pacing psychoeducation and activity scheduling",
-              "effects": { "trust": 3, "needs": 6, "motivation": 4, "risk": -2 },
-              "setFlags": ["pacing_trialled"],
+              "effects": {
+                "trust": 3,
+                "needs": 6,
+                "motivation": 4,
+                "risk": -2
+              },
+              "setFlags": [
+                "pacing_trialled"
+              ],
               "feedback": "Pacing gives Orrin a practical tool that respects his pain rather than asking him to push through it, and proceeding by invitation keeps his choice central.",
               "next": "n3"
             },
@@ -154,8 +213,14 @@
               "quality": "best",
               "score": 4,
               "method": "MI: exploring values and losses",
-              "effects": { "trust": 4, "needs": 5, "motivation": 4 },
-              "setFlags": ["named_grief"],
+              "effects": {
+                "trust": 4,
+                "needs": 5,
+                "motivation": 4
+              },
+              "setFlags": [
+                "named_grief"
+              ],
               "feedback": "This opens space for grief about everyday life, not only the job, and surfaces what Orrin wants to rebuild for its own sake.",
               "next": "n3"
             },
@@ -164,8 +229,14 @@
               "quality": "best",
               "score": 4,
               "method": "Health liaison and pain review",
-              "effects": { "trust": 2, "needs": 5, "resources": 4 },
-              "setFlags": ["clinic_review_booked"],
+              "effects": {
+                "trust": 2,
+                "needs": 5,
+                "resources": 4
+              },
+              "setFlags": [
+                "clinic_review_booked"
+              ],
               "feedback": "Checking that pain and mobility aids are reviewed avoids missing treatable causes; coordinating with health staff is a social-work task, not a diagnosis.",
               "next": "n3"
             },
@@ -174,7 +245,12 @@
               "quality": "harmful",
               "score": -3,
               "method": "Ignoring pain / pushing through",
-              "effects": { "trust": -4, "needs": -5, "risk": 5, "motivation": -2 },
+              "effects": {
+                "trust": -4,
+                "needs": -5,
+                "risk": 5,
+                "motivation": -2
+              },
               "feedback": "This ignores Orrin's pain and the boom–bust cycle that is already exhausting him. Advice like this can increase harm and confirms that no one understands.",
               "next": "n3"
             }
@@ -189,7 +265,11 @@
               "quality": "best",
               "score": 5,
               "method": "Reflecting feeling and normalising ambivalence",
-              "effects": { "trust": 6, "needs": 5, "motivation": 3 },
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "motivation": 3
+              },
               "feedback": "Reflecting both feelings lets Orrin hold mixed emotions without shame, and opens the way to explore what kind of work would fit the person he is now.",
               "next": "end"
             },
@@ -198,8 +278,14 @@
               "quality": "good",
               "score": 4,
               "method": "Grief work and normalising loss",
-              "effects": { "trust": 4, "needs": 6, "motivation": 3 },
-              "setFlags": ["named_grief"],
+              "effects": {
+                "trust": 4,
+                "needs": 6,
+                "motivation": 3
+              },
+              "setFlags": [
+                "named_grief"
+              ],
               "feedback": "Naming identity grief, gently, gives Orrin permission to mourn and supports later meaning-making; some clients need it paced more slowly.",
               "next": "end"
             },
@@ -208,7 +294,10 @@
               "quality": "good",
               "score": 3,
               "method": "Normalising cultural values",
-              "effects": { "trust": 4, "needs": 3 },
+              "effects": {
+                "trust": 4,
+                "needs": 3
+              },
               "feedback": "Respecting the guild culture shows you understand Orrin's world, though it names the pressure more than the feelings underneath.",
               "next": "end"
             },
@@ -217,8 +306,14 @@
               "quality": "good",
               "score": 4,
               "method": "Benefits and work-adjustment information",
-              "effects": { "trust": 3, "needs": 4, "resources": 5 },
-              "setFlags": ["benefits_check_started"],
+              "effects": {
+                "trust": 3,
+                "needs": 4,
+                "resources": 5
+              },
+              "setFlags": [
+                "benefits_check_started"
+              ],
               "feedback": "Practical financial information responds to a real worry and can reduce pressure, while keeping the focus on Orrin's own goals.",
               "next": "end"
             },
@@ -227,7 +322,11 @@
               "quality": "mixed",
               "score": 1,
               "method": "Premature career advice",
-              "effects": { "trust": -3, "needs": 1, "motivation": -2 },
+              "effects": {
+                "trust": -3,
+                "needs": 1,
+                "motivation": -2
+              },
               "feedback": "It sounds brisk and positive, but it skips Orrin's grief and decides for him. Career exploration works when it is paced and owned by the client.",
               "next": "end"
             }
@@ -252,24 +351,53 @@
       },
       "documentation": {
         "bio": {
-          "observations": ["bio_obs_pain_discomfort", "bio_obs_limited_mobility", "bio_obs_low_energy", "bio_obs_sleep_disturbance"],
-          "needs": ["bio_need_pain_support", "bio_need_mobility_access"],
+          "observations": [
+            "bio_obs_pain_discomfort",
+            "bio_obs_limited_mobility",
+            "bio_obs_low_energy",
+            "bio_obs_sleep_disturbance"
+          ],
+          "needs": [
+            "bio_need_pain_support",
+            "bio_need_mobility_access"
+          ],
           "protective": [],
-          "risks": ["bio_risk_pain_untreated", "bio_risk_self_neglect"],
-          "planned": ["bio_plan_pain_referral", "bio_plan_mobility_access"]
+          "risks": [
+            "bio_risk_pain_untreated",
+            "bio_risk_self_neglect"
+          ],
+          "planned": [
+            "bio_plan_pain_referral",
+            "bio_plan_mobility_access"
+          ]
         },
         "psych": {
-          "observations": ["psy_obs_grief_loss"],
-          "needs": ["psy_need_grief_support", "psy_need_identity_exploration"],
-          "protective": ["psy_pro_values"],
+          "observations": [
+            "psy_obs_grief_loss"
+          ],
+          "needs": [
+            "psy_need_grief_support",
+            "psy_need_identity_exploration"
+          ],
+          "protective": [
+            "psy_pro_values"
+          ],
           "risks": [],
           "planned": []
         },
         "social": {
-          "observations": ["soc_obs_financial_strain"],
-          "needs": ["soc_need_employment_support"],
-          "protective": ["soc_pro_family_support"],
-          "risks": ["soc_risk_stigma"],
+          "observations": [
+            "soc_obs_financial_strain"
+          ],
+          "needs": [
+            "soc_need_employment_support"
+          ],
+          "protective": [
+            "soc_pro_family_support"
+          ],
+          "risks": [
+            "soc_risk_stigma"
+          ],
           "planned": []
         },
         "feedback": "The first meeting documents pain, limited mobility, fatigue and sleep disruption alongside grief for Orrin's former role and identity. Pain support, mobility access and work-adjustment guidance are needs; family support and values are protective, while untreated pain, self-neglect and stigma are concerns. A pain assessment and mobility-access review are planned with health services."
@@ -280,10 +408,17 @@
       "visit": 2,
       "title": "Return: The good day tax",
       "kind": "return",
-      "durationMin": 60,
+      "durationMin": 30,
       "summary": "Orrin tests pacing, rediscovers a meaningful activity with Bram and looks at the stores bench.",
       "requestMessage": "I tried the pacing. I also spent two hours at the table with Bram and a pile of tiny rivets and forgot to hurt. I want to talk about what that means for work — and why the stairs to the stores make me see red. — Orrin",
-      "requires": { "session": "s1", "flagsAll": [], "flagsAny": [], "notFlags": [], "minTrust": null, "maxTrust": null },
+      "requires": {
+        "session": "s1",
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
       "start": "n1",
       "nodes": {
         "n1": {
@@ -291,7 +426,11 @@
           "text": "I'll be honest: I haven't tried slowing down much. When the pain eases, I just want to be useful again, so I do everything at once. Then I pay for it for two days and feel useless all over again. Yda has stopped saying 'I told you so' out loud, but I can hear it.",
           "textVariants": [
             {
-              "when": { "flagsAll": ["pacing_trialled"] },
+              "when": {
+                "flagsAll": [
+                  "pacing_trialled"
+                ]
+              },
               "text": "I tried the pacing. Tuesday I felt good, so I cleared the whole woodshed in one go. Wednesday I could barely stand, and Yda said 'I told you so' with her eyes. So the good day wasn't a good day at all — it was a bill I hadn't had yet."
             }
           ],
@@ -301,8 +440,16 @@
               "quality": "best",
               "score": 5,
               "method": "Pacing: activity analysis and reframing",
-              "effects": { "trust": 4, "needs": 6, "motivation": 4 },
-              "when": { "flagsAll": ["pacing_trialled"] },
+              "effects": {
+                "trust": 4,
+                "needs": 6,
+                "motivation": 4
+              },
+              "when": {
+                "flagsAll": [
+                  "pacing_trialled"
+                ]
+              },
               "feedback": "Orrin's own experiment provides the evidence; helping him analyse and re-plan it builds a skill without lecturing.",
               "next": "n2"
             },
@@ -311,7 +458,11 @@
               "quality": "good",
               "score": 4,
               "method": "Psychoeducation: boom–bust cycle",
-              "effects": { "trust": 4, "needs": 5, "motivation": 3 },
+              "effects": {
+                "trust": 4,
+                "needs": 5,
+                "motivation": 3
+              },
               "feedback": "Naming the cycle without criticism helps Orrin see the pattern as understandable rather than a character flaw.",
               "next": "n2"
             },
@@ -320,7 +471,11 @@
               "quality": "harmful",
               "score": -3,
               "method": "Shaming and siding against the client",
-              "effects": { "trust": -6, "needs": -3, "motivation": -4 },
+              "effects": {
+                "trust": -6,
+                "needs": -3,
+                "motivation": -4
+              },
               "feedback": "Taking Yda's side turns the session into a scolding and feeds Orrin's shame about being 'useless'. The pattern is the problem, not his character.",
               "next": "n2"
             },
@@ -329,8 +484,16 @@
               "quality": "good",
               "score": 4,
               "method": "Health liaison follow-up",
-              "effects": { "trust": 3, "needs": 4, "resources": 3 },
-              "when": { "flagsAll": ["clinic_review_booked"] },
+              "effects": {
+                "trust": 3,
+                "needs": 4,
+                "resources": 3
+              },
+              "when": {
+                "flagsAll": [
+                  "clinic_review_booked"
+                ]
+              },
               "feedback": "Following up the clinic review keeps health and social support coordinated and checks whether pain cover makes pacing possible.",
               "next": "n2"
             },
@@ -339,7 +502,11 @@
               "quality": "good",
               "score": 4,
               "method": "Solution-focused scaling",
-              "effects": { "trust": 3, "needs": 4, "motivation": 4 },
+              "effects": {
+                "trust": 3,
+                "needs": 4,
+                "motivation": 4
+              },
               "feedback": "Scaling makes pacing concrete and personal, helping Orrin find a sustainable level rather than an all-or-nothing target.",
               "next": "n2"
             }
@@ -350,7 +517,11 @@
           "text": "The strange thing is, I thought I'd hate being off the furnace floor. But the other day Bram asked me to help him finish a model foundry he's building, and I sat at the table for two hours gluing and filing tiny pieces — and I forgot to hurt. I felt like myself again.",
           "textVariants": [
             {
-              "when": { "flagsAll": ["named_grief"] },
+              "when": {
+                "flagsAll": [
+                  "named_grief"
+                ]
+              },
               "text": "What you said about grieving a whole identity keeps coming back to me. The other day Bram asked me to help finish a model foundry he's building. I sat for two hours gluing and filing tiny pieces and forgot to hurt. I felt like myself again — not the old furnace-floor me. Just... me."
             }
           ],
@@ -360,8 +531,14 @@
               "quality": "best",
               "score": 5,
               "method": "Values-based activity exploration",
-              "effects": { "trust": 4, "needs": 5, "motivation": 5 },
-              "setFlags": ["values_activities_chosen"],
+              "effects": {
+                "trust": 4,
+                "needs": 5,
+                "motivation": 5
+              },
+              "setFlags": [
+                "values_activities_chosen"
+              ],
               "feedback": "Exploring the conditions that made absorption possible identifies the values and features Orrin can build into daily life.",
               "next": "n3"
             },
@@ -370,8 +547,15 @@
               "quality": "best",
               "score": 5,
               "method": "Behavioural activation and meaningful activity planning",
-              "effects": { "trust": 4, "needs": 6, "motivation": 5, "resources": 3 },
-              "setFlags": ["values_activities_chosen"],
+              "effects": {
+                "trust": 4,
+                "needs": 6,
+                "motivation": 5,
+                "resources": 3
+              },
+              "setFlags": [
+                "values_activities_chosen"
+              ],
               "feedback": "Turning a one-off good experience into a planned, repeated activity is behavioural activation in action and builds a routine that is not organised around pain.",
               "next": "n3"
             },
@@ -380,8 +564,16 @@
               "quality": "good",
               "score": 4,
               "method": "Grief work: integrating loss with new meaning",
-              "effects": { "trust": 4, "needs": 5, "motivation": 3 },
-              "when": { "flagsAll": ["named_grief"] },
+              "effects": {
+                "trust": 4,
+                "needs": 5,
+                "motivation": 3
+              },
+              "when": {
+                "flagsAll": [
+                  "named_grief"
+                ]
+              },
               "feedback": "Linking the new experience back to the grief work helps Orrin see identity as something that can expand rather than only lose.",
               "next": "n3"
             },
@@ -390,8 +582,14 @@
               "quality": "good",
               "score": 4,
               "method": "Work role exploration and strengths-based assessment",
-              "effects": { "trust": 3, "needs": 5, "resources": 4 },
-              "setFlags": ["work_role_explored"],
+              "effects": {
+                "trust": 3,
+                "needs": 5,
+                "resources": 4
+              },
+              "setFlags": [
+                "work_role_explored"
+              ],
               "feedback": "Breaking the bench down into tasks reduces the global sense of being 'shelved' and opens practical, strengths-based options for work adjustment.",
               "next": "n3"
             },
@@ -400,7 +598,11 @@
               "quality": "poor",
               "score": -2,
               "method": "Dismissing meaning / narrow focus on productivity",
-              "effects": { "trust": -5, "needs": -2, "motivation": -4 },
+              "effects": {
+                "trust": -5,
+                "needs": -2,
+                "motivation": -4
+              },
               "feedback": "Dismissing the moment he felt like himself again misses the therapeutic core of the session and repeats the guild message that only paid furnace work counts.",
               "next": "n3"
             }
@@ -415,8 +617,14 @@
               "quality": "best",
               "score": 5,
               "method": "Strengths-based work adjustment exploration",
-              "effects": { "trust": 4, "needs": 6, "motivation": 5 },
-              "setFlags": ["work_role_explored"],
+              "effects": {
+                "trust": 4,
+                "needs": 6,
+                "motivation": 5
+              },
+              "setFlags": [
+                "work_role_explored"
+              ],
               "feedback": "Framing the log as skilled work affirms Orrin's expertise and invites him to define the adjustments he needs instead of accepting a downgraded role.",
               "next": "end"
             },
@@ -425,8 +633,15 @@
               "quality": "best",
               "score": 5,
               "method": "Accessibility advocacy and work adjustment",
-              "effects": { "trust": 4, "needs": 5, "resources": 6, "motivation": 3 },
-              "setFlags": ["access_needs_requested"],
+              "effects": {
+                "trust": 4,
+                "needs": 5,
+                "resources": 6,
+                "motivation": 3
+              },
+              "setFlags": [
+                "access_needs_requested"
+              ],
               "feedback": "Advocacy targets the environment rather than the impaired body and is done with consent, which is empowering and consistent with the social model of disability.",
               "next": "end"
             },
@@ -435,8 +650,16 @@
               "quality": "good",
               "score": 4,
               "method": "Narrative reframing of identity",
-              "effects": { "trust": 3, "needs": 5, "motivation": 4 },
-              "when": { "flagsAll": ["named_grief"] },
+              "effects": {
+                "trust": 3,
+                "needs": 5,
+                "motivation": 4
+              },
+              "when": {
+                "flagsAll": [
+                  "named_grief"
+                ]
+              },
               "feedback": "Offering a continuity narrative — keeper of craft knowledge — helps Orrin integrate his past identity with a changed role.",
               "next": "end"
             },
@@ -445,8 +668,15 @@
               "quality": "good",
               "score": 4,
               "method": "Role rehearsal and empowerment",
-              "effects": { "trust": 4, "needs": 4, "resources": 3, "motivation": 4 },
-              "setFlags": ["work_role_explored"],
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "resources": 3,
+                "motivation": 4
+              },
+              "setFlags": [
+                "work_role_explored"
+              ],
               "feedback": "Rehearsing a real conversation builds confidence and agency for a man who has been talked about rather than with.",
               "next": "end"
             },
@@ -455,7 +685,11 @@
               "quality": "mixed",
               "score": 1,
               "method": "Premature downgrading / limiting options",
-              "effects": { "trust": -3, "needs": -1, "motivation": -3 },
+              "effects": {
+                "trust": -3,
+                "needs": -1,
+                "motivation": -3
+              },
               "feedback": "Redirecting him to sheltered work when the barrier is a staircase lowers his ambitions and closes options that could be solved by reasonable adjustment. A mixed response at best: well-meant realism that ignores the social model of disability.",
               "next": "end"
             }
@@ -480,24 +714,54 @@
       },
       "documentation": {
         "bio": {
-          "observations": ["bio_obs_pain_discomfort", "bio_obs_limited_mobility"],
-          "needs": ["bio_need_pain_support", "bio_need_mobility_access"],
-          "protective": ["bio_pro_healthcare_contact"],
-          "risks": ["bio_risk_pain_untreated", "bio_risk_self_neglect"],
-          "planned": ["bio_plan_movement"]
+          "observations": [
+            "bio_obs_pain_discomfort",
+            "bio_obs_limited_mobility"
+          ],
+          "needs": [
+            "bio_need_pain_support",
+            "bio_need_mobility_access"
+          ],
+          "protective": [
+            "bio_pro_healthcare_contact"
+          ],
+          "risks": [
+            "bio_risk_pain_untreated",
+            "bio_risk_self_neglect"
+          ],
+          "planned": [
+            "bio_plan_movement"
+          ]
         },
         "psych": {
-          "observations": ["psy_obs_grief_loss", "psy_obs_hope_insight"],
-          "needs": ["psy_need_psychoeducation", "psy_need_identity_exploration"],
-          "protective": ["psy_pro_values"],
+          "observations": [
+            "psy_obs_grief_loss",
+            "psy_obs_hope_insight"
+          ],
+          "needs": [
+            "psy_need_psychoeducation",
+            "psy_need_identity_exploration"
+          ],
+          "protective": [
+            "psy_pro_values"
+          ],
           "risks": [],
-          "planned": ["psy_plan_psychoeducation"]
+          "planned": [
+            "psy_plan_psychoeducation"
+          ]
         },
         "social": {
           "observations": [],
-          "needs": ["soc_need_employment_support"],
-          "protective": ["soc_pro_family_support", "soc_pro_meaningful_activity"],
-          "risks": ["soc_risk_stigma"],
+          "needs": [
+            "soc_need_employment_support"
+          ],
+          "protective": [
+            "soc_pro_family_support",
+            "soc_pro_meaningful_activity"
+          ],
+          "risks": [
+            "soc_risk_stigma"
+          ],
           "planned": []
         },
         "feedback": "This session shows pain and mobility limits alongside a newly noticed hope and insight: Orrin experienced absorbing activity with Bram and could reconnect with his craft knowledge. Needs include psychoeducation on pacing, identity exploration and work adjustment; family and meaningful activity are protective, while stigma at the stores bench remains a risk."
@@ -508,10 +772,17 @@
       "visit": 3,
       "title": "Return: The stairs and the table",
       "kind": "return",
-      "durationMin": 60,
+      "durationMin": 30,
       "summary": "Orrin follows up with the steward, checks benefits after the Anvil Fund rule change and weighs returning to the repair bench.",
       "requestMessage": "I had a word with the foundry steward. I also got a letter from the Anvil Fund about the rule change, and Yda's hours at the canteen have been cut. Money's tight. And there's a repair bench at the bathhouse I keep circling and not entering. — Orrin",
-      "requires": { "session": "s2", "flagsAll": [], "flagsAny": [], "notFlags": [], "minTrust": null, "maxTrust": null },
+      "requires": {
+        "session": "s2",
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
       "start": "n1",
       "nodes": {
         "n1": {
@@ -519,7 +790,11 @@
           "text": "I went to see the foundry steward myself. Not about the stairs — just about the parts log. He said the job's there if I want it. I didn't ask for anything else. I nearly turned back at his door.",
           "textVariants": [
             {
-              "when": { "flagsAll": ["access_needs_requested"] },
+              "when": {
+                "flagsAll": [
+                  "access_needs_requested"
+                ]
+              },
               "text": "I took the letter you helped draft to the steward. He read it twice, then said nobody had ever put it that plainly. He's getting a fitter to look at the ash-slide and the stairs, and he's let me start the parts log from the warm office by the gate. I nearly turned back at his door, you know. I stood there with my hand on the latch."
             }
           ],
@@ -529,8 +804,16 @@
               "quality": "best",
               "score": 5,
               "method": "Affirmation and recognition of collective advocacy",
-              "effects": { "trust": 6, "needs": 4, "motivation": 5 },
-              "when": { "flagsAll": ["access_needs_requested"] },
+              "effects": {
+                "trust": 6,
+                "needs": 4,
+                "motivation": 5
+              },
+              "when": {
+                "flagsAll": [
+                  "access_needs_requested"
+                ]
+              },
               "feedback": "Highlighting both his courage and the wider benefit to others links the achievement to Orrin's values of guild solidarity and strengthens his sense of agency.",
               "next": "n2"
             },
@@ -539,7 +822,11 @@
               "quality": "good",
               "score": 4,
               "method": "Strengths-based affirmation",
-              "effects": { "trust": 5, "needs": 3, "motivation": 4 },
+              "effects": {
+                "trust": 5,
+                "needs": 3,
+                "motivation": 4
+              },
               "feedback": "Affirming the step he took normalises that speaking up is hard and marks it as a strength rather than an exception.",
               "next": "n2"
             },
@@ -548,7 +835,11 @@
               "quality": "good",
               "score": 3,
               "method": "Benefits check",
-              "effects": { "needs": 3, "resources": 4, "trust": 1 },
+              "effects": {
+                "needs": 3,
+                "resources": 4,
+                "trust": 1
+              },
               "feedback": "It is the right next topic, though moving on before Orrin has taken in his own achievement misses a chance to build confidence.",
               "next": "n2"
             },
@@ -557,7 +848,12 @@
               "quality": "mixed",
               "score": 1,
               "method": "Minimising and discouraging entitlements",
-              "effects": { "trust": -2, "needs": -2, "resources": -2, "risk": 1 },
+              "effects": {
+                "trust": -2,
+                "needs": -2,
+                "resources": -2,
+                "risk": 1
+              },
               "feedback": "Work adjustments do not replace income rights. Discouraging a benefits check leaves real money and carer support unclaimed and may deepen the household's strain, even if the adjustment itself is good news.",
               "next": "n2"
             },
@@ -566,7 +862,11 @@
               "quality": "good",
               "score": 4,
               "method": "Pacing follow-up",
-              "effects": { "trust": 3, "needs": 5, "motivation": 3 },
+              "effects": {
+                "trust": 3,
+                "needs": 5,
+                "motivation": 3
+              },
               "feedback": "Checking whether pacing is becoming a habit helps consolidate the skill and catches emerging boom–bust patterns early.",
               "next": "n2"
             }
@@ -581,8 +881,14 @@
               "quality": "best",
               "score": 5,
               "method": "Benefits check and entitlements advocacy",
-              "effects": { "trust": 4, "needs": 5, "resources": 7 },
-              "setFlags": ["benefits_check_started"],
+              "effects": {
+                "trust": 4,
+                "needs": 5,
+                "resources": 7
+              },
+              "setFlags": [
+                "benefits_check_started"
+              ],
               "feedback": "A systematic benefits check turns a vague worry into concrete entitlements and is a core service-guidance task; keeping the decisions with Orrin preserves autonomy.",
               "next": "n3"
             },
@@ -591,7 +897,12 @@
               "quality": "good",
               "score": 4,
               "method": "Basic needs screening",
-              "effects": { "trust": 3, "needs": 5, "resources": 3, "risk": -2 },
+              "effects": {
+                "trust": 3,
+                "needs": 5,
+                "resources": 3,
+                "risk": -2
+              },
               "feedback": "Checking urgent basic needs first is good practice; it ensures the practical situation is stable enough for longer-term planning.",
               "next": "n3"
             },
@@ -600,8 +911,14 @@
               "quality": "good",
               "score": 4,
               "method": "Whole-family service coordination",
-              "effects": { "trust": 3, "needs": 4, "resources": 5 },
-              "setFlags": ["support_network_mapped"],
+              "effects": {
+                "trust": 3,
+                "needs": 4,
+                "resources": 5
+              },
+              "setFlags": [
+                "support_network_mapped"
+              ],
               "feedback": "Offering support to Yda in her own right, with her consent, recognises the household as a system and can ease carer strain without making Orrin feel like a burden.",
               "next": "n3"
             },
@@ -610,7 +927,11 @@
               "quality": "poor",
               "score": -2,
               "method": "Uncritical acceptance of rules / lack of advocacy",
-              "effects": { "trust": -5, "needs": -2, "resources": -3 },
+              "effects": {
+                "trust": -5,
+                "needs": -2,
+                "resources": -3
+              },
               "feedback": "Rules are not fixed facts: they can be misapplied, appealed or changed. Failing to check the letter and the reasons weakens Orrin's position and colludes with the cut.",
               "next": "n3"
             },
@@ -619,7 +940,12 @@
               "quality": "harmful",
               "score": -4,
               "method": "Consent breach and politicising a client's case",
-              "effects": { "trust": -8, "needs": -2, "risk": 4, "reputation": -2 },
+              "effects": {
+                "trust": -8,
+                "needs": -2,
+                "risk": 4,
+                "reputation": -2
+              },
               "feedback": "Sharing Orrin's story for a political campaign without informed consent breaks confidentiality, exposes him to guild backlash and uses him as a means. Advocacy always needs his explicit permission.",
               "next": "n3"
             }
@@ -634,8 +960,14 @@
               "quality": "best",
               "score": 5,
               "method": "Behavioural activation and graded exposure",
-              "effects": { "trust": 4, "needs": 6, "motivation": 5 },
-              "setFlags": ["values_activities_chosen"],
+              "effects": {
+                "trust": 4,
+                "needs": 6,
+                "motivation": 5
+              },
+              "setFlags": [
+                "values_activities_chosen"
+              ],
               "feedback": "A specific, graded plan with a pre-agreed exit gives Orrin control over the exposure and makes the valued activity more likely to happen.",
               "next": "end"
             },
@@ -644,8 +976,14 @@
               "quality": "good",
               "score": 4,
               "method": "Network mapping",
-              "effects": { "trust": 3, "needs": 4, "resources": 6 },
-              "setFlags": ["support_network_mapped"],
+              "effects": {
+                "trust": 3,
+                "needs": 4,
+                "resources": 6
+              },
+              "setFlags": [
+                "support_network_mapped"
+              ],
               "feedback": "Mapping natural supports identifies who can accompany him and widens the circle beyond Yda, reducing isolation and reliance on a single person.",
               "next": "end"
             },
@@ -654,7 +992,11 @@
               "quality": "good",
               "score": 4,
               "method": "Flare plan and family communication",
-              "effects": { "trust": 3, "needs": 5, "risk": -3 },
+              "effects": {
+                "trust": 3,
+                "needs": 5,
+                "risk": -3
+              },
               "feedback": "A pre-agreed flare plan reduces conflict and guilt on hard days and helps Yda respond supportively rather than as a monitor.",
               "next": "end"
             },
@@ -663,8 +1005,16 @@
               "quality": "good",
               "score": 4,
               "method": "Solution-focused exception transfer",
-              "effects": { "trust": 4, "needs": 3, "motivation": 4 },
-              "when": { "flagsAll": ["work_role_explored"] },
+              "effects": {
+                "trust": 4,
+                "needs": 3,
+                "motivation": 4
+              },
+              "when": {
+                "flagsAll": [
+                  "work_role_explored"
+                ]
+              },
               "feedback": "Linking the bench to a recent success transfers Orrin's own coping resources to the next feared situation.",
               "next": "end"
             },
@@ -673,7 +1023,12 @@
               "quality": "mixed",
               "score": 1,
               "method": "Ignoring readiness / exposure without pacing",
-              "effects": { "trust": -3, "needs": -1, "motivation": -2, "risk": 2 },
+              "effects": {
+                "trust": -3,
+                "needs": -1,
+                "motivation": -2,
+                "risk": 2
+              },
               "feedback": "Prescribing daily exposure ignores Orrin's anxiety and his pain limits; graded, choiceful steps are far more likely to succeed than a shove.",
               "next": "end"
             }
@@ -699,24 +1054,54 @@
       "documentation": {
         "bio": {
           "observations": [],
-          "needs": ["bio_need_mobility_access"],
+          "needs": [
+            "bio_need_mobility_access"
+          ],
           "protective": [],
-          "risks": ["bio_risk_self_neglect"],
-          "planned": ["bio_plan_mobility_access"]
+          "risks": [
+            "bio_risk_self_neglect"
+          ],
+          "planned": [
+            "bio_plan_mobility_access"
+          ]
         },
         "psych": {
-          "observations": ["psy_obs_anxiety_worry", "psy_obs_hope_insight"],
-          "needs": ["psy_need_empowerment"],
-          "protective": ["psy_pro_values"],
-          "risks": ["psy_risk_withdrawal_isolation"],
-          "planned": ["psy_plan_empowerment_plan"]
+          "observations": [
+            "psy_obs_anxiety_worry",
+            "psy_obs_hope_insight"
+          ],
+          "needs": [
+            "psy_need_empowerment"
+          ],
+          "protective": [
+            "psy_pro_values"
+          ],
+          "risks": [
+            "psy_risk_withdrawal_isolation"
+          ],
+          "planned": [
+            "psy_plan_empowerment_plan"
+          ]
         },
         "social": {
-          "observations": ["soc_obs_financial_strain"],
-          "needs": ["soc_need_benefits_advice", "soc_need_employment_support", "soc_need_carer_support"],
-          "protective": ["soc_pro_family_support", "soc_pro_meaningful_activity"],
+          "observations": [
+            "soc_obs_financial_strain"
+          ],
+          "needs": [
+            "soc_need_benefits_advice",
+            "soc_need_employment_support",
+            "soc_need_carer_support"
+          ],
+          "protective": [
+            "soc_pro_family_support",
+            "soc_pro_meaningful_activity"
+          ],
           "risks": [],
-          "planned": ["soc_plan_benefits_support", "soc_plan_advocacy", "soc_plan_followup"]
+          "planned": [
+            "soc_plan_benefits_support",
+            "soc_plan_advocacy",
+            "soc_plan_followup"
+          ]
         },
         "feedback": "Orrin has acted on work adjustment and is addressing the reduced income, Yda's cut hours and carer load, and the Anvil Fund rules; anxiety about the repair bench sits beside clear hope. Mobility access, empowerment, benefits advice, carer support and employment support are recorded, with a benefits check, advocacy with his consent and follow-up planned."
       }
@@ -726,10 +1111,17 @@
       "visit": 4,
       "title": "Return: A life the size of my hands",
       "kind": "return",
-      "durationMin": 60,
+      "durationMin": 30,
       "summary": "Orrin consolidates his new role, the repair bench and a flare plan, and agrees a follow-up.",
       "requestMessage": "The parts log is mine, and last week I found a fault in the batch book that would have cost the forge a day. The steward's talking about making it permanent. I want to get the rest of my life organised around what actually works — not just survive this month. — Orrin",
-      "requires": { "session": "s3", "flagsAll": [], "flagsAny": [], "notFlags": [], "minTrust": null, "maxTrust": null },
+      "requires": {
+        "session": "s3",
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
       "start": "n1",
       "nodes": {
         "n1": {
@@ -737,11 +1129,19 @@
           "text": "The parts log is mine. I start at ten when the stairs are dry, I sit at the warm bench by the gate, and the steward has stopped calling it light work. Last week I found a fault in the batch book that would have cost the forge a day's pouring.",
           "textVariants": [
             {
-              "when": { "flagsAll": ["benefits_check_started"] },
+              "when": {
+                "flagsAll": [
+                  "benefits_check_started"
+                ]
+              },
               "text": "The parts log is mine. I start at ten when the stairs are dry, and last week I found a fault in the batch book that would have cost the forge a day's pouring. And the Anvil Fund letter came: they're reassessing us under the injury provisions. Yda read it out twice at supper."
             },
             {
-              "when": { "flagsAll": ["support_network_mapped"] },
+              "when": {
+                "flagsAll": [
+                  "support_network_mapped"
+                ]
+              },
               "text": "The parts log is mine, and last week I found a fault in the batch book that would have cost the forge a day's pouring. Yda's carer's assessment came through too, and she's got two extra shifts at the canteen now the support desk put a word in. She read the Fund letter out twice at supper."
             }
           ],
@@ -751,7 +1151,11 @@
               "quality": "best",
               "score": 5,
               "method": "Affirmation and reframing competence",
-              "effects": { "trust": 6, "needs": 5, "motivation": 6 },
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "motivation": 6
+              },
               "feedback": "Making the link between his knowledge and the guild's wellbeing helps Orrin rebuild a valued identity around what he still contributes — and it is accurate, not hollow praise.",
               "next": "n2"
             },
@@ -760,7 +1164,10 @@
               "quality": "good",
               "score": 4,
               "method": "Grief work: holding both",
-              "effects": { "trust": 4, "needs": 5 },
+              "effects": {
+                "trust": 4,
+                "needs": 5
+              },
               "feedback": "Allowing grief and pride to coexist prevents Orrin from having to disown his old self in order to value his new role.",
               "next": "n2"
             },
@@ -769,8 +1176,16 @@
               "quality": "good",
               "score": 4,
               "method": "Continuing benefits advocacy",
-              "effects": { "trust": 3, "needs": 3, "resources": 5 },
-              "when": { "flagsAll": ["benefits_check_started"] },
+              "effects": {
+                "trust": 3,
+                "needs": 3,
+                "resources": 5
+              },
+              "when": {
+                "flagsAll": [
+                  "benefits_check_started"
+                ]
+              },
               "feedback": "Following the benefits work through to its outcome ensures the income gain is real and offers practical advocacy if the reassessment is unfair.",
               "next": "n2"
             },
@@ -779,7 +1194,11 @@
               "quality": "good",
               "score": 4,
               "method": "Family strengths and relational attention",
-              "effects": { "trust": 4, "needs": 3, "resources": 3 },
+              "effects": {
+                "trust": 4,
+                "needs": 3,
+                "resources": 3
+              },
               "feedback": "Bringing in the family's experience highlights the ripple effects of change at home and reinforces the relationship with Bram.",
               "next": "n2"
             },
@@ -788,7 +1207,11 @@
               "quality": "harmful",
               "score": -2,
               "method": "False reassurance / ignoring ongoing pain",
-              "effects": { "trust": -3, "needs": -2, "risk": 2 },
+              "effects": {
+                "trust": -3,
+                "needs": -2,
+                "risk": 2
+              },
               "feedback": "The pain has not gone, and claiming it has sets Orrin up to feel he has failed on the bad days and makes it harder to ask for help.",
               "next": "n2"
             }
@@ -803,8 +1226,15 @@
               "quality": "best",
               "score": 5,
               "method": "Work adjustment: trial planning and review",
-              "effects": { "trust": 4, "needs": 5, "motivation": 4, "resources": 5 },
-              "setFlags": ["new_role_trial_agreed"],
+              "effects": {
+                "trust": 4,
+                "needs": 5,
+                "motivation": 4,
+                "resources": 5
+              },
+              "setFlags": [
+                "new_role_trial_agreed"
+              ],
               "feedback": "A time-limited trial with a structured review reduces risk for both Orrin and the employer and keeps adjustments open to revision.",
               "next": "n3"
             },
@@ -813,8 +1243,15 @@
               "quality": "best",
               "score": 4,
               "method": "Flare management and relapse-prevention style planning",
-              "effects": { "trust": 4, "needs": 5, "risk": -3, "resources": 3 },
-              "setFlags": ["flare_plan_made"],
+              "effects": {
+                "trust": 4,
+                "needs": 5,
+                "risk": -3,
+                "resources": 3
+              },
+              "setFlags": [
+                "flare_plan_made"
+              ],
               "feedback": "Planning for bad days in advance protects the new role and his sense of competence; a flare becomes a managed event rather than a collapse.",
               "next": "n3"
             },
@@ -823,8 +1260,16 @@
               "quality": "good",
               "score": 4,
               "method": "Values-consistent activity maintenance",
-              "effects": { "trust": 3, "needs": 4, "motivation": 5 },
-              "when": { "flagsAll": ["values_activities_chosen"] },
+              "effects": {
+                "trust": 3,
+                "needs": 4,
+                "motivation": 5
+              },
+              "when": {
+                "flagsAll": [
+                  "values_activities_chosen"
+                ]
+              },
               "feedback": "Checking in on the chosen meaningful activity keeps it alive as a source of identity and joy, not only a treatment.",
               "next": "n3"
             },
@@ -833,8 +1278,15 @@
               "quality": "good",
               "score": 4,
               "method": "Peer support linking",
-              "effects": { "trust": 4, "needs": 4, "resources": 6, "motivation": 3 },
-              "setFlags": ["peer_connection_made"],
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "resources": 6,
+                "motivation": 3
+              },
+              "setFlags": [
+                "peer_connection_made"
+              ],
               "feedback": "Peer support from people with similar experience reduces isolation and offers a model of living well with changed capacity.",
               "next": "n3"
             },
@@ -843,7 +1295,12 @@
               "quality": "poor",
               "score": -2,
               "method": "Premature termination / denying ongoing needs",
-              "effects": { "trust": -3, "needs": -3, "motivation": -2, "risk": 2 },
+              "effects": {
+                "trust": -3,
+                "needs": -3,
+                "motivation": -2,
+                "risk": 2
+              },
               "feedback": "Neither 'back to the old self' nor 'done' is true: Orrin has ongoing pain, a new role to trial and a household under strain. Abrupt closure would leave him without a flare plan or review.",
               "next": "n3"
             }
@@ -854,7 +1311,11 @@
           "text": "I'm thinking of going to the repair bench at the bathhouse. Bram says he'll come the first time. Part of me wants to; part of me is waiting for the catch.",
           "textVariants": [
             {
-              "when": { "flagsAll": ["values_activities_chosen"] },
+              "when": {
+                "flagsAll": [
+                  "values_activities_chosen"
+                ]
+              },
               "text": "I went to the repair bench with Bram. Folk didn't stare at the leg. One of them, old Fennik, just passed me a lamp to rewire and said, 'Slateback, you're good at this.' First time in months I felt my shoulders come down."
             }
           ],
@@ -864,8 +1325,17 @@
               "quality": "best",
               "score": 5,
               "method": "Peer support consolidation and activity planning",
-              "effects": { "trust": 4, "needs": 4, "motivation": 5, "resources": 5 },
-              "when": { "flagsAll": ["peer_connection_made"] },
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "motivation": 5,
+                "resources": 5
+              },
+              "when": {
+                "flagsAll": [
+                  "peer_connection_made"
+                ]
+              },
               "feedback": "Naming the peer moment and turning it into a routine anchors the new activity and shows Orrin that belonging does not depend on his old job.",
               "next": "end"
             },
@@ -874,7 +1344,11 @@
               "quality": "best",
               "score": 4,
               "method": "Behavioural activation: specific, graded plan",
-              "effects": { "trust": 4, "needs": 5, "motivation": 4 },
+              "effects": {
+                "trust": 4,
+                "needs": 5,
+                "motivation": 4
+              },
               "feedback": "Specifying when, where, with whom and what to do if pain rises converts a good intention into an actionable plan.",
               "next": "end"
             },
@@ -883,8 +1357,17 @@
               "quality": "good",
               "score": 4,
               "method": "Network planning and winter-proofing",
-              "effects": { "trust": 3, "needs": 4, "resources": 4, "motivation": 3 },
-              "when": { "flagsAll": ["support_network_mapped"] },
+              "effects": {
+                "trust": 3,
+                "needs": 4,
+                "resources": 4,
+                "motivation": 3
+              },
+              "when": {
+                "flagsAll": [
+                  "support_network_mapped"
+                ]
+              },
               "feedback": "Using the support map to anticipate a seasonal barrier keeps the plan realistic and draws on people Orrin has already identified.",
               "next": "end"
             },
@@ -893,7 +1376,11 @@
               "quality": "mixed",
               "score": -1,
               "method": "Abrupt closure without review or step-down",
-              "effects": { "trust": -2, "needs": -1, "resources": -2 },
+              "effects": {
+                "trust": -2,
+                "needs": -1,
+                "resources": -2
+              },
               "feedback": "Warm in tone, but sudden closure without a review or flare plan leaves Orrin without a safety net for the hard months and undercuts the gains.",
               "next": "end"
             },
@@ -902,8 +1389,15 @@
               "quality": "best",
               "score": 5,
               "method": "Strengths-based case management and maintenance planning",
-              "effects": { "trust": 5, "needs": 6, "motivation": 4, "resources": 4 },
-              "setFlags": ["follow_up_booked"],
+              "effects": {
+                "trust": 5,
+                "needs": 6,
+                "motivation": 4,
+                "resources": 4
+              },
+              "setFlags": [
+                "follow_up_booked"
+              ],
               "feedback": "A written plan and a planned follow-up consolidate the work, clarify who does what and keep the door open for review without fostering dependency.",
               "next": "end"
             }
@@ -928,25 +1422,55 @@
       },
       "documentation": {
         "bio": {
-          "observations": ["bio_obs_pain_discomfort", "bio_obs_low_energy"],
-          "needs": ["bio_need_mobility_access"],
-          "protective": ["bio_pro_healthcare_contact"],
+          "observations": [
+            "bio_obs_pain_discomfort",
+            "bio_obs_low_energy"
+          ],
+          "needs": [
+            "bio_need_mobility_access"
+          ],
+          "protective": [
+            "bio_pro_healthcare_contact"
+          ],
           "risks": [],
-          "planned": ["bio_plan_movement"]
+          "planned": [
+            "bio_plan_movement"
+          ]
         },
         "psych": {
-          "observations": ["psy_obs_hope_insight", "psy_obs_grief_loss"],
-          "needs": ["psy_need_identity_exploration", "psy_need_empowerment"],
-          "protective": ["psy_pro_values", "psy_pro_resilience"],
+          "observations": [
+            "psy_obs_hope_insight",
+            "psy_obs_grief_loss"
+          ],
+          "needs": [
+            "psy_need_identity_exploration",
+            "psy_need_empowerment"
+          ],
+          "protective": [
+            "psy_pro_values",
+            "psy_pro_resilience"
+          ],
           "risks": [],
-          "planned": ["psy_plan_empowerment_plan"]
+          "planned": [
+            "psy_plan_empowerment_plan"
+          ]
         },
         "social": {
-          "observations": ["soc_obs_community_connection"],
-          "needs": ["soc_need_social_participation", "soc_need_benefits_advice"],
-          "protective": ["soc_pro_meaningful_activity", "soc_pro_family_support"],
+          "observations": [
+            "soc_obs_community_connection"
+          ],
+          "needs": [
+            "soc_need_social_participation",
+            "soc_need_benefits_advice"
+          ],
+          "protective": [
+            "soc_pro_meaningful_activity",
+            "soc_pro_family_support"
+          ],
           "risks": [],
-          "planned": ["soc_plan_followup"]
+          "planned": [
+            "soc_plan_followup"
+          ]
         },
         "feedback": "Session four records Orrin's hope, insight and continuing grief alongside pain, mobility limits and evening fatigue. His protective factors are clear: family, meaningful activity, community connection, healthcare contact, values and resilience. Planned support covers movement goals, identity and empowerment work, social participation, benefits advice and follow-up to review the new role."
       }

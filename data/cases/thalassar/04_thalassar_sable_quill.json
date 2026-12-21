@@ -84,7 +84,7 @@
       "visit": 1,
       "title": "After the dream spilled",
       "kind": "initial",
-      "durationMin": 60,
+      "durationMin": 30,
       "summary": "Same-day crisis session with Sable, who is having suicidal thoughts and self-harm urges after his private dream was leaked into the public tide.",
       "requestMessage": "I'm Sable. Four days ago a private dream of mine was leaked into the public tide. Since then I keep having thoughts about ending my life, and sometimes urges to hurt myself. I don't want to feel like this, and I don't want to scare my friend Brin. Is there anyone I can see today?",
       "requires": {
@@ -376,7 +376,7 @@
       "visit": 2,
       "title": "The first night, and the morning after",
       "kind": "return",
-      "durationMin": 60,
+      "durationMin": 30,
       "summary": "Sable returns the morning after the first night on the safety plan, carrying both relief and a harsh morning shame — and a harder evening ahead when Brin has his reef-ball final.",
       "requestMessage": "Sable: I got through the night. The plan was on the table beside my bed, and when the urge got loud around midnight I called the crisis line instead of staying alone with it. It helped. But this morning I felt so tired and ashamed that I thought, 'I shouldn't need a plan just to stay alive.' I still want to come in today.",
       "requires": {
@@ -740,7 +740,7 @@
       "visit": 3,
       "title": "A life beyond the leak",
       "kind": "return",
-      "durationMin": 60,
+      "durationMin": 30,
       "summary": "Eight days after the leak, Sable has weathered an evening alone, picked up his sketchbook again and wants to plan his return to the Chronicle and his safety if the tide turns.",
       "requestMessage": "Sable: It's been eight days since the leak. I've used the safety plan four times, and Brin went to his final. Last night I stayed alone for two hours and the urge was there but quiet. I even sketched a memory map for the first time since that day. I want to talk about what comes next — how I go back to the Chronicle, and how I stay safe if the tide turns again.",
       "requires": {

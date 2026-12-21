@@ -232,7 +232,7 @@
         "A class lesson on belonging and study skills delivered to all first-year pupils.",
         "A parenting group open to every family in the district.",
         "A peer-support network offered to all carers of ageing relatives.",
-        "Individual kuraattori support and a network meeting for a pupil who is already missing many school mornings."
+        "Individual school counsellor support and a network meeting for a pupil who is already missing many school mornings."
       ],
       "answer": 3,
       "explanation": "Indicated prevention addresses individuals who already show clear early signs or elevated risk, such as a pupil whose absences are already frequent, in order to prevent escalation. A and B are universal measures, and C is selective prevention aimed at carers as a group."
@@ -255,7 +255,7 @@
       "id": "vainola_q18",
       "category": "Prevention levels",
       "difficulty": "applied",
-      "question": "A school kuraattori runs a twelve-session programme on belonging, study skills and help-seeking for every first-year class. Which prevention level is this?",
+      "question": "A school counsellor runs a twelve-session programme on belonging, study skills and help-seeking for every first-year class. Which prevention level is this?",
       "options": [
         "Universal prevention",
         "Selective prevention",
@@ -297,11 +297,11 @@
       "id": "vainola_q21",
       "category": "Prevention levels",
       "difficulty": "applied",
-      "question": "The Wellbeing Coalition proposes open-access family counselling and a kuraattori in every school, funded for the whole population. Which prevention level does this policy represent, and why?",
+      "question": "The Wellbeing Coalition proposes open-access family counselling and a school counsellor in every school, funded for the whole population. Which prevention level does this policy represent, and why?",
       "options": [
         "Universal prevention, because the services are available to everyone without a risk test and aim to prevent difficulties before they become crises.",
         "Selective prevention, because children and families are sometimes a high-risk group.",
-        "Indicated prevention, because kuraattori only see pupils with problems.",
+        "Indicated prevention, because school counsellors only see pupils with problems.",
         "Neither, because prevention only means providing treatment after problems appear."
       ],
       "answer": 0,
@@ -370,9 +370,9 @@
       "question": "Which list correctly matches the three prevention levels?",
       "options": [
         "Universal: individual crisis plan for a pupil with severe absence; Selective: class lesson on wellbeing; Indicated: group for pupils who moved school.",
-        "Universal: wellbeing lessons for all pupils; Selective: support group for pupils who moved school this year; Indicated: individual kuraattori support and network plan for a pupil already missing many mornings.",
-        "Universal: support group for pupils who moved school this year; Selective: wellbeing lessons for all pupils; Indicated: individual kuraattori support for a pupil already missing many mornings.",
-        "Universal: individual kuraattori support for a pupil already missing many mornings; Selective: wellbeing lessons for all pupils; Indicated: support group for pupils who moved school this year."
+        "Universal: wellbeing lessons for all pupils; Selective: support group for pupils who moved school this year; Indicated: individual school counsellor support and network plan for a pupil already missing many mornings.",
+        "Universal: support group for pupils who moved school this year; Selective: wellbeing lessons for all pupils; Indicated: individual school counsellor support for a pupil already missing many mornings.",
+        "Universal: individual school counsellor support for a pupil already missing many mornings; Selective: wellbeing lessons for all pupils; Indicated: support group for pupils who moved school this year."
       ],
       "answer": 1,
       "explanation": "Option B correctly places a whole-school measure at universal level, a group defined by an elevated-risk circumstance (moving school) at selective level, and individual work with a pupil already showing significant absences at indicated level. A, C and D scramble or reverse these examples, so they do not match the levels."
@@ -1529,15 +1529,15 @@
       "id": "epoch_q05",
       "category": "Service systems",
       "difficulty": "applied",
-      "question": "Which description of school and student welfare services (opiskeluhuolto) and the work of the kuraattori is correct?",
+      "question": "Which description of school and student welfare services (opiskeluhuolto) and the work of the school counsellor is correct?",
       "options": [
-        "The kuraattori is a social welfare expert in student welfare who supports the pupil's wellbeing, schooling and relationships through conversations and multi-professional cooperation.",
-        "The kuraattori makes psychiatric diagnoses and prescribes medication when needed.",
-        "The kuraattori's main task is to organise school surveillance and punishments for breaking school rules.",
+        "The school counsellor is a social welfare expert in student welfare who supports the pupil's wellbeing, schooling and relationships through conversations and multi-professional cooperation.",
+        "The school counsellor makes psychiatric diagnoses and prescribes medication when needed.",
+        "The school counsellor's main task is to organise school surveillance and punishments for breaking school rules.",
         "Student welfare is a service provided only by Kela."
       ],
       "answer": 0,
-      "explanation": "The kuraattori is the social welfare professional in student welfare, offering discussion support and working with teachers, health staff and families to support the pupil's wellbeing and schooling. Diagnoses and medication belong to health-care professionals, and student welfare is organised by education providers together with wellbeing services counties, not by Kela."
+      "explanation": "The school counsellor is the social welfare professional in student welfare, offering discussion support and working with teachers, health staff and families to support the pupil's wellbeing and schooling. Diagnoses and medication belong to health-care professionals, and student welfare is organised by education providers together with wellbeing services counties, not by Kela."
     },
     {
       "id": "epoch_q06",
@@ -1545,13 +1545,13 @@
       "difficulty": "core",
       "question": "A pupil wants to talk about sleeping difficulties and physical health at school. Whom should they primarily be guided to within student welfare?",
       "options": [
-        "The kuraattori, because health care is not part of student welfare.",
+        "The school counsellor, because health care is not part of student welfare.",
         "The school health nurse (kouluterveydenhoitaja); student welfare health care is part of primary health care.",
         "Always the child protection emergency service.",
         "Kela's customer service."
       ],
       "answer": 1,
-      "explanation": "Student welfare health care, including school and student health care, is part of primary health care and is delivered by public health nurses and doctors. The kuraattori is a social welfare expert and does not assess physical health."
+      "explanation": "Student welfare health care, including school and student health care, is part of primary health care and is delivered by public health nurses and doctors. The school counsellor is a social welfare expert and does not assess physical health."
     },
     {
       "id": "epoch_q07",
@@ -2173,7 +2173,7 @@
       "id": "prismara_q25",
       "category": "Key terms",
       "difficulty": "core",
-      "question": "What is a kuraattori?",
+      "question": "What is a school counsellor?",
       "options": [
         "A school social worker who supports pupils' wellbeing, attendance, friendships and cooperation with families and teachers",
         "A school subject teacher of ethics",
@@ -2181,7 +2181,7 @@
         "A medical doctor who treats only teachers"
       ],
       "answer": 0,
-      "explanation": "The kuraattori is the school's social worker, providing pupil welfare support and working with pupils, families, teachers and other professionals. The term does not refer to a teacher, a private tutor or a doctor."
+      "explanation": "The school counsellor is the school's social worker, providing pupil welfare support and working with pupils, families, teachers and other professionals. The term does not refer to a teacher, a private tutor or a doctor."
     },
     {
       "id": "prismara_q26",

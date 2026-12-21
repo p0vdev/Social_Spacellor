@@ -24,16 +24,17 @@ async function readJson(rel) {
 }
 
 const OCC_ROLES = ['family_counselling', 'couples_counselling', 'individual_counselling', 'art_based', 'rehabilitation', 'service_guidance', 'school_counselling'];
-const BODY_VALUES = ['orb', 'pear', 'bean', 'tall'];
-const LIMB_VALUES = ['stubby', 'long', 'tentacle', 'insect', 'fin'];
-const EYE_BASE = ['button', 'stalk', 'cluster', 'lantern', 'visor'];
-const MOUTH_VALUES = ['soft', 'grin', 'beak', 'mandibles', 'tendrils', 'tiny'];
-const PATTERN_BASE = ['none', 'spots', 'stripes', 'stars', 'scales', 'checker', 'waves'];
-const CLOTHES_BASE = [null, 'scarf', 'cardigan', 'raincoat', 'lab_coat', 'party_cape', 'poncho'];
-const ACCESSORY_BASE = [null, 'round_glasses', 'star_halo', 'ear_flower', 'satchel', 'antenna_headband', 'monocle'];
-const HULL_VALUES = ['saucer', 'capsule', 'cruiser', 'tug', 'crescent', 'jelly'];
-const PAINT_BASE = ['aurora', 'ember', 'tide', 'violet', 'sunset', 'candy', 'void', 'moss', 'gold'];
-const PART_BASE = [null, 'dish', 'fin', 'ring', 'lantern', 'garden', 'booster'];
+const BODY_VALUES = ['orb', 'pear', 'bean', 'tall', 'blob', 'diamond'];
+const LIMB_VALUES = ['stubby', 'long', 'tentacle', 'insect', 'fin', 'wing'];
+const EYE_BASE = ['button', 'stalk', 'cluster', 'lantern', 'visor', 'wide', 'sleepy'];
+const MOUTH_VALUES = ['soft', 'grin', 'beak', 'mandibles', 'tendrils', 'tiny', 'fang', 'laugh'];
+const PATTERN_BASE = ['none', 'spots', 'stripes', 'stars', 'scales', 'checker', 'waves', 'hearts', 'diamonds'];
+const CLOTHES_BASE = [null, 'scarf', 'cardigan', 'raincoat', 'lab_coat', 'party_cape', 'poncho', 'tunic', 'apron', 'parka', 'vest'];
+const ACCESSORY_BASE = [null, 'round_glasses', 'star_halo', 'ear_flower', 'satchel', 'antenna_headband', 'monocle', 'beret', 'backpack'];
+const HULL_VALUES = ['saucer', 'capsule', 'cruiser', 'tug', 'crescent', 'jelly', 'dart', 'bubble'];
+const PAINT_BASE = ['aurora', 'ember', 'tide', 'violet', 'sunset', 'candy', 'void', 'moss', 'gold', 'mint', 'midnight'];
+const PART_BASE = [null, 'dish', 'fin', 'ring', 'lantern', 'garden', 'booster', 'sail', 'lights'];
+const EXT_PLACEHOLDERS = ['wish', 'need', 'strength', 'risk', 'resource', 'help', 'stage'];
 const COSMETIC_EXTRA = {
   eyes: ['star', 'heart', 'galaxy', 'prism'],
   pattern: ['floral', 'circuit', 'bubbles', 'confetti'],
@@ -294,7 +295,7 @@ for (const f of indexFiles) {
     if (!validKinds.includes(s.kind)) addError(`${sw}: invalid kind "${s.kind}" for visit ${s.visit} (expected ${validKinds.join('/')})`);
     if (s.kind === 'political') hasPoliticalKind = true;
     for (const k of ['title', 'summary', 'requestMessage']) if (!isNonEmptyString(s[k])) addError(`${sw}: missing ${k}`);
-    if (!isNum(s.durationMin) || s.durationMin < 15 || s.durationMin > 180) addError(`${sw}: durationMin invalid`);
+    if (!isNum(s.durationMin) || ![30, 60].includes(s.durationMin)) addError(`${sw}: durationMin invalid`);
     if (!isObj(s.requires)) addError(`${sw}: requires missing`);
     else {
       if (expectedVisit === 1 && s.requires.session !== null && s.requires.session !== undefined) addError(`${sw}: first session requires.session must be null`);
@@ -579,6 +580,62 @@ for (const id of OCC_ROLES) {
 if (clientById.size < 30) addError(`cases: expected at least 30 clients, found ${clientById.size}`);
 
 // ---------------------------------------------------------------------------
+// Routes (v2: different travel times per route)
+// ---------------------------------------------------------------------------
+const routesData = await readJson('routes.json');
+if (routesData) {
+  if (!Array.isArray(routesData.routes) || !routesData.routes.length) addError('routes.json: routes array missing');
+  else {
+    const seenPairs = new Map();
+    for (const r of routesData.routes) {
+      const w = `routes.json/${r.from}-${r.to}`;
+      if (!planetIds.has(r.from) || !planetIds.has(r.to) || r.from === r.to) { addError(`${w}: unknown or same planet`); continue; }
+      const key = [r.from, r.to].sort().join('|');
+      if (seenPairs.has(key)) addError(`${w}: duplicate route pair ${key}`);
+      seenPairs.set(key, r.hours);
+      if (!isNum(r.hours) || r.hours < 0.5 || r.hours > 4 || Math.abs(r.hours * 2 - Math.round(r.hours * 2)) > 0.001) addError(`${w}: hours must be 0.5–4 in half-hour steps (found ${r.hours})`);
+    }
+    for (let i = 0; i < planets.length; i++) for (let j = i + 1; j < planets.length; j++) {
+      const key = [planets[i].id, planets[j].id].sort().join('|');
+      if (!seenPairs.has(key)) addError(`routes.json: missing route between ${planets[i].id} and ${planets[j].id}`);
+    }
+    const vals = [...seenPairs.values()];
+    if (new Set(vals).size < 2) addWarn('routes.json: all travel times are the same; different routes are expected to vary');
+  }
+}
+
+// ---------------------------------------------------------------------------
+// Extension modules (v2: adaptive exchanges for 5 / 10 exchange conversations)
+// ---------------------------------------------------------------------------
+const extData = await readJson('extensions.json');
+if (extData) {
+  if (!Array.isArray(extData.modules) || extData.modules.length < 8) addError(`extensions.json: expected at least 8 modules, found ${Array.isArray(extData.modules) ? extData.modules.length : 0}`);
+  const extIds = new Set();
+  for (const mod of extData.modules || []) {
+    const w = `extensions.json/${mod.id}`;
+    if (!isNonEmptyString(mod.id) || extIds.has(mod.id)) addError(`${w}: missing/duplicate id`);
+    extIds.add(mod.id);
+    if (!isNonEmptyString(mod.text)) addError(`${w}: text missing`);
+    else for (const m of mod.text.matchAll(/\{(\w+)\}/g)) if (!EXT_PLACEHOLDERS.includes(m[1])) addError(`${w}: unknown placeholder {${m[1]}}`);
+    if (!Array.isArray(mod.options) || mod.options.length < 3 || mod.options.length > 5) addError(`${w}: needs 3-5 options`);
+    else for (const o of mod.options) {
+      if (!isNonEmptyString(o.text) || !isNonEmptyString(o.method) || !isNonEmptyString(o.feedback)) addError(`${w}: option missing text/method/feedback`);
+      if (!QUALITIES.includes(o.quality)) addError(`${w}: invalid quality ${o.quality}`);
+      if (!Number.isInteger(o.score) || o.score < -5 || o.score > 5) addError(`${w}: invalid score ${o.score}`);
+      if (o.effects) for (const [k, v] of Object.entries(o.effects)) {
+        if (!isNum(v)) addError(`${w}: effect ${k} not numeric`);
+        else if (HIDDEN_KEYS.includes(k) && Math.abs(v) > 10) addError(`${w}: effect ${k} out of extension bounds ±10`);
+        else if (![...HIDDEN_KEYS, 'ziki'].includes(k)) addError(`${w}: unknown/forbidden effect key ${k} in extension`);
+      }
+      for (const m of String(o.text).matchAll(/\{(\w+)\}/g)) if (!EXT_PLACEHOLDERS.includes(m[1])) addError(`${w}: option has unknown placeholder {${m[1]}}`);
+    }
+    const scores = (mod.options || []).map((o) => o.score);
+    if (!scores.some((s) => s >= 3)) addError(`${w}: needs at least one strong option (score >= 3)`);
+    if (!scores.some((s) => s <= 0)) addWarn(`${w}: no mixed/poor option for contrast`);
+  }
+}
+
+// ---------------------------------------------------------------------------
 // Campaign
 // ---------------------------------------------------------------------------
 const campaign = await readJson('campaign.json');
@@ -754,6 +811,26 @@ if (glossaryData) {
     seen.add(String(t.term).toLowerCase());
     if (!isNonEmptyString(t.category) || !isNonEmptyString(t.definition) || t.definition.length < 25) addError(`${w}: category/definition missing or short`);
     if (!Array.isArray(t.related)) addError(`${w}: related must be an array`);
+  }
+}
+
+// ---------------------------------------------------------------------------
+// English terminology check (the English version uses "school counsellor", never "kuraattori")
+// ---------------------------------------------------------------------------
+const englishFiles = ['roles.json', 'planets.json', 'documentation.json', 'campaign.json', 'cosmetics.json', 'glossary.json', 'quiz.json', 'extensions.json', 'game.json', 'routes.json'];
+for (const rel of englishFiles) {
+  if (!existsSync(join(DATA, rel))) continue;
+  const text = await readFile(join(DATA, rel), 'utf8');
+  if (/kuraattori/i.test(text)) addError(`${rel}: English data must use "school counsellor" instead of "kuraattori"`);
+}
+for (const f of indexFiles) {
+  const text = await readFile(join(DATA, 'cases', f), 'utf8');
+  if (/kuraattori/i.test(text)) addError(`cases/${f}: English data must use "school counsellor" instead of "kuraattori"`);
+}
+if (existsSync(join(DATA, 'quiz_parts'))) {
+  for (const n of await readdir(join(DATA, 'quiz_parts'))) if (n.endsWith('.json')) {
+    const text = await readFile(join(DATA, 'quiz_parts', n), 'utf8');
+    if (/kuraattori/i.test(text)) addError(`quiz_parts/${n}: English data must use "school counsellor" instead of "kuraattori"`);
   }
 }
 

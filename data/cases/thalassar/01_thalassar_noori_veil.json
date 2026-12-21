@@ -80,7 +80,7 @@
       "visit": 1,
       "title": "The voice in the shared water",
       "kind": "initial",
-      "durationMin": 60,
+      "durationMin": 30,
       "summary": "First meeting with Noori, who is exhausted by a grief that the whole pod's dream-tide keeps singing back to her.",
       "requestMessage": "Spacellor — I lost my pod-mate Tavi six weeks ago. Everyone in the pod loved him, and the dream-tide keeps bringing his voice back at night. I thought shared grief would feel lighter. Mostly I am exhausted, and I miss him in a way nobody seems to hear. Can I book an hour?",
       "requires": {
@@ -399,7 +399,7 @@
       "visit": 2,
       "title": "A quiet shell-garden",
       "kind": "return",
-      "durationMin": 60,
+      "durationMin": 30,
       "summary": "Noori returns after trying a private verse and a small night routine, and weighs how to ask her pod for room without losing her place in it.",
       "requestMessage": "I started the wind-down and went to the shell-garden twice. Singing Tavi's favourite verse there felt strange — sad and warm at once. The pod noticed I wasn't leading the tide as I used to, though. Could we work out what I want to say to Tavi, and how to talk with the pod?",
       "requires": {
@@ -769,7 +769,7 @@
       "visit": 3,
       "title": "Singing the tide differently",
       "kind": "return",
-      "durationMin": 60,
+      "durationMin": 30,
       "summary": "Before the full-moon tide, Noori shapes a plan for sharing the leading, keeping her private verse and resting afterwards.",
       "requestMessage": "The full-moon tide is coming, and the remembrance keeper has asked me to lead it again. I want to say I'll come and share the leading, not carry it alone. I didn't expect to feel proud singing my own verse in the shell-garden. Can we plan the night — and what comes after?",
       "requires": {

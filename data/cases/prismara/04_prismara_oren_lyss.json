@@ -78,7 +78,7 @@
       "visit": 1,
       "title": "First meeting: The buyer's voice",
       "kind": "initial",
-      "durationMin": 60,
+      "durationMin": 30,
       "summary": "Oren brings his brush but his hand stops when nobody is watching. We name the inner 'Curator', hear what masks mean to him, and test ten minutes of painting without an audience.",
       "requestMessage": "Hello. A friend from the Lantern Quarter said you work with makers who have lost their colour. I paint commissions all day and I am good at it, but when I sit down alone with a canvas my hand just waits for someone to tell it what to do. I would like to try the art-based sessions. - Oren Lyss",
       "requires": {
@@ -416,7 +416,7 @@
       "visit": 2,
       "title": "Second meeting: The mask that fits everyone",
       "kind": "return",
-      "durationMin": 60,
+      "durationMin": 30,
       "summary": "The audience-free trial produced a messy teal patch - which Oren posted online for a jury of comments. We connect the Curator to the feed, hear the mask metaphor, and begin a mask made for nobody.",
       "requestMessage": "I did what we talked about - ten minutes, nobody watching. It was a mess. A green-teal mess that looked like nobody's. Then I posted it on my HueMarket page without thinking and now I keep refreshing it to see if it is allowed to exist. Can we meet? - Oren",
       "requires": {
@@ -766,7 +766,7 @@
       "visit": 3,
       "title": "Third meeting: A painting nobody ordered",
       "kind": "return",
-      "durationMin": 60,
+      "durationMin": 30,
       "summary": "The lopsided mask stayed on the studio wall. Oren plans a closed-studio hour, a private sketchbook and a negotiation with the gallery that protects his own work.",
       "requestMessage": "I finished the mask. It is lopsided, one side went mud-brown, and I did not throw it away - I hung it on the studio wall. Now Curator Vane wants twelve 'sunset drops' by next week. I want to keep painting the teal thing. Could we meet before I answer her? - Oren",
       "requires": {

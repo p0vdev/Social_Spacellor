@@ -1,6 +1,6 @@
 // Save state defaults, localStorage persistence, export/import helpers.
 
-import { deepClone } from './core.js';
+import { deepClone, roundHour, clamp } from './core.js';
 
 export const DEFAULT_CREATURE = {
   body: 'orb',
@@ -13,7 +13,12 @@ export const DEFAULT_CREATURE = {
   accent: '#ffd166',
   size: 1,
   stretch: 1,
+  eyeSpacing: 27,
+  eyeHeight: -16,
   clothes: null,
+  clothesOffsetX: 0,
+  clothesOffsetY: 0,
+  clothesScale: 1,
   accessory: null
 };
 
@@ -101,7 +106,22 @@ export function hydrateSave(raw, config) {
   state.settings.reducedMotion = Boolean(state.settings.reducedMotion);
   state.clock = { ...base.clock, ...(raw.clock || {}) };
   state.clock.day = Math.max(1, Math.round(Number(state.clock.day) || 1));
-  state.clock.hour = Math.max(9, Math.min(16, Math.round(Number(state.clock.hour) || 9)));
+  const h = Math.round((Number(state.clock.hour) || 9) * 2) / 2;
+  state.clock.hour = clamp(h, 9, 16.5);
+  // v2 additions: normalise request fields so saves made before rebooking / 30-minute meetings still work.
+  if (state.requests && typeof state.requests === 'object') {
+    for (const req of Object.values(state.requests)) {
+      if (!req || typeof req !== 'object') continue;
+      if (req.durationMin === undefined) req.durationMin = null;
+      if (req.awaitingNewTimes === undefined) req.awaitingNewTimes = false;
+      if (req.reofferAt === undefined) req.reofferAt = null;
+      if (req.offersRevision === undefined) req.offersRevision = 0;
+      if (req.custom === undefined) req.custom = false;
+      if (req.missedCount === undefined) req.missedCount = 0;
+      if (Array.isArray(req.offered)) req.offered = req.offered.map((s) => ({ day: s.day, hour: roundHour(s.hour) }));
+      if (req.booked && typeof req.booked === 'object') req.booked = { day: req.booked.day, hour: roundHour(req.booked.hour) };
+    }
+  }
   state.war = { ...base.war, ...(raw.war || {}) };
   state.quiz = { ...base.quiz, ...(raw.quiz || {}) };
   if (!state.quiz.answered || typeof state.quiz.answered !== 'object') state.quiz.answered = {};
@@ -119,6 +139,14 @@ export function hydrateSave(raw, config) {
     creature: { ...DEFAULT_CREATURE, ...(raw.player.creature || {}) },
     ship: { ...DEFAULT_SHIP, ...(raw.player.ship || {}) }
   };
+  // creature placement fields added in v2
+  const cr = state.player.creature;
+  for (const [key, fallback, lo, hi] of [['size', 1, 0.8, 1.25], ['stretch', 1, 0.85, 1.25], ['eyeSpacing', 27, 18, 38], ['eyeHeight', -16, -30, -2], ['clothesOffsetX', 0, -20, 20], ['clothesOffsetY', 0, -20, 20], ['clothesScale', 1, 0.85, 1.15]]) {
+    const n = Number(cr[key]);
+    cr[key] = Number.isFinite(n) ? clamp(n, lo, hi) : fallback;
+  }
+  delete cr.clothesOffset; // legacy placeholder from earlier drafts, if any
+  delete cr.eyeOffset;
   state.ziki = Math.max(0, Number(state.ziki) || 0);
   state.reputation = Math.max(0, Math.min(100, Number(state.reputation) || 0));
   state.tension = Math.max(0, Math.min(100, Number(state.tension) || 0));

@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "routes": [
+    { "from": "vainola", "to": "kryllos", "hours": 1.5 },
+    { "from": "vainola", "to": "thalassar", "hours": 2 },
+    { "from": "vainola", "to": "ferrosol", "hours": 2.5 },
+    { "from": "vainola", "to": "epoch", "hours": 2 },
+    { "from": "vainola", "to": "prismara", "hours": 2.5 },
+    { "from": "kryllos", "to": "thalassar", "hours": 1.5 },
+    { "from": "kryllos", "to": "ferrosol", "hours": 2 },
+    { "from": "kryllos", "to": "epoch", "hours": 2.5 },
+    { "from": "kryllos", "to": "prismara", "hours": 2 },
+    { "from": "thalassar", "to": "ferrosol", "hours": 2.5 },
+    { "from": "thalassar", "to": "epoch", "hours": 1.5 },
+    { "from": "thalassar", "to": "prismara", "hours": 1.5 },
+    { "from": "ferrosol", "to": "epoch", "hours": 2 },
+    { "from": "ferrosol", "to": "prismara", "hours": 1.5 },
+    { "from": "epoch", "to": "prismara", "hours": 2.5 }
+  ]
+}

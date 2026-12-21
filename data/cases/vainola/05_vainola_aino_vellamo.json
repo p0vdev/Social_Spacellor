@@ -20,7 +20,11 @@
   },
   "situation": {
     "developmentalStage": "Late adulthood; peak political responsibility during a decisive legislative vote",
-    "serviceNeeds": ["Independent mediation across factions", "Service guidance on universal prevention policy", "Support for sustainable leadership and decision-making"],
+    "serviceNeeds": [
+      "Independent mediation across factions",
+      "Service guidance on universal prevention policy",
+      "Support for sustainable leadership and decision-making"
+    ],
     "preventionLevel": "universal",
     "wishes": [
       "To pass a Wellbeing Guarantee that genuinely reaches families, pupils and carers early",
@@ -51,8 +55,20 @@
       "Wit and humanity"
     ]
   },
-  "hidden": { "trust": 45, "needs": 55, "risk": 62, "motivation": 60, "resources": 50 },
-  "methods": ["Service guidance", "Mediation across factions", "Negotiation of needs", "Solution-focused questions", "Policy advocacy"],
+  "hidden": {
+    "trust": 45,
+    "needs": 55,
+    "risk": 62,
+    "motivation": 60,
+    "resources": 50
+  },
+  "methods": [
+    "Service guidance",
+    "Mediation across factions",
+    "Negotiation of needs",
+    "Solution-focused questions",
+    "Policy advocacy"
+  ],
   "political": {
     "isLeader": true,
     "stakes": "The Wellbeing Guarantee vote is days away. Aino's choice — compromise or fight — will decide whether Väinölä's universal preventive services survive, and whether the Sauna Accord holds."
@@ -63,10 +79,17 @@
       "visit": 1,
       "title": "First meeting: The lamp that burns at both ends",
       "kind": "initial",
-      "durationMin": 60,
+      "durationMin": 30,
       "summary": "Four days before the Wellbeing Guarantee vote, Chancellor Aino Vellamo comes privately: exhausted, pressured, and caught between the Wellbeing Coalition's hope and the Efficiency League's demand for cuts.",
       "requestMessage": "I don't often ask for help, and I'm not sure this is the kind of thing a Chancellor is supposed to need. But the vote is in four days and I keep snapping at people I trust. Could you spare an hour — privately, and off the record? — A. Vellamo",
-      "requires": { "session": null, "flagsAll": [], "flagsAny": [], "notFlags": [], "minTrust": null, "maxTrust": null },
+      "requires": {
+        "session": null,
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
       "start": "n1",
       "startVariants": [],
       "nodes": {
@@ -79,8 +102,16 @@
               "quality": "best",
               "score": 4,
               "method": "Person-centred contracting, confidentiality and agenda setting",
-              "effects": { "trust": 8, "needs": 4, "risk": -3, "tension": -2, "motivation": 4 },
-              "setFlags": ["aino_agenda_set"],
+              "effects": {
+                "trust": 8,
+                "needs": 4,
+                "risk": -3,
+                "tension": -2,
+                "motivation": 4
+              },
+              "setFlags": [
+                "aino_agenda_set"
+              ],
               "feedback": "Acknowledging the courage it takes for a leader to admit exhaustion, clarifying confidentiality and letting her choose the focus establishes the safe, non-deferential relationship she came for.",
               "next": "n2"
             },
@@ -89,7 +120,13 @@
               "quality": "good",
               "score": 3,
               "method": "Validating exhaustion and inviting narrative",
-              "effects": { "trust": 6, "needs": 4, "risk": -2, "tension": -1, "motivation": 3 },
+              "effects": {
+                "trust": 6,
+                "needs": 4,
+                "risk": -2,
+                "tension": -1,
+                "motivation": 3
+              },
               "feedback": "Normalising exhaustion as a consequence of load rather than a personal weakness lowers her defences and lets her describe the reality of her days in her own words.",
               "next": "n2"
             },
@@ -98,7 +135,13 @@
               "quality": "good",
               "score": 3,
               "method": "Solution-focused focusing question",
-              "effects": { "trust": 5, "needs": 3, "risk": -1, "tension": -1, "motivation": 3 },
+              "effects": {
+                "trust": 5,
+                "needs": 3,
+                "risk": -1,
+                "tension": -1,
+                "motivation": 3
+              },
               "feedback": "Asking what she wants settled turns a diffuse crisis into a focused goal she can define herself, which is what a solution-focused opening is for.",
               "next": "n2"
             },
@@ -107,7 +150,12 @@
               "quality": "mixed",
               "score": 1,
               "method": "Rational problem-solving, deferring the personal",
-              "effects": { "trust": 1, "needs": -1, "tension": 1, "motivation": 1 },
+              "effects": {
+                "trust": 1,
+                "needs": -1,
+                "tension": 1,
+                "motivation": 1
+              },
               "feedback": "A tactical map can be useful, but pushing 'feelings later' when she has just admitted exhaustion tells her the personal cost is not a legitimate part of the problem.",
               "next": "n2"
             },
@@ -116,7 +164,12 @@
               "quality": "poor",
               "score": -2,
               "method": "Flattery, overpromising and taking sides",
-              "effects": { "trust": -3, "needs": -2, "tension": 3, "motivation": -1 },
+              "effects": {
+                "trust": -3,
+                "needs": -2,
+                "tension": 3,
+                "motivation": -1
+              },
               "feedback": "You cannot guarantee a vote, and 'whatever it takes' turns a neutral counsellor into a campaigner. She needs an independent sounding board, not another person adding pressure and flattery.",
               "next": "n2"
             }
@@ -124,24 +177,40 @@
         },
         "n2": {
           "speaker": "leader",
-          "text": "The Wellbeing Guarantee is meant to be the republic's promise: family counselling and a school kuraattori in every district, carer respite that actually arrives before a family breaks rather than after. The Efficiency League says we can't afford 'services for everyone' — they want to cut the budget and target only the 'highest-risk' cases. Hanna Sorri is clever: she calls prevention for all a luxury when the treasury is tight. My own coalition says 'stand firm, every concession is a betrayal'. And I keep hearing my father's voice: 'Don't bang the table if you can share the steam.'",
+          "text": "The Wellbeing Guarantee is meant to be the republic's promise: family counselling and a school counsellor in every district, carer respite that actually arrives before a family breaks rather than after. The Efficiency League says we can't afford 'services for everyone' — they want to cut the budget and target only the 'highest-risk' cases. Hanna Sorri is clever: she calls prevention for all a luxury when the treasury is tight. My own coalition says 'stand firm, every concession is a betrayal'. And I keep hearing my father's voice: 'Don't bang the table if you can share the steam.'",
           "options": [
             {
               "text": "Before we talk tactics: what is the Guarantee really for? If money were no object, what would you want a family on any street in Väinölä to be able to count on before things go wrong? Let's name your non-negotiables before we name any concessions — that's what makes a compromise principled rather than a surrender.",
               "quality": "best",
               "score": 4,
               "method": "Values clarification and anchoring in universal prevention",
-              "effects": { "trust": 7, "needs": 6, "risk": -3, "tension": -3, "motivation": 4, "resources": 2 },
-              "setFlags": ["aino_values_anchored"],
+              "effects": {
+                "trust": 7,
+                "needs": 6,
+                "risk": -3,
+                "tension": -3,
+                "motivation": 4,
+                "resources": 2
+              },
+              "setFlags": [
+                "aino_values_anchored"
+              ],
               "feedback": "Anchoring the strategy in the Guarantee's purpose — support that reaches everyone before crisis — and in her own non-negotiables keeps later concessions principled, and matches the evidence that universal preventive services are what actually reach people early.",
               "next": "n3"
             },
             {
-              "text": "Hanna Sorri says universal services are a luxury. What does the evidence say? Kuraattori and family support that everybody can reach are exactly what prevent the 'highest-risk' cases you two are arguing about. What would it take to put that argument on one page for the chamber?",
+              "text": "Hanna Sorri says universal services are a luxury. What does the evidence say? School counsellor and family support that everybody can reach are exactly what prevent the 'highest-risk' cases you two are arguing about. What would it take to put that argument on one page for the chamber?",
               "quality": "good",
               "score": 3,
               "method": "Policy framing and advocacy for universal prevention",
-              "effects": { "trust": 5, "needs": 5, "risk": -2, "tension": -1, "motivation": 3, "resources": 2 },
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "risk": -2,
+                "tension": -1,
+                "motivation": 3,
+                "resources": 2
+              },
               "feedback": "Translating her values into a crisp, evidence-based argument gives Aino a weapon for the debate — universal services lower the threshold for everyone and reduce the costly crises that follow — though it skips the personal values behind it for now.",
               "next": "n3"
             },
@@ -150,7 +219,13 @@
               "quality": "good",
               "score": 3,
               "method": "Decisional balance on fight versus compromise",
-              "effects": { "trust": 5, "needs": 4, "risk": -1, "tension": -1, "motivation": 3 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "risk": -1,
+                "tension": -1,
+                "motivation": 3
+              },
               "feedback": "A balanced look at the costs of both paths frees Aino from black-and-white thinking and lets her weigh outcomes against her values rather than guilt.",
               "next": "n3"
             },
@@ -159,7 +234,13 @@
               "quality": "mixed",
               "score": 1,
               "method": "Cynical pragmatism",
-              "effects": { "trust": -3, "needs": -2, "risk": 2, "tension": 2, "motivation": -2 },
+              "effects": {
+                "trust": -3,
+                "needs": -2,
+                "risk": 2,
+                "tension": 2,
+                "motivation": -2
+              },
               "feedback": "Urging her to trade principle for a victory misreads what drives her and would hollow out the Guarantee; it also dismisses the real tension between her coalition's hopes and the League's demands.",
               "next": "n3"
             },
@@ -168,7 +249,13 @@
               "quality": "good",
               "score": 3,
               "method": "Narrative and values resource from the client's own culture",
-              "effects": { "trust": 6, "needs": 4, "risk": -1, "tension": -2, "motivation": 3 },
+              "effects": {
+                "trust": 6,
+                "needs": 4,
+                "risk": -1,
+                "tension": -2,
+                "motivation": 3
+              },
               "feedback": "Using her own cultural image of sauna diplomacy reframes compromise as a Sisuari strength rather than a betrayal, and invites her to define what sharing the steam would mean in practice.",
               "next": "n3"
             }
@@ -183,8 +270,17 @@
               "quality": "best",
               "score": 4,
               "method": "Normalising exhaustion, separating role from person and practical sustainability planning",
-              "effects": { "trust": 8, "needs": 6, "risk": -4, "tension": -2, "motivation": 5, "resources": 2 },
-              "setFlags": ["aino_pressure_named"],
+              "effects": {
+                "trust": 8,
+                "needs": 6,
+                "risk": -4,
+                "tension": -2,
+                "motivation": 5,
+                "resources": 2
+              },
+              "setFlags": [
+                "aino_pressure_named"
+              ],
               "feedback": "Naming the impossible standard she is holding herself to — a Chancellor should not feel fear — and converting her exhaustion into concrete steps (rest, delegation) treats her as a whole person and protects her judgment in the decisive days.",
               "next": "n4"
             },
@@ -193,7 +289,12 @@
               "quality": "good",
               "score": 3,
               "method": "Clarifying the underlying fear",
-              "effects": { "trust": 6, "needs": 4, "risk": -2, "motivation": 3 },
+              "effects": {
+                "trust": 6,
+                "needs": 4,
+                "risk": -2,
+                "motivation": 3
+              },
               "feedback": "Differentiating the fears makes them more manageable and reveals what she is most protecting, which can guide her choices in the chamber.",
               "next": "n4"
             },
@@ -202,7 +303,14 @@
               "quality": "good",
               "score": 3,
               "method": "Practical triage and delegation support",
-              "effects": { "trust": 5, "needs": 5, "risk": -3, "tension": -1, "motivation": 3, "resources": 3 },
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "risk": -3,
+                "tension": -1,
+                "motivation": 3,
+                "resources": 3
+              },
               "feedback": "Treating exhaustion as a resource problem to be solved makes rest and delegation concrete tasks rather than indulgence.",
               "next": "n4"
             },
@@ -211,7 +319,13 @@
               "quality": "mixed",
               "score": 1,
               "method": "Reinforcing stoic self-suppression",
-              "effects": { "trust": -2, "needs": -2, "risk": 3, "tension": 1, "motivation": -1 },
+              "effects": {
+                "trust": -2,
+                "needs": -2,
+                "risk": 3,
+                "tension": 1,
+                "motivation": -1
+              },
               "feedback": "Telling an already over-stretched leader to hide her strain encourages exactly the self-neglect that has brought her to four hours' sleep and snapping at staff.",
               "next": "n4"
             },
@@ -220,7 +334,12 @@
               "quality": "good",
               "score": 3,
               "method": "Gentle challenge on receiving care",
-              "effects": { "trust": 5, "needs": 4, "risk": -2, "motivation": 3 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "risk": -2,
+                "motivation": 3
+              },
               "feedback": "A gentle challenge on her difficulty receiving care opens reflection on the belief that she must carry everything alone — the same belief that makes compromise feel like collapse.",
               "next": "n4"
             }
@@ -235,8 +354,19 @@
               "quality": "best",
               "score": 4,
               "method": "Third-party mediation offer focused on interests, not positions",
-              "effects": { "trust": 7, "needs": 6, "risk": -4, "tension": -4, "motivation": 4, "resources": 4, "reputation": 2, "ziki": 4 },
-              "setFlags": ["aino_bridge_started"],
+              "effects": {
+                "trust": 7,
+                "needs": 6,
+                "risk": -4,
+                "tension": -4,
+                "motivation": 4,
+                "resources": 4,
+                "reputation": 2,
+                "ziki": 4
+              },
+              "setFlags": [
+                "aino_bridge_started"
+              ],
               "feedback": "Offering a neutral, private, interests-focused conversation lowers the cost of engaging for both sides, de-escalates tension, and gives Aino a concrete step that neither surrenders the Guarantee nor escalates the fight.",
               "next": "end"
             },
@@ -245,7 +375,14 @@
               "quality": "good",
               "score": 3,
               "method": "Preparing a principled negotiating mandate",
-              "effects": { "trust": 5, "needs": 5, "risk": -2, "tension": -1, "motivation": 4, "resources": 2 },
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "risk": -2,
+                "tension": -1,
+                "motivation": 4,
+                "resources": 2
+              },
               "feedback": "A written non-negotiables list gives her a compass for the days ahead and reduces the risk of conceding the universal core in the heat of the moment.",
               "next": "end"
             },
@@ -254,7 +391,14 @@
               "quality": "good",
               "score": 3,
               "method": "Rest as a leadership task",
-              "effects": { "trust": 5, "needs": 4, "risk": -3, "tension": -1, "motivation": 3, "resources": 2 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "risk": -3,
+                "tension": -1,
+                "motivation": 3,
+                "resources": 2
+              },
               "feedback": "Prescribing rest and delegation as leadership tasks treats her wellbeing as instrumental to good decisions, which makes it easier for her to accept.",
               "next": "end"
             },
@@ -263,7 +407,13 @@
               "quality": "good",
               "score": 3,
               "method": "Integrating identities: principled and flexible",
-              "effects": { "trust": 5, "needs": 4, "risk": -1, "tension": -1, "motivation": 3 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "risk": -1,
+                "tension": -1,
+                "motivation": 3
+              },
               "feedback": "Integrating 'firm on the promise, open on the method' dissolves the false choice between compromising and fighting and gives her a coherent public identity to stand on.",
               "next": "end"
             },
@@ -272,7 +422,14 @@
               "quality": "harmful",
               "score": -3,
               "method": "Escalation and all-or-nothing confrontation",
-              "effects": { "trust": -5, "needs": -3, "risk": 5, "tension": 7, "motivation": -2, "reputation": -1 },
+              "effects": {
+                "trust": -5,
+                "needs": -3,
+                "risk": 5,
+                "tension": 7,
+                "motivation": -2,
+                "reputation": -1
+              },
               "feedback": "This offers certainty at the price of the republic's stability: it fans the conflict, disregards Aino's own 'share the steam' values and closes every door to a Guarantee that could actually pass. A failed showdown would leave families and carers with nothing.",
               "next": "end"
             }
@@ -297,25 +454,53 @@
       },
       "documentation": {
         "bio": {
-          "observations": ["bio_obs_low_energy", "bio_obs_sleep_disturbance"],
-          "needs": ["bio_need_sleep_routine"],
+          "observations": [
+            "bio_obs_low_energy",
+            "bio_obs_sleep_disturbance"
+          ],
+          "needs": [
+            "bio_need_sleep_routine"
+          ],
           "protective": [],
-          "risks": ["bio_risk_self_neglect"],
+          "risks": [
+            "bio_risk_self_neglect"
+          ],
           "planned": []
         },
         "psych": {
-          "observations": ["psy_obs_anxiety_worry", "psy_obs_anger_irritability"],
-          "needs": ["psy_need_emotional_support"],
-          "protective": ["psy_pro_hope", "psy_pro_values", "psy_pro_insight"],
-          "risks": ["psy_risk_emotional_overwhelm"],
+          "observations": [
+            "psy_obs_anxiety_worry",
+            "psy_obs_anger_irritability"
+          ],
+          "needs": [
+            "psy_need_emotional_support"
+          ],
+          "protective": [
+            "psy_pro_hope",
+            "psy_pro_values",
+            "psy_pro_insight"
+          ],
+          "risks": [
+            "psy_risk_emotional_overwhelm"
+          ],
           "planned": []
         },
         "social": {
-          "observations": ["soc_obs_legal_pressure"],
-          "needs": ["soc_need_service_coordination", "soc_need_network_building"],
-          "protective": ["soc_pro_culture"],
+          "observations": [
+            "soc_obs_legal_pressure"
+          ],
+          "needs": [
+            "soc_need_service_coordination",
+            "soc_need_network_building"
+          ],
+          "protective": [
+            "soc_pro_culture"
+          ],
           "risks": [],
-          "planned": ["soc_plan_network_meeting", "soc_plan_followup"]
+          "planned": [
+            "soc_plan_network_meeting",
+            "soc_plan_followup"
+          ]
         },
         "feedback": "For the Chancellor, the biological picture is documented as observations — low energy and sleep disturbance — with a sleep-routine need and self-neglect risk, because her admissions about four hours' sleep and shaking hands are health-relevant observations, not diagnoses. Psychologically, worry and irritability (snapping at staff) sit beside a need for emotional support, with hope, values and insight as strong protective factors and emotional overwhelm as the risk. Socially, institutional and political pressure is the key observation; coordination and network building capture mediation across the coalition and factions, cultural identity captures the Sauna Accord tradition, and a network meeting plus follow-up match the bridge to Hanna Sorri."
       }
@@ -325,47 +510,89 @@
       "visit": 2,
       "title": "Second meeting: Days of steam — the offer across the table",
       "kind": "political",
-      "durationMin": 60,
+      "durationMin": 30,
       "summary": "Hanna Sorri sends a 'compromise sketch' that would turn universal services into targeted ones, the Wellbeing Coalition reacts with fury, and Aino must decide whether to compromise or fight.",
       "requestMessage": "It's Aino. Hanna Sorri's office has sent over what they're calling a 'compromise sketch', and my own coalition is already furious about it. I need a clear head before I answer anyone. Can we meet today? — A.",
-      "requires": { "session": "s1", "flagsAll": [], "flagsAny": [], "notFlags": [], "minTrust": null, "maxTrust": null },
+      "requires": {
+        "session": "s1",
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
       "start": "n1",
       "startVariants": [],
       "nodes": {
         "n1": {
           "speaker": "leader",
-          "text": "Here's Hanna's sketch, then. The League would accept a 'Wellbeing Guarantee' in name — but kuraattori only in 'high-need' schools, family counselling only after a formal risk assessment, and carer respite means-tested. In exchange they won't block the budget. Hanna calls it 'targeted compassion'. My coalition calls it a betrayal with a smile. And I notice the word 'universal' doesn't appear anywhere in it.",
+          "text": "Here's Hanna's sketch, then. The League would accept a 'Wellbeing Guarantee' in name — but school counsellor only in 'high-need' schools, family counselling only after a formal risk assessment, and carer respite means-tested. In exchange they won't block the budget. Hanna calls it 'targeted compassion'. My coalition calls it a betrayal with a smile. And I notice the word 'universal' doesn't appear anywhere in it.",
           "textVariants": [
             {
-              "when": { "flagsAll": ["aino_bridge_started", "aino_values_anchored"] },
-              "text": "The private hour you arranged with Hanna Sorri changed something — she sent a 'compromise sketch' this morning, and for the first time it doesn't just say 'cut'. But she'd accept a 'Wellbeing Guarantee' in name while making kuraattori 'high-need' only, family counselling available only after a formal risk assessment, and carer respite means-tested. She calls it 'targeted compassion'. My coalition is furious. I know what I won't give up, but I need a clear head before I answer anyone."
+              "when": {
+                "flagsAll": [
+                  "aino_bridge_started",
+                  "aino_values_anchored"
+                ]
+              },
+              "text": "The private hour you arranged with Hanna Sorri changed something — she sent a 'compromise sketch' this morning, and for the first time it doesn't just say 'cut'. But she'd accept a 'Wellbeing Guarantee' in name while making school counsellor 'high-need' only, family counselling available only after a formal risk assessment, and carer respite means-tested. She calls it 'targeted compassion'. My coalition is furious. I know what I won't give up, but I need a clear head before I answer anyone."
             },
             {
-              "when": { "flagsAll": ["aino_bridge_started"], "notFlags": ["aino_values_anchored"] },
-              "text": "The private hour you arranged with Hanna Sorri changed something — she sent a 'compromise sketch' this morning instead of another ultimatum. But here's what's in it: kuraattori only in 'high-need' schools, family counselling only after a formal risk assessment, carer respite means-tested. 'Targeted compassion', she calls it. My coalition is already up in arms. I need a clear head before I answer anyone."
+              "when": {
+                "flagsAll": [
+                  "aino_bridge_started"
+                ],
+                "notFlags": [
+                  "aino_values_anchored"
+                ]
+              },
+              "text": "The private hour you arranged with Hanna Sorri changed something — she sent a 'compromise sketch' this morning instead of another ultimatum. But here's what's in it: school counsellor only in 'high-need' schools, family counselling only after a formal risk assessment, carer respite means-tested. 'Targeted compassion', she calls it. My coalition is already up in arms. I need a clear head before I answer anyone."
             },
             {
-              "when": { "flagsAll": ["aino_values_anchored"], "notFlags": ["aino_bridge_started"] },
-              "text": "Hanna Sorri's office sent a 'compromise sketch' this morning. The League would accept a 'Wellbeing Guarantee' in name while making kuraattori 'high-need' only, family counselling available only after a formal risk assessment, and carer respite means-tested. 'Targeted compassion', she calls it. My coalition is already furious — they remember what I said about universal services being non-negotiable. I need a clear head before I answer anyone."
+              "when": {
+                "flagsAll": [
+                  "aino_values_anchored"
+                ],
+                "notFlags": [
+                  "aino_bridge_started"
+                ]
+              },
+              "text": "Hanna Sorri's office sent a 'compromise sketch' this morning. The League would accept a 'Wellbeing Guarantee' in name while making school counsellor 'high-need' only, family counselling available only after a formal risk assessment, and carer respite means-tested. 'Targeted compassion', she calls it. My coalition is already furious — they remember what I said about universal services being non-negotiable. I need a clear head before I answer anyone."
             }
           ],
           "options": [
             {
-              "text": "Before you react to the paper, let's read Hanna's interests, not her words. Why offer this now? What does she need to show her own people — a saving, a win, survival? And what do you need? 'Targeted compassion' sounds like a threat, but it might hide a door: what would she lose if every kuraattori post stayed universal but was phased in over three years?",
+              "text": "Before you react to the paper, let's read Hanna's interests, not her words. Why offer this now? What does she need to show her own people — a saving, a win, survival? And what do you need? 'Targeted compassion' sounds like a threat, but it might hide a door: what would she lose if every school counsellor post stayed universal but was phased in over three years?",
               "quality": "best",
               "score": 4,
               "method": "Interest-based problem-solving and reframing positions into interests",
-              "effects": { "trust": 7, "needs": 6, "risk": -3, "tension": -3, "motivation": 4, "resources": 3 },
-              "setFlags": ["aino_offer_explored"],
+              "effects": {
+                "trust": 7,
+                "needs": 6,
+                "risk": -3,
+                "tension": -3,
+                "motivation": 4,
+                "resources": 3
+              },
+              "setFlags": [
+                "aino_offer_explored"
+              ],
               "feedback": "Looking behind the League's stated position to its underlying interests — savings, credibility with its voters, survival — opens options that a fight over 'universal versus targeted' would hide. Interests can be negotiated; positions collide.",
               "next": "n2"
             },
             {
-              "text": "Let's look at what the sketch actually says, line by line — and what it costs in real lives. A pupil who meets the kuraattori only after a 'formal risk assessment' is a pupil we wait to fail before we help. What does that do to the Guarantee's bedrock, and which parts, if any, could you live with?",
+              "text": "Let's look at what the sketch actually says, line by line — and what it costs in real lives. A pupil who meets the school counsellor only after a 'formal risk assessment' is a pupil we wait to fail before we help. What does that do to the Guarantee's bedrock, and which parts, if any, could you live with?",
               "quality": "good",
               "score": 3,
               "method": "Policy analysis linked to prevention evidence",
-              "effects": { "trust": 5, "needs": 4, "risk": -1, "tension": -1, "motivation": 3, "resources": 2 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "risk": -1,
+                "tension": -1,
+                "motivation": 3,
+                "resources": 2
+              },
               "feedback": "Translating the sketch's clauses into their human consequences — thresholds that arrive after crisis, stigma that keeps people away — sharpens Aino's understanding of what is at stake, though it stays on the substance without probing the other side's interests yet.",
               "next": "n2"
             },
@@ -374,7 +601,13 @@
               "quality": "good",
               "score": 3,
               "method": "Naming emotion before strategy",
-              "effects": { "trust": 6, "needs": 4, "risk": -2, "tension": -1, "motivation": 2 },
+              "effects": {
+                "trust": 6,
+                "needs": 4,
+                "risk": -2,
+                "tension": -1,
+                "motivation": 2
+              },
               "feedback": "Helping Aino name what the sketch stirs in her keeps emotion from driving tactics and reveals which value feels under threat.",
               "next": "n2"
             },
@@ -383,7 +616,13 @@
               "quality": "mixed",
               "score": 1,
               "method": "Confrontational public framing",
-              "effects": { "trust": -2, "needs": -1, "risk": 3, "tension": 6, "motivation": 1 },
+              "effects": {
+                "trust": -2,
+                "needs": -1,
+                "risk": 3,
+                "tension": 6,
+                "motivation": 1
+              },
               "feedback": "A public confrontation may feel satisfying and could rally supporters, but it sharply escalates tension, makes the League defensive, and closes the door on any negotiated improvement to the sketch.",
               "next": "n2"
             },
@@ -392,8 +631,18 @@
               "quality": "good",
               "score": 3,
               "method": "Checking the sustainability plan actually happened",
-              "effects": { "trust": 5, "needs": 4, "risk": -2, "tension": -1, "motivation": 2 },
-              "when": { "flagsAll": ["aino_pressure_named"] },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "risk": -2,
+                "tension": -1,
+                "motivation": 2
+              },
+              "when": {
+                "flagsAll": [
+                  "aino_pressure_named"
+                ]
+              },
               "feedback": "Integrating the personal plan into the political crisis shows that your care for her is practical, and a rested Chancellor makes better strategic choices under pressure.",
               "next": "n2"
             }
@@ -401,15 +650,24 @@
         },
         "n2": {
           "speaker": "colleague",
-          "text": "Chancellor — Aino. We've held this coalition together on promises. If you sign anything that turns 'a kuraattori for every school' into 'a kuraattori for the neediest schools', our members will say you sold them out. Half the Kipinä organisers are outside your office right now, and some of them are mine. I need to know where you stand before I talk to them.",
+          "text": "Chancellor — Aino. We've held this coalition together on promises. If you sign anything that turns 'a school counsellor for every school' into 'a school counsellor for the neediest schools', our members will say you sold them out. Half the Kipinä organisers are outside your office right now, and some of them are mine. I need to know where you stand before I talk to them.",
           "options": [
             {
               "text": "Ilmi, I'm not signing Hanna's sketch — and I won't ask you to swallow it either. Would you stay with me while I'm still working on this, and would the Kipinä organisers be willing to hear the shape of a counter-offer where universal stays for every school and the League gets its savings elsewhere? Your people need to be in the room on the solution, or they'll be outside it against me.",
               "quality": "best",
               "score": 4,
               "method": "Keeping allies as co-designers: voice and participation",
-              "effects": { "trust": 7, "needs": 6, "risk": -4, "tension": -4, "motivation": 4, "resources": 4 },
-              "setFlags": ["aino_coalition_bridged"],
+              "effects": {
+                "trust": 7,
+                "needs": 6,
+                "risk": -4,
+                "tension": -4,
+                "motivation": 4,
+                "resources": 4
+              },
+              "setFlags": [
+                "aino_coalition_bridged"
+              ],
               "feedback": "Treating her own coalition as authors of the counter-offer rather than an audience for a fait accompli gives them ownership, honours their participation, and lowers the temperature outside her office. Allies who are briefed and involved rarely become protesters.",
               "next": "n3"
             },
@@ -418,7 +676,14 @@
               "quality": "good",
               "score": 3,
               "method": "Honest disclosure and negotiating within her own coalition",
-              "effects": { "trust": 6, "needs": 5, "risk": -2, "tension": -2, "motivation": 3, "resources": 3 },
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "risk": -2,
+                "tension": -2,
+                "motivation": 3,
+                "resources": 3
+              },
               "feedback": "Being honest with her ally about the limits of what can pass, and asking what safeguards would satisfy the members, treats the coalition as a negotiating partner rather than an obstacle.",
               "next": "n3"
             },
@@ -427,7 +692,13 @@
               "quality": "good",
               "score": 3,
               "method": "Validating the allies' fear and planning engagement",
-              "effects": { "trust": 5, "needs": 4, "risk": -2, "tension": -1, "motivation": 3 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "risk": -2,
+                "tension": -1,
+                "motivation": 3
+              },
               "feedback": "Taking the organisers' fears seriously without dismissing them builds trust with her ally and prepares a concrete plan for keeping the grassroots involved.",
               "next": "n3"
             },
@@ -436,7 +707,13 @@
               "quality": "poor",
               "score": -2,
               "method": "Paternalistic gatekeeping of the coalition",
-              "effects": { "trust": -4, "needs": -3, "risk": 3, "tension": 4, "motivation": -2 },
+              "effects": {
+                "trust": -4,
+                "needs": -3,
+                "risk": 3,
+                "tension": 4,
+                "motivation": -2
+              },
               "feedback": "Cutting her own coalition and the Kipinä organisers out of the loop turns allies into protesters and makes them learn about the deal from the press. Procedural fairness matters: people who feel excluded from a decision tend to mobilise against it, and tension rises accordingly.",
               "next": "n3"
             },
@@ -445,7 +722,13 @@
               "quality": "good",
               "score": 3,
               "method": "Designing participation of allies in the decision",
-              "effects": { "trust": 5, "needs": 4, "risk": -2, "tension": -2, "motivation": 3 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "risk": -2,
+                "tension": -2,
+                "motivation": 3
+              },
               "feedback": "Giving the organisers a visible, meaningful role in the process turns their energy from protest into ownership and lowers tension.",
               "next": "n3"
             }
@@ -453,25 +736,45 @@
         },
         "n3": {
           "speaker": "leader",
-          "text": "Then let's think. What could a principled compromise actually look like — one that keeps the heart of the Guarantee and gives Hanna something she can call a win? My council group wants every kuraattori funded tomorrow, no exceptions. The treasury says the money isn't there this year.",
+          "text": "Then let's think. What could a principled compromise actually look like — one that keeps the heart of the Guarantee and gives Hanna something she can call a win? My council group wants every school counsellor funded tomorrow, no exceptions. The treasury says the money isn't there this year.",
           "options": [
             {
-              "text": "Then build it from the heart of the Guarantee outwards. Ring-fence the universal core in law: a kuraattori in every school, family counselling open to every family without a risk test, carer respite available before crisis. Phase in the heaviest spending over two years with an independent evaluation — and give the League what it needs to claim value: a visible efficiency audit of administrative costs, not front-line support. Would that be a compromise you could defend as a Chancellor — and as yourself?",
+              "text": "Then build it from the heart of the Guarantee outwards. Ring-fence the universal core in law: a school counsellor in every school, family counselling open to every family without a risk test, carer respite available before crisis. Phase in the heaviest spending over two years with an independent evaluation — and give the League what it needs to claim value: a visible efficiency audit of administrative costs, not front-line support. Would that be a compromise you could defend as a Chancellor — and as yourself?",
               "quality": "best",
               "score": 4,
               "method": "Designing a principled compromise: universal core ring-fenced, phased implementation, independent review",
-              "effects": { "trust": 8, "needs": 6, "risk": -4, "tension": -4, "motivation": 5, "resources": 5, "reputation": 1, "ziki": 4 },
-              "setFlags": ["aino_compromise_drafted"],
+              "effects": {
+                "trust": 8,
+                "needs": 6,
+                "risk": -4,
+                "tension": -4,
+                "motivation": 5,
+                "resources": 5,
+                "reputation": 1,
+                "ziki": 4
+              },
+              "setFlags": [
+                "aino_compromise_drafted"
+              ],
               "feedback": "This keeps universal services universal — no risk-testing gates — while using phase-in, evaluation and an efficiency audit as real but non-hollowing concessions. It is principled because the non-negotiable core stays intact and every element can be defended in human terms.",
               "next": "n4"
             },
             {
-              "text": "What if the compromise is about speed, not eligibility? Every school gets a kuraattori and every family keeps open access — but the League gets a two-year phase-in, an independent cost review and a joint oversight committee with them on it, so they can claim shared credit for making it affordable.",
+              "text": "What if the compromise is about speed, not eligibility? Every school gets a school counsellor and every family keeps open access — but the League gets a two-year phase-in, an independent cost review and a joint oversight committee with them on it, so they can claim shared credit for making it affordable.",
               "quality": "good",
               "score": 3,
               "method": "Compromise on implementation, not on entitlement",
-              "effects": { "trust": 6, "needs": 5, "risk": -3, "tension": -3, "motivation": 4, "resources": 4 },
-              "setFlags": ["aino_compromise_drafted"],
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "risk": -3,
+                "tension": -3,
+                "motivation": 4,
+                "resources": 4
+              },
+              "setFlags": [
+                "aino_compromise_drafted"
+              ],
               "feedback": "Trading speed and oversight rather than eligibility protects the universal principle and gives the League a share of the credit — a sound basis for a settlement.",
               "next": "n4"
             },
@@ -480,7 +783,13 @@
               "quality": "good",
               "score": 3,
               "method": "Values-based screening of policy options",
-              "effects": { "trust": 5, "needs": 5, "risk": -2, "tension": -2, "motivation": 4 },
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "risk": -2,
+                "tension": -2,
+                "motivation": 4
+              },
               "feedback": "Screening options against her own accountability to citizens makes it easier to reject the sketch's risk-testing core while considering genuinely acceptable flexibilities.",
               "next": "n4"
             },
@@ -489,16 +798,30 @@
               "quality": "mixed",
               "score": 1,
               "method": "Appeasement dressed as realism",
-              "effects": { "trust": -3, "needs": -3, "risk": 3, "tension": -1, "motivation": -2, "reputation": -1 },
+              "effects": {
+                "trust": -3,
+                "needs": -3,
+                "risk": 3,
+                "tension": -1,
+                "motivation": -2,
+                "reputation": -1
+              },
               "feedback": "Accepting the sketch would lower the immediate temperature, but it concedes the principle: risk-tested, means-tested services reach people late and carry stigma, and the coalition's grassroots would rightly see it as a hollow victory that is hard to rebuild later.",
               "next": "n4"
             },
             {
-              "text": "What would you need in return for a phase-in? If Hanna gets her 'value for money' headline, ask for something concrete in exchange: a legal floor that no future government can means-test the kuraattori or family counselling, and the respite budget protected from the next round of cuts.",
+              "text": "What would you need in return for a phase-in? If Hanna gets her 'value for money' headline, ask for something concrete in exchange: a legal floor that no future government can means-test the school counsellor or family counselling, and the respite budget protected from the next round of cuts.",
               "quality": "good",
               "score": 3,
               "method": "Negotiation preparation: trading concessions for binding safeguards",
-              "effects": { "trust": 6, "needs": 5, "risk": -2, "tension": -2, "motivation": 4, "resources": 3 },
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "risk": -2,
+                "tension": -2,
+                "motivation": 4,
+                "resources": 3
+              },
               "feedback": "Converting each concession into a binding safeguard is strong negotiation practice: it protects the universal core against future cuts and makes the deal durable beyond this government.",
               "next": "n4"
             }
@@ -513,9 +836,22 @@
               "quality": "best",
               "score": 4,
               "method": "Mediation through the Sauna Accord with coordinated, transparent outreach",
-              "effects": { "trust": 8, "needs": 6, "risk": -5, "tension": -5, "motivation": 5, "resources": 6, "reputation": 3, "ziki": 8 },
-              "setFlags": ["aino_pact_offer"],
-              "globalFlags": ["vainola_wellbeing_pact"],
+              "effects": {
+                "trust": 8,
+                "needs": 6,
+                "risk": -5,
+                "tension": -5,
+                "motivation": 5,
+                "resources": 6,
+                "reputation": 3,
+                "ziki": 8
+              },
+              "setFlags": [
+                "aino_pact_offer"
+              ],
+              "globalFlags": [
+                "vainola_wellbeing_pact"
+              ],
               "feedback": "Using the Sauna Accord's trusted mediators gives both sides a legitimate, face-saving process; the written counter-offer protects the universal core, and briefing the coalition first honours participation. This is the constructive path that turns a 'compromise or fight' choice into a pact that can actually hold.",
               "next": "end"
             },
@@ -524,20 +860,46 @@
               "quality": "good",
               "score": 3,
               "method": "Convening a mediated three-way negotiation before the vote",
-              "effects": { "trust": 7, "needs": 5, "risk": -4, "tension": -3, "motivation": 4, "resources": 4, "reputation": 2, "ziki": 5 },
-              "setFlags": ["aino_pact_offer"],
-              "globalFlags": ["vainola_wellbeing_pact"],
+              "effects": {
+                "trust": 7,
+                "needs": 5,
+                "risk": -4,
+                "tension": -3,
+                "motivation": 4,
+                "resources": 4,
+                "reputation": 2,
+                "ziki": 5
+              },
+              "setFlags": [
+                "aino_pact_offer"
+              ],
+              "globalFlags": [
+                "vainola_wellbeing_pact"
+              ],
               "feedback": "Bringing the coalition's grassroots into the mediated process builds procedural fairness and a broader base of ownership for the pact, while handing both sides the same written page keeps the core intact and lowers tension.",
               "next": "end"
             },
             {
-              "text": "Offer Hanna a conditional yes: you'll take the phase-in, the efficiency audit and a joint oversight committee — if she signs onto a legal floor that every school keeps its kuraattori and family counselling stays open to all. If she says no, you go into the chamber with a clean conscience and a mandate to fight. That way the decision isn't yours alone.",
+              "text": "Offer Hanna a conditional yes: you'll take the phase-in, the efficiency audit and a joint oversight committee — if she signs onto a legal floor that every school keeps its school counsellor and family counselling stays open to all. If she says no, you go into the chamber with a clean conscience and a mandate to fight. That way the decision isn't yours alone.",
               "quality": "good",
               "score": 3,
               "method": "Conditional agreement with a clear walk-away point",
-              "effects": { "trust": 6, "needs": 5, "risk": -3, "tension": -2, "motivation": 4, "resources": 3, "reputation": 1, "ziki": 3 },
-              "setFlags": ["aino_pact_offer"],
-              "globalFlags": ["vainola_wellbeing_pact"],
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "risk": -3,
+                "tension": -2,
+                "motivation": 4,
+                "resources": 3,
+                "reputation": 1,
+                "ziki": 3
+              },
+              "setFlags": [
+                "aino_pact_offer"
+              ],
+              "globalFlags": [
+                "vainola_wellbeing_pact"
+              ],
               "feedback": "A conditional offer with a clear, principled walk-away point protects her non-negotiables while testing whether the League genuinely wants a settlement; it is a pact put to the proof rather than a surrender.",
               "next": "end"
             },
@@ -546,7 +908,14 @@
               "quality": "good",
               "score": 3,
               "method": "Firm messaging anchored in non-negotiables",
-              "effects": { "trust": 5, "needs": 4, "risk": -2, "tension": -2, "motivation": 4, "resources": 2 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "risk": -2,
+                "tension": -2,
+                "motivation": 4,
+                "resources": 2
+              },
               "feedback": "Clarifying what is negotiable and what is not keeps the door to a deal open without mortgaging the universal core, though it leaves the concrete mediation step for later.",
               "next": "end"
             },
@@ -555,7 +924,14 @@
               "quality": "harmful",
               "score": -4,
               "method": "All-or-nothing confrontation that escalates the conflict",
-              "effects": { "trust": -5, "needs": -3, "risk": 6, "tension": 8, "motivation": -1, "reputation": -2 },
+              "effects": {
+                "trust": -5,
+                "needs": -3,
+                "risk": 6,
+                "tension": 8,
+                "motivation": -1,
+                "reputation": -2
+              },
               "feedback": "This feels brave but abandons every constructive lever. It sharply escalates tension, makes a negotiated Guarantee impossible, and risks the coalition — and the Guarantee itself — failing altogether. Phased universal reform saves far more services than a failed showdown.",
               "next": "end"
             }
@@ -568,7 +944,7 @@
         }
       },
       "outcomes": {
-        "strong": "Aino leaves with a principled counter-offer in writing and a process she can defend: Hanna's interests understood, her own coalition briefed as co-designers, and the universal core — kuraattori in every school, open family counselling, carer respite before crisis — ring-fenced in law while phase-in and audit give the League its win. The Sauna Accord mediators carry the pact offer, and tension in the republic eases.",
+        "strong": "Aino leaves with a principled counter-offer in writing and a process she can defend: Hanna's interests understood, her own coalition briefed as co-designers, and the universal core — school counsellor in every school, open family counselling, carer respite before crisis — ring-fenced in law while phase-in and audit give the League its win. The Sauna Accord mediators carry the pact offer, and tension in the republic eases.",
         "mixed": "Aino has a clearer sense of the offer and of her coalition's mood, but the path is not fully secured: either her allies still feel kept at arm's length, the counter-offer is still an outline rather than a written safeguard, or she chooses a half-measure that gives ground on principle to buy peace.",
         "poor": "Aino leaves with the conflict wider than when she came: her own coalition feels cut out or a reckoning is promised from the steps of the sauna-house. The chance of a negotiated pact narrows, tension rises, and with it the danger that the Guarantee of universal support falls altogether."
       },
@@ -580,25 +956,53 @@
       },
       "documentation": {
         "bio": {
-          "observations": ["bio_obs_sleep_disturbance", "bio_obs_low_energy"],
-          "needs": ["bio_need_sleep_routine"],
+          "observations": [
+            "bio_obs_sleep_disturbance",
+            "bio_obs_low_energy"
+          ],
+          "needs": [
+            "bio_need_sleep_routine"
+          ],
           "protective": [],
-          "risks": ["bio_risk_self_neglect"],
+          "risks": [
+            "bio_risk_self_neglect"
+          ],
           "planned": []
         },
         "psych": {
-          "observations": ["psy_obs_anxiety_worry", "psy_obs_anger_irritability"],
-          "needs": ["psy_need_emotional_support"],
-          "protective": ["psy_pro_values", "psy_pro_insight"],
-          "risks": ["psy_risk_emotional_overwhelm"],
+          "observations": [
+            "psy_obs_anxiety_worry",
+            "psy_obs_anger_irritability"
+          ],
+          "needs": [
+            "psy_need_emotional_support"
+          ],
+          "protective": [
+            "psy_pro_values",
+            "psy_pro_insight"
+          ],
+          "risks": [
+            "psy_risk_emotional_overwhelm"
+          ],
           "planned": []
         },
         "social": {
-          "observations": ["soc_obs_legal_pressure", "soc_obs_support_network"],
-          "needs": ["soc_need_network_building"],
-          "protective": ["soc_pro_community", "soc_pro_culture"],
+          "observations": [
+            "soc_obs_legal_pressure",
+            "soc_obs_support_network"
+          ],
+          "needs": [
+            "soc_need_network_building"
+          ],
+          "protective": [
+            "soc_pro_community",
+            "soc_pro_culture"
+          ],
           "risks": [],
-          "planned": ["soc_plan_network_meeting", "soc_plan_followup"]
+          "planned": [
+            "soc_plan_network_meeting",
+            "soc_plan_followup"
+          ]
         },
         "feedback": "Sleep disturbance, low energy, the sleep-routine need and self-neglect risk persist as the biological thread while the vote is unresolved. Psychologically, worry and irritability are still observed, emotional support remains the need, values and insight are protective, and emotional overwhelm is the risk under the 'compromise sketch' pressure. Socially, institutional pressure continues alongside a visible support network — Ilmi, the Kipinä organisers, the Sauna Accord mediators — with network building as the need, community and cultural ties as protective factors, and a planned network meeting and follow-up reflecting the mediated route to a pact."
       }
@@ -608,10 +1012,17 @@
       "visit": 3,
       "title": "Third meeting: The vote — steam rising in the chamber",
       "kind": "political",
-      "durationMin": 60,
+      "durationMin": 30,
       "summary": "The morning of the vote: a leaked draft, three hours to the chamber, a furious coalition and a wavering League — Aino must decide how to lead through the final hours.",
       "requestMessage": "It's Aino. It's the morning of the vote. Someone leaked a draft to the Steam Daily — the headline says 'Chancellor's secret deal with the League'. My office is on fire and I have three hours. I need to think out loud with someone who isn't afraid of me. — A.",
-      "requires": { "session": "s2", "flagsAll": [], "flagsAny": [], "notFlags": [], "minTrust": null, "maxTrust": null },
+      "requires": {
+        "session": "s2",
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
       "start": "n1",
       "startVariants": [],
       "nodes": {
@@ -620,19 +1031,44 @@
           "text": "It's the morning of the vote. Three hours to the chamber, and the Steam Daily has thrown a grenade on every doorstep in the republic.",
           "textVariants": [
             {
-              "when": { "flagsAll": ["aino_pact_offer", "aino_coalition_bridged", "aino_offer_explored"] },
+              "when": {
+                "flagsAll": [
+                  "aino_pact_offer",
+                  "aino_coalition_bridged",
+                  "aino_offer_explored"
+                ]
+              },
               "text": "It's the morning of the vote. Someone leaked our counter-offer to the Steam Daily — 'CHANCELLOR'S SECRET DEAL WITH THE LEAGUE'. But because Ilmi and the Kipinä organisers were briefed before they read it in the press, my coalition knows it isn't a secret and isn't a sell-out. Hanna's office is quieter than I expected. I have three hours — and for the first time in weeks I feel steady."
             },
             {
-              "when": { "flagsAll": ["aino_pact_offer", "aino_coalition_bridged"], "notFlags": ["aino_offer_explored"] },
+              "when": {
+                "flagsAll": [
+                  "aino_pact_offer",
+                  "aino_coalition_bridged"
+                ],
+                "notFlags": [
+                  "aino_offer_explored"
+                ]
+              },
               "text": "It's the morning of the vote. Someone leaked a draft to the Steam Daily — 'CHANCELLOR'S SECRET DEAL WITH THE LEAGUE'. My coalition is angry but not blindsided, because Ilmi briefed them last night. The League's moderates are wavering. I have three hours to turn a leak into a conversation."
             },
             {
-              "when": { "flagsAll": ["aino_pact_offer"], "notFlags": ["aino_coalition_bridged"] },
+              "when": {
+                "flagsAll": [
+                  "aino_pact_offer"
+                ],
+                "notFlags": [
+                  "aino_coalition_bridged"
+                ]
+              },
               "text": "It's the morning of the vote. Someone leaked a draft to the Steam Daily — 'CHANCELLOR'S SECRET DEAL WITH THE LEAGUE'. My coalition feels ambushed, and Ilmi's phone is ringing off the hook. I have three hours and a leak that could sink everything."
             },
             {
-              "when": { "notFlags": ["aino_pact_offer"] },
+              "when": {
+                "notFlags": [
+                  "aino_pact_offer"
+                ]
+              },
               "text": "It's the morning of the vote. No deal was ever put on the table, so the League's hardliners have spent the night calling the Guarantee 'a blank cheque'. The Kipinä organisers are marching outside the chamber, my coalition is fired up, and the numbers are too close to call. I have three hours."
             }
           ],
@@ -642,7 +1078,14 @@
               "quality": "best",
               "score": 4,
               "method": "Solution-focused focusing under pressure: clarifying purpose before tactics",
-              "effects": { "trust": 7, "needs": 5, "risk": -3, "tension": -3, "motivation": 4, "resources": 1 },
+              "effects": {
+                "trust": 7,
+                "needs": 5,
+                "risk": -3,
+                "tension": -3,
+                "motivation": 4,
+                "resources": 1
+              },
               "feedback": "Separating the leak from the purpose of the day keeps retaliation from dictating strategy and returns Aino to the outcome she has worked three years for.",
               "next": "n2"
             },
@@ -651,7 +1094,13 @@
               "quality": "good",
               "score": 3,
               "method": "Structured triage under crisis",
-              "effects": { "trust": 5, "needs": 4, "risk": -2, "tension": -1, "motivation": 3 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "risk": -2,
+                "tension": -1,
+                "motivation": 3
+              },
               "feedback": "Breaking a crisis into its factual, communicative and strategic dimensions makes it manageable and helps her choose the first move deliberately.",
               "next": "n2"
             },
@@ -660,7 +1109,13 @@
               "quality": "good",
               "score": 3,
               "method": "Solution-focused crisis question: identifying the next honest move",
-              "effects": { "trust": 5, "needs": 4, "risk": -2, "tension": -2, "motivation": 3 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "risk": -2,
+                "tension": -2,
+                "motivation": 3
+              },
               "feedback": "Looking for the next honest, achievable move turns panic into agency and points toward the transparency that neutralises a leak.",
               "next": "n2"
             },
@@ -669,7 +1124,13 @@
               "quality": "mixed",
               "score": 1,
               "method": "Retaliatory leak response",
-              "effects": { "trust": -3, "needs": -2, "risk": 2, "tension": 5, "motivation": -1 },
+              "effects": {
+                "trust": -3,
+                "needs": -2,
+                "risk": 2,
+                "tension": 5,
+                "motivation": -1
+              },
               "feedback": "Hunting the leaker may feel decisive, but it escalates tension, distracts from the substance of the vote, and turns the morning into a grievance contest rather than a moment to pass the Guarantee.",
               "next": "n2"
             },
@@ -678,8 +1139,18 @@
               "quality": "good",
               "score": 3,
               "method": "Checking sustainability under final pressure",
-              "effects": { "trust": 6, "needs": 4, "risk": -2, "tension": -1, "motivation": 3 },
-              "when": { "flagsAll": ["aino_pressure_named"] },
+              "effects": {
+                "trust": 6,
+                "needs": 4,
+                "risk": -2,
+                "tension": -1,
+                "motivation": 3
+              },
+              "when": {
+                "flagsAll": [
+                  "aino_pressure_named"
+                ]
+              },
               "feedback": "Remembering the personal plan from your first meeting keeps Aino's exhaustion in the picture at the decisive moment, so the final push does not become another act of self-neglect.",
               "next": "n2"
             }
@@ -694,8 +1165,19 @@
               "quality": "best",
               "score": 4,
               "method": "Radical transparency and coordinated briefing: opening the ledger",
-              "effects": { "trust": 8, "needs": 6, "risk": -5, "tension": -4, "motivation": 5, "resources": 5, "reputation": 3, "ziki": 6 },
-              "setFlags": ["aino_open_ledger"],
+              "effects": {
+                "trust": 8,
+                "needs": 6,
+                "risk": -5,
+                "tension": -4,
+                "motivation": 5,
+                "resources": 5,
+                "reputation": 3,
+                "ziki": 6
+              },
+              "setFlags": [
+                "aino_open_ledger"
+              ],
               "feedback": "Publishing the full text destroys the 'secret deal' narrative, gives every side identical information from the Chancellor's own hand, and lets the substance — the ring-fenced universal core — speak for itself. Calming tension and building trust are the reward.",
               "next": "n3"
             },
@@ -704,7 +1186,13 @@
               "quality": "good",
               "score": 3,
               "method": "Containment through cautious messaging",
-              "effects": { "trust": 4, "needs": 3, "risk": -1, "tension": -1, "motivation": 2 },
+              "effects": {
+                "trust": 4,
+                "needs": 3,
+                "risk": -1,
+                "tension": -1,
+                "motivation": 2
+              },
               "feedback": "Containing the story avoids a feeding frenzy, but 'nothing is signed' can read as confirmation that something secret exists; a short holding line is safer when paired with a clear date for disclosure.",
               "next": "n3"
             },
@@ -713,7 +1201,14 @@
               "quality": "good",
               "score": 3,
               "method": "Joint crisis communication with both sides",
-              "effects": { "trust": 6, "needs": 5, "risk": -3, "tension": -3, "motivation": 4, "resources": 4 },
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "risk": -3,
+                "tension": -3,
+                "motivation": 4,
+                "resources": 4
+              },
               "feedback": "A joint statement from both sides turns the leak into evidence of a shared project rather than a secret, though it depends on Hanna and Ilmi actually being willing to stand together.",
               "next": "n3"
             },
@@ -722,8 +1217,18 @@
               "quality": "good",
               "score": 3,
               "method": "Public accounting: owning the leak and committing to disclosure",
-              "effects": { "trust": 7, "needs": 5, "risk": -4, "tension": -2, "motivation": 4, "reputation": 2, "ziki": 4 },
-              "setFlags": ["aino_open_ledger"],
+              "effects": {
+                "trust": 7,
+                "needs": 5,
+                "risk": -4,
+                "tension": -2,
+                "motivation": 4,
+                "reputation": 2,
+                "ziki": 4
+              },
+              "setFlags": [
+                "aino_open_ledger"
+              ],
               "feedback": "Owning the leak immediately and following through with full disclosure is the same honest move, delivered a little more theatrically; it is effective and keeps the ledger open.",
               "next": "n3"
             },
@@ -732,7 +1237,14 @@
               "quality": "poor",
               "score": -2,
               "method": "Denial and misinformation",
-              "effects": { "trust": -6, "needs": -3, "risk": 5, "tension": 3, "motivation": -2, "reputation": -2 },
+              "effects": {
+                "trust": -6,
+                "needs": -3,
+                "risk": 5,
+                "tension": 3,
+                "motivation": -2,
+                "reputation": -2
+              },
               "feedback": "Denouncing a true document destroys trust the moment the original surfaces — and it will surface. A policy dispute becomes a credibility crisis that hands both extremes the moral high ground and raises tension.",
               "next": "n3"
             }
@@ -740,16 +1252,29 @@
         },
         "n3": {
           "speaker": "leader",
-          "text": "The chamber sits in an hour. I have three speeches fighting in my head. One says: 'We will not let the coldest arithmetic decide who gets help.' One says: 'We found a way to keep every school's kuraattori and every family's door open.' And one says: 'I am tired, and I am still here.' I have one hour to choose which one is true.",
+          "text": "The chamber sits in an hour. I have three speeches fighting in my head. One says: 'We will not let the coldest arithmetic decide who gets help.' One says: 'We found a way to keep every school's school counsellor and every family's door open.' And one says: 'I am tired, and I am still here.' I have one hour to choose which one is true.",
           "options": [
             {
-              "text": "Give the speech that can't be misheard: say what you will not let go of — every pupil can find a kuraattori, every family can walk in before crisis — and how you'll keep it: written into law, phased in with the League where possible, and reviewed independently so nobody can quietly means-test it later. Whether the pact passes today or a version of it does, that speech keeps the promise visible.",
+              "text": "Give the speech that can't be misheard: say what you will not let go of — every pupil can find a school counsellor, every family can walk in before crisis — and how you'll keep it: written into law, phased in with the League where possible, and reviewed independently so nobody can quietly means-test it later. Whether the pact passes today or a version of it does, that speech keeps the promise visible.",
               "quality": "best",
               "score": 4,
               "method": "Values-anchored, evidence-based speech that integrates firmness and openness",
-              "effects": { "trust": 8, "needs": 6, "risk": -5, "tension": -4, "motivation": 5, "resources": 4, "reputation": 3, "ziki": 5 },
-              "setFlags": ["aino_accord_speech"],
-              "globalFlags": ["vainola_wellbeing_pact"],
+              "effects": {
+                "trust": 8,
+                "needs": 6,
+                "risk": -5,
+                "tension": -4,
+                "motivation": 5,
+                "resources": 4,
+                "reputation": 3,
+                "ziki": 5
+              },
+              "setFlags": [
+                "aino_accord_speech"
+              ],
+              "globalFlags": [
+                "vainola_wellbeing_pact"
+              ],
               "feedback": "This speech speaks to all three of her voices at once: it names what she will not trade (the universal core), explains how it can be kept in law with room for a phased, evaluated rollout, and keeps the promise visible whichever way the vote goes. It calms tension and anchors the pact.",
               "next": "n4"
             },
@@ -758,19 +1283,43 @@
               "quality": "best",
               "score": 4,
               "method": "Publishing the drafted compromise as the basis of the speech",
-              "effects": { "trust": 8, "needs": 6, "risk": -5, "tension": -4, "motivation": 5, "resources": 5, "reputation": 3, "ziki": 6 },
-              "when": { "flagsAll": ["aino_compromise_drafted"] },
-              "setFlags": ["aino_accord_speech"],
-              "globalFlags": ["vainola_wellbeing_pact"],
+              "effects": {
+                "trust": 8,
+                "needs": 6,
+                "risk": -5,
+                "tension": -4,
+                "motivation": 5,
+                "resources": 5,
+                "reputation": 3,
+                "ziki": 6
+              },
+              "when": {
+                "flagsAll": [
+                  "aino_compromise_drafted"
+                ]
+              },
+              "setFlags": [
+                "aino_accord_speech"
+              ],
+              "globalFlags": [
+                "vainola_wellbeing_pact"
+              ],
               "feedback": "Because she shaped the counter-offer in your second meeting, she can now put it at the centre of the speech: specific, written, and defensible. Naming both the universal floor and the League's gains invites moderates on both benches to vote for a Guarantee that survives rather than a slogan that fails.",
               "next": "n4"
             },
             {
-              "text": "Give the fighting speech — but fight for something. Name the pupil who waits months for a kuraattori and the carer who breaks before respite arrives. Make the chamber see who is left out in the cold if the Guarantee fails. Then say you will vote for no version that abandons them.",
+              "text": "Give the fighting speech — but fight for something. Name the pupil who waits months for a school counsellor and the carer who breaks before respite arrives. Make the chamber see who is left out in the cold if the Guarantee fails. Then say you will vote for no version that abandons them.",
               "quality": "good",
               "score": 3,
               "method": "Advocacy speech grounded in evidence and human impact",
-              "effects": { "trust": 5, "needs": 4, "risk": -1, "tension": 1, "motivation": 4, "reputation": 1 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "risk": -1,
+                "tension": 1,
+                "motivation": 4,
+                "reputation": 1
+              },
               "feedback": "Concrete human stories make the case vivid and keep the universal promise centre stage, though the call for firmness slightly raises the temperature in the chamber and may harden the League's moderates.",
               "next": "n4"
             },
@@ -779,7 +1328,14 @@
               "quality": "good",
               "score": 3,
               "method": "Authentic, values-based speech with measured self-disclosure",
-              "effects": { "trust": 6, "needs": 5, "risk": -3, "tension": -3, "motivation": 5, "reputation": 1 },
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "risk": -3,
+                "tension": -3,
+                "motivation": 5,
+                "reputation": 1
+              },
               "feedback": "Honest, bounded self-disclosure can humanise a Chancellor and calm a polarised chamber, and it aligns her words with the personal insight she has gained — though a speech of vulnerability alone leaves the policy detail to be spelled out elsewhere.",
               "next": "n4"
             }
@@ -794,9 +1350,22 @@
               "quality": "best",
               "score": 4,
               "method": "Shared credit, inclusive implementation and sustainable leadership",
-              "effects": { "trust": 8, "needs": 6, "risk": -5, "tension": -4, "motivation": 5, "resources": 6, "reputation": 3, "ziki": 6 },
-              "setFlags": ["aino_legacy_shared"],
-              "globalFlags": ["vainola_wellbeing_pact"],
+              "effects": {
+                "trust": 8,
+                "needs": 6,
+                "risk": -5,
+                "tension": -4,
+                "motivation": 5,
+                "resources": 6,
+                "reputation": 3,
+                "ziki": 6
+              },
+              "setFlags": [
+                "aino_legacy_shared"
+              ],
+              "globalFlags": [
+                "vainola_wellbeing_pact"
+              ],
               "feedback": "Sharing credit with allies and opponents stabilises both the pact and her leadership; naming the next step publicly anchors the outcome; delegating and resting turn the insight of the last few days into a lasting, sustainable way of leading. Calming tension and reinforcing the global pact flag seal a constructive path.",
               "next": "end"
             },
@@ -805,8 +1374,19 @@
               "quality": "good",
               "score": 3,
               "method": "Consolidating coalition loyalty and distributed leadership",
-              "effects": { "trust": 6, "needs": 5, "risk": -3, "tension": -3, "motivation": 4, "resources": 4, "reputation": 2, "ziki": 3 },
-              "setFlags": ["aino_legacy_shared"],
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "risk": -3,
+                "tension": -3,
+                "motivation": 4,
+                "resources": 4,
+                "reputation": 2,
+                "ziki": 3
+              },
+              "setFlags": [
+                "aino_legacy_shared"
+              ],
               "feedback": "Publicly crediting her staff, ally and grassroots organisers strengthens the coalition for the implementation ahead and reduces the resentment a hard vote can leave behind.",
               "next": "end"
             },
@@ -815,7 +1395,15 @@
               "quality": "good",
               "score": 3,
               "method": "Principled leadership and trusting the democratic process",
-              "effects": { "trust": 6, "needs": 4, "risk": -2, "tension": -2, "motivation": 4, "reputation": 2, "ziki": 3 },
+              "effects": {
+                "trust": 6,
+                "needs": 4,
+                "risk": -2,
+                "tension": -2,
+                "motivation": 4,
+                "reputation": 2,
+                "ziki": 3
+              },
               "feedback": "Refusing corridor deals and blame games protects her integrity and keeps the temperature down, though it leaves the practical work of sharing leadership and sustaining her own energy for another day.",
               "next": "end"
             },
@@ -824,8 +1412,19 @@
               "quality": "good",
               "score": 3,
               "method": "Returning to the person behind the role",
-              "effects": { "trust": 7, "needs": 5, "risk": -3, "tension": -2, "motivation": 4, "resources": 2 },
-              "when": { "flagsAll": ["aino_agenda_set"] },
+              "effects": {
+                "trust": 7,
+                "needs": 5,
+                "risk": -3,
+                "tension": -2,
+                "motivation": 4,
+                "resources": 2
+              },
+              "when": {
+                "flagsAll": [
+                  "aino_agenda_set"
+                ]
+              },
               "feedback": "Bookending the work with the reason she first came — a title is not the whole person — keeps Aino's own wellbeing and values at the centre of the final hours and honours her self-determination at the top of the system.",
               "next": "end"
             },
@@ -834,7 +1433,14 @@
               "quality": "harmful",
               "score": -3,
               "method": "Blame, snap-election threat and escalation",
-              "effects": { "trust": -5, "needs": -3, "risk": 6, "tension": 8, "motivation": -1, "reputation": -2 },
+              "effects": {
+                "trust": -5,
+                "needs": -3,
+                "risk": 6,
+                "tension": 8,
+                "motivation": -1,
+                "reputation": -2
+              },
               "feedback": "This turns a policy defeat into a constitutional crisis and poisons the cross-party cooperation any version of the Guarantee will need. The tension spike raises the risk of exactly the conflict that the Wellbeing Guarantee was meant to prevent.",
               "next": "end"
             }
@@ -859,25 +1465,55 @@
       },
       "documentation": {
         "bio": {
-          "observations": ["bio_obs_low_energy", "bio_obs_sleep_disturbance"],
-          "needs": ["bio_need_sleep_routine"],
+          "observations": [
+            "bio_obs_low_energy",
+            "bio_obs_sleep_disturbance"
+          ],
+          "needs": [
+            "bio_need_sleep_routine"
+          ],
           "protective": [],
-          "risks": ["bio_risk_self_neglect"],
-          "planned": ["bio_plan_sleep_hygiene"]
+          "risks": [
+            "bio_risk_self_neglect"
+          ],
+          "planned": [
+            "bio_plan_sleep_hygiene"
+          ]
         },
         "psych": {
-          "observations": ["psy_obs_hope_insight"],
-          "needs": ["psy_need_empowerment"],
-          "protective": ["psy_pro_hope", "psy_pro_values", "psy_pro_resilience"],
+          "observations": [
+            "psy_obs_hope_insight"
+          ],
+          "needs": [
+            "psy_need_empowerment"
+          ],
+          "protective": [
+            "psy_pro_hope",
+            "psy_pro_values",
+            "psy_pro_resilience"
+          ],
           "risks": [],
-          "planned": ["psy_plan_empowerment_plan"]
+          "planned": [
+            "psy_plan_empowerment_plan"
+          ]
         },
         "social": {
-          "observations": ["soc_obs_support_network", "soc_obs_community_connection"],
-          "needs": ["soc_need_service_coordination"],
-          "protective": ["soc_pro_community", "soc_pro_culture"],
+          "observations": [
+            "soc_obs_support_network",
+            "soc_obs_community_connection"
+          ],
+          "needs": [
+            "soc_need_service_coordination"
+          ],
+          "protective": [
+            "soc_pro_community",
+            "soc_pro_culture"
+          ],
           "risks": [],
-          "planned": ["soc_plan_service_coordination", "soc_plan_followup"]
+          "planned": [
+            "soc_plan_service_coordination",
+            "soc_plan_followup"
+          ]
         },
         "feedback": "On the day of the vote, the biological picture still records low energy and sleep disturbance, the sleep-routine need and self-neglect risk, now with a sleep-hygiene plan as she commits to rest and delegation. Psychologically, hope and insight are the dominant observations, empowerment is the key need, and hope, values and resilience are clear protective factors, with no acute risk recorded and a strengths-based action plan agreed. Socially, the visible support network of coalition, grassroots, mediators and public and the sense of community connection replace pressure as the main observations; coordination captures the cross-party implementation work, community and cultural ties are protective, and service coordination and follow-up are the planned measures."
       }

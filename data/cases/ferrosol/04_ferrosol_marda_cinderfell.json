@@ -60,19 +60,43 @@
       "Warm relationships with Odo, Sella and the old row"
     ]
   },
-  "hidden": { "trust": 38, "needs": 55, "risk": 64, "motivation": 55, "resources": 42 },
-  "methods": ["Service coordination", "Benefits check", "Warm handover", "Advocacy", "Rights-based information", "Solution-focused questioning", "Empowerment and network mobilisation"],
-  "political": { "isLeader": false, "stakes": "Marda's cut rent top-up and notice to quit are early casualties of the Emberlight Fund's rule change; how services respond to her case is a test of the protection and recovery provisions at the heart of the Foundry Safety Pact debate." },
+  "hidden": {
+    "trust": 38,
+    "needs": 55,
+    "risk": 64,
+    "motivation": 55,
+    "resources": 42
+  },
+  "methods": [
+    "Service coordination",
+    "Benefits check",
+    "Warm handover",
+    "Advocacy",
+    "Rights-based information",
+    "Solution-focused questioning",
+    "Empowerment and network mobilisation"
+  ],
+  "political": {
+    "isLeader": false,
+    "stakes": "Marda's cut rent top-up and notice to quit are early casualties of the Emberlight Fund's rule change; how services respond to her case is a test of the protection and recovery provisions at the heart of the Foundry Safety Pact debate."
+  },
   "sessions": [
     {
       "id": "s1",
       "visit": 1,
       "title": "First meeting: The letter with the guild seal",
       "kind": "initial",
-      "durationMin": 60,
+      "durationMin": 30,
       "summary": "Marda brings two letters that arrived together and a lifetime of guild pride at stake.",
       "requestMessage": "Spacellor — the guild clerk at the hall said you're the one who reads the fine print with folk instead of talking over them. Two letters came last week: one from the Housing Trust about my row-house, one from the Emberlight Fund cutting my rent top-up. I've got a walking frame and a cat and thirty-one years of paying in. I'll come on Tuesday. — Marda Cinderfell, Cinder Row",
-      "requires": { "session": null, "flagsAll": [], "flagsAny": [], "notFlags": [], "minTrust": null, "maxTrust": null },
+      "requires": {
+        "session": null,
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
       "start": "n1",
       "nodes": {
         "n1": {
@@ -84,8 +108,14 @@
               "quality": "best",
               "score": 5,
               "method": "Engagement, validation and anti-oppressive practice",
-              "effects": { "trust": 7, "needs": 5, "resources": 3 },
-              "setFlags": ["fund_rules_mapped"],
+              "effects": {
+                "trust": 7,
+                "needs": 5,
+                "resources": 3
+              },
+              "setFlags": [
+                "fund_rules_mapped"
+              ],
               "feedback": "Validating legitimate anger while offering a calm, shared reading of the letters respects Marda's experience and replaces powerlessness with concrete information.",
               "next": "n2"
             },
@@ -94,7 +124,11 @@
               "quality": "good",
               "score": 4,
               "method": "Solution-focused preferred-future questioning",
-              "effects": { "trust": 4, "needs": 4, "motivation": 4 },
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "motivation": 4
+              },
               "feedback": "A preferred-future question gives Marda a sense of direction before the paperwork threatens to overwhelm her, though it delays the practical work a little.",
               "next": "n2"
             },
@@ -103,7 +137,11 @@
               "quality": "mixed",
               "score": 1,
               "method": "Venting and unhelpful alliance against services",
-              "effects": { "trust": 1, "needs": -1, "risk": 1 },
+              "effects": {
+                "trust": 1,
+                "needs": -1,
+                "risk": 1
+              },
               "feedback": "Joining a confrontation can feel supportive for a moment, but it may damage Marda's case with the very bodies she needs, and it models losing control rather than effective advocacy.",
               "next": "n2"
             },
@@ -112,7 +150,10 @@
               "quality": "poor",
               "score": -1,
               "method": "Premature information-gathering",
-              "effects": { "trust": -3, "needs": -1 },
+              "effects": {
+                "trust": -3,
+                "needs": -1
+              },
               "feedback": "Administratively neat, but flooding a worried 68-year-old with forms before she trusts you and before urgent needs are checked invites overwhelm and a lost case record.",
               "next": "n2"
             },
@@ -121,8 +162,14 @@
               "quality": "best",
               "score": 4,
               "method": "Urgent-needs and practical-help screening",
-              "effects": { "trust": 4, "needs": 5, "resources": 3 },
-              "setFlags": ["emergency_gap_plan"],
+              "effects": {
+                "trust": 4,
+                "needs": 5,
+                "resources": 3
+              },
+              "setFlags": [
+                "emergency_gap_plan"
+              ],
               "feedback": "Checking immediate safety and basic needs first is sound social-work sequencing; it steadies the crisis and builds trust before longer-term advocacy.",
               "next": "n2"
             }
@@ -137,8 +184,14 @@
               "quality": "best",
               "score": 5,
               "method": "Benefits check and rights-based information",
-              "effects": { "trust": 4, "needs": 6, "resources": 5 },
-              "setFlags": ["fund_rules_mapped"],
+              "effects": {
+                "trust": 4,
+                "needs": 6,
+                "resources": 5
+              },
+              "setFlags": [
+                "fund_rules_mapped"
+              ],
               "feedback": "Decoding official language together turns a document that felt like a verdict into a set of contestable claims, which is the foundation of rights-based practice.",
               "next": "n3"
             },
@@ -147,8 +200,14 @@
               "quality": "best",
               "score": 5,
               "method": "Warm handover with informed consent",
-              "effects": { "trust": 5, "needs": 5, "resources": 6 },
-              "setFlags": ["housing_referral_agreed"],
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "resources": 6
+              },
+              "setFlags": [
+                "housing_referral_agreed"
+              ],
               "feedback": "A warm handover is more than a phone number: it names the service, explains why it fits, gets consent and keeps the relationship open until the link is real.",
               "next": "n3"
             },
@@ -157,7 +216,11 @@
               "quality": "mixed",
               "score": 1,
               "method": "Taking over / paternalism",
-              "effects": { "trust": -4, "needs": -1, "motivation": -2 },
+              "effects": {
+                "trust": -4,
+                "needs": -1,
+                "motivation": -2
+              },
               "feedback": "Marda has spent her life managing her own affairs. Taking over without her consent or presence risks getting facts wrong, strips her of control and may breach data-protection rules.",
               "next": "n3"
             },
@@ -166,7 +229,11 @@
               "quality": "poor",
               "score": -2,
               "method": "Cold signposting instead of referral",
-              "effects": { "trust": -3, "resources": -3, "needs": -2 },
+              "effects": {
+                "trust": -3,
+                "resources": -3,
+                "needs": -2
+              },
               "feedback": "Signposting without consent, support or follow-up is where referrals go to die. Marda has already been batted between offices; a warm handover is needed.",
               "next": "n3"
             },
@@ -175,8 +242,14 @@
               "quality": "good",
               "score": 3,
               "method": "Advocacy: building a chronology and evidence",
-              "effects": { "trust": 3, "needs": 4, "resources": 4 },
-              "setFlags": ["fund_rules_mapped"],
+              "effects": {
+                "trust": 3,
+                "needs": 4,
+                "resources": 4
+              },
+              "setFlags": [
+                "fund_rules_mapped"
+              ],
               "feedback": "Building a clear chronology is excellent advocacy preparation, though at this point Marda also needs to know what rights and options she has.",
               "next": "n3"
             }
@@ -191,7 +264,12 @@
               "quality": "best",
               "score": 5,
               "method": "Role rehearsal, preparation and empowerment",
-              "effects": { "trust": 5, "needs": 5, "motivation": 4, "resources": 3 },
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "motivation": 4,
+                "resources": 3
+              },
               "feedback": "Rehearsing the conversation lowers anxiety and builds a sense of competence; reframing 'begging' as claiming an earned right counters the shame that keeps older clients from claiming entitlements.",
               "next": "end"
             },
@@ -200,8 +278,15 @@
               "quality": "best",
               "score": 5,
               "method": "Advocacy mandate and consent agreement",
-              "effects": { "trust": 6, "needs": 5, "motivation": 4, "resources": 4 },
-              "setFlags": ["advocacy_consent_signed"],
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "motivation": 4,
+                "resources": 4
+              },
+              "setFlags": [
+                "advocacy_consent_signed"
+              ],
               "feedback": "Offering advocacy alongside Marda rather than in her place, with an explicit consent agreement, preserves her voice and increases her power in the room.",
               "next": "end"
             },
@@ -210,7 +295,11 @@
               "quality": "good",
               "score": 4,
               "method": "Natural support network mobilisation",
-              "effects": { "trust": 4, "needs": 4, "resources": 5 },
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "resources": 5
+              },
               "feedback": "Drawing on everyday supports widens Marda's circle and reduces isolation, though the worker should still offer direct advocacy if she wants it.",
               "next": "end"
             },
@@ -219,7 +308,11 @@
               "quality": "mixed",
               "score": 1,
               "method": "Replacing the client's voice",
-              "effects": { "trust": -3, "needs": -1, "motivation": -2 },
+              "effects": {
+                "trust": -3,
+                "needs": -1,
+                "motivation": -2
+              },
               "feedback": "Bypassing Marda weakens her motivation and ownership, and a worker cannot lawfully or ethically run her case without her explicit mandate.",
               "next": "end"
             },
@@ -228,7 +321,11 @@
               "quality": "mixed",
               "score": 1,
               "method": "False reassurance and minimising bureaucracy",
-              "effects": { "trust": -1, "needs": -2, "resources": -1 },
+              "effects": {
+                "trust": -1,
+                "needs": -2,
+                "resources": -1
+              },
               "feedback": "Reassurance without preparation leaves Marda exposed to the same stonewalling and makes her feel unheard. Anxiety is better met with rehearsal and a plan.",
               "next": "end"
             }
@@ -253,25 +350,53 @@
       },
       "documentation": {
         "bio": {
-          "observations": ["bio_obs_sleep_disturbance", "bio_obs_limited_mobility"],
-          "needs": ["bio_need_mobility_access"],
+          "observations": [
+            "bio_obs_sleep_disturbance",
+            "bio_obs_limited_mobility"
+          ],
+          "needs": [
+            "bio_need_mobility_access"
+          ],
           "protective": [],
           "risks": [],
           "planned": []
         },
         "psych": {
-          "observations": ["psy_obs_anxiety_worry", "psy_obs_shame_self_blame"],
-          "needs": ["psy_need_emotional_support", "psy_need_empowerment"],
-          "protective": ["psy_pro_help_seeking"],
+          "observations": [
+            "psy_obs_anxiety_worry",
+            "psy_obs_shame_self_blame"
+          ],
+          "needs": [
+            "psy_need_emotional_support",
+            "psy_need_empowerment"
+          ],
+          "protective": [
+            "psy_pro_help_seeking"
+          ],
           "risks": [],
           "planned": []
         },
         "social": {
-          "observations": ["soc_obs_housing_instability", "soc_obs_financial_strain"],
-          "needs": ["soc_need_housing_support", "soc_need_benefits_advice", "soc_need_advocacy"],
-          "protective": ["soc_pro_family_support", "soc_pro_friends"],
-          "risks": ["soc_risk_eviction"],
-          "planned": ["soc_plan_housing_referral", "soc_plan_benefits_support"]
+          "observations": [
+            "soc_obs_housing_instability",
+            "soc_obs_financial_strain"
+          ],
+          "needs": [
+            "soc_need_housing_support",
+            "soc_need_benefits_advice",
+            "soc_need_advocacy"
+          ],
+          "protective": [
+            "soc_pro_family_support",
+            "soc_pro_friends"
+          ],
+          "risks": [
+            "soc_risk_eviction"
+          ],
+          "planned": [
+            "soc_plan_housing_referral",
+            "soc_plan_benefits_support"
+          ]
         },
         "feedback": "The first meeting documents sleeplessness and limited mobility beside housing instability and financial strain; anxiety and shame are balanced by help-seeking. Marda needs housing support, benefits advice and advocacy, with daughter and neighbour as protective factors and eviction as the clear risk. A housing referral, a benefits check and, where chosen, joint advocacy before the Fund are planned."
       }
@@ -281,10 +406,17 @@
       "visit": 2,
       "title": "Return: Warm handovers, open doors",
       "kind": "return",
-      "durationMin": 60,
+      "durationMin": 30,
       "summary": "Marda debriefs the Fund office, meets her housing adviser and weighs an interim home while appeals proceed.",
       "requestMessage": "I went to the Fund office and asked for the rule in writing, like we practised. My hand shook but my voice held. The Emberwatch housing adviser is coming out to Cinder Row this week. I want to talk about what to ask her — and there's something I'm ashamed to bring up about the stairs. — Marda",
-      "requires": { "session": "s1", "flagsAll": [], "flagsAny": [], "notFlags": [], "minTrust": null, "maxTrust": null },
+      "requires": {
+        "session": "s1",
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
       "start": "n1",
       "nodes": {
         "n1": {
@@ -292,7 +424,11 @@
           "text": "I went to the Fund office on Monday. The clerk was polite and said the rule is the rule. I asked him to put it in writing, and he looked at me as though I'd asked for his teeth. Then I came home and sat with the cat.",
           "textVariants": [
             {
-              "when": { "flagsAll": ["advocacy_consent_signed"] },
+              "when": {
+                "flagsAll": [
+                  "advocacy_consent_signed"
+                ]
+              },
               "text": "You came with me to the Fund office on Monday, as we agreed. I did the talking; when my voice went shaky I looked at you, and you asked the clerk which written rule he was relying on. He couldn't answer straight. That night I rang the housing office myself, and they said an adviser would come out."
             }
           ],
@@ -302,7 +438,11 @@
               "quality": "best",
               "score": 5,
               "method": "Affirmation and strengths-based advocacy",
-              "effects": { "trust": 5, "needs": 5, "motivation": 5 },
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "motivation": 5
+              },
               "feedback": "Specific affirmation of what Marda actually did reinforces her sense of agency and shows that asking for written reasons is a strong, legitimate move.",
               "next": "n2"
             },
@@ -311,8 +451,16 @@
               "quality": "good",
               "score": 4,
               "method": "Rights-based clarification and case analysis",
-              "effects": { "trust": 2, "needs": 4, "resources": 4 },
-              "when": { "flagsAll": ["fund_rules_mapped"] },
+              "effects": {
+                "trust": 2,
+                "needs": 4,
+                "resources": 4
+              },
+              "when": {
+                "flagsAll": [
+                  "fund_rules_mapped"
+                ]
+              },
               "feedback": "Using the shared reading of the letters to analyse the clerk's response sharpens the grounds for appeal and shows Marda she already has the tools.",
               "next": "n2"
             },
@@ -321,9 +469,19 @@
               "quality": "best",
               "score": 4,
               "method": "Warm handover preparation and prioritising information",
-              "effects": { "trust": 3, "needs": 4, "resources": 5 },
-              "setFlags": ["warm_handover_done"],
-              "when": { "flagsAll": ["housing_referral_agreed"] },
+              "effects": {
+                "trust": 3,
+                "needs": 4,
+                "resources": 5
+              },
+              "setFlags": [
+                "warm_handover_done"
+              ],
+              "when": {
+                "flagsAll": [
+                  "housing_referral_agreed"
+                ]
+              },
               "feedback": "Helping Marda decide what the adviser most needs to hear keeps her as the leader of the handover and makes the first contact productive.",
               "next": "n2"
             },
@@ -332,7 +490,11 @@
               "quality": "good",
               "score": 3,
               "method": "Practical needs and crisis prevention",
-              "effects": { "trust": 2, "needs": 4, "resources": 3 },
+              "effects": {
+                "trust": 2,
+                "needs": 4,
+                "resources": 3
+              },
               "feedback": "Checking the basic gap in the household keeps the advocacy grounded and can catch a crisis before it becomes an emergency.",
               "next": "n2"
             },
@@ -341,7 +503,11 @@
               "quality": "mixed",
               "score": 1,
               "method": "Discounting effort / demoralising",
-              "effects": { "trust": -3, "needs": -1, "motivation": -3 },
+              "effects": {
+                "trust": -3,
+                "needs": -1,
+                "motivation": -3
+              },
               "feedback": "Dismissing her attempt crushes the fragile confidence she built and may stop her from engaging with the appeal or the housing adviser.",
               "next": "n2"
             }
@@ -352,7 +518,14 @@
           "text": "The Emberwatch adviser, Sana, came to see me at the row-house. I rang the housing office after the Fund office, and they sent her. She's young enough to be my granddaughter, but she read both letters and said the housing notice has gaps in it — they haven't offered me a proper alternative or explained my right to challenge it. She's found me a room in interim supported housing near the bathhouse while it's sorted. I'm grateful. But Cinder Row is my home.",
           "textVariants": [
             {
-              "when": { "flagsAll": ["housing_referral_agreed"], "flagsAny": ["warm_handover_done"] },
+              "when": {
+                "flagsAll": [
+                  "housing_referral_agreed"
+                ],
+                "flagsAny": [
+                  "warm_handover_done"
+                ]
+              },
               "text": "The warm handover worked — Sana from Emberwatch came out to the row-house. She read both letters and says the housing notice has gaps in it: the Trust hasn't offered me a proper alternative or explained my right to challenge it. She's found me a room in interim supported housing near the bathhouse while it's sorted. I'm grateful. But Cinder Row is my home."
             }
           ],
@@ -362,7 +535,11 @@
               "quality": "best",
               "score": 5,
               "method": "Loss and attachment validation in housing work",
-              "effects": { "trust": 6, "needs": 5, "motivation": 2 },
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "motivation": 2
+              },
               "feedback": "Naming the attachment to home as real loss prevents Marda's grief from being treated as mere reluctance and helps her consider change without betrayal.",
               "next": "n3"
             },
@@ -371,8 +548,15 @@
               "quality": "best",
               "score": 5,
               "method": "Housing options counselling and practical planning",
-              "effects": { "trust": 4, "needs": 5, "resources": 6, "motivation": 4 },
-              "setFlags": ["interim_housing_applied"],
+              "effects": {
+                "trust": 4,
+                "needs": 5,
+                "resources": 6,
+                "motivation": 4
+              },
+              "setFlags": [
+                "interim_housing_applied"
+              ],
               "feedback": "Framing the interim room as a choiceful bridge, with practical arrangements that protect her sense of self and her cat, makes temporary housing tolerable while rights are pursued.",
               "next": "n3"
             },
@@ -381,8 +565,14 @@
               "quality": "best",
               "score": 4,
               "method": "Comprehensive benefits check",
-              "effects": { "trust": 3, "needs": 4, "resources": 6 },
-              "setFlags": ["benefits_full_check"],
+              "effects": {
+                "trust": 3,
+                "needs": 4,
+                "resources": 6
+              },
+              "setFlags": [
+                "benefits_full_check"
+              ],
               "feedback": "A full, documented benefits check can close the income gap and gives Marda written evidence she owns; it works best alongside the housing choice.",
               "next": "n3"
             },
@@ -391,8 +581,15 @@
               "quality": "best",
               "score": 5,
               "method": "Advocacy: drafting appeals with grounds",
-              "effects": { "trust": 4, "needs": 5, "resources": 6, "motivation": 4 },
-              "setFlags": ["fund_appeal_lodged"],
+              "effects": {
+                "trust": 4,
+                "needs": 5,
+                "resources": 6,
+                "motivation": 4
+              },
+              "setFlags": [
+                "fund_appeal_lodged"
+              ],
               "feedback": "Turning the gaps Sana identified into a formal, written appeal with specific grounds puts pressure on both institutions and gives Marda a concrete instrument.",
               "next": "n3"
             },
@@ -401,7 +598,12 @@
               "quality": "poor",
               "score": -2,
               "method": "Pressure to accept / ignoring preferences",
-              "effects": { "trust": -3, "needs": -2, "motivation": -2, "risk": 2 },
+              "effects": {
+                "trust": -3,
+                "needs": -2,
+                "motivation": -2,
+                "risk": 2
+              },
               "feedback": "Urgency is real, but pressing her to accept without weighing the options and her rights treats her as a problem to be housed rather than a person making a life decision.",
               "next": "n3"
             }
@@ -416,7 +618,11 @@
               "quality": "best",
               "score": 4,
               "method": "Strengths-based risk planning and self-compassion",
-              "effects": { "trust": 5, "needs": 5, "motivation": 3 },
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "motivation": 3
+              },
               "feedback": "Normalising her needs counters shame and opens a realistic look at what could go wrong, so contingency planning becomes care rather than a threat.",
               "next": "end"
             },
@@ -425,7 +631,11 @@
               "quality": "best",
               "score": 5,
               "method": "Accessibility assessment and health liaison",
-              "effects": { "trust": 4, "needs": 5, "resources": 6 },
+              "effects": {
+                "trust": 4,
+                "needs": 5,
+                "resources": 6
+              },
               "feedback": "Concrete accessibility and health follow-up turns a vague worry into specific questions a housing adviser can act on, and keeps Marda's body, not her shame, at the centre.",
               "next": "end"
             },
@@ -434,8 +644,16 @@
               "quality": "good",
               "score": 4,
               "method": "Practical support consolidation",
-              "effects": { "trust": 3, "needs": 3, "resources": 5 },
-              "when": { "flagsAll": ["emergency_gap_plan"] },
+              "effects": {
+                "trust": 3,
+                "needs": 3,
+                "resources": 5
+              },
+              "when": {
+                "flagsAll": [
+                  "emergency_gap_plan"
+                ]
+              },
               "feedback": "Building on the earlier emergency plan makes support predictable and reduces the daily worry about coal and food while the longer appeals run.",
               "next": "end"
             },
@@ -444,9 +662,20 @@
               "quality": "good",
               "score": 4,
               "method": "Advocacy partnership",
-              "effects": { "trust": 3, "needs": 4, "resources": 4, "motivation": 4 },
-              "setFlags": ["fund_appeal_lodged"],
-              "when": { "flagsAll": ["fund_rules_mapped"] },
+              "effects": {
+                "trust": 3,
+                "needs": 4,
+                "resources": 4,
+                "motivation": 4
+              },
+              "setFlags": [
+                "fund_appeal_lodged"
+              ],
+              "when": {
+                "flagsAll": [
+                  "fund_rules_mapped"
+                ]
+              },
               "feedback": "Asking Marda to choose the strongest ground keeps the appeal hers and reinforces the lessons of the rights-based reading.",
               "next": "end"
             },
@@ -455,7 +684,11 @@
               "quality": "poor",
               "score": -2,
               "method": "Minimising legitimate worries",
-              "effects": { "trust": -3, "needs": -3, "motivation": -2 },
+              "effects": {
+                "trust": -3,
+                "needs": -3,
+                "motivation": -2
+              },
               "feedback": "Brushing aside her concerns leaves Marda without a contingency plan and teaches her not to raise the practical barriers that will decide whether the move lasts.",
               "next": "end"
             }
@@ -480,25 +713,54 @@
       },
       "documentation": {
         "bio": {
-          "observations": ["bio_obs_limited_mobility"],
-          "needs": ["bio_need_mobility_access"],
+          "observations": [
+            "bio_obs_limited_mobility"
+          ],
+          "needs": [
+            "bio_need_mobility_access"
+          ],
           "protective": [],
           "risks": [],
-          "planned": ["bio_plan_mobility_access"]
+          "planned": [
+            "bio_plan_mobility_access"
+          ]
         },
         "psych": {
-          "observations": ["psy_obs_grief_loss", "psy_obs_hope_insight"],
-          "needs": ["psy_need_emotional_support", "psy_need_empowerment"],
-          "protective": ["psy_pro_values"],
+          "observations": [
+            "psy_obs_grief_loss",
+            "psy_obs_hope_insight"
+          ],
+          "needs": [
+            "psy_need_emotional_support",
+            "psy_need_empowerment"
+          ],
+          "protective": [
+            "psy_pro_values"
+          ],
           "risks": [],
           "planned": []
         },
         "social": {
-          "observations": ["soc_obs_housing_instability"],
-          "needs": ["soc_need_housing_support", "soc_need_benefits_advice", "soc_need_advocacy"],
-          "protective": ["soc_pro_friends", "soc_pro_family_support"],
-          "risks": ["soc_risk_eviction", "soc_risk_loneliness"],
-          "planned": ["soc_plan_service_coordination", "soc_plan_benefits_support"]
+          "observations": [
+            "soc_obs_housing_instability"
+          ],
+          "needs": [
+            "soc_need_housing_support",
+            "soc_need_benefits_advice",
+            "soc_need_advocacy"
+          ],
+          "protective": [
+            "soc_pro_friends",
+            "soc_pro_family_support"
+          ],
+          "risks": [
+            "soc_risk_eviction",
+            "soc_risk_loneliness"
+          ],
+          "planned": [
+            "soc_plan_service_coordination",
+            "soc_plan_benefits_support"
+          ]
         },
         "feedback": "The second session records grief about leaving Cinder Row alongside growing hope, with limited mobility and accessibility needs as practical barriers and shame about being a burden as a psychological thread. Housing, benefits and advocacy needs remain central; the warmer handover to the housing adviser, the interim housing application, a full benefits check, an appeal and coordination of clinic and housing services are the planned measures."
       }
@@ -508,10 +770,17 @@
       "visit": 3,
       "title": "Return: A door of her own",
       "kind": "return",
-      "durationMin": 60,
+      "durationMin": 30,
       "summary": "Marda settles into the interim room, weighs two long-term housing paths and decides what she will ask for.",
       "requestMessage": "I've moved into the interim room by the bathhouse. It's not Cinder Row, but there's a rail by the shower and Odo carried my kettle over in his cart. Sana says there are two roads for the long haul and I can't decide between them. Can we talk it through before I sign anything? — Marda",
-      "requires": { "session": "s2", "flagsAll": [], "flagsAny": [], "notFlags": [], "minTrust": null, "maxTrust": null },
+      "requires": {
+        "session": "s2",
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
       "start": "n1",
       "nodes": {
         "n1": {
@@ -519,11 +788,19 @@
           "text": "I moved into the interim room at the bathhouse on Sunday. It's not Cinder Row. But there's a rail by the shower, the bed's warm, and Odo carried my kettle over in his cart. I thought I'd feel like a refugee in my own city. Mostly I feel tired — and a little bit proud that I didn't just sit and wait for the worst.",
           "textVariants": [
             {
-              "when": { "flagsAll": ["fund_appeal_lodged"] },
+              "when": {
+                "flagsAll": [
+                  "fund_appeal_lodged"
+                ]
+              },
               "text": "The Fund wrote back! They've agreed to backdate my top-up while they review my full record, caring winters and all. And I moved into the interim room on Sunday — there's a rail by the shower and Odo carried my kettle over in his cart. I thought I'd feel like a refugee in my own city. Mostly I feel tired, and a little bit proud."
             },
             {
-              "when": { "flagsAll": ["interim_housing_applied"] },
+              "when": {
+                "flagsAll": [
+                  "interim_housing_applied"
+                ]
+              },
               "text": "I moved into the interim room at the bathhouse on Sunday, the one Sana applied for. Odo carried my kettle over in his cart, and Sella rang from Brackenforge to say she's proud of me. It's not Cinder Row. But there's a rail by the shower, the bed's warm, and I didn't just sit and wait for the worst."
             }
           ],
@@ -533,7 +810,11 @@
               "quality": "best",
               "score": 5,
               "method": "Affirmation and transition support",
-              "effects": { "trust": 6, "needs": 5, "motivation": 4 },
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "motivation": 4
+              },
               "feedback": "Affirming the courage involved in leaving and adapting builds confidence for the next decision and reframes vulnerability as strength.",
               "next": "n2"
             },
@@ -542,8 +823,16 @@
               "quality": "good",
               "score": 4,
               "method": "Solution-focused coping with outcomes and contingency planning",
-              "effects": { "trust": 4, "needs": 4, "motivation": 4 },
-              "when": { "flagsAll": ["fund_appeal_lodged"] },
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "motivation": 4
+              },
+              "when": {
+                "flagsAll": [
+                  "fund_appeal_lodged"
+                ]
+              },
               "feedback": "Planning for both outcomes keeps hope realistic and strengthens Marda's sense of control, whichever way the panel decides.",
               "next": "n2"
             },
@@ -552,8 +841,16 @@
               "quality": "good",
               "score": 4,
               "method": "Key-worker and service relationship review",
-              "effects": { "trust": 3, "needs": 3, "resources": 4 },
-              "when": { "flagsAll": ["warm_handover_done"] },
+              "effects": {
+                "trust": 3,
+                "needs": 3,
+                "resources": 4
+              },
+              "when": {
+                "flagsAll": [
+                  "warm_handover_done"
+                ]
+              },
               "feedback": "Checking that the handover has become a working relationship ensures the support lasts and catches any mismatch early.",
               "next": "n2"
             },
@@ -562,7 +859,11 @@
               "quality": "good",
               "score": 4,
               "method": "Solution-focused coping and continuity questions",
-              "effects": { "trust": 3, "needs": 4, "motivation": 3 },
+              "effects": {
+                "trust": 3,
+                "needs": 4,
+                "motivation": 3
+              },
               "feedback": "Honouring what she misses while finding a thread of continuity helps Marda settle without having to pretend the loss does not hurt.",
               "next": "n2"
             },
@@ -571,7 +872,10 @@
               "quality": "mixed",
               "score": 1,
               "method": "False reassurance",
-              "effects": { "trust": -2, "needs": -1 },
+              "effects": {
+                "trust": -2,
+                "needs": -1
+              },
               "feedback": "The Fund's review is not finished and the housing situation is unresolved. False reassurance sets Marda up for a fall and undermines trust when the next letter arrives.",
               "next": "n2"
             }
@@ -586,7 +890,11 @@
               "quality": "best",
               "score": 5,
               "method": "Values clarification and decision support",
-              "effects": { "trust": 4, "needs": 5, "motivation": 4 },
+              "effects": {
+                "trust": 4,
+                "needs": 5,
+                "motivation": 4
+              },
               "feedback": "Identifying criteria before comparing options helps Marda make a decision she can live with rather than one made for her by fear or pressure.",
               "next": "n3"
             },
@@ -595,8 +903,16 @@
               "quality": "good",
               "score": 4,
               "method": "Supported decision-making and comparative options analysis",
-              "effects": { "trust": 4, "needs": 4, "resources": 4 },
-              "when": { "flagsAll": ["warm_handover_done"] },
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "resources": 4
+              },
+              "when": {
+                "flagsAll": [
+                  "warm_handover_done"
+                ]
+              },
               "feedback": "A structured comparison with written answers from both landlords converts worry into information while keeping the choice with Marda.",
               "next": "n3"
             },
@@ -605,7 +921,11 @@
               "quality": "best",
               "score": 4,
               "method": "Practical exploration of options",
-              "effects": { "trust": 4, "needs": 4, "resources": 3 },
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "resources": 3
+              },
               "feedback": "Seeing the actual places reduces the unknown and gives Marda concrete experience to base her decision on.",
               "next": "n3"
             },
@@ -614,7 +934,11 @@
               "quality": "mixed",
               "score": 1,
               "method": "Deciding for the client",
-              "effects": { "trust": -3, "needs": -2, "motivation": -1 },
+              "effects": {
+                "trust": -3,
+                "needs": -2,
+                "motivation": -1
+              },
               "feedback": "However sensible it sounds, choosing for Marda denies her the right to weigh safety, support and timing herself, and ignores the risk that the building works are delayed.",
               "next": "n3"
             },
@@ -623,7 +947,11 @@
               "quality": "poor",
               "score": -2,
               "method": "False equivalence / minimising the decision",
-              "effects": { "trust": -2, "needs": -3, "motivation": -2 },
+              "effects": {
+                "trust": -2,
+                "needs": -3,
+                "motivation": -2
+              },
               "feedback": "Treating two very different homes as interchangeable dismisses Marda's values and her grief, and leaves her without the support she asked for.",
               "next": "n3"
             }
@@ -638,8 +966,15 @@
               "quality": "best",
               "score": 5,
               "method": "Empowerment and written advocacy",
-              "effects": { "trust": 6, "needs": 5, "motivation": 5, "resources": 4 },
-              "setFlags": ["housing_plan_set"],
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "motivation": 5,
+                "resources": 4
+              },
+              "setFlags": [
+                "housing_plan_set"
+              ],
               "feedback": "Affirming her own decision and offering advocacy for her signature builds self-efficacy and ensures any letters genuinely represent her wishes.",
               "next": "end"
             },
@@ -648,8 +983,14 @@
               "quality": "good",
               "score": 4,
               "method": "Natural network mobilisation",
-              "effects": { "trust": 3, "needs": 4, "resources": 4 },
-              "setFlags": ["support_circle_engaged"],
+              "effects": {
+                "trust": 3,
+                "needs": 4,
+                "resources": 4
+              },
+              "setFlags": [
+                "support_circle_engaged"
+              ],
               "feedback": "Involving Odo and Sella in ways Marda chooses strengthens her practical and emotional support during the transition.",
               "next": "end"
             },
@@ -658,8 +999,16 @@
               "quality": "good",
               "score": 4,
               "method": "Benefits planning and income security",
-              "effects": { "trust": 3, "needs": 3, "resources": 4 },
-              "when": { "flagsAll": ["benefits_full_check"] },
+              "effects": {
+                "trust": 3,
+                "needs": 3,
+                "resources": 4
+              },
+              "when": {
+                "flagsAll": [
+                  "benefits_full_check"
+                ]
+              },
               "feedback": "Checking income against future rent keeps the housing choice financially grounded and prevents a new gap opening after the move.",
               "next": "end"
             },
@@ -668,8 +1017,16 @@
               "quality": "good",
               "score": 4,
               "method": "Negotiating the advocacy role / self-determination",
-              "effects": { "trust": 4, "needs": 3, "motivation": 3 },
-              "when": { "flagsAll": ["advocacy_consent_signed"] },
+              "effects": {
+                "trust": 4,
+                "needs": 3,
+                "motivation": 3
+              },
+              "when": {
+                "flagsAll": [
+                  "advocacy_consent_signed"
+                ]
+              },
               "feedback": "Reviewing the mandate as circumstances change keeps the worker's involvement proportionate and Marda in charge of her own case.",
               "next": "end"
             },
@@ -678,7 +1035,12 @@
               "quality": "poor",
               "score": -2,
               "method": "Overstepping the mandate",
-              "effects": { "trust": -3, "needs": -2, "motivation": -3, "resources": -2 },
+              "effects": {
+                "trust": -3,
+                "needs": -2,
+                "motivation": -3,
+                "resources": -2
+              },
               "feedback": "Good intentions do not justify acting without Marda's explicit instruction or identity. It would remove her signature and voice from a decision that is hers.",
               "next": "end"
             }
@@ -703,25 +1065,53 @@
       },
       "documentation": {
         "bio": {
-          "observations": ["bio_obs_limited_mobility"],
-          "needs": ["bio_need_mobility_access"],
+          "observations": [
+            "bio_obs_limited_mobility"
+          ],
+          "needs": [
+            "bio_need_mobility_access"
+          ],
           "protective": [],
           "risks": [],
-          "planned": ["bio_plan_mobility_access"]
+          "planned": [
+            "bio_plan_mobility_access"
+          ]
         },
         "psych": {
-          "observations": ["psy_obs_grief_loss", "psy_obs_hope_insight"],
-          "needs": ["psy_need_empowerment"],
-          "protective": ["psy_pro_hope", "psy_pro_resilience", "psy_pro_values"],
+          "observations": [
+            "psy_obs_grief_loss",
+            "psy_obs_hope_insight"
+          ],
+          "needs": [
+            "psy_need_empowerment"
+          ],
+          "protective": [
+            "psy_pro_hope",
+            "psy_pro_resilience",
+            "psy_pro_values"
+          ],
           "risks": [],
           "planned": []
         },
         "social": {
-          "observations": ["soc_obs_support_network", "soc_obs_community_connection"],
-          "needs": ["soc_need_housing_support", "soc_need_network_building"],
-          "protective": ["soc_pro_friends", "soc_pro_family_support", "soc_pro_services"],
+          "observations": [
+            "soc_obs_support_network",
+            "soc_obs_community_connection"
+          ],
+          "needs": [
+            "soc_need_housing_support",
+            "soc_need_network_building"
+          ],
+          "protective": [
+            "soc_pro_friends",
+            "soc_pro_family_support",
+            "soc_pro_services"
+          ],
           "risks": [],
-          "planned": ["soc_plan_advocacy", "soc_plan_followup"]
+          "planned": [
+            "soc_plan_advocacy",
+            "soc_plan_followup"
+          ]
         },
         "feedback": "Session three records ongoing limited mobility and grief for Cinder Row alongside hope, resilience and clear values. Support and community connections through Odo, Sella and Sana are protective, with housing support and network building still needed. Written advocacy for the viewing and hold request, plus follow-up after the viewing, are recorded; no acute risks remain at this point."
       }

@@ -7,7 +7,7 @@
   "pronouns": "he/him",
   "ageStage": "Upper-school pupil, 15 years old",
   "tagline": "Slipping out of the school day one morning at a time.",
-  "summary": "Elias is a thoughtful, dryly funny 15-year-old at Vuori Upper School whose attendance has slipped since his parents separated last spring and he moved with his mother to a new district, away from his friends. He is behind in maths and increasingly sure that everyone can see it, so he freezes in lessons and cannot face mornings. His form teacher referred him to the kuraattori after three weeks of absences; Elias lights up when he talks about drawing, and is quietly determined not to become 'the kid teachers talk about'.",
+  "summary": "Elias is a thoughtful, dryly funny 15-year-old at Vuori Upper School whose attendance has slipped since his parents separated last spring and he moved with his mother to a new district, away from his friends. He is behind in maths and increasingly sure that everyone can see it, so he freezes in lessons and cannot face mornings. His form teacher referred him to the school counsellor after three weeks of absences; Elias lights up when he talks about drawing, and is quietly determined not to become 'the kid teachers talk about'.",
   "portrait": {
     "body": "bean",
     "limbs": "long",
@@ -20,7 +20,11 @@
   },
   "situation": {
     "developmentalStage": "Adolescence; upper-school years (15)",
-    "serviceNeeds": ["School counselling (kuraattori)", "Pupil welfare collaboration with teacher and family", "Belonging and study support"],
+    "serviceNeeds": [
+      "School counselling (school counsellor)",
+      "Pupil welfare collaboration with teacher and family",
+      "Belonging and study support"
+    ],
     "preventionLevel": "indicated",
     "wishes": [
       "To stop feeling like the odd one out at school",
@@ -50,8 +54,20 @@
       "Loyal to friends and family"
     ]
   },
-  "hidden": { "trust": 38, "needs": 55, "risk": 48, "motivation": 42, "resources": 52 },
-  "methods": ["School counselling (kuraattori)", "Pupil welfare meeting", "Solution-focused questions", "Belonging-building", "Home–school collaboration"],
+  "hidden": {
+    "trust": 38,
+    "needs": 55,
+    "risk": 48,
+    "motivation": 42,
+    "resources": 52
+  },
+  "methods": [
+    "School counselling (school counsellor)",
+    "Pupil welfare meeting",
+    "Solution-focused questions",
+    "Belonging-building",
+    "Home–school collaboration"
+  ],
   "political": {
     "isLeader": false,
     "stakes": "Every missed morning at Vuori Upper School tests whether Väinölä's preventive pupil-welfare services reach a teenager before absence hardens into dropout."
@@ -62,24 +78,38 @@
       "visit": 1,
       "title": "First meeting: Three empty chairs",
       "kind": "initial",
-      "durationMin": 45,
-      "summary": "Elias comes to the kuraattori after three weeks of missed mornings: wary, funny, and not sure he wants to talk about school — or about anything at all.",
+      "durationMin": 30,
+      "summary": "Elias comes to the school counsellor after three weeks of missed mornings: wary, funny, and not sure he wants to talk about school — or about anything at all.",
       "requestMessage": "Hi. My form teacher said it might help to see you. I've missed a few mornings — okay, more than a few. I don't want to make it a whole thing, but I also don't want to keep feeling like this. Could I come by on Tuesday? — Elias",
-      "requires": { "session": null, "flagsAll": [], "flagsAny": [], "notFlags": [], "minTrust": null, "maxTrust": null },
+      "requires": {
+        "session": null,
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
       "start": "n1",
       "startVariants": [],
       "nodes": {
         "n1": {
           "speaker": "client",
-          "text": "So… my form teacher said I should come. I'm not really the kind of person who sees the kuraattori. It's just mornings, honestly. I'm not, like, in crisis or anything.",
+          "text": "So… my form teacher said I should come. I'm not really the kind of person who sees the school counsellor. It's just mornings, honestly. I'm not, like, in crisis or anything.",
           "options": [
             {
               "text": "You came, even though you're not sure this is 'your kind of thing'. That's worth something. This is your hour: we can talk about mornings, or about what's making them hard — and I'll tell you honestly what stays between us and what I'd have to share if I were worried about your safety.",
               "quality": "best",
               "score": 4,
               "method": "Contracting, transparent confidentiality and taking the adolescent seriously",
-              "effects": { "trust": 8, "needs": 4, "risk": -3, "motivation": 4 },
-              "setFlags": ["elias_contracted"],
+              "effects": {
+                "trust": 8,
+                "needs": 4,
+                "risk": -3,
+                "motivation": 4
+              },
+              "setFlags": [
+                "elias_contracted"
+              ],
               "feedback": "Naming his courage, handing him the agenda and explaining confidentiality limits up front answer the two things adolescents need before they talk: respect and clarity about who else will know.",
               "next": "n2"
             },
@@ -88,7 +118,11 @@
               "quality": "good",
               "score": 3,
               "method": "Concrete, low-threat exploration of the morning routine",
-              "effects": { "trust": 5, "needs": 4, "motivation": 2 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 2
+              },
               "feedback": "A concrete walk through an ordinary morning feels less like an interrogation than 'how do you feel?', and it gives rich information about what is actually blocking him.",
               "next": "n2"
             },
@@ -97,7 +131,11 @@
               "quality": "good",
               "score": 3,
               "method": "Solution-focused contracting and client goals",
-              "effects": { "trust": 4, "needs": 3, "motivation": 3 },
+              "effects": {
+                "trust": 4,
+                "needs": 3,
+                "motivation": 3
+              },
               "feedback": "Asking what would make the time useful hands Elias the expert position on his own life and turns counselling into something he is choosing.",
               "next": "n2"
             },
@@ -106,7 +144,12 @@
               "quality": "mixed",
               "score": 1,
               "method": "Confrontational reframing of the presenting concern",
-              "effects": { "trust": -2, "needs": -1, "risk": 1, "motivation": 1 },
+              "effects": {
+                "trust": -2,
+                "needs": -1,
+                "risk": 1,
+                "motivation": 1
+              },
               "feedback": "It is true that more may be going on, but implying he is hiding it puts him on the defensive in the first minute and makes the session feel like a trap.",
               "next": "n2"
             },
@@ -115,7 +158,12 @@
               "quality": "harmful",
               "score": -3,
               "method": "Premature advice and blame",
-              "effects": { "trust": -8, "needs": -4, "risk": 4, "motivation": -4 },
+              "effects": {
+                "trust": -8,
+                "needs": -4,
+                "risk": 4,
+                "motivation": -4
+              },
               "feedback": "Turning his ambivalence into a character test confirms his fear that adults want to lecture him, and the 'why haven't you managed' question shames a young person who already feels behind.",
               "next": "n2"
             }
@@ -130,8 +178,15 @@
               "quality": "best",
               "score": 4,
               "method": "Normalising and biopsychosocial formulation without diagnosis",
-              "effects": { "trust": 7, "needs": 6, "risk": -4, "motivation": 4 },
-              "setFlags": ["elias_morning_map"],
+              "effects": {
+                "trust": 7,
+                "needs": 6,
+                "risk": -4,
+                "motivation": 4
+              },
+              "setFlags": [
+                "elias_morning_map"
+              ],
               "feedback": "Linking thoughts (fear of being seen), body (racing mind, foggy mornings), family and school in one accepting explanation shows Elias that his difficulty is understandable — the opposite of a label.",
               "next": "n3"
             },
@@ -140,7 +195,11 @@
               "quality": "good",
               "score": 3,
               "method": "Exploring worries and their meanings",
-              "effects": { "trust": 4, "needs": 4, "motivation": 2 },
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "motivation": 2
+              },
               "feedback": "Curiosity about the loudest worry and the hidden one helps Elias put words to the fear that drives the freeze, without implying he is ill.",
               "next": "n3"
             },
@@ -149,7 +208,12 @@
               "quality": "good",
               "score": 3,
               "method": "Empathic exploration of loss and transition",
-              "effects": { "trust": 5, "needs": 3, "risk": -2, "motivation": 2 },
+              "effects": {
+                "trust": 5,
+                "needs": 3,
+                "risk": -2,
+                "motivation": 2
+              },
               "feedback": "Acknowledging the recent losses gives space for grief that Elias may not have named, and shows that his history is part of the picture rather than an excuse.",
               "next": "n3"
             },
@@ -158,7 +222,11 @@
               "quality": "good",
               "score": 3,
               "method": "Curious question about care and reciprocity",
-              "effects": { "trust": 5, "needs": 4, "motivation": 2 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 2
+              },
               "feedback": "This recognises his care for his family as a strength while gently raising the question of who supports him — a key relational question for adolescents carrying adult worries.",
               "next": "n3"
             },
@@ -167,7 +235,10 @@
               "quality": "mixed",
               "score": 1,
               "method": "Normalising plus willpower advice",
-              "effects": { "needs": -2, "motivation": -2 },
+              "effects": {
+                "needs": -2,
+                "motivation": -2
+              },
               "feedback": "Normalising worry is fine, but reducing it to 'lots of teenagers' and prescribing willpower ignores that avoidance is maintained by real fear of exposure, and probably sounds like the advice he has already failed to follow.",
               "next": "n3"
             }
@@ -182,8 +253,16 @@
               "quality": "best",
               "score": 4,
               "method": "Anchoring in strengths and building belonging through a natural bridge",
-              "effects": { "trust": 6, "needs": 6, "risk": -3, "motivation": 5, "resources": 4 },
-              "setFlags": ["elias_art_anchor"],
+              "effects": {
+                "trust": 6,
+                "needs": 6,
+                "risk": -3,
+                "motivation": 5,
+                "resources": 4
+              },
+              "setFlags": [
+                "elias_art_anchor"
+              ],
               "feedback": "Drawing is not a side issue: it is the one place where Elias is competent and visible. Linking it to a real, low-stakes group gives him a route into belonging that is based on who he already is.",
               "next": "n4"
             },
@@ -192,7 +271,11 @@
               "quality": "good",
               "score": 3,
               "method": "Genuine interest in the young person's strengths",
-              "effects": { "trust": 5, "needs": 3, "motivation": 2 },
+              "effects": {
+                "trust": 5,
+                "needs": 3,
+                "motivation": 2
+              },
               "feedback": "Showing genuine curiosity about his art makes the counselling relationship a place where he is seen as more than an attendance problem.",
               "next": "n4"
             },
@@ -201,7 +284,11 @@
               "quality": "good",
               "score": 3,
               "method": "Solution-focused belonging questions",
-              "effects": { "trust": 4, "needs": 4, "motivation": 2 },
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "motivation": 2
+              },
               "feedback": "Naming the loneliness normalises it and invites Elias to picture small, concrete changes in belonging rather than the impossible goal of being 'popular'.",
               "next": "n4"
             },
@@ -210,7 +297,11 @@
               "quality": "poor",
               "score": -2,
               "method": "Dismissing the strength as a distraction",
-              "effects": { "trust": -4, "needs": -3, "motivation": -3 },
+              "effects": {
+                "trust": -4,
+                "needs": -3,
+                "motivation": -3
+              },
               "feedback": "He has just said the sketchbook is 'the only thing that's mine'. Setting it aside signals that the one resource he has offered does not count, and closes the hand he was extending.",
               "next": "n4"
             },
@@ -219,7 +310,11 @@
               "quality": "good",
               "score": 3,
               "method": "Scaling and relationship mapping",
-              "effects": { "trust": 4, "needs": 4, "motivation": 3 },
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "motivation": 3
+              },
               "feedback": "A modest picture of 'a bit more included' keeps hope realistic, and asking about a specific person turns belonging into something actionable.",
               "next": "n4"
             }
@@ -234,8 +329,18 @@
               "quality": "best",
               "score": 4,
               "method": "Collaborative planning and consent-based information sharing",
-              "effects": { "trust": 7, "needs": 6, "risk": -4, "motivation": 4, "resources": 4, "reputation": 1, "ziki": 4 },
-              "setFlags": ["elias_pupil_plan"],
+              "effects": {
+                "trust": 7,
+                "needs": 6,
+                "risk": -4,
+                "motivation": 4,
+                "resources": 4,
+                "reputation": 1,
+                "ziki": 4
+              },
+              "setFlags": [
+                "elias_pupil_plan"
+              ],
               "feedback": "Small steps chosen by Elias, combined with explicit control over what adults hear, give him both momentum and safety — the two things missing in his mornings.",
               "next": "end"
             },
@@ -244,8 +349,16 @@
               "quality": "good",
               "score": 3,
               "method": "Small steps and transparent communication",
-              "effects": { "trust": 5, "needs": 4, "risk": -3, "motivation": 3, "resources": 2 },
-              "setFlags": ["elias_pupil_plan"],
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "risk": -3,
+                "motivation": 3,
+                "resources": 2
+              },
+              "setFlags": [
+                "elias_pupil_plan"
+              ],
               "feedback": "Keeping the plan to two items and asking what may be shared respects his pace and his privacy, though it leaves the family conversation for later.",
               "next": "end"
             },
@@ -254,7 +367,12 @@
               "quality": "good",
               "score": 3,
               "method": "Supporting the young person's voice with his family",
-              "effects": { "trust": 4, "needs": 3, "motivation": 2, "resources": 2 },
+              "effects": {
+                "trust": 4,
+                "needs": 3,
+                "motivation": 2,
+                "resources": 2
+              },
               "feedback": "Helping Elias find his own words for his mother keeps him in charge of his story and may reduce the 'broken something' look he dreads.",
               "next": "end"
             },
@@ -263,7 +381,11 @@
               "quality": "good",
               "score": 3,
               "method": "Solution-focused noticing task",
-              "effects": { "trust": 4, "needs": 3, "motivation": 2 },
+              "effects": {
+                "trust": 4,
+                "needs": 3,
+                "motivation": 2
+              },
               "feedback": "A noticing task turns the week into data rather than a verdict, and the explicit 'not a test' frames setbacks as learning instead of failure.",
               "next": "end"
             },
@@ -272,7 +394,11 @@
               "quality": "good",
               "score": 3,
               "method": "Clarifying confidentiality boundaries",
-              "effects": { "trust": 5, "needs": 3, "risk": -2 },
+              "effects": {
+                "trust": 5,
+                "needs": 3,
+                "risk": -2
+              },
               "feedback": "Spelling out the limits of confidentiality in concrete terms, and inviting him to respond, lowers the fear that talking will trigger a phone call home.",
               "next": "end"
             }
@@ -287,7 +413,7 @@
       "outcomes": {
         "strong": "Elias leaves with his guard lowered a notch and his sketchbook mentioned without embarrassment. He has been heard as a young person carrying real losses and worries rather than as an attendance statistic, he knows exactly what you will and won't share, and he has a small plan that is genuinely his.",
         "mixed": "Elias engaged, but the hour stayed partly tactical: he answered questions about mornings while keeping the deeper worries private, or a plan was made without enough attention to what he controls. The Thursday check-in is a chance to pick up the threads.",
-        "poor": "Elias leaves feeling lectured, judged or handled. His wariness has hardened into 'adults just want to fix me', and without repair the missed mornings are likely to continue and the referral to the kuraattori may become another place he avoids."
+        "poor": "Elias leaves feeling lectured, judged or handled. His wariness has hardened into 'adults just want to fix me', and without repair the missed mornings are likely to continue and the referral to the school counsellor may become another place he avoids."
       },
       "debrief": {
         "method": "Contracting and transparency about confidentiality; concrete morning mapping; biopsychosocial formulation without diagnosis; solution-focused exception finding; strengths-based belonging work",
@@ -297,25 +423,53 @@
       },
       "documentation": {
         "bio": {
-          "observations": ["bio_obs_sleep_disturbance", "bio_obs_low_energy"],
-          "needs": ["bio_need_sleep_routine"],
+          "observations": [
+            "bio_obs_sleep_disturbance",
+            "bio_obs_low_energy"
+          ],
+          "needs": [
+            "bio_need_sleep_routine"
+          ],
           "protective": [],
-          "risks": ["bio_risk_sleep_problems"],
+          "risks": [
+            "bio_risk_sleep_problems"
+          ],
           "planned": []
         },
         "psych": {
-          "observations": ["psy_obs_anxiety_worry", "psy_obs_low_mood"],
-          "needs": ["psy_need_emotional_support"],
-          "protective": ["psy_pro_humour", "psy_pro_insight"],
+          "observations": [
+            "psy_obs_anxiety_worry",
+            "psy_obs_low_mood"
+          ],
+          "needs": [
+            "psy_need_emotional_support"
+          ],
+          "protective": [
+            "psy_pro_humour",
+            "psy_pro_insight"
+          ],
           "risks": [],
           "planned": []
         },
         "social": {
-          "observations": ["soc_obs_school_attendance"],
-          "needs": ["soc_need_school_support", "soc_need_community_belonging"],
-          "protective": ["soc_pro_family_support"],
-          "risks": ["soc_risk_school_dropout", "soc_risk_loneliness"],
-          "planned": ["soc_plan_community_referral", "soc_plan_followup"]
+          "observations": [
+            "soc_obs_school_attendance"
+          ],
+          "needs": [
+            "soc_need_school_support",
+            "soc_need_community_belonging"
+          ],
+          "protective": [
+            "soc_pro_family_support"
+          ],
+          "risks": [
+            "soc_risk_school_dropout",
+            "soc_risk_loneliness"
+          ],
+          "planned": [
+            "soc_plan_community_referral",
+            "soc_plan_followup"
+          ]
         },
         "feedback": "Elias's flipped sleep and foggy, low-energy mornings are biological observations with a sleep-routine need and a sleep-problem risk — not an insomnia diagnosis. His worry, low mood, insight and humour sit in the psychological section, with emotional support as the main need. Socially, attendance, the school-support and belonging needs, his mother as a protective factor, the dropout and loneliness risks, the art-club referral and the Thursday follow-up together capture the plan made in the room."
       }
@@ -325,10 +479,17 @@
       "visit": 2,
       "title": "Second meeting: The mural on the canteen wall",
       "kind": "return",
-      "durationMin": 45,
+      "durationMin": 30,
       "summary": "Elias comes back after a mixed week: two mornings attended, one missed, and an art teacher's invitation to paint a canteen mural with pupils he doesn't know.",
       "requestMessage": "Hi — it's Elias. Thursday works. The week was… mixed. I actually got to school twice, and once I didn't. Also there's something about a mural I want to ask about. Don't make it weird. — E.",
-      "requires": { "session": "s1", "flagsAll": [], "flagsAny": [], "notFlags": [], "minTrust": null, "maxTrust": null },
+      "requires": {
+        "session": "s1",
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
       "start": "n1",
       "startVariants": [],
       "nodes": {
@@ -337,15 +498,34 @@
           "text": "So. Mixed week. I made it in twice, and once I just… didn't. Mum noticed. She looked at me like I'd broken something. I hate that look.",
           "textVariants": [
             {
-              "when": { "flagsAll": ["elias_pupil_plan", "elias_art_anchor"] },
+              "when": {
+                "flagsAll": [
+                  "elias_pupil_plan",
+                  "elias_art_anchor"
+                ]
+              },
               "text": "So. Mixed week — but I actually made it in on Tuesday and Thursday, and on Thursday I showed the art teacher my sketchbook like we talked about. Monday I didn't make it. Mum noticed. She looked at me like I'd broken something."
             },
             {
-              "when": { "flagsAll": ["elias_pupil_plan"], "notFlags": ["elias_art_anchor"] },
+              "when": {
+                "flagsAll": [
+                  "elias_pupil_plan"
+                ],
+                "notFlags": [
+                  "elias_art_anchor"
+                ]
+              },
               "text": "So. Mixed week. I made it in Tuesday and Thursday, like the plan said. Monday I just… didn't. Mum noticed and looked at me like I'd broken something. I hate that look."
             },
             {
-              "when": { "flagsAll": ["elias_art_anchor"], "notFlags": ["elias_pupil_plan"] },
+              "when": {
+                "flagsAll": [
+                  "elias_art_anchor"
+                ],
+                "notFlags": [
+                  "elias_pupil_plan"
+                ]
+              },
               "text": "So. Mixed week — I made it in on Tuesday and Thursday, and I actually showed the art teacher my sketchbook, like you suggested. Monday I didn't make it. Mum noticed. She looked at me like I'd broken something."
             }
           ],
@@ -355,8 +535,15 @@
               "quality": "best",
               "score": 4,
               "method": "Solution-focused exception finding and reframing the parent's worry",
-              "effects": { "trust": 6, "needs": 5, "risk": -3, "motivation": 4 },
-              "setFlags": ["elias_both_counted"],
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "risk": -3,
+                "motivation": 4
+              },
+              "setFlags": [
+                "elias_both_counted"
+              ],
               "feedback": "Counting both the wins and the setback keeps Elias from all-or-nothing thinking, and reframing his mother's look as fear rather than disappointment loosens the shame spiral at home.",
               "next": "n2"
             },
@@ -365,7 +552,11 @@
               "quality": "good",
               "score": 3,
               "method": "Exception finding",
-              "effects": { "trust": 4, "needs": 4, "motivation": 3 },
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "motivation": 3
+              },
               "feedback": "Asking what made the successful mornings possible turns them into a recipe Elias can reuse, and keeps the focus on his agency.",
               "next": "n2"
             },
@@ -374,7 +565,11 @@
               "quality": "poor",
               "score": -2,
               "method": "Goal-focused pressure",
-              "effects": { "trust": -3, "needs": -2, "motivation": -2 },
+              "effects": {
+                "trust": -3,
+                "needs": -2,
+                "motivation": -2
+              },
               "feedback": "Framing his first real progress as insufficient teaches Elias that only perfection counts, which is the same all-or-nothing trap that feeds his avoidance.",
               "next": "n2"
             },
@@ -383,7 +578,11 @@
               "quality": "good",
               "score": 3,
               "method": "Emotion-focused exploration of family meaning",
-              "effects": { "trust": 5, "needs": 4, "motivation": 2 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 2
+              },
               "feedback": "Slowing down at the moment of shame opens the door to what Elias fears disappointing in his mother — an important relational thread.",
               "next": "n2"
             },
@@ -392,7 +591,12 @@
               "quality": "good",
               "score": 3,
               "method": "Clarifying family communication and consent",
-              "effects": { "trust": 4, "needs": 3, "risk": -1, "motivation": 2 },
+              "effects": {
+                "trust": 4,
+                "needs": 3,
+                "risk": -1,
+                "motivation": 2
+              },
               "feedback": "Checking what his mother knows, and making the channels of information explicit, prevents misunderstandings and gives Elias control over the bridge between home and school.",
               "next": "n2"
             }
@@ -407,8 +611,16 @@
               "quality": "best",
               "score": 4,
               "method": "Psychoeducation about avoidance and a realistic, pupil-owned study rhythm",
-              "effects": { "trust": 6, "needs": 6, "risk": -4, "motivation": 5, "resources": 3 },
-              "setFlags": ["elias_study_rhythm"],
+              "effects": {
+                "trust": 6,
+                "needs": 6,
+                "risk": -4,
+                "motivation": 5,
+                "resources": 3
+              },
+              "setFlags": [
+                "elias_study_rhythm"
+              ],
               "feedback": "Explaining the avoidance loop without pathologising it, then shrinking both the classroom and the homework into tolerable doses, gives Elias a way forward that does not depend on willpower.",
               "next": "n3"
             },
@@ -417,7 +629,11 @@
               "quality": "good",
               "score": 3,
               "method": "Empathic reframing of the freeze",
-              "effects": { "trust": 5, "needs": 4, "motivation": 3 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 3
+              },
               "feedback": "Helping Elias articulate the freeze to his mother and teacher shifts them from seeing 'not trying' to understanding a real barrier, and builds his self-advocacy.",
               "next": "n3"
             },
@@ -426,7 +642,11 @@
               "quality": "good",
               "score": 3,
               "method": "Scaling down and building self-efficacy",
-              "effects": { "trust": 4, "needs": 4, "motivation": 3 },
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "motivation": 3
+              },
               "feedback": "Finding one manageable topic makes success likely and gives Elias evidence that he can start without being watched or judged.",
               "next": "n3"
             },
@@ -435,7 +655,11 @@
               "quality": "good",
               "score": 3,
               "method": "Low-threshold start and tiny-habit design",
-              "effects": { "trust": 4, "needs": 3, "motivation": 2 },
+              "effects": {
+                "trust": 4,
+                "needs": 3,
+                "motivation": 2
+              },
               "feedback": "A five-minute threshold lowers the barrier to starting and reframes effort as a bonus rather than a debt, which suits a young person who feels overwhelmed.",
               "next": "n3"
             },
@@ -444,7 +668,12 @@
               "quality": "harmful",
               "score": -3,
               "method": "Moralising advice about grit",
-              "effects": { "trust": -7, "needs": -4, "risk": 4, "motivation": -4 },
+              "effects": {
+                "trust": -7,
+                "needs": -4,
+                "risk": 4,
+                "motivation": -4
+              },
               "feedback": "Shame-based 'push through' advice ignores how avoidance works: the more it fails, the more confirmed Elias becomes that he cannot manage the work or the classroom. Sitting at the front and an hour nightly is a recipe for one more failure.",
               "next": "n3"
             }
@@ -455,7 +684,11 @@
           "text": "Something else. My art teacher stopped me in the corridor — she's letting pupils repaint the ugly old canteen mural. She asked if I'd draw one of the panels, the harbour cranes. But it's with four other people from the art club I don't know. What if they think I'm the weird kid from the year below?",
           "textVariants": [
             {
-              "when": { "flagsAll": ["elias_art_anchor"] },
+              "when": {
+                "flagsAll": [
+                  "elias_art_anchor"
+                ]
+              },
               "text": "You know how I showed my sketchbook to the art teacher after we talked? She stopped me in the corridor — she wants me to draw the harbour cranes for the canteen mural. But it's with four other people from the art club I don't know. What if they think I'm the weird kid from the year below?"
             }
           ],
@@ -465,8 +698,16 @@
               "quality": "best",
               "score": 4,
               "method": "Gradual exposure to a belonging opportunity with a clear exit and an adult bridge",
-              "effects": { "trust": 6, "needs": 6, "risk": -3, "motivation": 5, "resources": 4 },
-              "setFlags": ["elias_art_tried"],
+              "effects": {
+                "trust": 6,
+                "needs": 6,
+                "risk": -3,
+                "motivation": 5,
+                "resources": 4
+              },
+              "setFlags": [
+                "elias_art_tried"
+              ],
               "feedback": "A single defined job, a first-session limit and a named adult at the door turn an overwhelming social gamble into a manageable experiment that builds belonging without exposing him.",
               "next": "n4"
             },
@@ -475,7 +716,11 @@
               "quality": "good",
               "score": 3,
               "method": "Perspective-taking and normalising nervousness",
-              "effects": { "trust": 4, "needs": 3, "motivation": 3 },
+              "effects": {
+                "trust": 4,
+                "needs": 3,
+                "motivation": 3
+              },
               "feedback": "Speculating about the others' own nerves makes the group less of a monolith and helps Elias see a realistic social situation instead of a verdict on him.",
               "next": "n4"
             },
@@ -484,7 +729,11 @@
               "quality": "good",
               "score": 3,
               "method": "Values-based choice and support planning",
-              "effects": { "trust": 5, "needs": 4, "motivation": 4 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 4
+              },
               "feedback": "Framing the choice around his own values keeps the decision his, while the question about support makes asking for help a legitimate part of courage.",
               "next": "n4"
             },
@@ -493,7 +742,12 @@
               "quality": "good",
               "score": 3,
               "method": "Negotiation of participation with information-seeking",
-              "effects": { "trust": 4, "needs": 3, "motivation": 2, "resources": 1 },
+              "effects": {
+                "trust": 4,
+                "needs": 3,
+                "motivation": 2,
+                "resources": 1
+              },
               "feedback": "Seeking information before committing is a mature way to manage social uncertainty and gives Elias a script for talking to the art teacher himself.",
               "next": "n4"
             },
@@ -502,7 +756,12 @@
               "quality": "mixed",
               "score": 1,
               "method": "Well-meant protective avoidance",
-              "effects": { "trust": 1, "needs": -1, "motivation": -2, "resources": -1 },
+              "effects": {
+                "trust": 1,
+                "needs": -1,
+                "motivation": -2,
+                "resources": -1
+              },
               "feedback": "The intention is kind, but encouraging him to keep drawing private protects him from the very opportunity that could answer his loneliness; avoidance shrinks life rather than keeping it safe.",
               "next": "n4"
             }
@@ -517,8 +776,18 @@
               "quality": "best",
               "score": 4,
               "method": "Pupil-led welfare meeting and consent-based sharing",
-              "effects": { "trust": 7, "needs": 6, "risk": -4, "motivation": 4, "resources": 4, "reputation": 1, "ziki": 4 },
-              "setFlags": ["elias_mum_included"],
+              "effects": {
+                "trust": 7,
+                "needs": 6,
+                "risk": -4,
+                "motivation": 4,
+                "resources": 4,
+                "reputation": 1,
+                "ziki": 4
+              },
+              "setFlags": [
+                "elias_mum_included"
+              ],
               "feedback": "Giving Elias authorship of the meeting and a limited, chosen role for his mother converts a feared tribunal into a demonstration of competence — the strongest antidote to shame.",
               "next": "end"
             },
@@ -527,8 +796,16 @@
               "quality": "good",
               "score": 3,
               "method": "Pacing family involvement through the young person's consent",
-              "effects": { "trust": 5, "needs": 4, "risk": -2, "motivation": 3, "resources": 2 },
-              "setFlags": ["elias_mum_included"],
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "risk": -2,
+                "motivation": 3,
+                "resources": 2
+              },
+              "setFlags": [
+                "elias_mum_included"
+              ],
               "feedback": "A partial, negotiated role for his mother respects Elias's ambivalence and lets him reframe her worry by showing her his effort himself.",
               "next": "end"
             },
@@ -537,7 +814,12 @@
               "quality": "good",
               "score": 3,
               "method": "Explicit information-sharing agreement",
-              "effects": { "trust": 5, "needs": 4, "risk": -2, "motivation": 2 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "risk": -2,
+                "motivation": 2
+              },
               "feedback": "Making the boundaries of sharing concrete and revisable hands Elias real control and protects the counselling relationship when adults are involved.",
               "next": "end"
             },
@@ -546,7 +828,11 @@
               "quality": "good",
               "score": 3,
               "method": "Choice and pacing in self-disclosure",
-              "effects": { "trust": 4, "needs": 3, "motivation": 2 },
+              "effects": {
+                "trust": 4,
+                "needs": 3,
+                "motivation": 2
+              },
               "feedback": "Offering a middle path between silence and full exposure lets Elias practise selective honesty without feeling stripped bare.",
               "next": "end"
             },
@@ -555,8 +841,17 @@
               "quality": "good",
               "score": 3,
               "method": "Reaffirming confidentiality limits and joint decision-making",
-              "effects": { "trust": 5, "needs": 4, "risk": -2, "motivation": 2 },
-              "when": { "flagsAny": ["elias_contracted"] },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "risk": -2,
+                "motivation": 2
+              },
+              "when": {
+                "flagsAny": [
+                  "elias_contracted"
+                ]
+              },
               "feedback": "Repeating the confidentiality agreement from your first meeting as a practical tool, not just a rule, shows Elias that your promises hold when things get real.",
               "next": "end"
             }
@@ -577,29 +872,60 @@
         "method": "Solution-focused exception finding; psychoeducation about avoidance; low-threshold study planning; graded exposure to a belonging opportunity; consent-based planning for family and school involvement",
         "whatWentWell": "You credited both the attended mornings and the missed one, explained the freeze as an understandable avoidance loop rather than a flaw, shrank maths practice to a size Elias could start, and turned the mural invitation into a single, bounded first session with an exit and a friendly adult.",
         "alternatives": "Answering two out of three with 'we need to aim higher' or prescribing an hour of nightly maths uses shame and pressure, which feed the very avoidance that keeps Elias at home. Advising him to keep drawing private, or letting a meeting be arranged around him instead of with him, protects adults' comfort at the cost of his belonging and agency.",
-        "theory": "Avoidance is negatively reinforced: not going to school or opening the maths book reliably reduces distress in the short term, which makes the avoided situation feel even more threatening next time. Graded exposure and small, predictable steps interrupt this cycle, while 'both counted' framing counters all-or-nothing thinking. Belonging to a group where his competence is visible (the art club) addresses the social driver of the absence. In school counselling, the kuraattori works with the pupil's consent: information is shared with teachers and parents in the way that is agreed with the pupil, unless safety requires otherwise."
+        "theory": "Avoidance is negatively reinforced: not going to school or opening the maths book reliably reduces distress in the short term, which makes the avoided situation feel even more threatening next time. Graded exposure and small, predictable steps interrupt this cycle, while 'both counted' framing counters all-or-nothing thinking. Belonging to a group where his competence is visible (the art club) addresses the social driver of the absence. In school counselling, the school counsellor works with the pupil's consent: information is shared with teachers and parents in the way that is agreed with the pupil, unless safety requires otherwise."
       },
       "documentation": {
         "bio": {
-          "observations": ["bio_obs_sleep_disturbance"],
-          "needs": ["bio_need_sleep_routine"],
+          "observations": [
+            "bio_obs_sleep_disturbance"
+          ],
+          "needs": [
+            "bio_need_sleep_routine"
+          ],
           "protective": [],
-          "risks": ["bio_risk_sleep_problems"],
-          "planned": ["bio_plan_sleep_hygiene"]
+          "risks": [
+            "bio_risk_sleep_problems"
+          ],
+          "planned": [
+            "bio_plan_sleep_hygiene"
+          ]
         },
         "psych": {
-          "observations": ["psy_obs_anxiety_worry"],
-          "needs": ["psy_need_coping_skills", "psy_need_empowerment"],
-          "protective": ["psy_pro_motivation"],
+          "observations": [
+            "psy_obs_anxiety_worry"
+          ],
+          "needs": [
+            "psy_need_coping_skills",
+            "psy_need_empowerment"
+          ],
+          "protective": [
+            "psy_pro_motivation"
+          ],
           "risks": [],
-          "planned": ["psy_plan_psychoeducation"]
+          "planned": [
+            "psy_plan_psychoeducation"
+          ]
         },
         "social": {
-          "observations": ["soc_obs_school_attendance", "soc_obs_social_isolation"],
-          "needs": ["soc_need_school_support", "soc_need_community_belonging"],
-          "protective": ["soc_pro_school_engagement"],
-          "risks": ["soc_risk_school_dropout", "soc_risk_loneliness"],
-          "planned": ["soc_plan_community_referral", "soc_plan_school_meeting"]
+          "observations": [
+            "soc_obs_school_attendance",
+            "soc_obs_social_isolation"
+          ],
+          "needs": [
+            "soc_need_school_support",
+            "soc_need_community_belonging"
+          ],
+          "protective": [
+            "soc_pro_school_engagement"
+          ],
+          "risks": [
+            "soc_risk_school_dropout",
+            "soc_risk_loneliness"
+          ],
+          "planned": [
+            "soc_plan_community_referral",
+            "soc_plan_school_meeting"
+          ]
         },
         "feedback": "This session stays with observations of sleep disturbance, anxiety and worry, but adds coping-skills and empowerment needs, motivation as a growing protective factor, and psychoeducation and sleep-hygiene plans — reflecting the explanation of the avoidance loop and the agreed steady bedtime. Socially, attendance and isolation remain the key observations, the art teacher's invitation is documented as school engagement, and the mural referral and the planned pupil welfare meeting are the concrete support measures."
       }
@@ -609,10 +935,17 @@
       "visit": 3,
       "title": "Third meeting: A chair that's his",
       "kind": "return",
-      "durationMin": 60,
+      "durationMin": 30,
       "summary": "A pupil welfare meeting with Elias, his mother Satu and his form teacher: Elias presents his own plan, the adults commit to dignified support, and the network agrees how to review it.",
       "requestMessage": "Hi. Mum says she'll come to the meeting if I still want her to. I do. I want to show the plan myself first, so can you make sure people let me finish? — Elias",
-      "requires": { "session": "s2", "flagsAll": [], "flagsAny": [], "notFlags": [], "minTrust": null, "maxTrust": null },
+      "requires": {
+        "session": "s2",
+        "flagsAll": [],
+        "flagsAny": [],
+        "notFlags": [],
+        "minTrust": null,
+        "maxTrust": null
+      },
       "start": "n1",
       "startVariants": [],
       "nodes": {
@@ -621,23 +954,57 @@
           "text": "Room 2 smells of coffee. Elias sits by himself between his mother Satu and his form teacher. He keeps glancing at the door.",
           "textVariants": [
             {
-              "when": { "flagsAll": ["elias_mum_included", "elias_study_rhythm", "elias_art_tried"] },
+              "when": {
+                "flagsAll": [
+                  "elias_mum_included",
+                  "elias_study_rhythm",
+                  "elias_art_tried"
+                ]
+              },
               "text": "Room 2 smells of coffee. Elias sits between his mother Satu and his form teacher, the mural sketch rolled under his arm. He has brought his own plan on a folded sheet of paper — the panel, the maths lunchtime, the steady bedtime — and asks if he can start."
             },
             {
-              "when": { "flagsAll": ["elias_mum_included", "elias_art_tried"], "notFlags": ["elias_study_rhythm"] },
+              "when": {
+                "flagsAll": [
+                  "elias_mum_included",
+                  "elias_art_tried"
+                ],
+                "notFlags": [
+                  "elias_study_rhythm"
+                ]
+              },
               "text": "Room 2 smells of coffee. Elias sits between his mother Satu and his form teacher, the mural sketch rolled under his arm — he has a panel to show. He looks nervous, but nods when you ask whether he wants to start."
             },
             {
-              "when": { "flagsAll": ["elias_mum_included", "elias_study_rhythm"], "notFlags": ["elias_art_tried"] },
+              "when": {
+                "flagsAll": [
+                  "elias_mum_included",
+                  "elias_study_rhythm"
+                ],
+                "notFlags": [
+                  "elias_art_tried"
+                ]
+              },
               "text": "Room 2 smells of coffee. Elias sits between his mother Satu and his form teacher with a card of notes about maths and mornings. He is less sure about the mural, but he says he'd like to speak first."
             },
             {
-              "when": { "flagsAll": ["elias_mum_included"], "notFlags": ["elias_study_rhythm", "elias_art_tried"] },
+              "when": {
+                "flagsAll": [
+                  "elias_mum_included"
+                ],
+                "notFlags": [
+                  "elias_study_rhythm",
+                  "elias_art_tried"
+                ]
+              },
               "text": "Room 2 smells of coffee. Elias sits between his mother Satu and his form teacher. He has written a few notes on a card and keeps turning it over. His mother looks as nervous as he does."
             },
             {
-              "when": { "notFlags": ["elias_mum_included"] },
+              "when": {
+                "notFlags": [
+                  "elias_mum_included"
+                ]
+              },
               "text": "Room 2 smells of coffee. Elias sits between his mother Satu and his form teacher, shoulders hunched. 'So this is the meeting where everyone talks about me?' he mutters."
             }
           ],
@@ -647,7 +1014,15 @@
               "quality": "best",
               "score": 4,
               "method": "Pupil-led opening",
-              "effects": { "trust": 6, "needs": 5, "risk": -3, "motivation": 4, "resources": 3, "reputation": 1, "ziki": 3 },
+              "effects": {
+                "trust": 6,
+                "needs": 5,
+                "risk": -3,
+                "motivation": 4,
+                "resources": 3,
+                "reputation": 1,
+                "ziki": 3
+              },
               "feedback": "Handing the opening to Elias in front of the adults who worry about him makes his competence visible and sets a pattern where he is the author of his plan, not its object.",
               "next": "n2"
             },
@@ -656,7 +1031,12 @@
               "quality": "good",
               "score": 3,
               "method": "Transparent meeting contracting",
-              "effects": { "trust": 5, "needs": 4, "motivation": 2, "resources": 2 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 2,
+                "resources": 2
+              },
               "feedback": "A clear, fair structure lowers Elias's fear of being outnumbered and gives the adults a shared rule that keeps the meeting from drifting into case-talk.",
               "next": "n2"
             },
@@ -665,7 +1045,12 @@
               "quality": "poor",
               "score": -1,
               "method": "Adult-first case discussion",
-              "effects": { "trust": -3, "needs": -2, "risk": 1, "motivation": -2 },
+              "effects": {
+                "trust": -3,
+                "needs": -2,
+                "risk": 1,
+                "motivation": -2
+              },
               "feedback": "Opening with the adults' observations turns Elias straight into the object of discussion — precisely the tribunal he feared — and makes it harder for him to claim the plan as his own.",
               "next": "n2"
             },
@@ -674,7 +1059,11 @@
               "quality": "good",
               "score": 3,
               "method": "Voice and perspective-taking question",
-              "effects": { "trust": 5, "needs": 4, "motivation": 3 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 3
+              },
               "feedback": "The question invites Elias to share what only he knows — the effort behind the numbers, the freeze in maths — and frames the adults as an audience who can learn from him.",
               "next": "n2"
             },
@@ -683,7 +1072,12 @@
               "quality": "good",
               "score": 3,
               "method": "Engaging the parent as a partner",
-              "effects": { "trust": 4, "needs": 3, "motivation": 2, "resources": 2 },
+              "effects": {
+                "trust": 4,
+                "needs": 3,
+                "motivation": 2,
+                "resources": 2
+              },
               "feedback": "Recognising Satu's effort invites her in as a partner rather than a defendant, and asking for her hopes aligns her with Elias's plan instead of her fears.",
               "next": "n2"
             }
@@ -698,8 +1092,18 @@
               "quality": "best",
               "score": 4,
               "method": "Negotiating a pupil-owned, dignity-preserving attendance agreement",
-              "effects": { "trust": 6, "needs": 6, "risk": -5, "motivation": 4, "resources": 5, "reputation": 2, "ziki": 4 },
-              "setFlags": ["elias_teacher_support"],
+              "effects": {
+                "trust": 6,
+                "needs": 6,
+                "risk": -5,
+                "motivation": 4,
+                "resources": 5,
+                "reputation": 2,
+                "ziki": 4
+              },
+              "setFlags": [
+                "elias_teacher_support"
+              ],
               "feedback": "The teacher's practical, low-shaming offers are linked to a pupil-negotiated target and transparent recording, giving Elias predictability with dignity — and committing the school to concrete support.",
               "next": "n3"
             },
@@ -708,7 +1112,12 @@
               "quality": "good",
               "score": 3,
               "method": "Linking teacher support to the pupil's own comfort",
-              "effects": { "trust": 5, "needs": 4, "motivation": 3, "resources": 3 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 3,
+                "resources": 3
+              },
               "feedback": "Checking how the offer lands with Elias, including the harder question of missed mornings, keeps the teacher's support from feeling like surveillance.",
               "next": "n3"
             },
@@ -717,7 +1126,11 @@
               "quality": "good",
               "score": 3,
               "method": "Checking the meaning of support before agreeing",
-              "effects": { "trust": 5, "needs": 4, "motivation": 3 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 3
+              },
               "feedback": "Support only helps if the young person experiences it as support; exploring alternatives protects Elias from agreeing to something that would feel exposing.",
               "next": "n3"
             },
@@ -726,7 +1139,12 @@
               "quality": "good",
               "score": 3,
               "method": "Strengths-focused review and transparency about records",
-              "effects": { "trust": 4, "needs": 3, "motivation": 2, "resources": 2 },
+              "effects": {
+                "trust": 4,
+                "needs": 3,
+                "motivation": 2,
+                "resources": 2
+              },
               "feedback": "Starting with progress noticed and giving Elias a say over the record's wording balances formal recording duties with his right to be described fairly.",
               "next": "n3"
             },
@@ -735,7 +1153,12 @@
               "quality": "mixed",
               "score": 1,
               "method": "Risk-averse caution",
-              "effects": { "trust": -2, "needs": -1, "motivation": -2, "resources": -1 },
+              "effects": {
+                "trust": -2,
+                "needs": -1,
+                "motivation": -2,
+                "resources": -1
+              },
               "feedback": "Procedural caution is understandable, but pulling back flexibility when Elias is finally in the room risks turning support into a condition he has to earn by managing the very difficulty he needs help with.",
               "next": "n3"
             }
@@ -746,7 +1169,11 @@
           "text": "Mornings are the worst. I get home at seven, make breakfast, and then I'm so tired I just want him out of the door. But when he doesn't go, I shout, and then I feel terrible. I don't know whether I should push or back off.",
           "textVariants": [
             {
-              "when": { "flagsAll": ["elias_morning_map"] },
+              "when": {
+                "flagsAll": [
+                  "elias_morning_map"
+                ]
+              },
               "text": "Mornings are the worst. Elias told me some of what he's carrying — the maths, my night shifts — and I thought, why didn't he say? Then I remembered how little I've been home. I get in at seven, and I'm so tired I just want him out of the door. When he doesn't go, I shout, and then I feel terrible."
             }
           ],
@@ -756,8 +1183,16 @@
               "quality": "best",
               "score": 4,
               "method": "Psychoeducation about coercion traps and building a two-home morning safety net",
-              "effects": { "trust": 6, "needs": 6, "risk": -5, "motivation": 4, "resources": 5 },
-              "setFlags": ["elias_family_backup"],
+              "effects": {
+                "trust": 6,
+                "needs": 6,
+                "risk": -5,
+                "motivation": 4,
+                "resources": 5
+              },
+              "setFlags": [
+                "elias_family_backup"
+              ],
               "feedback": "Naming the push–back-off trap without blaming Satu, then replacing it with a predictable morning routine and a second adult who can help, reduces the conflict and shares the load.",
               "next": "n4"
             },
@@ -766,7 +1201,11 @@
               "quality": "good",
               "score": 3,
               "method": "Direct question to the adolescent about his own needs",
-              "effects": { "trust": 5, "needs": 4, "motivation": 3 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 3
+              },
               "feedback": "Asking Elias directly, in his mother's presence, gives her a window into his experience and keeps him the author of his own morning routine.",
               "next": "n4"
             },
@@ -775,7 +1214,12 @@
               "quality": "good",
               "score": 3,
               "method": "Involving the other parent in a young-person-approved way",
-              "effects": { "trust": 4, "needs": 4, "motivation": 2, "resources": 3 },
+              "effects": {
+                "trust": 4,
+                "needs": 4,
+                "motivation": 2,
+                "resources": 3
+              },
               "feedback": "Offering the father's involvement as a question rather than a duty lets Elias decide whether it feels supportive, and reduces the load on his mother.",
               "next": "n4"
             },
@@ -784,7 +1228,12 @@
               "quality": "good",
               "score": 3,
               "method": "Offering the parent their own support without pathologising",
-              "effects": { "trust": 5, "needs": 4, "motivation": 2, "resources": 4 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 2,
+                "resources": 4
+              },
               "feedback": "A parent who has support is a parent with more patience; a concrete, non-stigmatising offer respects Satu's own needs as part of Elias's support network.",
               "next": "n4"
             },
@@ -793,8 +1242,16 @@
               "quality": "good",
               "score": 3,
               "method": "Making progress visible to the network",
-              "effects": { "trust": 4, "needs": 3, "motivation": 3 },
-              "when": { "flagsAny": ["elias_both_counted"] },
+              "effects": {
+                "trust": 4,
+                "needs": 3,
+                "motivation": 3
+              },
+              "when": {
+                "flagsAny": [
+                  "elias_both_counted"
+                ]
+              },
               "feedback": "Inviting Elias to share his own way of counting progress helps his mother and teacher see setbacks as part of change, not as proof of failure.",
               "next": "n4"
             }
@@ -809,8 +1266,18 @@
               "quality": "best",
               "score": 4,
               "method": "Pupil-led plan documentation and mutual commitments",
-              "effects": { "trust": 7, "needs": 6, "risk": -5, "motivation": 4, "resources": 5, "reputation": 2, "ziki": 4 },
-              "setFlags": ["elias_network_review"],
+              "effects": {
+                "trust": 7,
+                "needs": 6,
+                "risk": -5,
+                "motivation": 4,
+                "resources": 5,
+                "reputation": 2,
+                "ziki": 4
+              },
+              "setFlags": [
+                "elias_network_review"
+              ],
               "feedback": "Recording his plan in his own words, with reciprocal adult commitments and a review date, turns a personal goal into a shared, accountable network plan — and answers his wish to be treated as capable.",
               "next": "end"
             },
@@ -819,8 +1286,16 @@
               "quality": "good",
               "score": 3,
               "method": "Relapse-proofing the plan with early help-seeking",
-              "effects": { "trust": 5, "needs": 5, "risk": -4, "motivation": 3, "resources": 3 },
-              "setFlags": ["elias_network_review"],
+              "effects": {
+                "trust": 5,
+                "needs": 5,
+                "risk": -4,
+                "motivation": 3,
+                "resources": 3
+              },
+              "setFlags": [
+                "elias_network_review"
+              ],
               "feedback": "A pre-agreed way to signal a hard morning makes it easier for Elias to ask for help early instead of disappearing, and gives the network a calm response.",
               "next": "end"
             },
@@ -829,7 +1304,11 @@
               "quality": "good",
               "score": 3,
               "method": "Final consent check and empowerment",
-              "effects": { "trust": 5, "needs": 4, "motivation": 2 },
+              "effects": {
+                "trust": 5,
+                "needs": 4,
+                "motivation": 2
+              },
               "feedback": "A last explicit check that the plan still belongs to Elias guards against the drift into adult-owned goals that so often dooms attendance agreements.",
               "next": "end"
             },
@@ -838,7 +1317,13 @@
               "quality": "harmful",
               "score": -3,
               "method": "Overriding the young person and re-imposing conditions",
-              "effects": { "trust": -8, "needs": -4, "risk": 5, "motivation": -4, "reputation": -1 },
+              "effects": {
+                "trust": -8,
+                "needs": -4,
+                "risk": 5,
+                "motivation": -4,
+                "reputation": -1
+              },
               "feedback": "Replacing his realistic, self-chosen plan with a higher adult quota and making the art panel conditional dismantles his agency in front of his mother and teacher, and sets him up to fail the first week.",
               "next": "end"
             },
@@ -847,7 +1332,11 @@
               "quality": "good",
               "score": 3,
               "method": "Closing family round",
-              "effects": { "trust": 4, "needs": 3, "motivation": 2 },
+              "effects": {
+                "trust": 4,
+                "needs": 3,
+                "motivation": 2
+              },
               "feedback": "A closing word from his mother gives the meeting a relational ending and a chance for Satu to express pride rather than worry, which Elias can carry into the week.",
               "next": "end"
             }
@@ -872,25 +1361,55 @@
       },
       "documentation": {
         "bio": {
-          "observations": ["bio_obs_sleep_disturbance"],
-          "needs": ["bio_need_sleep_routine"],
+          "observations": [
+            "bio_obs_sleep_disturbance"
+          ],
+          "needs": [
+            "bio_need_sleep_routine"
+          ],
           "protective": [],
-          "risks": ["bio_risk_sleep_problems"],
-          "planned": ["bio_plan_sleep_hygiene"]
+          "risks": [
+            "bio_risk_sleep_problems"
+          ],
+          "planned": [
+            "bio_plan_sleep_hygiene"
+          ]
         },
         "psych": {
-          "observations": ["psy_obs_anxiety_worry"],
-          "needs": ["psy_need_empowerment"],
-          "protective": ["psy_pro_hope", "psy_pro_motivation"],
+          "observations": [
+            "psy_obs_anxiety_worry"
+          ],
+          "needs": [
+            "psy_need_empowerment"
+          ],
+          "protective": [
+            "psy_pro_hope",
+            "psy_pro_motivation"
+          ],
           "risks": [],
-          "planned": ["psy_plan_empowerment_plan"]
+          "planned": [
+            "psy_plan_empowerment_plan"
+          ]
         },
         "social": {
-          "observations": ["soc_obs_school_attendance", "soc_obs_support_network"],
-          "needs": ["soc_need_service_coordination"],
-          "protective": ["soc_pro_family_support", "soc_pro_school_engagement"],
-          "risks": ["soc_risk_school_dropout"],
-          "planned": ["soc_plan_school_meeting", "soc_plan_followup"]
+          "observations": [
+            "soc_obs_school_attendance",
+            "soc_obs_support_network"
+          ],
+          "needs": [
+            "soc_need_service_coordination"
+          ],
+          "protective": [
+            "soc_pro_family_support",
+            "soc_pro_school_engagement"
+          ],
+          "risks": [
+            "soc_risk_school_dropout"
+          ],
+          "planned": [
+            "soc_plan_school_meeting",
+            "soc_plan_followup"
+          ]
         },
         "feedback": "The biological thread continues — sleep disturbance, the sleep-routine need, sleep-problem risk and a sleep-hygiene plan — because bedtime stability is part of Elias's own plan. Psychologically, worry remains an observation, but empowerment becomes the key need and hope and motivation are now clear protective factors, with a strengths-based action plan recorded. Socially, the meeting itself is the evidence for a supportive network, family support and school engagement, with service coordination and the school meeting and review as the plan."
       }

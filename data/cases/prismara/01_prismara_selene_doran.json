@@ -78,7 +78,7 @@
       "visit": 1,
       "title": "First meeting: The colours we borrow",
       "kind": "initial",
-      "durationMin": 60,
+      "durationMin": 30,
       "summary": "Selene and Doran arrive after a painful livecast at the Lantern Festival. We name the mirroring pattern and test an anchor-colour idea.",
       "requestMessage": "Hello, spacellor. Our friends say we are the couple who talk in colour, but lately we fight in it too. At the festival stream I went grey and Doran went gold, and somehow neither of us was there. Can we come and talk before we cancel the whole channel - and us? - Selene and Doran",
       "requires": {
@@ -417,7 +417,7 @@
       "visit": 2,
       "title": "Second meeting: The mirror and the mask",
       "kind": "return",
-      "durationMin": 60,
+      "durationMin": 30,
       "summary": "The camera light comes on and Selene matches the chat instead of Doran. We explore the pull of the audience, Doran's fear of disappearing, and negotiate a plain evening.",
       "requestMessage": "We did the check-in like you suggested - and then we went live again, and it all fell apart in a new way. Doran says I am jealous; I say he is married to the lanterns. Please book us back in. - Selene",
       "requires": {
@@ -776,7 +776,7 @@
       "visit": 3,
       "title": "Third meeting: Colours of our own",
       "kind": "return",
-      "durationMin": 60,
+      "durationMin": 30,
       "summary": "A first plain evening reveals an unfamiliar, self-owned colour. The couple looks at what made it possible and builds a plan that can survive the algorithm.",
       "requestMessage": "We actually did it - one plain evening, no camera, phones in a drawer. I turned a colour I haven't seen in years and Doran cried a little. Now we are scared it will slip. Can we come back and make it last? - Doran",
       "requires": {

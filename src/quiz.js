@@ -4,6 +4,7 @@ import { sfx } from './audio.js';
 import { esc } from './art.js';
 import { runBorzoi } from './borzoi.js';
 import { toast } from './ui.js';
+import { t } from './i18n.js';
 
 function shuffle(arr) {
   const a = [...arr];
@@ -53,40 +54,40 @@ export function renderQuizApp(container, ctx, { guest = false, onChange = null }
       <div class="quiz-app">
         <header class="quiz-hero">
           <div>
-            <span class="eyebrow">Concord of Care · Academy</span>
-            <h2>Social work theory, one good question at a time</h2>
-            <p>Review the ideas behind your casework: the biopsychosocial model, prevention, client-centred work, empowerment, ethics, crisis support, methods, service systems, recording and key vocabulary. Every answer comes with an explanation.</p>
+            <span class="eyebrow">${t('Concord of Care · Academy')}</span>
+            <h2>${t('Social work theory, one good question at a time')}</h2>
+            <p>${t('Review the ideas behind your casework: the biopsychosocial model, prevention, client-centred work, empowerment, ethics, crisis support, methods, service systems, recording and key vocabulary. Every answer comes with an explanation.')}</p>
           </div>
           <div class="quiz-trophy">
-            <span class="eyebrow">Best streak</span>
+            <span class="eyebrow">${t('Best streak')}</span>
             <strong>${s.bestStreak}</strong>
-            <span>${s.mastered} / ${s.total} questions mastered</span>
+            <span>${t('{mastered} / {total} questions mastered', { mastered: s.mastered, total: s.total })}</span>
           </div>
         </header>
-        ${guest ? `<div class="notice notice-soft">Practice mode: ziki earned here is just for fun and is not saved to a commission. Continue a save or open the Academy on your smart device to keep rewards.</div>` : ''}
+        ${guest ? `<div class="notice notice-soft">${t('Practice mode: ziki earned here is just for fun and is not saved to a commission. Continue a save or open the Academy on your smart device to keep rewards.')}</div>` : ''}
         <div class="quiz-stat-row">
-          <div class="stat-card"><span>Ziki earned in quiz</span><strong>${s.zikiEarned}</strong></div>
-          <div class="stat-card"><span>Current streak</span><strong>${s.streak} 🔥</strong></div>
-          <div class="stat-card"><span>Correct answers</span><strong>${s.totalCorrect} / ${s.totalAnswered}</strong></div>
+          <div class="stat-card"><span>${t('Ziki earned in quiz')}</span><strong>${s.zikiEarned}</strong></div>
+          <div class="stat-card"><span>${t('Current streak')}</span><strong>${s.streak} 🔥</strong></div>
+          <div class="stat-card"><span>${t('Correct answers')}</span><strong>${s.totalCorrect} / ${s.totalAnswered}</strong></div>
         </div>
         <div class="quiz-setup card">
           <div class="quiz-setup-row">
             <label class="field">
-              <span>Choose a topic</span>
+              <span>${t('Choose a topic')}</span>
               <select id="quiz-category">
-                <option value="all">Mixed — all topics (${questions.length} questions)</option>
+                <option value="all">${t('Mixed — all topics ({n} questions)', { n: questions.length })}</option>
                 ${categories.map((c) => `<option value="${esc(c)}">${esc(c)} (${countByCat[c] || 0})</option>`).join('')}
               </select>
             </label>
             <div class="quiz-start-buttons">
-              <button class="btn btn-primary btn-big" id="quiz-start-10">Start 10-question round</button>
-              <button class="btn btn-ghost" id="quiz-start-5">Quick 5</button>
+              <button class="btn btn-primary btn-big" id="quiz-start-10">${t('Start 10-question round')}</button>
+              <button class="btn btn-ghost" id="quiz-start-5">${t('Quick 5')}</button>
             </div>
           </div>
-          <p class="quiz-reward-note"><strong>Rewards:</strong> +5 ziki for the first correct answer to a question, +1 when you repeat a question you have already mastered; every 3 correct answers in a row adds a +1–5 streak bonus. Wrong answers and the borzoi give 0 ziki and reset your streak.</p>
+          <p class="quiz-reward-note"><strong>${t('Rewards:')}</strong> ${t('+5 ziki for the first correct answer to a question, +1 when you repeat a question you have already mastered; every 3 correct answers in a row adds a +1–5 streak bonus. Wrong answers and the borzoi give 0 ziki and reset your streak.')}</p>
         </div>
         <div class="quiz-topics">
-          ${categories.map((c) => `<button class="topic-chip" data-topic="${esc(c)}"><strong>${esc(c)}</strong><span>${countByCat[c] || 0} questions</span></button>`).join('')}
+          ${categories.map((c) => `<button class="topic-chip" data-topic="${esc(c)}"><strong>${esc(c)}</strong><span>${t('{n} questions', { n: countByCat[c] || 0 })}</span></button>`).join('')}
         </div>
       </div>`;
 
@@ -109,7 +110,7 @@ export function renderQuizApp(container, ctx, { guest = false, onChange = null }
   function startRound(count, category) {
     const pool = questions.filter((q) => category === 'all' || q.category === category);
     if (!pool.length) {
-      toast('No questions found in that topic yet.', { type: 'warn' });
+      toast(t('No questions found in that topic yet.'), { type: 'warn' });
       renderHome();
       return;
     }
@@ -120,7 +121,7 @@ export function renderQuizApp(container, ctx, { guest = false, onChange = null }
     const ordered = [...shuffle(unseen), ...shuffle(rest)].slice(0, count);
     round = {
       category,
-      categoryLabel: category === 'all' ? 'Mixed topics' : category,
+      categoryLabel: category === 'all' ? t('Mixed topics') : category,
       count: ordered.length,
       ids: ordered.map((q) => q.id),
       index: 0,
@@ -151,18 +152,18 @@ export function renderQuizApp(container, ctx, { guest = false, onChange = null }
     container.innerHTML = `
       <div class="quiz-app quiz-playing">
         <div class="quiz-topbar">
-          <button class="btn btn-ghost btn-small" id="quiz-quit">← Leave round</button>
-          <div class="quiz-progress-wrap"><div class="quiz-progress"><span style="width:${progress}%"></span></div><small>Question ${round.index + 1} of ${round.count} · ${esc(round.categoryLabel)}</small></div>
-          <div class="quiz-streak" title="Current streak"><span class="streak-flames">${streakFlames(s.streak || 0)}</span><strong>${s.streak || 0}</strong><small>streak</small></div>
+          <button class="btn btn-ghost btn-small" id="quiz-quit">${t('← Leave round')}</button>
+          <div class="quiz-progress-wrap"><div class="quiz-progress"><span style="width:${progress}%"></span></div><small>${t('Question {i} of {n} · {category}', { i: round.index + 1, n: round.count, category: esc(round.categoryLabel) })}</small></div>
+          <div class="quiz-streak" title="${t('Current streak')}"><span class="streak-flames">${streakFlames(s.streak || 0)}</span><strong>${s.streak || 0}</strong><small>${t('streak')}</small></div>
         </div>
         <article class="quiz-card card">
           <div class="quiz-meta">
             <span class="pill">${esc(q.category)}</span>
             <span class="pill pill-soft">${esc(q.difficulty || 'core')}</span>
-            ${entry && entry.correct ? '<span class="pill pill-ok">Previously mastered</span>' : ''}
+            ${entry && entry.correct ? `<span class="pill pill-ok">${t('Previously mastered')}</span>` : ''}
           </div>
           <h3 class="quiz-question">${esc(q.question)}</h3>
-          <div class="quiz-options" role="group" aria-label="Answer options">
+          <div class="quiz-options" role="group" aria-label="${t('Answer options')}">
             ${q.options.map((opt, i) => {
               let cls = '';
               if (ans) {
@@ -172,17 +173,17 @@ export function renderQuizApp(container, ctx, { guest = false, onChange = null }
               return `<button class="quiz-option ${cls}" data-option="${i}" ${ans ? 'disabled' : ''}><span class="quiz-letter">${LETTERS[i]}</span><span>${esc(opt)}</span></button>`;
             }).join('')}
           </div>
-          ${!ans ? `<div class="quiz-help-row"><button class="btn btn-borzoi btn-small" id="quiz-borzoi"><span class="borzoi-mini">🐕</span> Let me do this for you</button><span class="quiz-help-note">The borzoi picks the right answer, gives 0 ziki and resets your streak.</span></div>` : ''}
+          ${!ans ? `<div class="quiz-help-row"><button class="btn btn-borzoi btn-small" id="quiz-borzoi"><span class="borzoi-mini">🐕</span> ${t('Let me do this for you')}</button><span class="quiz-help-note">${t('The borzoi picks the right answer, gives 0 ziki and resets your streak.')}</span></div>` : ''}
           ${ans ? `
             <div class="quiz-result ${ans.correct ? 'result-correct' : 'result-wrong'}" role="status" aria-live="polite">
               <div class="quiz-result-head">
-                <strong>${ans.auto ? 'The borzoi answered for you.' : ans.correct ? 'Correct!' : 'Not quite.'}</strong>
-                <span class="ziki-pill">+${ans.ziki} ziki</span>
+                <strong>${ans.auto ? t('The borzoi answered for you.') : ans.correct ? t('Correct!') : t('Not quite.')}</strong>
+                <span class="ziki-pill">${t('+{n} ziki', { n: ans.ziki })}</span>
               </div>
-              ${ans.auto ? `<p class="quiz-auto-note">Correct answer: <strong>${LETTERS[q.answer]}. ${esc(q.options[q.answer])}</strong> No ziki and the streak resets — that is the borzoi deal.</p>` : ''}
-              <p class="quiz-explanation"><strong>Why:</strong> ${esc(q.explanation)}</p>
+              ${ans.auto ? `<p class="quiz-auto-note">${t('Correct answer:')} <strong>${LETTERS[q.answer]}. ${esc(q.options[q.answer])}</strong> ${t('No ziki and the streak resets — that is the borzoi deal.')}</p>` : ''}
+              <p class="quiz-explanation"><strong>${t('Why:')}</strong> ${esc(q.explanation)}</p>
               <div class="quiz-next-row">
-                <button class="btn btn-primary" id="quiz-next">${round.index + 1 < round.count ? 'Next question →' : 'See round results →'}</button>
+                <button class="btn btn-primary" id="quiz-next">${round.index + 1 < round.count ? t('Next question →') : t('See round results →')}</button>
               </div>
             </div>` : ''}
         </article>
@@ -263,17 +264,19 @@ export function renderQuizApp(container, ctx, { guest = false, onChange = null }
     container.innerHTML = `
       <div class="quiz-app quiz-summary">
         <div class="quiz-summary-card card">
-          <span class="eyebrow">Round complete · ${esc(round.categoryLabel)}</span>
-          <h2>${allCorrect ? 'A perfect round!' : pct >= 70 ? 'Strong work, spacellor.' : pct >= 40 ? 'Good practice — keep going.' : 'Every explanation is a step forward.'}</h2>
+          <span class="eyebrow">${t('Round complete · {category}', { category: esc(round.categoryLabel) })}</span>
+          <h2>${allCorrect ? t('A perfect round!') : pct >= 70 ? t('Strong work, spacellor.') : pct >= 40 ? t('Good practice — keep going.') : t('Every explanation is a step forward.')}</h2>
           <div class="summary-rings">
-            <div class="summary-ring"><strong>${round.correctCount}/${total}</strong><span>correct</span></div>
-            <div class="summary-ring"><strong>+${round.zikiEarned}</strong><span>ziki earned</span></div>
-            <div class="summary-ring"><strong>${s.bestStreak}</strong><span>best streak</span></div>
+            <div class="summary-ring"><strong>${round.correctCount}/${total}</strong><span>${t('correct')}</span></div>
+            <div class="summary-ring"><strong>+${round.zikiEarned}</strong><span>${t('ziki earned')}</span></div>
+            <div class="summary-ring"><strong>${s.bestStreak}</strong><span>${t('best streak')}</span></div>
           </div>
-          ${round.autoCount ? `<p class="quiz-auto-note">The borzoi stepped in ${round.autoCount} time${round.autoCount === 1 ? '' : 's'} — no ziki or streak for those, but he means well.</p>` : ''}
+          ${round.autoCount ? `<p class="quiz-auto-note">${round.autoCount === 1
+            ? t('The borzoi stepped in {n} time — no ziki or streak for those, but he means well.', { n: round.autoCount })
+            : t('The borzoi stepped in {n} times — no ziki or streak for those, but he means well.', { n: round.autoCount })}</p>` : ''}
           <div class="quiz-summary-actions">
-            <button class="btn btn-primary" id="quiz-again">Play another round</button>
-            <button class="btn btn-ghost" id="quiz-home">Choose another topic</button>
+            <button class="btn btn-primary" id="quiz-again">${t('Play another round')}</button>
+            <button class="btn btn-ghost" id="quiz-home">${t('Choose another topic')}</button>
           </div>
         </div>
       </div>`;

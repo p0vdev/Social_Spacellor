@@ -79,7 +79,7 @@
       "visit": 1,
       "title": "First meeting: The colour of the story",
       "kind": "initial",
-      "durationMin": 60,
+      "durationMin": 30,
       "summary": "A leaked annex and a smear about her magenta hue have Vex cornered before the third sitting. We hold both hits, separate the leak from the smear, and weigh a quiet next step.",
       "requestMessage": "Spacellor. I am told you are the one person on Prismara who does not want anything from me. Prismawire has leaked our Lantern Corridor annex and dressed it as a sell-out, and the Free Trade Bloc is drafting a walkout statement. Before the third sitting I need an hour of clear thinking, not a rally. The Lantern Room, first hour. - Lysandra Vex",
       "requires": {
@@ -437,7 +437,7 @@
       "visit": 2,
       "title": "Second meeting: Rented magenta",
       "kind": "political",
-      "durationMin": 60,
+      "durationMin": 30,
       "summary": "Prismawire now attacks Vex's hue itself while the Bloc calls the annex a trick. With Kel's polling pressure, Sorel's rebellion and three paths on the table, we design the move that determines the third sitting.",
       "requestMessage": "The annex is all over Prismawire and my chief of staff says the Bloc envoy is drafting a walkout statement. Also, apparently my magenta is 'a rented costume'. I need a clear head and a plan before the third sitting. Meet me in the Lantern Room at noon. - Lysandra Vex",
       "requires": {
@@ -798,7 +798,7 @@
       "visit": 3,
       "title": "Third meeting: All colours, one table",
       "kind": "political",
-      "durationMin": 60,
+      "durationMin": 30,
       "summary": "The decisive hour before the third sitting. Whether a back channel is open or the hardliners are rising, Vex must choose the sentence she carries into the Tariff Table.",
       "requestMessage": "Dawn at the Lantern Room. The inspectors arrive in six hours. If the third sitting collapses, my Cabinet signs the blockade order before midnight. I need one last hour of clear thinking - not another speech. - Lysandra",
       "requires": {

@@ -1,5 +1,7 @@
 // Small DOM helpers, toasts, modals, icons, typing and file utilities.
 
+import { getLang } from './i18n.js';
+
 export function qs(sel, root = document) {
   return root.querySelector(sel);
 }
@@ -235,12 +237,13 @@ export function typeInto(el, text, speed, onDone = null) {
   };
 }
 
-export function humanList(items, conj = 'and') {
+export function humanList(items, conj = null) {
   const arr = items.filter(Boolean);
+  const word = conj || (getLang() === 'fi' ? 'ja' : 'and');
   if (!arr.length) return '';
   if (arr.length === 1) return String(arr[0]);
-  if (arr.length === 2) return `${arr[0]} ${conj} ${arr[1]}`;
-  return `${arr.slice(0, -1).join(', ')}, ${conj} ${arr[arr.length - 1]}`;
+  if (arr.length === 2) return `${arr[0]} ${word} ${arr[1]}`;
+  return `${arr.slice(0, -1).join(', ')} ${word} ${arr[arr.length - 1]}`;
 }
 
 export function titleCase(str) {

@@ -2,7 +2,7 @@
   "version": 1,
   "storageKey": "social_spacellor_save_v1",
   "start": { "day": 1, "hour": 9, "ziki": 80, "reputation": 45, "tension": 30, "planetId": "vainola" },
-  "clock": { "firstHour": 9, "lastHour": 17, "meetingHours": [9, 10, 11, 12, 13, 14, 15, 16], "travelHours": 1, "sessionHours": 1 },
+  "clock": { "firstHour": 9, "lastHour": 17, "meetingHours": [9, 9.5, 10, 10.5, 11, 11.5, 12, 12.5, 13, 13.5, 14, 14.5, 15, 15.5, 16], "travelHours": 1, "sessionHours": 1, "stepHours": 0.5 },
   "scoring": {
     "zikiCaseworkWeight": 0.35,
     "zikiDocumentationWeight": 0.35,

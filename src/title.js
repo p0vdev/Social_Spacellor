@@ -2,6 +2,7 @@
 
 import { createStarfield, renderPlanet, renderShip, renderCreature, esc } from './art.js';
 import { sfx } from './audio.js';
+import { t } from './i18n.js';
 import { DEFAULT_CREATURE, DEFAULT_SHIP, exportSave } from './state.js';
 import { svgIcon, zikiIcon, downloadText, readFileText, toast } from './ui.js';
 
@@ -29,8 +30,13 @@ export function renderTitle(root, ctx) {
   titlePlanets = ['thalassar', 'vainola', 'prismara'].map((id) => planetById.get(id)).filter(Boolean);
 
   const saveSummary = save
-    ? `<span class="continue-meta">${esc(save.player.name)} · ${esc(save.player.speciesName)} · Day ${save.clock.day} · ${save.ziki} ziki${save.war && save.war.active ? ' · ⚠ war' : ''}</span>`
-    : `<span class="continue-meta">No commission on file yet</span>`;
+    ? `<span class="continue-meta">${t('{name} · {species} · Day {day} · {ziki} ziki', {
+        name: esc(save.player.name),
+        species: esc(save.player.speciesName),
+        day: save.clock.day,
+        ziki: save.ziki
+      })}${save.war && save.war.active ? ` · ${t('⚠ war')}` : ''}</span>`
+    : `<span class="continue-meta">${t('No commission on file yet')}</span>`;
 
   root.innerHTML = `
     <div class="title-screen">
@@ -47,40 +53,40 @@ export function renderTitle(root, ctx) {
 
       <main class="title-content">
         <div class="title-brand">
-          <span class="title-eyebrow">Concord of Care · Interstellar Social Services</span>
+          <span class="title-eyebrow">${t('Concord of Care · Interstellar Social Services')}</span>
           <h1 class="title-logo"><span>Social</span><span class="logo-accent">Spacellor</span></h1>
-          <p class="title-tagline">Help aliens with their lives. Write thoughtful records. Try not to start an interplanetary war.</p>
+          <p class="title-tagline">${t('Help aliens with their lives. Write thoughtful records. Try not to start an interplanetary war.')}</p>
         </div>
 
         <div class="title-menu glass-panel">
           ${save ? `
           <button class="btn btn-primary btn-big title-continue" id="title-continue">
-            <span class="btn-two-line"><strong>Continue commission</strong>${saveSummary}</span>
+            <span class="btn-two-line"><strong>${t('Continue commission')}</strong>${saveSummary}</span>
             ${svgIcon('arrow')}
           </button>` : `
-          <div class="title-nosave"><strong>No commission on file yet.</strong><span>Create your spacellor and meet your first clients across six planets.</span></div>`}
-          <button class="btn btn-secondary btn-big" id="title-new">${save ? 'Start a new commission' : 'New commission'} <span class="btn-sub">creature + ship creator</span></button>
+          <div class="title-nosave"><strong>${t('No commission on file yet.')}</strong><span>${t('Create your spacellor and meet your first clients across six planets.')}</span></div>`}
+          <button class="btn btn-secondary btn-big" id="title-new">${save ? t('Start a new commission') : t('New commission')} <span class="btn-sub">${t('creature + ship creator')}</span></button>
           <div class="title-menu-row">
-            <button class="btn btn-ghost" id="title-study">${svgIcon('academy')} Quiz &amp; glossary</button>
-            <button class="btn btn-ghost" id="title-options">${svgIcon('settings')} Options</button>
+            <button class="btn btn-ghost" id="title-study">${svgIcon('academy')} ${t('Quiz & glossary')}</button>
+            <button class="btn btn-ghost" id="title-options">${svgIcon('settings')} ${t('Options')}</button>
           </div>
           <div class="title-menu-row">
-            <button class="btn btn-ghost btn-small" id="title-import">⬆ Import save file</button>
-            ${save ? `<button class="btn btn-ghost btn-small" id="title-export">⬇ Export save</button>` : ''}
+            <button class="btn btn-ghost btn-small" id="title-import">⬆ ${t('Import save file')}</button>
+            ${save ? `<button class="btn btn-ghost btn-small" id="title-export">⬇ ${t('Export save')}</button>` : ''}
             <input type="file" id="title-file" accept="application/json,.json" hidden />
           </div>
-          ${save ? `<div class="title-war-note ${save.war && save.war.active ? '' : 'hidden'}">${svgIcon('warn')} The galaxy is at war. Your caseload continues — and so does hope.</div>` : ''}
+          ${save ? `<div class="title-war-note ${save.war && save.war.active ? '' : 'hidden'}">${svgIcon('warn')} ${t('The galaxy is at war. Your caseload continues — and so does hope.')}</div>` : ''}
         </div>
 
         <div class="title-feature-strip">
-          <div><span class="feature-dot" style="background:#ffd166"></span><strong>${data.clients.length} clients</strong><span>across ${data.planets.length} worlds</span></div>
-          <div><span class="feature-dot" style="background:#6ff2e0"></span><strong>${data.roles.length} roles</strong><span>mix them your way</span></div>
-          <div><span class="feature-dot" style="background:#ff9ec4"></span><strong>Biopsychosocial records</strong><span>no diagnoses, just good notes</span></div>
+          <div><span class="feature-dot" style="background:#ffd166"></span><strong>${t('{n} clients', { n: data.clients.length })}</strong><span>${t('across {n} worlds', { n: data.planets.length })}</span></div>
+          <div><span class="feature-dot" style="background:#6ff2e0"></span><strong>${t('{n} roles', { n: data.roles.length })}</strong><span>${t('mix them your way')}</span></div>
+          <div><span class="feature-dot" style="background:#ff9ec4"></span><strong>${t('Biopsychosocial records')}</strong><span>${t('no diagnoses, just good notes')}</span></div>
         </div>
       </main>
 
       <footer class="title-footer">
-        <span>Learning &amp; entertainment only — not professional advice or a substitute for supervised practice. All clients are fictional.</span>
+        <span>${t('Learning & entertainment only — not professional advice or a substitute for supervised practice. All clients are fictional.')}</span>
       </footer>
     </div>`;
 
@@ -131,7 +137,7 @@ export function renderTitle(root, ctx) {
         }
       })
       .catch((err) => {
-        toast(err.message || 'Could not read that file.', { type: 'warn' });
+        toast(err.message || t('Could not read that file.'), { type: 'warn' });
         sfx('error');
       });
   });
@@ -142,7 +148,7 @@ export function renderTitle(root, ctx) {
       const name = `${(ctx.loadedSave.player && ctx.loadedSave.player.name) || 'spacellor'}-day${ctx.loadedSave.clock.day}.json`.replace(/[^a-z0-9_.-]+/gi, '_');
       downloadText(name, exportSave(ctx.loadedSave));
       sfx('page');
-      toast('Save exported as a JSON file.', { type: 'success' });
+      toast(t('Save exported as a JSON file.'), { type: 'success' });
     });
   }
 }
