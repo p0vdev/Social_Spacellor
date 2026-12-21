@@ -28,6 +28,25 @@ Then open <http://localhost:8080>.
 
 > Opening `index.html` directly with `file://` is blocked by browser security for ES modules and local JSON. The page detects this and shows the two commands above instead. Everything else runs offline once the page has loaded; no network connection is needed while playing.
 
+### Play on another laptop (no files to move)
+
+**Option A — same Wi-Fi, hosted from this laptop (fastest):**
+
+1. On this laptop, in the project folder, run `python -m http.server 8080` (or `node scripts/serve.mjs`, which now binds all interfaces and prints the address to use).
+2. Find this laptop's Wi-Fi IPv4 address: run `ipconfig` and look under the wireless adapter for `IPv4 Address` (for example `192.168.1.42`).
+3. On the other laptop, open `http://192.168.1.42:8080` (use your actual address and port).
+4. Keep this laptop awake with the terminal open while playing. On first run Windows may ask whether to allow Python/Node through the firewall — allow it for **Private networks**. Both laptops must be on the same Wi-Fi without "AP/client isolation" (some guest networks block device-to-device traffic).
+
+**Option B — GitHub Pages (no laptop needs to stay on):**
+
+1. Open <https://github.com/p0vdev/Social_Spacellor/settings/pages> once.
+2. Under **Build and deployment**, choose **Deploy from a branch** → branch **`main`** → folder **`/ (root)`** → **Save**. The repo already includes `.nojekyll` so all files are served as-is.
+3. After about a minute the game is available to both laptops at **https://p0vdev.github.io/Social_Spacellor/** — no files to copy and no local server needed.
+
+**Saves are per browser, not synced.** Each laptop has its own `localStorage` progress. To move a commission between them, open **Options → Export save (.json)** on one laptop and **Import save file** on the other (title screen or Options). Exporting before switching laptops is recommended.
+
+**Option C — copy the folder:** Copy the whole project folder (USB, OneDrive, etc.) and double-click `start-game.bat` on the other laptop; it still needs Python or Node installed there. That is only necessary if you want an offline copy on that laptop.
+
 ## Features
 
 - **Creature & ship creator** — Spore-style layered 2D SVG parts: 4 body shapes, 5 limb styles, 5 base eye styles, 6 mouths, 7 patterns, clothes, accessories, 3 skin colours and 8 palettes, size/stretch sliders, plus 6 ship hulls, 9 paints and 6 hull parts. Pick your name, species name and the 7 roles you want.

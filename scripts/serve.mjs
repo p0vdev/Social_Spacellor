@@ -1,14 +1,17 @@
 // Zero-dependency static file server for Social Spacellor.
 // Usage: node scripts/serve.mjs [port]
+// Binds all network interfaces by default so another device on the same Wi-Fi can open the game.
+// Set HOST=127.0.0.1 to keep it local-only.
 
 import http from 'node:http';
+import os from 'node:os';
 import { readFile, stat } from 'node:fs/promises';
 import { extname, join, normalize, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = resolve(fileURLToPath(new URL('..', import.meta.url)));
 const PORT = Number(process.argv[2] || process.env.PORT || 8080);
-const HOST = process.env.HOST || '127.0.0.1';
+const HOST = process.env.HOST || '0.0.0.0';
 
 const MIME = {
   '.html': 'text/html; charset=utf-8',
@@ -57,6 +60,20 @@ const server = http.createServer(async (req, res) => {
 });
 
 server.listen(PORT, HOST, () => {
-  console.log(`Social Spacellor running at http://localhost:${PORT}`);
+  console.log(`Social Spacellor is running:`);
+  console.log(`  This laptop:  http://localhost:${PORT}`);
+  if (HOST === '0.0.0.0' || HOST === '::') {
+    const addresses = [];
+    for (const entries of Object.values(os.networkInterfaces())) {
+      for (const entry of entries || []) {
+        if (entry.family === 'IPv4' && !entry.internal) addresses.push(entry.address);
+      }
+    }
+    if (addresses.length) {
+      console.log('  Same Wi-Fi (open this on the other laptop):');
+      for (const address of addresses) console.log(`    http://${address}:${PORT}`);
+      console.log('  If the other laptop cannot connect, allow Node.js through Windows Firewall for Private networks.');
+    }
+  }
   console.log('Press Ctrl+C to stop.');
 });
